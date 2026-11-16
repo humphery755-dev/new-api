@@ -26,6 +26,14 @@ channel_polling:
 #     (余额类->disable, 限流类->retry_next, 内容安全类->passthrough) ---
 channel_error_rules:
   rules:
+    # 带渠道/状态码限定条件的规则示例: 仅对指定渠道、且仅当上游返回 429 时禁用。
+    # channel_ids 与 http_status_codes 可省略(不限); 条件间为 AND, 关键词间为 OR。
+    # 具体规则应排在通用规则之前 —— 若文案同时命中 "限流/rate limit",
+    # 先命中的 retry_next 会让后面的 disable 失效。
+    - keywords: ["已达到每周使用上限", "已达到每月使用上限"]
+      channel_ids: [34, 30, 35]
+      http_status_codes: [429]
+      action: disable
     - keywords: ["余额不足", "无可用资源包", "insufficient quota"]
       action: disable        # disable | retry_next | passthrough
     - keywords: ["限流", "rate limit", "too many requests"]

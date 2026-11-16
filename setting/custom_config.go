@@ -125,6 +125,16 @@ func (c *CustomConfig) Apply() error {
 		if len(rule.Keywords) == 0 {
 			return fmt.Errorf("channel_error_rules.rules[%d] has no keywords", i)
 		}
+		for _, code := range rule.HTTPStatusCodes {
+			if code < 100 || code > 599 {
+				return fmt.Errorf("channel_error_rules.rules[%d] has invalid http_status_codes entry: %d", i, code)
+			}
+		}
+		for _, id := range rule.ChannelIDs {
+			if id <= 0 {
+				return fmt.Errorf("channel_error_rules.rules[%d] has invalid channel_ids entry: %d", i, id)
+			}
+		}
 		switch rule.Action {
 		case operation_setting.ChannelErrorActionDisable, operation_setting.ChannelErrorActionRetryNext, operation_setting.ChannelErrorActionPassthrough:
 		default:

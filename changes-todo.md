@@ -2,7 +2,7 @@
 
 > **用途**：本分支（v1alpha0.1）在 upstream（QuantumNous/new-api）main 之上的定制功能登记簿。
 > **AI 必读**：每次合并 upstream 或修改任何定制功能之前，先通读本文档，确认定制点分布，避免误删/漏合。
-> 最后更新：2026-10-27（missing-thinking patch 占位块修复：空串 `thinking:""` 被 tydic 的 Pydantic 网关判为字段缺失反而 400，改为非空 `"."`，跨渠道形状矩阵 5/10/30 互喂 9/9 全 200；实测确认生产者 GLM 渠道 30/34/35 接受自己产生的 server_tool_use 毒历史形状 → server-tool-use 白名单维持 [5,10,14]，无需改动；2026-10-26 新增 Claude server-tool-use 修复：GLM 编码端点产生的 server_tool_use + 内嵌 tool_result 历史在 MiniMax 等严格上游报 400 "tool id not found (2013)"，列入白名单的渠道改写为标准配对）
+> 最后更新：2026-10-27（错误规则引擎支持渠道/状态码限定：规则新增 channel_ids + http_status_codes 可选 AND 条件，本机配置渠道 30/34/35 + 429 + "已达到每周/每月使用上限" → disable；渠道 ID 经 ShouldDisableChannel/DecideRelayRetry 各调用点接线；missing-thinking patch 占位块修复：空串 `thinking:""` 被 tydic 的 Pydantic 网关判为字段缺失反而 400，改为非空 `"."`，跨渠道形状矩阵 5/10/30 互喂 9/9 全 200；实测确认生产者 GLM 渠道 30/34/35 接受自己产生的 server_tool_use 毒历史形状 → server-tool-use 白名单维持 [5,10,14]，无需改动；2026-10-26 新增 Claude server-tool-use 修复：GLM 编码端点产生的 server_tool_use + 内嵌 tool_result 历史在 MiniMax 等严格上游报 400 "tool id not found (2013)"，列入白名单的渠道改写为标准配对）
 
 ---
 
@@ -96,13 +96,14 @@ git stash pop
 ### 5. 渠道错误关键词规则引擎（channel error keyword rules）
 
 - **状态**：✅ 完成（配置并入 custom-config.yaml）
-- **行为**：按序匹配错误消息关键词，首条命中执行动作：`disable`（禁用渠道）/ `retry_next`（换渠道重试）/ `passthrough`（原样返回）。命中即短路 `ShouldDisableChannel` 原生逻辑；**未命中回落 upstream 原生行为**。**独立于 `AutomaticDisableChannelEnabled` 全局开关**——`retry_next`/`passthrough` 在全局自动禁用关闭时仍生效。
+- **行为**：按序匹配错误消息关键词，首条命中执行动作：`disable`（禁用渠道）/ `retry_next`（换渠道重试）/ `passthrough`（原样返回）。命中即短路 `ShouldDisableChannel` 原生逻辑；**未命中回落 upstream 原生行为**。**独立于 `AutomaticDisableChannelEnabled` 全局开关**——`retry_next`/`passthrough` 在全局自动禁用关闭时仍生效。**2026-10-27 扩展**：每条规则新增可选限定条件 `channel_ids`（只对指定渠道生效）与 `http_status_codes`（只对指定 HTTP 状态码生效），条件间为 AND、关键词间为 OR，空表示不限；本机现配置配额耗尽规则（渠道 30/34/35 + 429 + "已达到每周/每月使用上限" → disable），必须排在通用限流规则之前（否则文案若含 "限流/rate limit" 先命中 retry_next）。渠道 ID 取自 `MatchChannelErrorAction` 的可选 variadic 参数（`ShouldDisableChannel` 透传；`DecideRelayRetry` 取 context `channel_id`，拿不到时带限定的规则不命中 = fail-safe）。**2026-11-16 合并 upstream 1c63cc8c9 时的集成约束**：upstream 把「new-api 自抛的 local 源错误不禁用渠道」中心化进 `ShouldDisableChannel`（`RelayErrorSource` 判定），但**本规则引擎的短路在该判定之前**——若不隔离，local 错误消息（可携带客户端输入回显）命中 disable 规则/禁用关键词会误禁渠道，正是 upstream 该修复要防的事故。故 `ShouldDisableChannel` 在调用规则引擎**之前**先 `RelayErrorSource(err) == "local"` 直接返回 false；规则引擎只对 upstream/transport/channel 源错误生效。`DecideRelayRetry` 的规则引擎短路未加此限制（重试无害，且本机规则面向上游文案）。对应测试见 `service/channel_error_rules_test.go`（`newUpstreamErr` 走引擎路径，`TestLocalErrorNeverDisablesChannel` 锁定负向契约）。
 - **默认规则**（配置缺失/未配置 rules 时使用）：余额类（"余额不足"、"无可用资源包"、"insufficient quota"）→ disable；限流类（"限流"、"rate limit"、"too many requests"）→ retry_next；内容安全类（"内容安全"、"sensitive content"）→ passthrough。
 - **文件**：
-  - `setting/operation_setting/channel_error_actions.go`（类型 + 默认规则）
-  - `service/channel_error_rules.go`（MatchChannelErrorAction，复用 AcSearch）+ 测试（110 行）
-  - `service/channel.go` `ShouldDisableChannel` 接入（+8）
-- **配置**：`custom-config.yaml` → `channel_error_rules.rules[]`（keywords + action）
+  - `setting/operation_setting/channel_error_actions.go`（类型 + 默认规则 + 新条件字段）
+  - `service/channel_error_rules.go`（MatchChannelErrorAction，复用 AcSearch，渠道/状态码条件过滤）+ 测试（110 行）
+  - `service/channel.go` `ShouldDisableChannel` 接入（+8，可选渠道参数透传）
+  - 渠道 ID 接线（各 +1）：`service/relay_error.go`（ProcessChannelError 传 `channelError.ChannelId`、DecideRelayRetry 取 context）、`service/request_policy.go`、`controller/channel-test.go`
+- **配置**：`custom-config.yaml` → `channel_error_rules.rules[]`（keywords + 可选 channel_ids/http_status_codes + action）
 
 ### 6. DisableTokenGroupOverride（令牌分组不覆盖账户分组）
 
@@ -111,10 +112,10 @@ git stash pop
 - **文件**：`setting/token_group_override.go`、`middleware/auth.go`（TokenAuth 内 1 处判断）
 - **配置**：`custom-config.yaml` → `token_group_override.disable`
 
-### 7. Claude server-tool-use 修复（server_tool_use + 内嵌 tool_result 归一化）
+### 7. Claude server-tool-use 修复（server_tool_use / mcp_tool_use + 内嵌结果块归一化）
 
 - **状态**：✅ 完成（配置并入 custom-config.yaml）
-- **行为**：GLM 编码端点（bigmodel glm-coding-plan）会把客户端工具调用回成 assistant 消息内的 `server_tool_use` 块，并把服务端执行结果以 `tool_result` 块**内嵌在同一 assistant 回合**（而非标准 user 回合）。Claude Code 原样回放该历史；严格校验 tool id 的上游拒绝它——实测三种拒绝方式：MiniMax 400 `invalid params, tool result's tool id(...) not found (2013)`（只从 `tool_use` 块登记 id，且含内嵌 `tool_result` 的 assistant 消息整条不登记）；DeepSeek 400 `` `tool_use` ids were found without `tool_result` blocks immediately after ``（要求每个 assistant 回合以 `tool_use` 结尾、其 `tool_result` 在紧随其后的消息）；tydic-glm（172.168.5.101:9088，TYDIC-LLM 平台）400 Pydantic 校验 `Input tag 'server_tool_use' found using 'type' does not match any of the expected tags`（不认识该块类型）。列入 `claude_server_tool_use_patch.channel_ids` 的渠道改写：`server_tool_use`→`tool_use`，内嵌 `tool_result` 按 tool_use_id 配对提取，并把该 assistant 回合按每个 `tool_use` 切分为「`tool_use` 结尾 + 紧随 user 消息携带其 `tool_result`」的标准配对（连续 assistant 回合合并，避免角色连排）。实测改写后 MiniMax、DeepSeek、tydic 在 thinking+stream 真实条件下均 200。**产生该形状的 GLM 渠道不要列入**（改写反伤 prompt cache）——2026-10-27 实测确认：渠道 30/34/35 直连上游 + 经网关端到端重放完整毒历史均 200（每渠道各中一次），如预期接受自己产生的形状，无需改写。防御性 patch：任何上游产生该形状都会毒化 MiniMax/DeepSeek/tydic 等严格上游。
+- **行为**：GLM 编码端点（bigmodel glm-coding-plan）把客户端工具调用回成 assistant 消息内的 `server_tool_use` 块、把服务端执行结果以 `tool_result` 块**内嵌在同一 assistant 回合**（而非标准 user 回合）；对 MCP 连接器调用（Claude Code 经请求体 `mcp_servers` 字段声明 MCP 服务器，`relaykit/dto/claude.go` 透传）则产生同构的 `mcp_tool_use` + `mcp_tool_result`（同一 assistant 回合，块序 `[thinking, text, mcp_tool_use, mcp_tool_result, text, ...]`）。Claude Code 原样回放该历史；严格校验的上游拒绝它——实测拒绝方式：MiniMax 400 `invalid params, tool result's tool id(...) not found (2013)`（server_tool_use 形状）/ 400 `invalid params, messages.N.content.K: unsupported content type 'mcp_tool_use' (2013)`（mcp 形状，2026-11-16 生产实锤 + 直连重放逐字节复现），只从 `tool_use` 块登记 id，且含内嵌 `tool_result` 的 assistant 消息整条不登记；DeepSeek 400 `` `tool_use` ids were found without `tool_result` blocks immediately after `` / 422 ``unknown variant `mcp_tool_use` ``（Rust serde）；tydic-glm（172.168.5.101:9088，TYDIC-LLM 平台）400 Pydantic 校验 `Input tag 'server_tool_use' found using 'type' does not match any of the expected tags`（不认识该块类型）。列入 `claude_server_tool_use_patch.channel_ids` 的渠道改写：`server_tool_use`/`mcp_tool_use`→`tool_use`（mcp 变体额外删除 `server_name` 字段），内嵌 `tool_result`/`mcp_tool_result`→`tool_result` 按 tool_use_id 配对提取，并把该 assistant 回合按每个 `tool_use` 切分为「`tool_use` 结尾 + 紧随 user 消息携带其 `tool_result`」的标准配对（连续 assistant 回合合并，避免角色连排）。实测改写后 MiniMax、DeepSeek、tydic 在 thinking+stream 真实条件下均 200；2026-11-16 又以真实转录毒消息（8 块完整载荷）经 `ConvertClaudeRequest` 实际 patch 输出直连 MiniMax/DeepSeek 重放 200（含带 `mcp_servers` 字段）。**产生该形状的 GLM 渠道不要列入**（改写反伤 prompt cache）——2026-10-27 实测确认：渠道 30/34/35 直连上游 + 经网关端到端重放完整毒历史均 200（每渠道各中一次），如预期接受自己产生的形状，无需改写。防御性 patch：任何上游产生该形状都会毒化 MiniMax/DeepSeek/tydic 等严格上游。
 - **文件**：
   - 接线：`relay/channel/claude/adaptor.go`（+8：import 已复用 `setting`，`ConvertClaudeRequest` 内调用判断）
   - 新文件：`relay/channel/claude/adaptor_server_tool_use.go`（`patchServerToolUseHistory`）、`relay/channel/claude/adaptor_server_tool_use_test.go`（测试）

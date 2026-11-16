@@ -62,12 +62,19 @@ func EnableChannel(channelId int, usingKey string, channelName string) {
 	}
 }
 
-func ShouldDisableChannel(err *types.NewAPIError) bool {
+func ShouldDisableChannel(err *types.NewAPIError, channelID ...int) bool {
 	if err == nil {
 		return false
 	}
+	// Errors new-api raised itself never disable a channel: the request may
+	// not have reached the upstream, and their message can carry client input
+	// that would otherwise match a disable keyword. The check runs before the
+	// error keyword rules engine, which matches upstream error text only.
+	if RelayErrorSource(err) == "local" {
+		return false
+	}
 	// 错误关键字规则引擎:命中即短路,未命中回落现有逻辑
-	if action, ok := MatchChannelErrorAction(err); ok {
+	if action, ok := MatchChannelErrorAction(err, channelID...); ok {
 		return action == operation_setting.ChannelErrorActionDisable
 	}
 	if !common.AutomaticDisableChannelEnabled {

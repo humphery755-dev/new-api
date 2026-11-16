@@ -10,12 +10,17 @@ import (
 //
 // GLM's Anthropic-compatible endpoint answers a tool call with a
 // server_tool_use block and returns the server-side result as a tool_result
-// block inside the same assistant message. Claude Code replays that history
-// verbatim, and an upstream that validates tool ids rejects it (MiniMax
-// answers 400 "tool result's tool id(...) not found (2013)"): it registers
-// tool ids only from tool_use blocks, and none at all from an assistant
-// message that embeds a tool_result. The repair renames server_tool_use to
-// tool_use and moves the embedded tool_result blocks into the following user
+// block inside the same assistant message; for MCP connector calls it emits
+// the same shape as mcp_tool_use + mcp_tool_result (Claude Code declares the
+// MCP servers via the mcp_servers request field, which the DTO passes
+// through). Claude Code replays that history verbatim, and an upstream that
+// validates tool ids or content types rejects it (MiniMax answers
+// 400 "tool result's tool id(...) not found (2013)" for the server_tool_use
+// shape and 400 "unsupported content type 'mcp_tool_use' (2013)" for the MCP
+// shape; DeepSeek answers 422 unknown variant): it registers tool ids only
+// from tool_use blocks, and none at all from an assistant message that embeds
+// a tool_result. The repair renames the server-side blocks to tool_use /
+// tool_result and moves the embedded result blocks into the following user
 // message, which every strict upstream accepts. Applied per channel, gated by
 // claude_server_tool_use_patch.channel_ids in custom-config.yaml.
 func patchServerToolUseHistory(request *dto.ClaudeRequest) {
@@ -95,7 +100,16 @@ func rewriteAssistantTurn(message dto.ClaudeMessage) ([]dto.ClaudeMessage, []any
 		case "server_tool_use":
 			blockMap["type"] = "tool_use"
 			cleaned = append(cleaned, blockMap)
+		case "mcp_tool_use":
+			// The MCP block carries a server_name that only means something
+			// for connectors; strict upstreams reject the extra field.
+			blockMap["type"] = "tool_use"
+			delete(blockMap, "server_name")
+			cleaned = append(cleaned, blockMap)
 		case "tool_result":
+			extracted = append(extracted, blockMap)
+		case "mcp_tool_result":
+			blockMap["type"] = "tool_result"
 			extracted = append(extracted, blockMap)
 		default:
 			cleaned = append(cleaned, blockMap)

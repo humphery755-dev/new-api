@@ -22,7 +22,7 @@ func DecideRelayRetry(c *gin.Context, err *types.NewAPIError, retryTimes int) Po
 		return PolicyDecision{Action: "stop", Reason: "request_completed", Source: "system"}
 	}
 	// 错误关键字规则引擎:命中即短路,未命中回落现有逻辑
-	if action, ok := MatchChannelErrorAction(err); ok {
+	if action, ok := MatchChannelErrorAction(err, common.GetContextKeyInt(c, constant.ContextKeyChannelId)); ok {
 		switch action {
 		case operation_setting.ChannelErrorActionRetryNext:
 			return PolicyDecision{Action: "retry", Reason: "channel_error_rule", Source: "channel_error_rule"}
@@ -76,7 +76,7 @@ func ProcessChannelError(c *gin.Context, channelError types.ChannelError, err *t
 	}
 	upstreamURLs := common.UpstreamAddresses(c)
 	logger.LogError(c, common.LogText("channel error (channel #%d, status code: %d): %s", channelError.ChannelId, err.StatusCode, common.LocalLogPreview(err.MaskSensitiveErrorWithStatusCode(upstreamURLs...))))
-	if ShouldDisableChannel(err) && channelError.AutoBan {
+	if ShouldDisableChannel(err, channelError.ChannelId) && channelError.AutoBan {
 		reason := err.MaskSensitiveErrorWithStatusCode(upstreamURLs...)
 		gopool.Go(func() {
 			DisableChannel(channelError, reason)

@@ -145,6 +145,27 @@ func TestLoadCustomConfigExplicitZeroLimitMeansUnlimited(t *testing.T) {
 	assert.Equal(t, 0, ConcurrencyQueueDefaultLimit)
 }
 
+func TestLoadCustomConfigScopedRuleConditions(t *testing.T) {
+	saveCustomSettingVars(t)
+	path := writeCustomConfig(t, `
+channel_error_rules:
+  rules:
+    - keywords: ["已达到每周使用上限", "已达到每月使用上限"]
+      channel_ids: [34, 30, 35]
+      http_status_codes: [429]
+      action: disable
+`)
+
+	require.NoError(t, LoadCustomConfig(path))
+
+	require.Len(t, operation_setting.ChannelErrorKeywordActions, 1)
+	rule := operation_setting.ChannelErrorKeywordActions[0]
+	assert.Equal(t, []string{"已达到每周使用上限", "已达到每月使用上限"}, rule.Keywords)
+	assert.Equal(t, []int{34, 30, 35}, rule.ChannelIDs)
+	assert.Equal(t, []int{429}, rule.HTTPStatusCodes)
+	assert.Equal(t, operation_setting.ChannelErrorActionDisable, rule.Action)
+}
+
 func TestLoadCustomConfigRejectsInvalid(t *testing.T) {
 	saveCustomSettingVars(t)
 	cases := []struct {
@@ -160,6 +181,8 @@ func TestLoadCustomConfigRejectsInvalid(t *testing.T) {
 		{"bad polling scope", "channel_polling:\n  scope: tenant\n", "scope"},
 		{"empty keywords", "channel_error_rules:\n  rules:\n    - action: disable\n", "no keywords"},
 		{"invalid action", "channel_error_rules:\n  rules:\n    - keywords: [\"x\"]\n      action: explode\n", "invalid action"},
+		{"out of range status code", "channel_error_rules:\n  rules:\n    - keywords: [\"x\"]\n      http_status_codes: [99]\n      action: disable\n", "http_status_codes"},
+		{"non positive channel id", "channel_error_rules:\n  rules:\n    - keywords: [\"x\"]\n      channel_ids: [0]\n      action: disable\n", "channel_ids"},
 	}
 	for _, tc := range cases {
 		t.Run(tc.name, func(t *testing.T) {
