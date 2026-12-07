@@ -13,7 +13,7 @@ const (
 	defaultRankingUserLimit = 20
 	// rankingUserTotalExpr is the total-token basis shared by the per-user
 	// leaderboard and its Share denominator.
-	rankingUserTotalExpr = "coalesce(sum(logs.prompt_tokens), 0) + coalesce(sum(logs.completion_tokens), 0)"
+	rankingUserTotalExpr = "coalesce(sum(prompt_tokens), 0) + coalesce(sum(completion_tokens), 0)"
 )
 
 func GetRankingUserTotals(startTime int64, endTime int64, limit int) ([]RankingUserTotal, error) {
@@ -21,22 +21,22 @@ func GetRankingUserTotals(startTime int64, endTime int64, limit int) ([]RankingU
 		limit = defaultRankingUserLimit
 	}
 	var rows []RankingUserTotal
-	query := LOG_DB.Table("logs").
-		Select("logs.user_id as user_id, max(logs.username) as username, "+
-			"coalesce(sum(logs.prompt_tokens), 0) as prompt_tokens, "+
-			"coalesce(sum(logs.completion_tokens), 0) as completion_tokens, "+
+	query := LOG_DB.Model(&Log{}).
+		Select("user_id as user_id, max(username) as username, "+
+			"coalesce(sum(prompt_tokens), 0) as prompt_tokens, "+
+			"coalesce(sum(completion_tokens), 0) as completion_tokens, "+
 			"count(*) as request_count, "+rankingUserTotalExpr+" as total_tokens").
-		Where("logs.type = ?", LogTypeConsume).
-		Where("logs.username <> ''").
-		Group("logs.user_id").
+		Where("type = ?", LogTypeConsume).
+		Where("username <> ''").
+		Group("user_id").
 		Having(rankingUserTotalExpr + " > 0").
-		Order("total_tokens DESC, logs.user_id ASC").
+		Order("total_tokens DESC, user_id ASC").
 		Limit(limit)
 	if startTime > 0 {
-		query = query.Where("logs.created_at >= ?", startTime)
+		query = query.Where("created_at >= ?", startTime)
 	}
 	if endTime > 0 {
-		query = query.Where("logs.created_at <= ?", endTime)
+		query = query.Where("created_at <= ?", endTime)
 	}
 	if err := query.Find(&rows).Error; err != nil {
 		return rows, err
@@ -76,15 +76,15 @@ func fillRankingUserCurrentUsernames(rows []RankingUserTotal) error {
 
 func GetRankingUserTokenTotal(startTime int64, endTime int64) (int64, error) {
 	var total int64
-	query := LOG_DB.Table("logs").
+	query := LOG_DB.Model(&Log{}).
 		Select(rankingUserTotalExpr).
-		Where("logs.type = ?", LogTypeConsume).
-		Where("logs.username <> ''")
+		Where("type = ?", LogTypeConsume).
+		Where("username <> ''")
 	if startTime > 0 {
-		query = query.Where("logs.created_at >= ?", startTime)
+		query = query.Where("created_at >= ?", startTime)
 	}
 	if endTime > 0 {
-		query = query.Where("logs.created_at <= ?", endTime)
+		query = query.Where("created_at <= ?", endTime)
 	}
 	err := query.Scan(&total).Error
 	return total, err
