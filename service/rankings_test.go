@@ -17,15 +17,15 @@ func TestBuildRankedUsers(t *testing.T) {
 		expected    []RankedUser
 	}{
 		{
-			name: "assigns sequential ranks and share of total",
+			name: "assigns sequential ranks and passes token breakdown through",
 			totals: []model.RankingUserTotal{
-				{UserID: 1, Username: "alice", TotalTokens: 600},
-				{UserID: 2, Username: "bob", TotalTokens: 400},
+				{UserID: 1, Username: "alice", PromptTokens: 200, CompletionTokens: 100, RequestCount: 5, TotalTokens: 300},
+				{UserID: 2, Username: "bob", PromptTokens: 120, CompletionTokens: 60, RequestCount: 3, TotalTokens: 180},
 			},
-			totalTokens: 1000,
+			totalTokens: 480,
 			expected: []RankedUser{
-				{Rank: 1, UserID: 1, Username: "alice", TotalTokens: 600, Share: 0.6},
-				{Rank: 2, UserID: 2, Username: "bob", TotalTokens: 400, Share: 0.4},
+				{Rank: 1, UserID: 1, Username: "alice", PromptTokens: 200, CompletionTokens: 100, RequestCount: 5, TotalTokens: 300, Share: 0.625},
+				{Rank: 2, UserID: 2, Username: "bob", PromptTokens: 120, CompletionTokens: 60, RequestCount: 3, TotalTokens: 180, Share: 0.375},
 			},
 		},
 		{
@@ -37,11 +37,11 @@ func TestBuildRankedUsers(t *testing.T) {
 		{
 			name: "zero total tokens yields zero share",
 			totals: []model.RankingUserTotal{
-				{UserID: 3, Username: "carol", TotalTokens: 100},
+				{UserID: 3, Username: "carol", PromptTokens: 60, CompletionTokens: 40, RequestCount: 2, TotalTokens: 100},
 			},
 			totalTokens: 0,
 			expected: []RankedUser{
-				{Rank: 1, UserID: 3, Username: "carol", TotalTokens: 100, Share: 0},
+				{Rank: 1, UserID: 3, Username: "carol", PromptTokens: 60, CompletionTokens: 40, RequestCount: 2, TotalTokens: 100, Share: 0},
 			},
 		},
 	}

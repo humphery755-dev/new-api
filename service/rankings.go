@@ -190,7 +190,7 @@ func buildRankingsSnapshot(config rankingPeriodConfig, now time.Time) (*Rankings
 	if err != nil {
 		return nil, err
 	}
-	userTotals, err := model.GetRankingUserTotals(startTime, endTime, rankingUserLeaderboardLimit)
+	users, err := buildRankedUserLeaderboard(startTime, endTime)
 	if err != nil {
 		return nil, err
 	}
@@ -218,7 +218,7 @@ func buildRankingsSnapshot(config rankingPeriodConfig, now time.Time) (*Rankings
 	return &RankingsResponse{
 		Models:             limitRankedModels(rankedModels, rankingLeaderboardLimit),
 		Vendors:            vendors,
-		Users:              buildRankedUsers(userTotals, totalTokens),
+		Users:              users,
 		TopMovers:          movers,
 		TopDroppers:        droppers,
 		ModelsHistory:      modelHistory,
