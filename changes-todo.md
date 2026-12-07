@@ -53,7 +53,7 @@ git stash pop
 ### 1. 用户排行榜（保留前端界面）
 
 - **状态**：✅ 完成
-- **行为**：rankings 页新增用户用量排行榜区块，users 表 JOIN 取当前用户名，排序稳定化 + 非空契约锁定。
+- **行为**：rankings 页新增用户用量排行榜区块，users 表 JOIN 取当前用户名，排序稳定化 + 非空契约锁定。**2026-12-07 更新**：用户榜数据源从 `quota_data` 切至 `logs`（type=2 消费日志，走 `LOG_DB`，与主库 users 内存合并补名），TOKEN 列显示总量 + 次行「输入 / 输出 / 调用次数」，Share 分母改为同口径的全体用户总量；模型/供应商等其余排行榜区块仍用 `quota_data`。
 - **文件**（定制实现已全部外移到新文件，upstream 已有文件仅留接线）：
   - 后端接线：`service/rankings.go`（+6：`Users` 字段 + 数据获取 + 响应组装）
   - 后端新文件：`service/rankings_users.go`（RankedUser/buildRankedUsers/常量）、`service/rankings_test.go`（+59）、`model/usedata_rankings_users.go`（RankingUserTotal/GetRankingUserTotals；原 `model/usedata_rankings.go` 已还原 upstream）
