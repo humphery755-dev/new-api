@@ -1,0 +1,4301 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 35,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "web/default/src/features/models/lib/query-keys.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 59,
+      "exports": [
+        {
+          "name": "modelsQueryKeys",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "vendorsQueryKeys",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "prefillGroupsQueryKeys",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "deploymentsQueryKeys",
+          "line": 56,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/models/lib/vendor-actions.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 46,
+      "functions": [
+        {
+          "name": "handleDeleteVendor",
+          "startLine": 32,
+          "endLine": 52,
+          "params": [
+            "id",
+            "queryClient",
+            "onSuccess"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "handleDeleteVendor",
+          "line": 32,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "deleteVendorAPI",
+          "lineNumber": 38
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "toast.success",
+          "lineNumber": 40
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "i18next.t",
+          "lineNumber": 40
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "queryClient?.invalidateQueries",
+          "lineNumber": 41
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "vendorsQueryKeys.lists",
+          "lineNumber": 41
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "queryClient?.invalidateQueries",
+          "lineNumber": 42
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "modelsQueryKeys.lists",
+          "lineNumber": 42
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "onSuccess",
+          "lineNumber": 43
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "toast.error",
+          "lineNumber": 45
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "i18next.t",
+          "lineNumber": 45
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "toast.error",
+          "lineNumber": 48
+        },
+        {
+          "caller": "handleDeleteVendor",
+          "callee": "i18next.t",
+          "lineNumber": 49
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/models/section-registry.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 44,
+      "exports": [
+        {
+          "name": "MODELS_SECTION_IDS",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "MODELS_DEFAULT_SECTION",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "getModelsSectionNavItems",
+          "line": 52,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/models/types.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 387,
+      "nonEmptyLines": 346,
+      "exports": [
+        {
+          "name": "modelFormSchema",
+          "line": 230,
+          "isDefault": false
+        },
+        {
+          "name": "vendorFormSchema",
+          "line": 248,
+          "isDefault": false
+        },
+        {
+          "name": "prefillGroupFormSchema",
+          "line": 261,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/performance-metrics/api.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "getPerfMetricsSummary",
+          "startLine": 22,
+          "endLine": 29,
+          "params": [
+            "hours"
+          ]
+        },
+        {
+          "name": "getPerfMetrics",
+          "startLine": 31,
+          "endLine": 42,
+          "params": [
+            "modelName",
+            "hours"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getPerfMetricsSummary",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "getPerfMetrics",
+          "line": 31,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getPerfMetricsSummary",
+          "callee": "await api.get",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getPerfMetrics",
+          "callee": "await api.get",
+          "lineNumber": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/performance-metrics/lib/format.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 28,
+      "functions": [
+        {
+          "name": "formatThroughput",
+          "startLine": 19,
+          "endLine": 23,
+          "params": [
+            "tps"
+          ]
+        },
+        {
+          "name": "formatLatency",
+          "startLine": 25,
+          "endLine": 29,
+          "params": [
+            "ms"
+          ]
+        },
+        {
+          "name": "formatUptimePct",
+          "startLine": 31,
+          "endLine": 34,
+          "params": [
+            "pct"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "formatThroughput",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "formatLatency",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "formatUptimePct",
+          "line": 31,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "formatThroughput",
+          "callee": "Number.isFinite",
+          "lineNumber": 20
+        },
+        {
+          "caller": "formatThroughput",
+          "callee": "(tps / 1_000).toFixed",
+          "lineNumber": 21
+        },
+        {
+          "caller": "formatThroughput",
+          "callee": "tps.toFixed",
+          "lineNumber": 22
+        },
+        {
+          "caller": "formatLatency",
+          "callee": "Number.isFinite",
+          "lineNumber": 26
+        },
+        {
+          "caller": "formatLatency",
+          "callee": "(ms / 1_000).toFixed",
+          "lineNumber": 27
+        },
+        {
+          "caller": "formatLatency",
+          "callee": "Math.round",
+          "lineNumber": 28
+        },
+        {
+          "caller": "formatUptimePct",
+          "callee": "Number.isFinite",
+          "lineNumber": 32
+        },
+        {
+          "caller": "formatUptimePct",
+          "callee": "pct.toFixed",
+          "lineNumber": 33
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/performance-metrics/types.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 52,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/api.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 65,
+      "functions": [
+        {
+          "name": "sendChatCompletion",
+          "startLine": 31,
+          "endLine": 38,
+          "params": [
+            "payload"
+          ]
+        },
+        {
+          "name": "getUserModels",
+          "startLine": 43,
+          "endLine": 55,
+          "params": []
+        },
+        {
+          "name": "getUserGroups",
+          "startLine": 60,
+          "endLine": 77,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "sendChatCompletion",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "getUserModels",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "getUserGroups",
+          "line": 60,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "sendChatCompletion",
+          "callee": "api.post",
+          "lineNumber": 34
+        },
+        {
+          "caller": "getUserModels",
+          "callee": "api.get",
+          "lineNumber": 44
+        },
+        {
+          "caller": "getUserModels",
+          "callee": "Array.isArray",
+          "lineNumber": 47
+        },
+        {
+          "caller": "getUserModels",
+          "callee": "data.data.map",
+          "lineNumber": 51
+        },
+        {
+          "caller": "getUserGroups",
+          "callee": "api.get",
+          "lineNumber": 61
+        },
+        {
+          "caller": "getUserGroups",
+          "callee": "Object.entries(groupData).map",
+          "lineNumber": 71
+        },
+        {
+          "caller": "getUserGroups",
+          "callee": "Object.entries",
+          "lineNumber": 71
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/components/message-action-button.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 71,
+      "nonEmptyLines": 64,
+      "functions": [
+        {
+          "name": "MessageActionButton",
+          "startLine": 37,
+          "endLine": 71,
+          "params": [
+            "{\n  icon: Icon,\n  label,\n  onClick,\n  disabled = false,\n  className = '',\n  variant = 'default',\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MessageActionButton",
+          "line": 37,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/components/message-actions.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 128,
+      "nonEmptyLines": 114,
+      "functions": [
+        {
+          "name": "MessageActions",
+          "startLine": 39,
+          "endLine": 128,
+          "params": [
+            "{\n  message,\n  onCopy,\n  onRegenerate,\n  onEdit,\n  onDelete,\n  isGenerating = false,\n  alwaysVisible = false,\n  className = '',\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MessageActions",
+          "line": 39,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MessageActions",
+          "callee": "useCopyToClipboard",
+          "lineNumber": 49
+        },
+        {
+          "caller": "MessageActions",
+          "callee": "useMessageActionGuard",
+          "lineNumber": 50
+        },
+        {
+          "caller": "MessageActions",
+          "callee": "message.versions.some",
+          "lineNumber": 53
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "toast.warning",
+          "lineNumber": 61
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "copyToClipboard",
+          "lineNumber": 64
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "onCopy",
+          "lineNumber": 65
+        },
+        {
+          "caller": "MessageActions",
+          "callee": "guardAction",
+          "lineNumber": 68
+        },
+        {
+          "caller": "MessageActions",
+          "callee": "onRegenerate",
+          "lineNumber": 68
+        },
+        {
+          "caller": "MessageActions",
+          "callee": "guardAction",
+          "lineNumber": 69
+        },
+        {
+          "caller": "MessageActions",
+          "callee": "onEdit",
+          "lineNumber": 69
+        },
+        {
+          "caller": "MessageActions",
+          "callee": "guardAction",
+          "lineNumber": 70
+        },
+        {
+          "caller": "MessageActions",
+          "callee": "onDelete",
+          "lineNumber": 70
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/components/message-error.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 79,
+      "nonEmptyLines": 69,
+      "functions": [
+        {
+          "name": "MessageError",
+          "startLine": 36,
+          "endLine": 79,
+          "params": [
+            "{ message, className = '' }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MessageError",
+          "line": 36,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MessageError",
+          "callee": "useTranslation",
+          "lineNumber": 37
+        },
+        {
+          "caller": "MessageError",
+          "callee": "useAuthStore",
+          "lineNumber": 38
+        },
+        {
+          "caller": "MessageError",
+          "callee": "t",
+          "lineNumber": 52
+        },
+        {
+          "caller": "MessageError",
+          "callee": "window.open",
+          "lineNumber": 60
+        },
+        {
+          "caller": "MessageError",
+          "callee": "t",
+          "lineNumber": 64
+        },
+        {
+          "caller": "MessageError",
+          "callee": "t",
+          "lineNumber": 75
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/components/playground-chat.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 291,
+      "nonEmptyLines": 275,
+      "functions": [
+        {
+          "name": "PlaygroundChat",
+          "startLine": 71,
+          "endLine": 291,
+          "params": [
+            "{\n  messages,\n  onCopyMessage,\n  onRegenerateMessage,\n  onEditMessage,\n  onDeleteMessage,\n  isGenerating = false,\n  editingKey,\n  onSaveEdit,\n  onCancelEdit,\n  onSaveEditAndSubmit,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PlaygroundChat",
+          "line": 71,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PlaygroundChat",
+          "callee": "useState",
+          "lineNumber": 83
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "useState",
+          "lineNumber": 84
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "useEffect",
+          "lineNumber": 86
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "messages.find",
+          "lineNumber": 88
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "setEditText",
+          "lineNumber": 91
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "setOriginalText",
+          "lineNumber": 93
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "useMemo",
+          "lineNumber": 97
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "editText.trim",
+          "lineNumber": 97
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "useMemo",
+          "lineNumber": 98
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "messages.map",
+          "lineNumber": 107
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "versions.map",
+          "lineNumber": 115
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "isEditing",
+          "lineNumber": 122
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "setEditText",
+          "lineNumber": 126
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "onSaveEditAndSubmit",
+          "lineNumber": 136
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "onSaveEdit",
+          "lineNumber": 145
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "onCancelEdit",
+          "lineNumber": 153
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "(() => {\n                              const isAssistant =\n                                message.from === MESSAGE_ROLES.ASSISTANT\n                              const hasSources = !!message.sources?.length\n                              const showReasoning =\n                                isAssistant && !!message.reasoning?.content\n                              const showLoader =\n                                isAssistant &&\n                                !message.isReasoningStreaming &&\n                                (message.status === 'loading' ||\n                                  (message.status === 'streaming' &&\n                                    !version.content))\n                              const showMessageContent =\n                                (message.from === MESSAGE_ROLES.USER ||\n                                  !message.isReasoningStreaming) &&\n                                !!version.content\n\n                              // Extract visible content (remove <think> tags for assistant messages)\n                              const displayContent = isAssistant\n                                ? parseThinkTags(version.content).visibleContent\n                                : version.content\n\n                              const actions = (\n                                <MessageActions\n                                  message={message}\n                                  onCopy={onCopyMessage}\n                                  onRegenerate={onRegenerateMessage}\n                                  onEdit={onEditMessage}\n                                  onDelete={onDeleteMessage}\n                                  isGenerating={isGenerating}\n                                  alwaysVisible={isLastAssistantMessage}\n                                  className='mt-1'\n                                />\n                              )\n\n                              return (\n                                <>\n                                  {/* Sources */}\n                                  {hasSources && (\n                                    <Sources>\n                                      <SourcesTrigger\n                                        count={message.sources!.length}\n                                      />\n                                      <SourcesContent>\n                                        {message.sources!.map(\n                                          (source, sourceIndex) => (\n                                            <Source\n                                              href={source.href}\n                                              key={`${message.key}-source-${sourceIndex}`}\n                                              title={source.title}\n                                            />\n                                          )\n                                        )}\n                                      </SourcesContent>\n                                    </Sources>\n                                  )}\n\n                                  {/* Reasoning */}\n                                  {showReasoning && (\n                                    <Reasoning\n                                      defaultOpen={true}\n                                      isStreaming={message.isReasoningStreaming}\n                                    >\n                                      <ReasoningTrigger />\n                                      <ReasoningContent>\n                                        {message.reasoning!.content}\n                                      </ReasoningContent>\n                                    </Reasoning>\n                                  )}\n\n                                  {/* Loader */}\n                                  {showLoader && (\n                                    <div className='flex items-center gap-2 py-2'>\n                                      <Loader />\n                                      <Shimmer className='text-sm' duration={1}>\n                                        Responding...\n                                      </Shimmer>\n                                    </div>\n                                  )}\n\n                                  {/* Error or Content */}\n                                  {message.status === 'error' ? (\n                                    <>\n                                      <MessageError\n                                        message={message}\n                                        className='mb-2'\n                                      />\n                                      {actions}\n                                    </>\n                                  ) : (\n                                    showMessageContent && (\n                                      <>\n                                        <MessageContent\n                                          variant='flat'\n                                          className={cn(\n                                            getMessageContentStyles()\n                                          )}\n                                        >\n                                          <Response>{displayContent}</Response>\n                                        </MessageContent>\n                                        {actions}\n                                      </>\n                                    )\n                                  )}\n                                </>\n                              )\n                            })",
+          "lineNumber": 161
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "parseThinkTags",
+          "lineNumber": 180
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "message.sources!.map",
+          "lineNumber": 205
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "cn",
+          "lineNumber": 255
+        },
+        {
+          "caller": "PlaygroundChat",
+          "callee": "getMessageContentStyles",
+          "lineNumber": 256
+        }
+      ],
+      "metrics": {
+        "importCount": 17,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/components/playground-input.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 239,
+      "nonEmptyLines": 222,
+      "functions": [
+        {
+          "name": "PlaygroundInput",
+          "startLine": 78,
+          "endLine": 239,
+          "params": [
+            "{\n  onSubmit,\n  onStop,\n  disabled,\n  isGenerating,\n  models,\n  modelValue,\n  onModelChange,\n  isModelLoading = false,\n  groups,\n  groupValue,\n  onGroupChange,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PlaygroundInput",
+          "line": 78,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PlaygroundInput",
+          "callee": "useTranslation",
+          "lineNumber": 91
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "useState",
+          "lineNumber": 92
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "message.text?.trim",
+          "lineNumber": 99
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "onSubmit",
+          "lineNumber": 100
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setText",
+          "lineNumber": 101
+        },
+        {
+          "caller": "handleFileAction",
+          "callee": "toast.info",
+          "lineNumber": 105
+        },
+        {
+          "caller": "handleFileAction",
+          "callee": "t",
+          "lineNumber": 105
+        },
+        {
+          "caller": "handleSuggestionClick",
+          "callee": "onSubmit",
+          "lineNumber": 111
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "setText",
+          "lineNumber": 124
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 125
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 142
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 143
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "handleFileAction",
+          "lineNumber": 147
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 150
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "handleFileAction",
+          "lineNumber": 153
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 156
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "handleFileAction",
+          "lineNumber": 159
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 162
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "handleFileAction",
+          "lineNumber": 165
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 168
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "toast.info",
+          "lineNumber": 176
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 176
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 180
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 181
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 203
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 204
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "text.trim",
+          "lineNumber": 209
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 214
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "t",
+          "lineNumber": 215
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "suggestions.map",
+          "lineNumber": 223
+        },
+        {
+          "caller": "PlaygroundInput",
+          "callee": "handleSuggestionClick",
+          "lineNumber": 229
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/constants.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 101,
+      "nonEmptyLines": 87,
+      "exports": [
+        {
+          "name": "MESSAGE_ROLES",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "MESSAGE_STATUS",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "API_ENDPOINTS",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "DEFAULT_GROUP",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "DEFAULT_CONFIG",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "DEFAULT_PARAMETER_ENABLED",
+          "line": 59,
+          "isDefault": false
+        },
+        {
+          "name": "STORAGE_KEYS",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "ERROR_MESSAGES",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "MESSAGE_ACTION_BUTTON_STYLES",
+          "line": 86,
+          "isDefault": false
+        },
+        {
+          "name": "MESSAGE_ACTION_LABELS",
+          "line": 93,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 10,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/hooks/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 207,
+      "nonEmptyLines": 189,
+      "functions": [
+        {
+          "name": "useChatHandler",
+          "startLine": 42,
+          "endLine": 207,
+          "params": [
+            "{\n  config,\n  parameterEnabled,\n  onMessageUpdate,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "useChatHandler",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "useChatHandler",
+          "callee": "useStreamRequest",
+          "lineNumber": 47
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "useCallback",
+          "lineNumber": 50
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "onMessageUpdate",
+          "lineNumber": 52
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "updateLastAssistantMessage",
+          "lineNumber": 53
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "processStreamingContent",
+          "lineNumber": 71
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "useCallback",
+          "lineNumber": 81
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "onMessageUpdate",
+          "lineNumber": 82
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "updateLastAssistantMessage",
+          "lineNumber": 83
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "finalizeMessage",
+          "lineNumber": 87
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "useCallback",
+          "lineNumber": 93
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "toast.error",
+          "lineNumber": 95
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "onMessageUpdate",
+          "lineNumber": 96
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "updateAssistantMessageWithError",
+          "lineNumber": 97
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "useCallback",
+          "lineNumber": 104
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "buildChatCompletionPayload",
+          "lineNumber": 106
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "sendStreamRequest",
+          "lineNumber": 111
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "useCallback",
+          "lineNumber": 129
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "buildChatCompletionPayload",
+          "lineNumber": 131
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "sendChatCompletion",
+          "lineNumber": 138
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "onMessageUpdate",
+          "lineNumber": 142
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "updateLastAssistantMessage",
+          "lineNumber": 143
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "finalizeMessage",
+          "lineNumber": 144
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "handleStreamError",
+          "lineNumber": 166
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "useCallback",
+          "lineNumber": 178
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "sendStreamingChat",
+          "lineNumber": 181
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "sendNonStreamingChat",
+          "lineNumber": 183
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "useCallback",
+          "lineNumber": 190
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "stopStream",
+          "lineNumber": 191
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "onMessageUpdate",
+          "lineNumber": 192
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "updateLastAssistantMessage",
+          "lineNumber": 193
+        },
+        {
+          "caller": "useChatHandler",
+          "callee": "finalizeMessage",
+          "lineNumber": 196
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/hooks/use-message-action-guard.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "useMessageActionGuard",
+          "startLine": 27,
+          "endLine": 42,
+          "params": [
+            "isGenerating"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "useMessageActionGuard",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "useMessageActionGuard",
+          "callee": "useCallback",
+          "lineNumber": 28
+        },
+        {
+          "caller": "useMessageActionGuard",
+          "callee": "toast.warning",
+          "lineNumber": 32
+        },
+        {
+          "caller": "useMessageActionGuard",
+          "callee": "action",
+          "lineNumber": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/hooks/use-playground-state.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 130,
+      "nonEmptyLines": 114,
+      "functions": [
+        {
+          "name": "usePlaygroundState",
+          "startLine": 40,
+          "endLine": 130,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "usePlaygroundState",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useState",
+          "lineNumber": 42
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "loadConfig",
+          "lineNumber": 43
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useState",
+          "lineNumber": 47
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "loadParameterEnabled",
+          "lineNumber": 49
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useState",
+          "lineNumber": 54
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "loadMessages",
+          "lineNumber": 55
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useState",
+          "lineNumber": 58
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useState",
+          "lineNumber": 59
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useCallback",
+          "lineNumber": 62
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "setConfig",
+          "lineNumber": 64
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "saveConfig",
+          "lineNumber": 66
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useCallback",
+          "lineNumber": 74
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "setParameterEnabled",
+          "lineNumber": 76
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "saveParameterEnabled",
+          "lineNumber": 78
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useCallback",
+          "lineNumber": 86
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "setMessages",
+          "lineNumber": 88
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "updater",
+          "lineNumber": 90
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "saveMessages",
+          "lineNumber": 91
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useCallback",
+          "lineNumber": 99
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "updateMessages",
+          "lineNumber": 100
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "useCallback",
+          "lineNumber": 104
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "setConfig",
+          "lineNumber": 105
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "setParameterEnabled",
+          "lineNumber": 106
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "saveConfig",
+          "lineNumber": 107
+        },
+        {
+          "caller": "usePlaygroundState",
+          "callee": "saveParameterEnabled",
+          "lineNumber": 108
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/hooks/use-stream-request.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 154,
+      "nonEmptyLines": 136,
+      "functions": [
+        {
+          "name": "useStreamRequest",
+          "startLine": 28,
+          "endLine": 154,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "useStreamRequest",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "useStreamRequest",
+          "callee": "useRef",
+          "lineNumber": 29
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "useRef",
+          "lineNumber": 30
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "useCallback",
+          "lineNumber": 32
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "getCommonHeaders",
+          "lineNumber": 40
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "JSON.stringify",
+          "lineNumber": 42
+        },
+        {
+          "caller": "closeSource",
+          "callee": "source.close",
+          "lineNumber": 49
+        },
+        {
+          "caller": "handleError",
+          "callee": "onError",
+          "lineNumber": 55
+        },
+        {
+          "caller": "handleError",
+          "callee": "closeSource",
+          "lineNumber": 56
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "source.addEventListener",
+          "lineNumber": 60
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "closeSource",
+          "lineNumber": 63
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "onComplete",
+          "lineNumber": 64
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "JSON.parse",
+          "lineNumber": 69
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "onUpdate",
+          "lineNumber": 74
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "onUpdate",
+          "lineNumber": 77
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "console.error",
+          "lineNumber": 82
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "handleError",
+          "lineNumber": 83
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "source.addEventListener",
+          "lineNumber": 87
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "console.error",
+          "lineNumber": 91
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "JSON.parse",
+          "lineNumber": 96
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "handleError",
+          "lineNumber": 107
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "source.addEventListener",
+          "lineNumber": 111
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "handleError",
+          "lineNumber": 121
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "source.stream",
+          "lineNumber": 127
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "console.error",
+          "lineNumber": 130
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "onError",
+          "lineNumber": 131
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "useCallback",
+          "lineNumber": 138
+        },
+        {
+          "caller": "useStreamRequest",
+          "callee": "sseSourceRef.current.close",
+          "lineNumber": 140
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/index.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 227,
+      "nonEmptyLines": 195,
+      "functions": [
+        {
+          "name": "Playground",
+          "startLine": 30,
+          "endLine": 227,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Playground",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Playground",
+          "callee": "useTranslation",
+          "lineNumber": 31
+        },
+        {
+          "caller": "Playground",
+          "callee": "usePlaygroundState",
+          "lineNumber": 42
+        },
+        {
+          "caller": "Playground",
+          "callee": "useChatHandler",
+          "lineNumber": 44
+        },
+        {
+          "caller": "Playground",
+          "callee": "useState",
+          "lineNumber": 51
+        },
+        {
+          "caller": "Playground",
+          "callee": "useQuery",
+          "lineNumber": 56
+        },
+        {
+          "caller": "Playground",
+          "callee": "getUserModels",
+          "lineNumber": 60
+        },
+        {
+          "caller": "Playground",
+          "callee": "toast.error",
+          "lineNumber": 62
+        },
+        {
+          "caller": "Playground",
+          "callee": "t",
+          "lineNumber": 65
+        },
+        {
+          "caller": "Playground",
+          "callee": "useQuery",
+          "lineNumber": 73
+        },
+        {
+          "caller": "Playground",
+          "callee": "getUserGroups",
+          "lineNumber": 77
+        },
+        {
+          "caller": "Playground",
+          "callee": "toast.error",
+          "lineNumber": 79
+        },
+        {
+          "caller": "Playground",
+          "callee": "t",
+          "lineNumber": 82
+        },
+        {
+          "caller": "Playground",
+          "callee": "useEffect",
+          "lineNumber": 90
+        },
+        {
+          "caller": "Playground",
+          "callee": "setModels",
+          "lineNumber": 93
+        },
+        {
+          "caller": "Playground",
+          "callee": "modelsData.some",
+          "lineNumber": 96
+        },
+        {
+          "caller": "Playground",
+          "callee": "updateConfig",
+          "lineNumber": 98
+        },
+        {
+          "caller": "Playground",
+          "callee": "useEffect",
+          "lineNumber": 103
+        },
+        {
+          "caller": "Playground",
+          "callee": "setGroups",
+          "lineNumber": 106
+        },
+        {
+          "caller": "Playground",
+          "callee": "groupsData.some",
+          "lineNumber": 108
+        },
+        {
+          "caller": "Playground",
+          "callee": "groupsData.find",
+          "lineNumber": 111
+        },
+        {
+          "caller": "Playground",
+          "callee": "updateConfig",
+          "lineNumber": 113
+        },
+        {
+          "caller": "handleSendMessage",
+          "callee": "createUserMessage",
+          "lineNumber": 118
+        },
+        {
+          "caller": "handleSendMessage",
+          "callee": "createLoadingAssistantMessage",
+          "lineNumber": 119
+        },
+        {
+          "caller": "handleSendMessage",
+          "callee": "updateMessages",
+          "lineNumber": 122
+        },
+        {
+          "caller": "handleSendMessage",
+          "callee": "sendChat",
+          "lineNumber": 125
+        },
+        {
+          "caller": "handleCopyMessage",
+          "callee": "console.log",
+          "lineNumber": 131
+        },
+        {
+          "caller": "handleRegenerateMessage",
+          "callee": "messages.findIndex",
+          "lineNumber": 136
+        },
+        {
+          "caller": "handleRegenerateMessage",
+          "callee": "messages.slice",
+          "lineNumber": 140
+        },
+        {
+          "caller": "handleRegenerateMessage",
+          "callee": "createLoadingAssistantMessage",
+          "lineNumber": 141
+        },
+        {
+          "caller": "handleRegenerateMessage",
+          "callee": "updateMessages",
+          "lineNumber": 144
+        },
+        {
+          "caller": "handleRegenerateMessage",
+          "callee": "sendChat",
+          "lineNumber": 145
+        },
+        {
+          "caller": "Playground",
+          "callee": "useCallback",
+          "lineNumber": 148
+        },
+        {
+          "caller": "Playground",
+          "callee": "setEditingMessageKey",
+          "lineNumber": 149
+        },
+        {
+          "caller": "Playground",
+          "callee": "useCallback",
+          "lineNumber": 152
+        },
+        {
+          "caller": "Playground",
+          "callee": "setEditingMessageKey",
+          "lineNumber": 153
+        },
+        {
+          "caller": "Playground",
+          "callee": "useCallback",
+          "lineNumber": 157
+        },
+        {
+          "caller": "Playground",
+          "callee": "messages.findIndex",
+          "lineNumber": 160
+        },
+        {
+          "caller": "Playground",
+          "callee": "messages.map",
+          "lineNumber": 163
+        },
+        {
+          "caller": "Playground",
+          "callee": "setEditingMessageKey",
+          "lineNumber": 169
+        },
+        {
+          "caller": "Playground",
+          "callee": "updateMessages",
+          "lineNumber": 172
+        },
+        {
+          "caller": "Playground",
+          "callee": "updated.slice",
+          "lineNumber": 177
+        },
+        {
+          "caller": "Playground",
+          "callee": "createLoadingAssistantMessage",
+          "lineNumber": 178
+        },
+        {
+          "caller": "Playground",
+          "callee": "updateMessages",
+          "lineNumber": 180
+        },
+        {
+          "caller": "Playground",
+          "callee": "sendChat",
+          "lineNumber": 181
+        },
+        {
+          "caller": "handleDeleteMessage",
+          "callee": "messages.filter",
+          "lineNumber": 187
+        },
+        {
+          "caller": "handleDeleteMessage",
+          "callee": "updateMessages",
+          "lineNumber": 188
+        },
+        {
+          "caller": "Playground",
+          "callee": "applyEdit",
+          "lineNumber": 204
+        },
+        {
+          "caller": "Playground",
+          "callee": "applyEdit",
+          "lineNumber": 205
+        },
+        {
+          "caller": "Playground",
+          "callee": "updateConfig",
+          "lineNumber": 219
+        },
+        {
+          "caller": "Playground",
+          "callee": "updateConfig",
+          "lineNumber": 220
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/lib/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/lib/message-styles.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 46,
+      "functions": [
+        {
+          "name": "getMessageContentStyles",
+          "startLine": 23,
+          "endLine": 50,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "getMessageContentStyles",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getMessageContentStyles",
+          "callee": "[\n    // Assistant content fills the row; user bubble auto-width\n    'group-[.is-assistant]:w-full',\n    'group-[.is-assistant]:max-w-none',\n    'group-[.is-user]:w-fit',\n    // User bubble: rounded and themed background\n    'group-[.is-user]:text-foreground',\n    'group-[.is-user]:bg-secondary',\n    'dark:group-[.is-user]:bg-muted',\n    'group-[.is-user]:rounded-3xl',\n    // Assistant bubble: flat serif style (one-sided style)\n    'group-[.is-assistant]:text-foreground',\n    'group-[.is-assistant]:bg-transparent',\n    'group-[.is-assistant]:p-0',\n    'group-[.is-assistant]:font-serif',\n    // Preferred readable widths and wrapping\n    'leading-relaxed',\n    'break-words',\n    'whitespace-pre-wrap',\n    'sm:leading-7',\n    // Cap user bubble width so it does not look like a banner\n    'group-[.is-user]:max-w-[85%]',\n    'sm:group-[.is-user]:max-w-[62ch]',\n    'md:group-[.is-user]:max-w-[68ch]',\n    'lg:group-[.is-user]:max-w-[72ch]',\n  ].join",
+          "lineNumber": 24
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/lib/message-utils.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 355,
+      "nonEmptyLines": 310,
+      "functions": [
+        {
+          "name": "createMessageVersion",
+          "startLine": 31,
+          "endLine": 36,
+          "params": [
+            "content"
+          ]
+        },
+        {
+          "name": "getCurrentVersion",
+          "startLine": 41,
+          "endLine": 43,
+          "params": [
+            "message"
+          ]
+        },
+        {
+          "name": "updateCurrentVersionContent",
+          "startLine": 48,
+          "endLine": 57,
+          "params": [
+            "message",
+            "content"
+          ]
+        },
+        {
+          "name": "createUserMessage",
+          "startLine": 62,
+          "endLine": 68,
+          "params": [
+            "content"
+          ]
+        },
+        {
+          "name": "createLoadingAssistantMessage",
+          "startLine": 73,
+          "endLine": 84,
+          "params": []
+        },
+        {
+          "name": "buildMessageContent",
+          "startLine": 89,
+          "endLine": 111,
+          "params": [
+            "text",
+            "imageUrls"
+          ]
+        },
+        {
+          "name": "getTextContent",
+          "startLine": 116,
+          "endLine": 127,
+          "params": [
+            "content"
+          ]
+        },
+        {
+          "name": "formatMessageForAPI",
+          "startLine": 132,
+          "endLine": 138,
+          "params": [
+            "message"
+          ]
+        },
+        {
+          "name": "isValidMessage",
+          "startLine": 144,
+          "endLine": 154,
+          "params": [
+            "message"
+          ]
+        },
+        {
+          "name": "parseThinkTags",
+          "startLine": 160,
+          "endLine": 211,
+          "params": [
+            "content"
+          ]
+        },
+        {
+          "name": "updateAssistantMessageWithError",
+          "startLine": 219,
+          "endLine": 236,
+          "params": [
+            "messages",
+            "errorMessage",
+            "errorCode"
+          ]
+        },
+        {
+          "name": "updateLastAssistantMessage",
+          "startLine": 244,
+          "endLine": 255,
+          "params": [
+            "messages",
+            "updater"
+          ]
+        },
+        {
+          "name": "processStreamingContent",
+          "startLine": 262,
+          "endLine": 283,
+          "params": [
+            "message",
+            "contentChunk"
+          ]
+        },
+        {
+          "name": "finalizeMessage",
+          "startLine": 289,
+          "endLine": 310,
+          "params": [
+            "message",
+            "apiReasoningContent"
+          ]
+        },
+        {
+          "name": "sanitizeMessagesOnLoad",
+          "startLine": 316,
+          "endLine": 355,
+          "params": [
+            "messages"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "createMessageVersion",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "getCurrentVersion",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "updateCurrentVersionContent",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "createUserMessage",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "createLoadingAssistantMessage",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "buildMessageContent",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "getTextContent",
+          "line": 116,
+          "isDefault": false
+        },
+        {
+          "name": "formatMessageForAPI",
+          "line": 132,
+          "isDefault": false
+        },
+        {
+          "name": "isValidMessage",
+          "line": 144,
+          "isDefault": false
+        },
+        {
+          "name": "parseThinkTags",
+          "line": 160,
+          "isDefault": false
+        },
+        {
+          "name": "updateAssistantMessageWithError",
+          "line": 219,
+          "isDefault": false
+        },
+        {
+          "name": "updateLastAssistantMessage",
+          "line": 244,
+          "isDefault": false
+        },
+        {
+          "name": "processStreamingContent",
+          "line": 262,
+          "isDefault": false
+        },
+        {
+          "name": "finalizeMessage",
+          "line": 289,
+          "isDefault": false
+        },
+        {
+          "name": "sanitizeMessagesOnLoad",
+          "line": 316,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createMessageVersion",
+          "callee": "nanoid",
+          "lineNumber": 33
+        },
+        {
+          "caller": "updateCurrentVersionContent",
+          "callee": "getCurrentVersion",
+          "lineNumber": 52
+        },
+        {
+          "caller": "createUserMessage",
+          "callee": "nanoid",
+          "lineNumber": 64
+        },
+        {
+          "caller": "createUserMessage",
+          "callee": "createMessageVersion",
+          "lineNumber": 66
+        },
+        {
+          "caller": "createLoadingAssistantMessage",
+          "callee": "nanoid",
+          "lineNumber": 75
+        },
+        {
+          "caller": "createLoadingAssistantMessage",
+          "callee": "createMessageVersion",
+          "lineNumber": 77
+        },
+        {
+          "caller": "buildMessageContent",
+          "callee": "imageUrls.filter",
+          "lineNumber": 93
+        },
+        {
+          "caller": "buildMessageContent",
+          "callee": "url.trim",
+          "lineNumber": 93
+        },
+        {
+          "caller": "buildMessageContent",
+          "callee": "validImages.map",
+          "lineNumber": 104
+        },
+        {
+          "caller": "buildMessageContent",
+          "callee": "url.trim",
+          "lineNumber": 106
+        },
+        {
+          "caller": "getTextContent",
+          "callee": "Array.isArray",
+          "lineNumber": 121
+        },
+        {
+          "caller": "getTextContent",
+          "callee": "content.find",
+          "lineNumber": 122
+        },
+        {
+          "caller": "formatMessageForAPI",
+          "callee": "getCurrentVersion",
+          "lineNumber": 133
+        },
+        {
+          "caller": "isValidMessage",
+          "callee": "content.trim",
+          "lineNumber": 151
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "content.includes",
+          "lineNumber": 165
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "content.indexOf",
+          "lineNumber": 176
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "visibleParts.push",
+          "lineNumber": 181
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "content.substring",
+          "lineNumber": 181
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "visibleParts.push",
+          "lineNumber": 188
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "content.substring",
+          "lineNumber": 188
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "content.indexOf",
+          "lineNumber": 192
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "reasoningParts.push",
+          "lineNumber": 196
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "content.substring",
+          "lineNumber": 196
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "reasoningParts.push",
+          "lineNumber": 202
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "content.substring",
+          "lineNumber": 202
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "visibleParts.join('').trim",
+          "lineNumber": 207
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "visibleParts.join",
+          "lineNumber": 207
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "reasoningParts.join('\\n\\n').trim",
+          "lineNumber": 208
+        },
+        {
+          "caller": "parseThinkTags",
+          "callee": "reasoningParts.join",
+          "lineNumber": 208
+        },
+        {
+          "caller": "updateAssistantMessageWithError",
+          "callee": "updateLastAssistantMessage",
+          "lineNumber": 224
+        },
+        {
+          "caller": "updateAssistantMessageWithError",
+          "callee": "updateCurrentVersionContent",
+          "lineNumber": 225
+        },
+        {
+          "caller": "updateLastAssistantMessage",
+          "callee": "updater",
+          "lineNumber": 253
+        },
+        {
+          "caller": "processStreamingContent",
+          "callee": "getCurrentVersion",
+          "lineNumber": 266
+        },
+        {
+          "caller": "processStreamingContent",
+          "callee": "parseThinkTags",
+          "lineNumber": 271
+        },
+        {
+          "caller": "processStreamingContent",
+          "callee": "updateCurrentVersionContent",
+          "lineNumber": 279
+        },
+        {
+          "caller": "finalizeMessage",
+          "callee": "getCurrentVersion",
+          "lineNumber": 293
+        },
+        {
+          "caller": "finalizeMessage",
+          "callee": "parseThinkTags",
+          "lineNumber": 294
+        },
+        {
+          "caller": "finalizeMessage",
+          "callee": "updateCurrentVersionContent",
+          "lineNumber": 304
+        },
+        {
+          "caller": "sanitizeMessagesOnLoad",
+          "callee": "finalizeMessage",
+          "lineNumber": 332
+        },
+        {
+          "caller": "sanitizeMessagesOnLoad",
+          "callee": "finalized.versions?.[0]?.content?.trim",
+          "lineNumber": 333
+        },
+        {
+          "caller": "sanitizeMessagesOnLoad",
+          "callee": "finalized.reasoning?.content?.trim",
+          "lineNumber": 334
+        },
+        {
+          "caller": "sanitizeMessagesOnLoad",
+          "callee": "updateCurrentVersionContent",
+          "lineNumber": 344
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 15,
+        "functionCount": 15,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/lib/payload-builder.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 58,
+      "functions": [
+        {
+          "name": "buildChatCompletionPayload",
+          "startLine": 30,
+          "endLine": 67,
+          "params": [
+            "messages",
+            "config",
+            "parameterEnabled"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "buildChatCompletionPayload",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "buildChatCompletionPayload",
+          "callee": "messages\n    .filter(isValidMessage)\n    .map",
+          "lineNumber": 36
+        },
+        {
+          "caller": "buildChatCompletionPayload",
+          "callee": "messages\n    .filter",
+          "lineNumber": 36
+        },
+        {
+          "caller": "buildChatCompletionPayload",
+          "callee": "parameterKeys.forEach",
+          "lineNumber": 57
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/lib/storage.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 133,
+      "nonEmptyLines": 122,
+      "functions": [
+        {
+          "name": "loadConfig",
+          "startLine": 26,
+          "endLine": 37,
+          "params": []
+        },
+        {
+          "name": "saveConfig",
+          "startLine": 42,
+          "endLine": 49,
+          "params": [
+            "config"
+          ]
+        },
+        {
+          "name": "loadParameterEnabled",
+          "startLine": 54,
+          "endLine": 65,
+          "params": []
+        },
+        {
+          "name": "saveParameterEnabled",
+          "startLine": 70,
+          "endLine": 82,
+          "params": [
+            "parameterEnabled"
+          ]
+        },
+        {
+          "name": "loadMessages",
+          "startLine": 87,
+          "endLine": 107,
+          "params": []
+        },
+        {
+          "name": "saveMessages",
+          "startLine": 112,
+          "endLine": 119,
+          "params": [
+            "messages"
+          ]
+        },
+        {
+          "name": "clearPlaygroundData",
+          "startLine": 124,
+          "endLine": 133,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "loadConfig",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "saveConfig",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "loadParameterEnabled",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "saveParameterEnabled",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "loadMessages",
+          "line": 87,
+          "isDefault": false
+        },
+        {
+          "name": "saveMessages",
+          "line": 112,
+          "isDefault": false
+        },
+        {
+          "name": "clearPlaygroundData",
+          "line": 124,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "loadConfig",
+          "callee": "localStorage.getItem",
+          "lineNumber": 28
+        },
+        {
+          "caller": "loadConfig",
+          "callee": "JSON.parse",
+          "lineNumber": 30
+        },
+        {
+          "caller": "loadConfig",
+          "callee": "console.error",
+          "lineNumber": 34
+        },
+        {
+          "caller": "saveConfig",
+          "callee": "localStorage.setItem",
+          "lineNumber": 44
+        },
+        {
+          "caller": "saveConfig",
+          "callee": "JSON.stringify",
+          "lineNumber": 44
+        },
+        {
+          "caller": "saveConfig",
+          "callee": "console.error",
+          "lineNumber": 47
+        },
+        {
+          "caller": "loadParameterEnabled",
+          "callee": "localStorage.getItem",
+          "lineNumber": 56
+        },
+        {
+          "caller": "loadParameterEnabled",
+          "callee": "JSON.parse",
+          "lineNumber": 58
+        },
+        {
+          "caller": "loadParameterEnabled",
+          "callee": "console.error",
+          "lineNumber": 62
+        },
+        {
+          "caller": "saveParameterEnabled",
+          "callee": "localStorage.setItem",
+          "lineNumber": 74
+        },
+        {
+          "caller": "saveParameterEnabled",
+          "callee": "JSON.stringify",
+          "lineNumber": 76
+        },
+        {
+          "caller": "saveParameterEnabled",
+          "callee": "console.error",
+          "lineNumber": 80
+        },
+        {
+          "caller": "loadMessages",
+          "callee": "localStorage.getItem",
+          "lineNumber": 89
+        },
+        {
+          "caller": "loadMessages",
+          "callee": "JSON.parse",
+          "lineNumber": 91
+        },
+        {
+          "caller": "loadMessages",
+          "callee": "Array.isArray",
+          "lineNumber": 92
+        },
+        {
+          "caller": "loadMessages",
+          "callee": "sanitizeMessagesOnLoad",
+          "lineNumber": 95
+        },
+        {
+          "caller": "loadMessages",
+          "callee": "saveMessages",
+          "lineNumber": 98
+        },
+        {
+          "caller": "loadMessages",
+          "callee": "console.error",
+          "lineNumber": 104
+        },
+        {
+          "caller": "saveMessages",
+          "callee": "localStorage.setItem",
+          "lineNumber": 114
+        },
+        {
+          "caller": "saveMessages",
+          "callee": "JSON.stringify",
+          "lineNumber": 114
+        },
+        {
+          "caller": "saveMessages",
+          "callee": "console.error",
+          "lineNumber": 117
+        },
+        {
+          "caller": "clearPlaygroundData",
+          "callee": "localStorage.removeItem",
+          "lineNumber": 126
+        },
+        {
+          "caller": "clearPlaygroundData",
+          "callee": "localStorage.removeItem",
+          "lineNumber": 127
+        },
+        {
+          "caller": "clearPlaygroundData",
+          "callee": "localStorage.removeItem",
+          "lineNumber": 128
+        },
+        {
+          "caller": "clearPlaygroundData",
+          "callee": "console.error",
+          "lineNumber": 131
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 7,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/playground/types.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 142,
+      "nonEmptyLines": 126,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/pricing/api.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 24,
+      "functions": [
+        {
+          "name": "getPricing",
+          "startLine": 27,
+          "endLine": 30,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "getPricing",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getPricing",
+          "callee": "api.get",
+          "lineNumber": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 409,
+      "nonEmptyLines": 389,
+      "functions": [
+        {
+          "name": "formatTokenHint",
+          "startLine": 81,
+          "endLine": 91,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "formatConditionSummary",
+          "startLine": 93,
+          "endLine": 105,
+          "params": [
+            "conditions",
+            "t"
+          ]
+        },
+        {
+          "name": "describeCondition",
+          "startLine": 107,
+          "endLine": 138,
+          "params": [
+            "cond",
+            "t"
+          ]
+        },
+        {
+          "name": "describeGroup",
+          "startLine": 140,
+          "endLine": 147,
+          "params": [
+            "group",
+            "t"
+          ]
+        },
+        {
+          "name": "DynamicPricingBreakdown",
+          "startLine": 149,
+          "endLine": 409,
+          "params": [
+            "{\n  billingExpr,\n  matchedTierLabel,\n  hideCacheColumns = false,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DynamicPricingBreakdown",
+          "line": 149,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "formatTokenHint",
+          "callee": "Number",
+          "lineNumber": 82
+        },
+        {
+          "caller": "formatTokenHint",
+          "callee": "Number.isFinite",
+          "lineNumber": 83
+        },
+        {
+          "caller": "formatTokenHint",
+          "callee": "(n / 1_000_000).toFixed",
+          "lineNumber": 85
+        },
+        {
+          "caller": "formatTokenHint",
+          "callee": "(n / 1000).toFixed",
+          "lineNumber": 88
+        },
+        {
+          "caller": "formatTokenHint",
+          "callee": "String",
+          "lineNumber": 90
+        },
+        {
+          "caller": "formatConditionSummary",
+          "callee": "conditions\n    .map((c) => {\n      const varLabel = t(VAR_LABELS[c.var] || c.var)\n      const hint = formatTokenHint(c.value)\n      return `${varLabel} ${OP_LABELS[c.op] || c.op} ${hint || c.value}`\n    })\n    .filter(Boolean)\n    .join",
+          "lineNumber": 97
+        },
+        {
+          "caller": "formatConditionSummary",
+          "callee": "conditions\n    .map((c) => {\n      const varLabel = t(VAR_LABELS[c.var] || c.var)\n      const hint = formatTokenHint(c.value)\n      return `${varLabel} ${OP_LABELS[c.op] || c.op} ${hint || c.value}`\n    })\n    .filter",
+          "lineNumber": 97
+        },
+        {
+          "caller": "formatConditionSummary",
+          "callee": "conditions\n    .map",
+          "lineNumber": 97
+        },
+        {
+          "caller": "formatConditionSummary",
+          "callee": "t",
+          "lineNumber": 99
+        },
+        {
+          "caller": "formatConditionSummary",
+          "callee": "formatTokenHint",
+          "lineNumber": 100
+        },
+        {
+          "caller": "describeCondition",
+          "callee": "t",
+          "lineNumber": 112
+        },
+        {
+          "caller": "describeCondition",
+          "callee": "t",
+          "lineNumber": 124
+        },
+        {
+          "caller": "describeCondition",
+          "callee": "t",
+          "lineNumber": 124
+        },
+        {
+          "caller": "describeCondition",
+          "callee": "t",
+          "lineNumber": 126
+        },
+        {
+          "caller": "describeCondition",
+          "callee": "t",
+          "lineNumber": 128
+        },
+        {
+          "caller": "describeGroup",
+          "callee": "(group.conditions || [])\n    .map((c) => describeCondition(c, t))\n    .join",
+          "lineNumber": 144
+        },
+        {
+          "caller": "describeGroup",
+          "callee": "(group.conditions || [])\n    .map",
+          "lineNumber": 144
+        },
+        {
+          "caller": "describeGroup",
+          "callee": "describeCondition",
+          "lineNumber": 145
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "useTranslation",
+          "lineNumber": 154
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "useSystemConfigStore",
+          "lineNumber": 156
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "useMemo",
+          "lineNumber": 158
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "useMemo",
+          "lineNumber": 171
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "splitBillingExprAndRequestRules",
+          "lineNumber": 172
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "parseTiersFromExpr",
+          "lineNumber": 173
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "tryParseRequestRuleExpr",
+          "lineNumber": 174
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "normalizeTierLabel",
+          "lineNumber": 183
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 198
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 201
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 206
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "BILLING_PRICING_VARS.filter",
+          "lineNumber": 215
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "tiers.some",
+          "lineNumber": 218
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "Number",
+          "lineNumber": 219
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 231
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 234
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 242
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "tiers.map",
+          "lineNumber": 245
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "formatConditionSummary",
+          "lineNumber": 246
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "cn",
+          "lineNumber": 254
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 264
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 271
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "visiblePriceFields.map",
+          "lineNumber": 281
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "Number",
+          "lineNumber": 282
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 288
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "(value * rate).toFixed",
+          "lineNumber": 292
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "normalizeTierLabel",
+          "lineNumber": 312
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "cn",
+          "lineNumber": 313
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 321
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "formatConditionSummary",
+          "lineNumber": 325
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "normalizeTierLabel",
+          "lineNumber": 331
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 339
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 346
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "visiblePriceFields.map",
+          "lineNumber": 359
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 361
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "Number",
+          "lineNumber": 365
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "(value * rate).toFixed",
+          "lineNumber": 370
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "t",
+          "lineNumber": 385
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "ruleGroups.map",
+          "lineNumber": 388
+        },
+        {
+          "caller": "DynamicPricingBreakdown",
+          "callee": "describeGroup",
+          "lineNumber": 394
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 1,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/pricing/components/empty-state.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 57,
+      "nonEmptyLines": 47,
+      "functions": [
+        {
+          "name": "EmptyState",
+          "startLine": 29,
+          "endLine": 57,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "EmptyState",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EmptyState",
+          "callee": "useTranslation",
+          "lineNumber": 30
+        },
+        {
+          "caller": "EmptyState",
+          "callee": "Boolean",
+          "lineNumber": 31
+        },
+        {
+          "caller": "EmptyState",
+          "callee": "props.searchQuery?.trim",
+          "lineNumber": 31
+        },
+        {
+          "caller": "EmptyState",
+          "callee": "t",
+          "lineNumber": 38
+        },
+        {
+          "caller": "EmptyState",
+          "callee": "t",
+          "lineNumber": 43
+        },
+        {
+          "caller": "EmptyState",
+          "callee": "t",
+          "lineNumber": 47
+        },
+        {
+          "caller": "EmptyState",
+          "callee": "t",
+          "lineNumber": 52
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/pricing/components/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 27,
+      "exports": [
+        {
+          "name": "PricingSidebar",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "PricingToolbar",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "ModelCard",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "ModelCardGrid",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "LoadingSkeleton",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "EmptyState",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "SearchBar",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "ModelDetails",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "ModelDetailsContent",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "ModelDetailsDrawer",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "PricingTable",
+          "line": 31,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 11,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 154,
+      "nonEmptyLines": 143,
+      "functions": [
+        {
+          "name": "LoadingSkeleton",
+          "startLine": 26,
+          "endLine": 44,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "CardContentSkeleton",
+          "startLine": 46,
+          "endLine": 78,
+          "params": []
+        },
+        {
+          "name": "FilterBarSkeleton",
+          "startLine": 80,
+          "endLine": 103,
+          "params": []
+        },
+        {
+          "name": "TableContentSkeleton",
+          "startLine": 105,
+          "endLine": 154,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "LoadingSkeleton",
+          "line": 26,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CardContentSkeleton",
+          "callee": "Array.from({ length: 9 }).map",
+          "lineNumber": 49
+        },
+        {
+          "caller": "CardContentSkeleton",
+          "callee": "Array.from",
+          "lineNumber": 49
+        },
+        {
+          "caller": "FilterBarSkeleton",
+          "callee": "[80, 90, 75, 85, 70].map",
+          "lineNumber": 85
+        },
+        {
+          "caller": "TableContentSkeleton",
+          "callee": "columns.map",
+          "lineNumber": 120
+        },
+        {
+          "caller": "TableContentSkeleton",
+          "callee": "Array.from({ length: 10 }).map",
+          "lineNumber": 129
+        },
+        {
+          "caller": "TableContentSkeleton",
+          "callee": "Array.from",
+          "lineNumber": 129
+        },
+        {
+          "caller": "TableContentSkeleton",
+          "callee": "columns.map",
+          "lineNumber": 134
+        },
+        {
+          "caller": "TableContentSkeleton",
+          "callee": "Array.from({ length: 4 }).map",
+          "lineNumber": 147
+        },
+        {
+          "caller": "TableContentSkeleton",
+          "callee": "Array.from",
+          "lineNumber": 147
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/pricing/components/model-card-grid.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 126,
+      "nonEmptyLines": 114,
+      "functions": [
+        {
+          "name": "ModelCardGrid",
+          "startLine": 39,
+          "endLine": 126,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ModelCardGrid",
+          "line": 39,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ModelCardGrid",
+          "callee": "useTranslation",
+          "lineNumber": 40
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "useState",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "Math.max",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "Math.ceil",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "Math.min",
+          "lineNumber": 45
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "useQuery",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "getPerfMetricsSummary",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "useMemo",
+          "lineNumber": 54
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "props.models.slice",
+          "lineNumber": 56
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "useMemo",
+          "lineNumber": 59
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "map.set",
+          "lineNumber": 62
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "pagedModels.map",
+          "lineNumber": 74
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "perfMap.get",
+          "lineNumber": 82
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "props.onModelClick",
+          "lineNumber": 83
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "t",
+          "lineNumber": 91
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "setPage",
+          "lineNumber": 101
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "Math.max",
+          "lineNumber": 101
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "t",
+          "lineNumber": 106
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "setPage",
+          "lineNumber": 113
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "Math.min",
+          "lineNumber": 113
+        },
+        {
+          "caller": "ModelCardGrid",
+          "callee": "t",
+          "lineNumber": 118
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/pricing/components/model-card.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 270,
+      "nonEmptyLines": 257,
+      "exports": [
+        {
+          "name": "ModelCard",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "handleCopy",
+          "callee": "e.stopPropagation",
+          "lineNumber": 86
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "copyToClipboard",
+          "lineNumber": 87
+        }
+      ],
+      "metrics": {
+        "importCount": 11,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 895,
+      "nonEmptyLines": 833,
+      "functions": [
+        {
+          "name": "buildChatSample",
+          "startLine": 87,
+          "endLine": 161,
+          "params": [
+            "lang",
+            "ctx"
+          ]
+        },
+        {
+          "name": "buildAnthropicSample",
+          "startLine": 163,
+          "endLine": 239,
+          "params": [
+            "lang",
+            "ctx"
+          ]
+        },
+        {
+          "name": "buildGeminiSample",
+          "startLine": 241,
+          "endLine": 292,
+          "params": [
+            "lang",
+            "ctx"
+          ]
+        },
+        {
+          "name": "buildEmbeddingSample",
+          "startLine": 294,
+          "endLine": 354,
+          "params": [
+            "lang",
+            "ctx"
+          ]
+        },
+        {
+          "name": "buildImageSample",
+          "startLine": 356,
+          "endLine": 426,
+          "params": [
+            "lang",
+            "ctx"
+          ]
+        },
+        {
+          "name": "buildSample",
+          "startLine": 428,
+          "endLine": 439,
+          "params": [
+            "lang",
+            "endpointType",
+            "ctx"
+          ]
+        },
+        {
+          "name": "CodeSamplesSection",
+          "startLine": 445,
+          "endLine": 551,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SupportedParametersSection",
+          "startLine": 557,
+          "endLine": 627,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ParamRangeCell",
+          "startLine": 629,
+          "endLine": 664,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "RateLimitsSection",
+          "startLine": 670,
+          "endLine": 723,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ModelDetailsProviderInfo",
+          "startLine": 732,
+          "endLine": 812,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "InfoCell",
+          "startLine": 814,
+          "endLine": 823,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "AuthSection",
+          "startLine": 829,
+          "endLine": 857,
+          "params": []
+        },
+        {
+          "name": "ModelDetailsApi",
+          "startLine": 863,
+          "endLine": 875,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SectionTitle",
+          "startLine": 881,
+          "endLine": 892,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ModelDetailsProviderInfo",
+          "line": 732,
+          "isDefault": false
+        },
+        {
+          "name": "ModelDetailsApi",
+          "line": 863,
+          "isDefault": false
+        },
+        {
+          "name": "ApiTabIcon",
+          "line": 895,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "buildChatSample",
+          "callee": "/^o[1-4]|reasoning|thinking|deepseek-r/i.test",
+          "lineNumber": 90
+        },
+        {
+          "caller": "buildChatSample",
+          "callee": "JSON.stringify",
+          "lineNumber": 96
+        },
+        {
+          "caller": "buildChatSample",
+          "callee": "JSON.stringify",
+          "lineNumber": 97
+        },
+        {
+          "caller": "buildChatSample",
+          "callee": "[\n      `curl ${url} \\\\`,\n      `  -H \"Authorization: Bearer $${ctx.apiKeyEnv}\" \\\\`,\n      `  -H \"Content-Type: application/json\" \\\\`,\n      `  -d '${bodyJson.replace(/\\n/g, '\\n     ')}'`,\n    ].join",
+          "lineNumber": 110
+        },
+        {
+          "caller": "buildChatSample",
+          "callee": "bodyJson.replace",
+          "lineNumber": 114
+        },
+        {
+          "caller": "buildChatSample",
+          "callee": "[\n      'from openai import OpenAI',\n      '',\n      'client = OpenAI(',\n      `    base_url=\"${ctx.baseUrl}/v1\",`,\n      `    api_key=\"<YOUR_API_KEY>\",`,\n      ')',\n      '',\n      isResponses\n        ? `response = client.${fnCall}(\\n    model=\"${ctx.modelName}\",\\n    input=\"${userMessage}\",\\n)\\n\\nprint(response.output_text)`\n        : `completion = client.${fnCall}(\\n    model=\"${ctx.modelName}\",\\n    messages=[\\n        {\"role\": \"user\", \"content\": \"${userMessage}\"}\\n    ],\\n)\\n\\nprint(completion.choices[0].message.content)`,\n    ].join",
+          "lineNumber": 119
+        },
+        {
+          "caller": "buildChatSample",
+          "callee": "[\n      `import OpenAI from 'openai'`,\n      '',\n      `const client = new OpenAI({`,\n      `  baseURL: '${ctx.baseUrl}/v1',`,\n      `  apiKey: process.env.${ctx.apiKeyEnv},`,\n      `})`,\n      '',\n      isResponses\n        ? `const response = await client.${fnCall}({\\n  model: '${ctx.modelName}',\\n  input: '${userMessage}',\\n})\\n\\nconsole.log(response.output_text)`\n        : `const completion = await client.${fnCall}({\\n  model: '${ctx.modelName}',\\n  messages: [{ role: 'user', content: '${userMessage}' }],\\n})\\n\\nconsole.log(completion.choices[0].message.content)`,\n    ].join",
+          "lineNumber": 134
+        },
+        {
+          "caller": "buildChatSample",
+          "callee": "[\n    `const response = await fetch('${url}', {`,\n    `  method: 'POST',`,\n    `  headers: {`,\n    `    Authorization: \\`Bearer \\${process.env.${ctx.apiKeyEnv}}\\`,`,\n    `    'Content-Type': 'application/json',`,\n    `  },`,\n    `  body: JSON.stringify(${bodyJson}),`,\n    `})`,\n    '',\n    `const data = await response.json()`,\n    `console.log(data)`,\n  ].join",
+          "lineNumber": 148
+        },
+        {
+          "caller": "buildAnthropicSample",
+          "callee": "JSON.stringify",
+          "lineNumber": 168
+        },
+        {
+          "caller": "buildAnthropicSample",
+          "callee": "[\n      `curl ${url} \\\\`,\n      `  -H \"x-api-key: $${ctx.apiKeyEnv}\" \\\\`,\n      `  -H \"anthropic-version: 2023-06-01\" \\\\`,\n      `  -H \"Content-Type: application/json\" \\\\`,\n      `  -d '${body.replace(/\\n/g, '\\n     ')}'`,\n    ].join",
+          "lineNumber": 177
+        },
+        {
+          "caller": "buildAnthropicSample",
+          "callee": "body.replace",
+          "lineNumber": 182
+        },
+        {
+          "caller": "buildAnthropicSample",
+          "callee": "[\n      'import anthropic',\n      '',\n      'client = anthropic.Anthropic(',\n      `    base_url=\"${ctx.baseUrl}\",`,\n      `    api_key=\"<YOUR_API_KEY>\",`,\n      ')',\n      '',\n      `message = client.messages.create(`,\n      `    model=\"${ctx.modelName}\",`,\n      `    max_tokens=1024,`,\n      `    messages=[{\"role\": \"user\", \"content\": \"${userMessage}\"}],`,\n      ')',\n      '',\n      'print(message.content[0].text)',\n    ].join",
+          "lineNumber": 186
+        },
+        {
+          "caller": "buildAnthropicSample",
+          "callee": "[\n      `import Anthropic from '@anthropic-ai/sdk'`,\n      '',\n      `const client = new Anthropic({`,\n      `  baseURL: '${ctx.baseUrl}',`,\n      `  apiKey: process.env.${ctx.apiKeyEnv},`,\n      `})`,\n      '',\n      `const message = await client.messages.create({`,\n      `  model: '${ctx.modelName}',`,\n      `  max_tokens: 1024,`,\n      `  messages: [{ role: 'user', content: '${userMessage}' }],`,\n      `})`,\n      '',\n      `console.log(message.content[0].text)`,\n    ].join",
+          "lineNumber": 204
+        },
+        {
+          "caller": "buildAnthropicSample",
+          "callee": "[\n    `const response = await fetch('${url}', {`,\n    `  method: 'POST',`,\n    `  headers: {`,\n    `    'x-api-key': process.env.${ctx.apiKeyEnv},`,\n    `    'anthropic-version': '2023-06-01',`,\n    `    'Content-Type': 'application/json',`,\n    `  },`,\n    `  body: JSON.stringify({`,\n    `    model: '${ctx.modelName}',`,\n    `    max_tokens: 1024,`,\n    `    messages: [{ role: 'user', content: '${userMessage}' }],`,\n    `  }),`,\n    `})`,\n    '',\n    `const data = await response.json()`,\n    `console.log(data.content[0].text)`,\n  ].join",
+          "lineNumber": 221
+        },
+        {
+          "caller": "buildGeminiSample",
+          "callee": "JSON.stringify",
+          "lineNumber": 246
+        },
+        {
+          "caller": "buildGeminiSample",
+          "callee": "[\n      `curl '${url}' \\\\`,\n      `  -H 'Content-Type: application/json' \\\\`,\n      `  -d '${body.replace(/\\n/g, '\\n     ')}'`,\n    ].join",
+          "lineNumber": 251
+        },
+        {
+          "caller": "buildGeminiSample",
+          "callee": "body.replace",
+          "lineNumber": 254
+        },
+        {
+          "caller": "buildGeminiSample",
+          "callee": "[\n      'import google.generativeai as genai',\n      '',\n      `genai.configure(api_key=\"<YOUR_API_KEY>\")`,\n      '',\n      `model = genai.GenerativeModel(\"${ctx.modelName}\")`,\n      `response = model.generate_content(\"${userMessage}\")`,\n      '',\n      `print(response.text)`,\n    ].join",
+          "lineNumber": 258
+        },
+        {
+          "caller": "buildGeminiSample",
+          "callee": "[\n      `import { GoogleGenerativeAI } from '@google/generative-ai'`,\n      '',\n      `const genAI = new GoogleGenerativeAI(process.env.${ctx.apiKeyEnv}!)`,\n      `const model = genAI.getGenerativeModel({ model: '${ctx.modelName}' })`,\n      '',\n      `const result = await model.generateContent('${userMessage}')`,\n      `console.log(result.response.text())`,\n    ].join",
+          "lineNumber": 270
+        },
+        {
+          "caller": "buildGeminiSample",
+          "callee": "[\n    `const response = await fetch('${url}', {`,\n    `  method: 'POST',`,\n    `  headers: { 'Content-Type': 'application/json' },`,\n    `  body: JSON.stringify({`,\n    `    contents: [{ parts: [{ text: '${userMessage}' }] }],`,\n    `  }),`,\n    `})`,\n    '',\n    `const data = await response.json()`,\n    `console.log(data.candidates[0].content.parts[0].text)`,\n  ].join",
+          "lineNumber": 280
+        },
+        {
+          "caller": "buildEmbeddingSample",
+          "callee": "JSON.stringify",
+          "lineNumber": 299
+        },
+        {
+          "caller": "buildEmbeddingSample",
+          "callee": "[\n      `curl ${url} \\\\`,\n      `  -H \"Authorization: Bearer $${ctx.apiKeyEnv}\" \\\\`,\n      `  -H \"Content-Type: application/json\" \\\\`,\n      `  -d '${body.replace(/\\n/g, '\\n     ')}'`,\n    ].join",
+          "lineNumber": 300
+        },
+        {
+          "caller": "buildEmbeddingSample",
+          "callee": "body.replace",
+          "lineNumber": 304
+        },
+        {
+          "caller": "buildEmbeddingSample",
+          "callee": "[\n      'from openai import OpenAI',\n      '',\n      `client = OpenAI(base_url=\"${ctx.baseUrl}/v1\", api_key=\"<YOUR_API_KEY>\")`,\n      '',\n      'response = client.embeddings.create(',\n      `    model=\"${ctx.modelName}\",`,\n      `    input=\"${text}\",`,\n      ')',\n      '',\n      'print(response.data[0].embedding[:8])',\n    ].join",
+          "lineNumber": 308
+        },
+        {
+          "caller": "buildEmbeddingSample",
+          "callee": "[\n      `import OpenAI from 'openai'`,\n      '',\n      `const client = new OpenAI({`,\n      `  baseURL: '${ctx.baseUrl}/v1',`,\n      `  apiKey: process.env.${ctx.apiKeyEnv},`,\n      `})`,\n      '',\n      `const response = await client.embeddings.create({`,\n      `  model: '${ctx.modelName}',`,\n      `  input: '${text}',`,\n      `})`,\n      '',\n      `console.log(response.data[0].embedding.slice(0, 8))`,\n    ].join",
+          "lineNumber": 322
+        },
+        {
+          "caller": "buildEmbeddingSample",
+          "callee": "[\n    `const response = await fetch('${url}', {`,\n    `  method: 'POST',`,\n    `  headers: {`,\n    `    Authorization: \\`Bearer \\${process.env.${ctx.apiKeyEnv}}\\`,`,\n    `    'Content-Type': 'application/json',`,\n    `  },`,\n    `  body: JSON.stringify({`,\n    `    model: '${ctx.modelName}',`,\n    `    input: '${text}',`,\n    `  }),`,\n    `})`,\n    '',\n    `const data = await response.json()`,\n    `console.log(data.data[0].embedding.slice(0, 8))`,\n  ].join",
+          "lineNumber": 338
+        },
+        {
+          "caller": "buildImageSample",
+          "callee": "JSON.stringify",
+          "lineNumber": 361
+        },
+        {
+          "caller": "buildImageSample",
+          "callee": "[\n      `curl ${url} \\\\`,\n      `  -H \"Authorization: Bearer $${ctx.apiKeyEnv}\" \\\\`,\n      `  -H \"Content-Type: application/json\" \\\\`,\n      `  -d '${body.replace(/\\n/g, '\\n     ')}'`,\n    ].join",
+          "lineNumber": 366
+        },
+        {
+          "caller": "buildImageSample",
+          "callee": "body.replace",
+          "lineNumber": 370
+        },
+        {
+          "caller": "buildImageSample",
+          "callee": "[\n      'from openai import OpenAI',\n      '',\n      `client = OpenAI(base_url=\"${ctx.baseUrl}/v1\", api_key=\"<YOUR_API_KEY>\")`,\n      '',\n      'response = client.images.generate(',\n      `    model=\"${ctx.modelName}\",`,\n      `    prompt=\"${prompt}\",`,\n      `    size=\"1024x1024\",`,\n      `    n=1,`,\n      ')',\n      '',\n      'print(response.data[0].url)',\n    ].join",
+          "lineNumber": 374
+        },
+        {
+          "caller": "buildImageSample",
+          "callee": "[\n      `import OpenAI from 'openai'`,\n      '',\n      `const client = new OpenAI({`,\n      `  baseURL: '${ctx.baseUrl}/v1',`,\n      `  apiKey: process.env.${ctx.apiKeyEnv},`,\n      `})`,\n      '',\n      `const response = await client.images.generate({`,\n      `  model: '${ctx.modelName}',`,\n      `  prompt: '${prompt}',`,\n      `  size: '1024x1024',`,\n      `  n: 1,`,\n      `})`,\n      '',\n      `console.log(response.data[0].url)`,\n    ].join",
+          "lineNumber": 390
+        },
+        {
+          "caller": "buildImageSample",
+          "callee": "[\n    `const response = await fetch('${url}', {`,\n    `  method: 'POST',`,\n    `  headers: {`,\n    `    Authorization: \\`Bearer \\${process.env.${ctx.apiKeyEnv}}\\`,`,\n    `    'Content-Type': 'application/json',`,\n    `  },`,\n    `  body: JSON.stringify({`,\n    `    model: '${ctx.modelName}',`,\n    `    prompt: '${prompt}',`,\n    `    size: '1024x1024',`,\n    `    n: 1,`,\n    `  }),`,\n    `})`,\n    '',\n    `const data = await response.json()`,\n    `console.log(data.data[0].url)`,\n  ].join",
+          "lineNumber": 408
+        },
+        {
+          "caller": "buildSample",
+          "callee": "buildAnthropicSample",
+          "lineNumber": 433
+        },
+        {
+          "caller": "buildSample",
+          "callee": "buildGeminiSample",
+          "lineNumber": 434
+        },
+        {
+          "caller": "buildSample",
+          "callee": "buildEmbeddingSample",
+          "lineNumber": 436
+        },
+        {
+          "caller": "buildSample",
+          "callee": "buildImageSample",
+          "lineNumber": 437
+        },
+        {
+          "caller": "buildSample",
+          "callee": "buildChatSample",
+          "lineNumber": 438
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "useTranslation",
+          "lineNumber": 449
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "useStatus",
+          "lineNumber": 450
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "useMemo",
+          "lineNumber": 452
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "candidate.replace",
+          "lineNumber": 459
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "useMemo",
+          "lineNumber": 465
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "types\n      .map((type) => {\n        const info = props.endpointMap[type] || {}\n        let path = info.path || ''\n        if (path && path.includes('{model}')) {\n          path = replaceModelInPath(path, props.model.model_name || '')\n        }\n        return { type, path, method: info.method || 'POST' }\n      })\n      .filter",
+          "lineNumber": 467
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "types\n      .map",
+          "lineNumber": 467
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "path.includes",
+          "lineNumber": 471
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "replaceModelInPath",
+          "lineNumber": 472
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "Boolean",
+          "lineNumber": 476
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "useState",
+          "lineNumber": 479
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "useState",
+          "lineNumber": 482
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "useMemo",
+          "lineNumber": 484
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "endpoints.find",
+          "lineNumber": 485
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "buildSample",
+          "lineNumber": 492
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "t",
+          "lineNumber": 502
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "endpoints.map",
+          "lineNumber": 508
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "setLang",
+          "lineNumber": 523
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "(Object.keys(LANG_LABELS) as Lang[]).map",
+          "lineNumber": 527
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "Object.keys",
+          "lineNumber": 527
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "t",
+          "lineNumber": 543
+        },
+        {
+          "caller": "CodeSamplesSection",
+          "callee": "t",
+          "lineNumber": 547
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "useTranslation",
+          "lineNumber": 558
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "useMemo",
+          "lineNumber": 559
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "buildSupportedParameters",
+          "lineNumber": 560
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "t",
+          "lineNumber": 568
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "t",
+          "lineNumber": 578
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "t",
+          "lineNumber": 589
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "t",
+          "lineNumber": 597
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "t",
+          "lineNumber": 611
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "t",
+          "lineNumber": 618
+        },
+        {
+          "caller": "SupportedParametersSection",
+          "callee": "t",
+          "lineNumber": 621
+        },
+        {
+          "caller": "ParamRangeCell",
+          "callee": "String",
+          "lineNumber": 636
+        },
+        {
+          "caller": "ParamRangeCell",
+          "callee": "enumValues.map",
+          "lineNumber": 652
+        },
+        {
+          "caller": "RateLimitsSection",
+          "callee": "useTranslation",
+          "lineNumber": 671
+        },
+        {
+          "caller": "RateLimitsSection",
+          "callee": "useMemo",
+          "lineNumber": 672
+        },
+        {
+          "caller": "RateLimitsSection",
+          "callee": "buildRateLimits",
+          "lineNumber": 672
+        },
+        {
+          "caller": "RateLimitsSection",
+          "callee": "t",
+          "lineNumber": 678
+        },
+        {
+          "caller": "RateLimitsSection",
+          "callee": "t",
+          "lineNumber": 688
+        },
+        {
+          "caller": "RateLimitsSection",
+          "callee": "formatRateLimit",
+          "lineNumber": 698
+        },
+        {
+          "caller": "RateLimitsSection",
+          "callee": "formatRateLimit",
+          "lineNumber": 705
+        },
+        {
+          "caller": "RateLimitsSection",
+          "callee": "formatRateLimit",
+          "lineNumber": 712
+        },
+        {
+          "caller": "RateLimitsSection",
+          "callee": "t",
+          "lineNumber": 717
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "useTranslation",
+          "lineNumber": 733
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "useMemo",
+          "lineNumber": 734
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "inferApiInfo",
+          "lineNumber": 734
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 739
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 743
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 753
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 760
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 771
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "cn",
+          "lineNumber": 776
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 787
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 789
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 791
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 792
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 797
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 800
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 801
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 805
+        },
+        {
+          "caller": "ModelDetailsProviderInfo",
+          "callee": "t",
+          "lineNumber": 806
+        },
+        {
+          "caller": "AuthSection",
+          "callee": "useTranslation",
+          "lineNumber": 830
+        },
+        {
+          "caller": "AuthSection",
+          "callee": "t",
+          "lineNumber": 833
+        },
+        {
+          "caller": "AuthSection",
+          "callee": "t",
+          "lineNumber": 838
+        },
+        {
+          "caller": "AuthSection",
+          "callee": "t",
+          "lineNumber": 842
+        },
+        {
+          "caller": "AuthSection",
+          "callee": "t",
+          "lineNumber": 846
+        },
+        {
+          "caller": "AuthSection",
+          "callee": "t",
+          "lineNumber": 849
+        }
+      ],
+      "metrics": {
+        "importCount": 10,
+        "exportCount": 3,
+        "functionCount": 15,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/pricing/components/model-details-apps.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 233,
+      "nonEmptyLines": 220,
+      "functions": [
+        {
+          "name": "RankBadge",
+          "startLine": 44,
+          "endLine": 65,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "GrowthChip",
+          "startLine": 67,
+          "endLine": 89,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "AppLink",
+          "startLine": 91,
+          "endLine": 106,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ModelDetailsApps",
+          "startLine": 108,
+          "endLine": 233,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ModelDetailsApps",
+          "line": 108,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RankBadge",
+          "callee": "cn",
+          "lineNumber": 57
+        },
+        {
+          "caller": "GrowthChip",
+          "callee": "value.toFixed",
+          "lineNumber": 77
+        },
+        {
+          "caller": "GrowthChip",
+          "callee": "cn",
+          "lineNumber": 80
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "useTranslation",
+          "lineNumber": 109
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "useMemo",
+          "lineNumber": 110
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "buildAppRankings",
+          "lineNumber": 110
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 115
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "apps.reduce",
+          "lineNumber": 120
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 127
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 133
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 138
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "COMPACT_NUMBER.format",
+          "lineNumber": 141
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 144
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 149
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "formatTokenVolume",
+          "lineNumber": 155
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 156
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "cn",
+          "lineNumber": 171
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 177
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 198
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "cn",
+          "lineNumber": 199
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "cn",
+          "lineNumber": 203
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 211
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "cn",
+          "lineNumber": 213
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "formatTokenVolume",
+          "lineNumber": 214
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 218
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "cn",
+          "lineNumber": 220
+        },
+        {
+          "caller": "ModelDetailsApps",
+          "callee": "t",
+          "lineNumber": 227
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    }
+  ]
+}

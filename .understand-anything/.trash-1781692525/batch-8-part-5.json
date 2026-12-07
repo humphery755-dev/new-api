@@ -1,0 +1,1750 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "file",
+      "name": "dashboard.jsx",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "summary": "仪表盘数据处理工具集，提供时间范围计算、图表规格更新、趋势数据生成、监控列表渲染及用户/模型维度数据聚合等功能。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "chart",
+        "data-processing",
+        "visualization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/helpers/index.js",
+      "type": "file",
+      "name": "index.js",
+      "filePath": "web/classic/src/helpers/index.js",
+      "summary": "辅助函数 barrel 文件，聚合重导出 api、dashboard、passkey、quota、render、secureApiCall、subscriptionFormat、token 和 utils 模块。",
+      "tags": [
+        "barrel",
+        "entry-point",
+        "re-exports",
+        "utilities"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/helpers/passkey.js",
+      "type": "file",
+      "name": "passkey.js",
+      "filePath": "web/classic/src/helpers/passkey.js",
+      "summary": "WebAuthn/Passkey 辅助工具，提供 Base64URL 编解码、Credential 创建/请求参数构造、注册/认证结果构建及 Passkey 兼容性检测。",
+      "tags": [
+        "utility",
+        "passkey",
+        "webauthn",
+        "authentication",
+        "security"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/helpers/quota.js",
+      "type": "file",
+      "name": "quota.js",
+      "filePath": "web/classic/src/helpers/quota.js",
+      "summary": "配额单位转换工具，提供获取配额单价及配额与展示金额之间的双向换算函数。",
+      "tags": [
+        "utility",
+        "quota",
+        "conversion",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/helpers/render.jsx",
+      "type": "file",
+      "name": "render.jsx",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "summary": "渲染工具集（项目最大前端文件），提供渠道/OAuth 图标查找、模型标签/颜色渲染、分组/倍率展示、配额可视化、计费表达式解析及多模型（通用/Audio/Claude/阶梯定价）价格与日志内容渲染。",
+      "tags": [
+        "utility",
+        "rendering",
+        "billing",
+        "icons",
+        "model-price"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/helpers/dashboard.jsx:getInitialTimestamp",
+      "type": "function",
+      "name": "getInitialTimestamp",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "lineRange": [
+        51,
+        63
+      ],
+      "summary": "计算仪表盘初始时间戳范围（基于默认时间间隔和粒度）。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "time"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/dashboard.jsx:updateChartSpec",
+      "type": "function",
+      "name": "updateChartSpec",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "lineRange": [
+        82,
+        100
+      ],
+      "summary": "更新 ECharts 图表规格配置，支持动态设置数据、副标题、颜色和数据ID。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "chart",
+        "visualization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/dashboard.jsx:getTrendSpec",
+      "type": "function",
+      "name": "getTrendSpec",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "lineRange": [
+        102,
+        136
+      ],
+      "summary": "生成趋势图 ECharts 规格配置，包含折线图、面积图和工具栏。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "chart",
+        "trend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/dashboard.jsx:renderMonitorList",
+      "type": "function",
+      "name": "renderMonitorList",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "lineRange": [
+        171,
+        243
+      ],
+      "summary": "渲染监控站点列表，显示各站点运行状态、延迟和在线率。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "monitor",
+        "rendering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/dashboard.jsx:processRawData",
+      "type": "function",
+      "name": "processRawData",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "lineRange": [
+        246,
+        294
+      ],
+      "summary": "处理原始仪表盘数据，按时间和模型维度聚合为 Map 结构供图表使用。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "data-processing",
+        "aggregation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/dashboard.jsx:calculateTrendData",
+      "type": "function",
+      "name": "calculateTrendData",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "lineRange": [
+        296,
+        329
+      ],
+      "summary": "基于时间序列数据计算趋势指标（增长率、峰值等）供趋势图展示。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "trend",
+        "calculation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/dashboard.jsx:aggregateDataByTimeAndModel",
+      "type": "function",
+      "name": "aggregateDataByTimeAndModel",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "lineRange": [
+        331,
+        361
+      ],
+      "summary": "按时间和模型两个维度聚合仪表盘原始数据，生成交叉统计表。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "aggregation",
+        "time-series"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/dashboard.jsx:generateChartTimePoints",
+      "type": "function",
+      "name": "generateChartTimePoints",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "lineRange": [
+        363,
+        389
+      ],
+      "summary": "生成图表所需的完整时间轴数据点，处理数据缺失和插值。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "chart",
+        "time-series"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/dashboard.jsx:processUserData",
+      "type": "function",
+      "name": "processUserData",
+      "filePath": "web/classic/src/helpers/dashboard.jsx",
+      "lineRange": [
+        392,
+        444
+      ],
+      "summary": "处理用户维度的仪表盘统计数据，包括用量、配额消耗和请求次数汇总。",
+      "tags": [
+        "utility",
+        "dashboard",
+        "data-processing",
+        "user-statistics"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/passkey.js:base64UrlToBuffer",
+      "type": "function",
+      "name": "base64UrlToBuffer",
+      "filePath": "web/classic/src/helpers/passkey.js",
+      "lineRange": [
+        19,
+        30
+      ],
+      "summary": "将 Base64URL 编码字符串解码为 ArrayBuffer，用于 WebAuthn 凭证处理。",
+      "tags": [
+        "utility",
+        "passkey",
+        "base64url",
+        "encoding"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/passkey.js:bufferToBase64Url",
+      "type": "function",
+      "name": "bufferToBase64Url",
+      "filePath": "web/classic/src/helpers/passkey.js",
+      "lineRange": [
+        32,
+        44
+      ],
+      "summary": "将 ArrayBuffer 编码为 Base64URL 字符串，用于 WebAuthn 数据传输。",
+      "tags": [
+        "utility",
+        "passkey",
+        "base64url",
+        "encoding"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/passkey.js:prepareCredentialCreationOptions",
+      "type": "function",
+      "name": "prepareCredentialCreationOptions",
+      "filePath": "web/classic/src/helpers/passkey.js",
+      "lineRange": [
+        46,
+        79
+      ],
+      "summary": "构造 WebAuthn 注册凭证创建参数（PublicKeyCredentialCreationOptions），含挑战码、RP 信息和用户标识。",
+      "tags": [
+        "utility",
+        "passkey",
+        "webauthn",
+        "registration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/passkey.js:prepareCredentialRequestOptions",
+      "type": "function",
+      "name": "prepareCredentialRequestOptions",
+      "filePath": "web/classic/src/helpers/passkey.js",
+      "lineRange": [
+        81,
+        103
+      ],
+      "summary": "构造 WebAuthn 认证凭证请求参数（PublicKeyCredentialRequestOptions），含挑战码和允许的凭证列表。",
+      "tags": [
+        "utility",
+        "passkey",
+        "webauthn",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/passkey.js:buildRegistrationResult",
+      "type": "function",
+      "name": "buildRegistrationResult",
+      "filePath": "web/classic/src/helpers/passkey.js",
+      "lineRange": [
+        105,
+        126
+      ],
+      "summary": "构建 WebAuthn 注册结果对象，提取凭证 ID、公钥和认证数据供服务端验证。",
+      "tags": [
+        "utility",
+        "passkey",
+        "webauthn",
+        "registration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/passkey.js:buildAssertionResult",
+      "type": "function",
+      "name": "buildAssertionResult",
+      "filePath": "web/classic/src/helpers/passkey.js",
+      "lineRange": [
+        128,
+        148
+      ],
+      "summary": "构建 WebAuthn 认证断言结果对象，提取认证器数据、签名和用户标识供服务端验证。",
+      "tags": [
+        "utility",
+        "passkey",
+        "webauthn",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/passkey.js:isPasskeySupported",
+      "type": "function",
+      "name": "isPasskeySupported",
+      "filePath": "web/classic/src/helpers/passkey.js",
+      "lineRange": [
+        150,
+        177
+      ],
+      "summary": "检测当前浏览器是否支持 WebAuthn/Passkey 功能，返回兼容性状态。",
+      "tags": [
+        "utility",
+        "passkey",
+        "webauthn",
+        "feature-detection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/quota.js:quotaToDisplayAmount",
+      "type": "function",
+      "name": "quotaToDisplayAmount",
+      "filePath": "web/classic/src/helpers/quota.js",
+      "lineRange": [
+        26,
+        36
+      ],
+      "summary": "将内部配额值转换为用户可见的展示金额（考虑配额单价）。",
+      "tags": [
+        "utility",
+        "quota",
+        "conversion",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/quota.js:displayAmountToQuota",
+      "type": "function",
+      "name": "displayAmountToQuota",
+      "filePath": "web/classic/src/helpers/quota.js",
+      "lineRange": [
+        38,
+        47
+      ],
+      "summary": "将用户输入的展示金额转换为内部配额值（反向换算）。",
+      "tags": [
+        "utility",
+        "quota",
+        "conversion",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:getLucideIcon",
+      "type": "function",
+      "name": "getLucideIcon",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        111,
+        158
+      ],
+      "summary": "根据图标键名动态加载并返回对应的 Lucide React 图标组件。",
+      "tags": [
+        "utility",
+        "rendering",
+        "icons",
+        "lucide"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:getChannelIcon",
+      "type": "function",
+      "name": "getChannelIcon",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        331,
+        416
+      ],
+      "summary": "根据渠道类型返回对应的渠道品牌图标组件（支持 30+ AI 服务商）。",
+      "tags": [
+        "utility",
+        "rendering",
+        "icons",
+        "channel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:getLobeHubIcon",
+      "type": "function",
+      "name": "getLobeHubIcon",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        428,
+        503
+      ],
+      "summary": "根据图标名从 LobeHub 图标库中查找并返回对应的图标组件。",
+      "tags": [
+        "utility",
+        "rendering",
+        "icons",
+        "lobehub"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:getOAuthProviderIcon",
+      "type": "function",
+      "name": "getOAuthProviderIcon",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        559,
+        605
+      ],
+      "summary": "根据 OAuth 提供商名称返回对应的社交登录图标组件。",
+      "tags": [
+        "utility",
+        "rendering",
+        "icons",
+        "oauth"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:modelToColor",
+      "type": "function",
+      "name": "modelToColor",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        708,
+        728
+      ],
+      "summary": "根据模型名称生成一致的哈希颜色，用于模型标签和图表中的视觉区分。",
+      "tags": [
+        "utility",
+        "rendering",
+        "color",
+        "model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderModelTag",
+      "type": "function",
+      "name": "renderModelTag",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        740,
+        771
+      ],
+      "summary": "渲染模型名称标签组件，带颜色编码和截断功能，用于表格和列表展示。",
+      "tags": [
+        "utility",
+        "rendering",
+        "tag",
+        "model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderGroup",
+      "type": "function",
+      "name": "renderGroup",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        785,
+        827
+      ],
+      "summary": "渲染用户分组标签组件，以不同颜色和图标区分各用户组。",
+      "tags": [
+        "utility",
+        "rendering",
+        "user-group"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderRatio",
+      "type": "function",
+      "name": "renderRatio",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        829,
+        843
+      ],
+      "summary": "渲染价格倍率标签组件，根据倍率值显示不同的颜色和格式。",
+      "tags": [
+        "utility",
+        "rendering",
+        "ratio",
+        "pricing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:truncateText",
+      "type": "function",
+      "name": "truncateText",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        872,
+        921
+      ],
+      "summary": "智能截断文本以适应容器宽度，基于 Canvas 测量实际文本宽度并添加省略号。",
+      "tags": [
+        "utility",
+        "rendering",
+        "text",
+        "truncation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderGroupOption",
+      "type": "function",
+      "name": "renderGroupOption",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        923,
+        984
+      ],
+      "summary": "渲染用户分组下拉选项组件，包含颜色标识、用户数量和选中状态。",
+      "tags": [
+        "utility",
+        "rendering",
+        "user-group",
+        "select"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderNumber",
+      "type": "function",
+      "name": "renderNumber",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        986,
+        996
+      ],
+      "summary": "格式化数字渲染，自动使用合适的单位（K/M/B）缩写大数值。",
+      "tags": [
+        "utility",
+        "rendering",
+        "number",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderQuotaNumberWithDigit",
+      "type": "function",
+      "name": "renderQuotaNumberWithDigit",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        998,
+        1021
+      ],
+      "summary": "按指定小数位数渲染配额数值，支持千分位分隔符和单位缩写。",
+      "tags": [
+        "utility",
+        "rendering",
+        "quota",
+        "number"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderNumberWithPoint",
+      "type": "function",
+      "name": "renderNumberWithPoint",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        1023,
+        1050
+      ],
+      "summary": "按指定位数渲染数值，支持智能小数位处理和千分位分隔符。",
+      "tags": [
+        "utility",
+        "rendering",
+        "number",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderQuotaWithAmount",
+      "type": "function",
+      "name": "renderQuotaWithAmount",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        1072,
+        1082
+      ],
+      "summary": "将金额转换为配额并渲染，结合配额单位和显示格式。",
+      "tags": [
+        "utility",
+        "rendering",
+        "quota",
+        "amount"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:getCurrencyConfig",
+      "type": "function",
+      "name": "getCurrencyConfig",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        1088,
+        1114
+      ],
+      "summary": "获取货币配置（符号、汇率等），支持多币种展示。",
+      "tags": [
+        "utility",
+        "billing",
+        "currency",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderQuota",
+      "type": "function",
+      "name": "renderQuota",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        1128,
+        1169
+      ],
+      "summary": "核心配额渲染函数，根据配额值、显示模式和货币配置渲染配额信息。",
+      "tags": [
+        "utility",
+        "rendering",
+        "quota",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderPriceSimpleCore",
+      "type": "function",
+      "name": "renderPriceSimpleCore",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        1290,
+        1612
+      ],
+      "summary": "简化价格渲染核心逻辑，处理基础计费表达式的解析和展示（无阶梯定价）。",
+      "tags": [
+        "utility",
+        "rendering",
+        "pricing",
+        "billing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderTaskBillingProcess",
+      "type": "function",
+      "name": "renderTaskBillingProcess",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        1614,
+        1624
+      ],
+      "summary": "渲染任务型计费流程信息，展示输入/输出 token 的计费明细。",
+      "tags": [
+        "utility",
+        "rendering",
+        "billing",
+        "task"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderModelPrice",
+      "type": "function",
+      "name": "renderModelPrice",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        1626,
+        2077
+      ],
+      "summary": "模型价格渲染主函数，支持 prompt/completion 计费、图片/音频计费等多维度价格展示。",
+      "tags": [
+        "utility",
+        "rendering",
+        "model-price",
+        "billing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderLogContent",
+      "type": "function",
+      "name": "renderLogContent",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        2079,
+        2208
+      ],
+      "summary": "日志内容渲染函数，解析消费日志中的计费信息并渲染为结构化展示。",
+      "tags": [
+        "utility",
+        "rendering",
+        "log",
+        "billing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:parseTiersFromExpr",
+      "type": "function",
+      "name": "parseTiersFromExpr",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        2231,
+        2257
+      ],
+      "summary": "从计费表达式中解析阶梯定价层级信息，提取各层级的阈值和单价。",
+      "tags": [
+        "utility",
+        "billing",
+        "expression",
+        "tiered-pricing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:decodeFromBase64",
+      "type": "function",
+      "name": "decodeFromBase64",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        2259,
+        2279
+      ],
+      "summary": "Base64 解码函数，用于解码计费表达式中的编码数据。",
+      "tags": [
+        "utility",
+        "encoding",
+        "base64"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderTieredModelPrice",
+      "type": "function",
+      "name": "renderTieredModelPrice",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        2290,
+        2339
+      ],
+      "summary": "渲染阶梯定价模型的价格信息，展示各层级的用量范围和对应单价。",
+      "tags": [
+        "utility",
+        "rendering",
+        "tiered-pricing",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderTieredModelPriceSimple",
+      "type": "function",
+      "name": "renderTieredModelPriceSimple",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        2341,
+        2402
+      ],
+      "summary": "简化版阶梯定价渲染，以紧凑格式展示层级价格信息。",
+      "tags": [
+        "utility",
+        "rendering",
+        "tiered-pricing",
+        "billing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderModelPriceSimple",
+      "type": "function",
+      "name": "renderModelPriceSimple",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        2404,
+        2444
+      ],
+      "summary": "简化版模型价格渲染，以紧凑的单行或双行格式展示价格信息。",
+      "tags": [
+        "utility",
+        "rendering",
+        "model-price",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderAudioModelPrice",
+      "type": "function",
+      "name": "renderAudioModelPrice",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        2446,
+        2718
+      ],
+      "summary": "渲染音频模型（TTS/STT）的价格信息，按字符或时长计费。",
+      "tags": [
+        "utility",
+        "rendering",
+        "audio-model",
+        "billing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderClaudeModelPrice",
+      "type": "function",
+      "name": "renderClaudeModelPrice",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        2728,
+        3129
+      ],
+      "summary": "渲染 Claude 模型的价格信息，支持 prompt/completion/cache 计费模型。",
+      "tags": [
+        "utility",
+        "rendering",
+        "claude",
+        "model-price",
+        "billing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:renderClaudeLogContent",
+      "type": "function",
+      "name": "renderClaudeLogContent",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        3131,
+        3274
+      ],
+      "summary": "渲染 Claude 模型的日志内容，解析缓存命中/写入等特殊计费维度。",
+      "tags": [
+        "utility",
+        "rendering",
+        "claude",
+        "log",
+        "billing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/render.jsx:rehypeSplitWordsIntoSpans",
+      "type": "function",
+      "name": "rehypeSplitWordsIntoSpans",
+      "filePath": "web/classic/src/helpers/render.jsx",
+      "lineRange": [
+        3282,
+        3356
+      ],
+      "summary": "Rehype 插件，将 Markdown 文本节点中的每个单词包裹在独立 span 中，用于逐词动画。",
+      "tags": [
+        "utility",
+        "rendering",
+        "text",
+        "rehype-plugin"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "file:web/classic/src/constants/dashboard.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/quota.js",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:getInitialTimestamp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:updateChartSpec",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:getTrendSpec",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:renderMonitorList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:processRawData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:calculateTrendData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:aggregateDataByTimeAndModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:generateChartTimePoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:processUserData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:base64UrlToBuffer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:bufferToBase64Url",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:prepareCredentialCreationOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:prepareCredentialRequestOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:buildRegistrationResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:buildAssertionResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:isPasskeySupported",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/quota.js",
+      "target": "function:web/classic/src/helpers/quota.js:quotaToDisplayAmount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/quota.js",
+      "target": "function:web/classic/src/helpers/quota.js:displayAmountToQuota",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getLucideIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getChannelIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getLobeHubIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getOAuthProviderIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:modelToColor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderModelTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderRatio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:truncateText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderGroupOption",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderNumber",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderQuotaNumberWithDigit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderNumberWithPoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderQuotaWithAmount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getCurrencyConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderQuota",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderPriceSimpleCore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderTaskBillingProcess",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderModelPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderLogContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:parseTiersFromExpr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:decodeFromBase64",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderTieredModelPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderTieredModelPriceSimple",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderModelPriceSimple",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderAudioModelPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderClaudeModelPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderClaudeLogContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:rehypeSplitWordsIntoSpans",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:getInitialTimestamp",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:updateChartSpec",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:getTrendSpec",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:renderMonitorList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:processRawData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:calculateTrendData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:aggregateDataByTimeAndModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:generateChartTimePoints",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/dashboard.jsx",
+      "target": "function:web/classic/src/helpers/dashboard.jsx:processUserData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:base64UrlToBuffer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:bufferToBase64Url",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:prepareCredentialCreationOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:prepareCredentialRequestOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:buildRegistrationResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:buildAssertionResult",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "function:web/classic/src/helpers/passkey.js:isPasskeySupported",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/quota.js",
+      "target": "function:web/classic/src/helpers/quota.js:quotaToDisplayAmount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/quota.js",
+      "target": "function:web/classic/src/helpers/quota.js:displayAmountToQuota",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getLucideIcon",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getChannelIcon",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getLobeHubIcon",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getOAuthProviderIcon",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:modelToColor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderModelTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderRatio",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:truncateText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderGroupOption",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderNumber",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderQuotaNumberWithDigit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderNumberWithPoint",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderQuotaWithAmount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:getCurrencyConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderQuota",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderTaskBillingProcess",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderModelPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderLogContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:parseTiersFromExpr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:decodeFromBase64",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderTieredModelPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderTieredModelPriceSimple",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderModelPriceSimple",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderAudioModelPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderClaudeModelPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:renderClaudeLogContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:rehypeSplitWordsIntoSpans",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/dashboard.jsx:getInitialTimestamp",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/dashboard.jsx:processRawData",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string1",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/dashboard.jsx:aggregateDataByTimeAndModel",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string1",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/dashboard.jsx:generateChartTimePoints",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string1",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/dashboard.jsx:processUserData",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string1",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/quota.js:quotaToDisplayAmount",
+      "target": "function:web/classic/src/helpers/render.jsx:getCurrencyConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/quota.js:displayAmountToQuota",
+      "target": "function:web/classic/src/helpers/render.jsx:getCurrencyConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/render.jsx:renderGroup",
+      "target": "function:web/classic/src/helpers/utils.jsx:copy",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/index.js",
+      "target": "file:web/classic/src/helpers/api.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/index.js",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/index.js",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/index.js",
+      "target": "file:web/classic/src/helpers/passkey.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/index.js",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/index.js",
+      "target": "file:web/classic/src/helpers/token.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/index.js",
+      "target": "file:web/classic/src/helpers/quota.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/index.js",
+      "target": "file:web/classic/src/helpers/secureApiCall.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/index.js",
+      "target": "file:web/classic/src/helpers/subscriptionFormat.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/passkey.js",
+      "target": "file:web/classic/src/helpers/secureApiCall.js",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/classic/src/helpers/render.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

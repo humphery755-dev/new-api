@@ -1,0 +1,1120 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "type": "file",
+      "name": "forgot-password-form.tsx",
+      "filePath": "web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "summary": "忘记密码表单组件，包含邮箱输入和 Turnstile 人机验证，集成倒计时和表单验证，提交成功后发送密码重置邮件。",
+      "tags": ["authentication", "forgot-password", "form", "turnstile", "component"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx:ForgotPasswordForm",
+      "type": "function",
+      "name": "ForgotPasswordForm",
+      "filePath": "web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "lineRange": [46, 135],
+      "summary": "忘记密码表单组件，使用 react-hook-form 和 Zod 验证，集成 Turnstile 验证、倒计时和 API 调用，提交成功后显示提示。",
+      "tags": ["authentication", "forgot-password", "form", "react-hook-form", "zod"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/auth/forgot-password/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/auth/forgot-password/index.tsx",
+      "summary": "忘记密码页面入口组件，在 AuthLayout 中渲染 ForgotPasswordForm，提供返回登录和前往注册的导航链接。",
+      "tags": ["page", "authentication", "forgot-password", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/auth/forgot-password/index.tsx:ForgotPassword",
+      "type": "function",
+      "name": "ForgotPassword",
+      "filePath": "web/default/src/features/auth/forgot-password/index.tsx",
+      "lineRange": [24, 54],
+      "summary": "忘记密码页面组件，包装 AuthLayout 并嵌入 ForgotPasswordForm，提供头部标题和返回导航。",
+      "tags": ["page", "authentication", "forgot-password"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "type": "file",
+      "name": "use-auth-redirect.ts",
+      "filePath": "web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "summary": "认证重定向 Hook，提供登录成功后的用户信息获取、语言切换和页面跳转逻辑，支持 2FA 重定向。",
+      "tags": ["hook", "authentication", "redirect", "i18n"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/hooks/use-auth-redirect.ts:useAuthRedirect",
+      "type": "function",
+      "name": "useAuthRedirect",
+      "filePath": "web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "lineRange": [47, 120],
+      "summary": "认证重定向自定义 Hook，封装登录成功后流程：保存用户 ID、获取用户信息、恢复语言偏好、处理 2FA 和页面跳转。",
+      "tags": ["hook", "authentication", "redirect", "navigation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/hooks/use-email-verification.ts",
+      "type": "file",
+      "name": "use-email-verification.ts",
+      "filePath": "web/default/src/features/auth/hooks/use-email-verification.ts",
+      "summary": "邮箱验证 Hook，管理邮件验证码发送流程，集成 Turnstile 验证、倒计时控制和加载状态。",
+      "tags": ["hook", "authentication", "email-verification", "turnstile"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/hooks/use-email-verification.ts:useEmailVerification",
+      "type": "function",
+      "name": "useEmailVerification",
+      "filePath": "web/default/src/features/auth/hooks/use-email-verification.ts",
+      "lineRange": [34, 82],
+      "summary": "邮箱验证自定义 Hook，提供 sendCode 函数处理验证码发送，包含 Turnstile 验证、倒计时启动和成功/错误 Toast 提示。",
+      "tags": ["hook", "authentication", "email-verification", "form"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "type": "file",
+      "name": "use-oauth-login.ts",
+      "filePath": "web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "summary": "OAuth 登录 Hook，统一管理 GitHub、Discord、OIDC、LinuxDo、Telegram 及自定义 OAuth 的登录流程，包括状态管理、弹窗打开和错误处理。",
+      "tags": ["hook", "authentication", "oauth", "social-login"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/auth/hooks/use-oauth-login.ts:useOAuthLogin",
+      "type": "function",
+      "name": "useOAuthLogin",
+      "filePath": "web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "lineRange": [41, 235],
+      "summary": "OAuth 登录核心 Hook，为每个 OAuth 提供商实现完整登录流程：获取 OAuth 状态、构建授权 URL、打开弹窗、处理加载状态和错误，支持 GitHub/Discord/OIDC/LinuxDo/Telegram/自定义。",
+      "tags": ["hook", "authentication", "oauth", "social-login", "state-management"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/auth/hooks/use-turnstile.ts",
+      "type": "file",
+      "name": "use-turnstile.ts",
+      "filePath": "web/default/src/features/auth/hooks/use-turnstile.ts",
+      "summary": "Turnstile（Cloudflare 人机验证）Hook，根据系统配置决定是否启用 Turnstile 验证，提供 validateTurnstile 函数。",
+      "tags": ["hook", "authentication", "turnstile", "captcha"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/auth/hooks/use-turnstile.ts:useTurnstile",
+      "type": "function",
+      "name": "useTurnstile",
+      "filePath": "web/default/src/features/auth/hooks/use-turnstile.ts",
+      "lineRange": [27, 56],
+      "summary": "Turnstile 人机验证 Hook，根据系统状态判断是否需要 Turnstile，提供 token 状态管理和 validateTurnstile 验证函数。",
+      "tags": ["hook", "authentication", "turnstile", "captcha"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/lib/oauth.ts",
+      "type": "file",
+      "name": "oauth.ts",
+      "filePath": "web/default/src/features/auth/lib/oauth.ts",
+      "summary": "OAuth 工具库，提供各 OAuth 提供商（GitHub/Discord/OIDC/LinuxDo）的授权 URL 构建函数和可用提供商检测逻辑。",
+      "tags": ["utility", "oauth", "authentication", "url-builder"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/lib/oauth.ts:getAvailableOAuthProviders",
+      "type": "function",
+      "name": "getAvailableOAuthProviders",
+      "filePath": "web/default/src/features/auth/lib/oauth.ts",
+      "lineRange": [35, 88],
+      "summary": "根据系统配置状态检测当前可用的 OAuth 提供商列表，返回包含名称、图标和自定义属性的提供商信息数组。",
+      "tags": ["utility", "oauth", "authentication", "detection"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/lib/oauth.ts:hasOAuthProviders",
+      "type": "function",
+      "name": "hasOAuthProviders",
+      "filePath": "web/default/src/features/auth/lib/oauth.ts",
+      "lineRange": [93, 103],
+      "summary": "检查系统是否配置了任何 OAuth 提供商，用于控制第三方登录区域的显示。",
+      "tags": ["utility", "oauth", "authentication", "detection"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/auth/lib/storage.ts",
+      "type": "file",
+      "name": "storage.ts",
+      "filePath": "web/default/src/features/auth/lib/storage.ts",
+      "summary": "认证相关的 localStorage 工具函数集，提供用户 ID 和推荐码的存取删操作，包含错误处理和日志记录。",
+      "tags": ["utility", "storage", "localstorage", "authentication"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/lib/storage.ts:getUserId",
+      "type": "function",
+      "name": "getUserId",
+      "filePath": "web/default/src/features/auth/lib/storage.ts",
+      "lineRange": [53, 62],
+      "summary": "从 localStorage 读取已保存的用户 ID，带错误处理和日志记录。",
+      "tags": ["utility", "storage", "localstorage"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/auth/lib/storage.ts:getAffiliateCode",
+      "type": "function",
+      "name": "getAffiliateCode",
+      "filePath": "web/default/src/features/auth/lib/storage.ts",
+      "lineRange": [84, 93],
+      "summary": "从 localStorage 读取已保存的推荐码/邀请码，带错误处理。",
+      "tags": ["utility", "storage", "localstorage"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/auth/lib/validation.ts",
+      "type": "file",
+      "name": "validation.ts",
+      "filePath": "web/default/src/features/auth/lib/validation.ts",
+      "summary": "认证模块验证工具函数集，提供 OTP 验证码、备份码的格式校验和格式化，以及邮箱格式验证。",
+      "tags": ["utility", "validation", "authentication", "otp"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/lib/validation.ts:formatBackupCode",
+      "type": "function",
+      "name": "formatBackupCode",
+      "filePath": "web/default/src/features/auth/lib/validation.ts",
+      "lineRange": [46, 61],
+      "summary": "格式化备份码输入，自动清除非法字符、转为大写并按 5 位一组分段显示。",
+      "tags": ["utility", "validation", "formatting", "backup-code"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "type": "file",
+      "name": "otp-form.tsx",
+      "filePath": "web/default/src/features/auth/otp/components/otp-form.tsx",
+      "summary": "OTP 二次验证表单组件，支持 6 位 OTP 验证码输入和备份码两种验证模式，集成表单验证、自动提交和错误处理。",
+      "tags": ["authentication", "otp", "2fa", "form", "component"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/auth/otp/components/otp-form.tsx:OtpForm",
+      "type": "function",
+      "name": "OtpForm",
+      "filePath": "web/default/src/features/auth/otp/components/otp-form.tsx",
+      "lineRange": [63, 237],
+      "summary": "OTP 验证表单组件，使用 InputOTP 组件实现 6 位验证码输入，支持切换至备份码模式，集成 Zod 验证、2FA API 调用和登录成功后的重定向流程。",
+      "tags": ["authentication", "otp", "2fa", "backup-code", "form"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/auth/otp/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/auth/otp/index.tsx",
+      "summary": "OTP 验证页面入口组件，在 AuthLayout 中渲染 OtpForm，提供页面标题和返回导航。",
+      "tags": ["page", "authentication", "otp", "2fa", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/auth/otp/index.tsx:Otp",
+      "type": "function",
+      "name": "Otp",
+      "filePath": "web/default/src/features/auth/otp/index.tsx",
+      "lineRange": [24, 52],
+      "summary": "OTP 验证页面组件，包装 AuthLayout 并嵌入 OtpForm，提供页面标题和返回登录的导航链接。",
+      "tags": ["page", "authentication", "otp", "2fa"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/passkey/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/default/src/features/auth/passkey/api.ts",
+      "summary": "Passkey/WebAuthn 认证的 API 层，提供 Passkey 注册、登录、验证和删除的完整 HTTP 接口封装。",
+      "tags": ["api", "authentication", "passkey", "webauthn"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts",
+      "type": "file",
+      "name": "use-passkey-management.ts",
+      "filePath": "web/default/src/features/auth/passkey/hooks/use-passkey-management.ts",
+      "summary": "Passkey 管理 Hook，封装 Passkey 注册、删除和状态查询的完整流程，集成 WebAuthn API 和浏览器兼容性检测。",
+      "tags": ["hook", "authentication", "passkey", "webauthn", "biometrics"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts:usePasskeyManagement",
+      "type": "function",
+      "name": "usePasskeyManagement",
+      "filePath": "web/default/src/features/auth/passkey/hooks/use-passkey-management.ts",
+      "lineRange": [40, 187],
+      "summary": "Passkey 管理核心 Hook，管理 Passkey 支持检测、注册流程（创建凭证/构建结果/完成注册）和删除操作，包含完整的加载状态、错误处理和 Toast 反馈。",
+      "tags": ["hook", "authentication", "passkey", "webauthn", "state-management"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/auth/passkey/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/auth/passkey/index.ts",
+      "summary": "Passkey 模块的 barrel 导出文件，统一重新导出 api、hooks 和 types 中的公共接口。",
+      "tags": ["barrel", "passkey", "authentication", "exports"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/auth/passkey/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "web/default/src/features/auth/passkey/types.ts",
+      "summary": "Passkey 功能的类型定义文件，定义 Passkey 注册/登录请求/响应和凭据创建/请求选项等 TypeScript 接口。",
+      "tags": ["type-definition", "passkey", "authentication", "webauthn"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "summary": "密码重置确认页面组件，通过邮件链接中的 token 验证身份后生成新密码并展示，支持一键复制和返回登录导航。",
+      "tags": ["page", "authentication", "password-reset", "component"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/auth/reset-password-confirm/index.tsx:ResetPasswordConfirm",
+      "type": "function",
+      "name": "ResetPasswordConfirm",
+      "filePath": "web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "lineRange": [40, 202],
+      "summary": "密码重置确认组件，通过 API 验证 token 并生成新密码，展示新密码并提供复制、倒计时重试和返回登录功能。",
+      "tags": ["page", "authentication", "password-reset", "clipboard"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/default/src/features/auth/secure-verification/api.ts",
+      "summary": "安全验证 API 层，提供检测可用验证方法（2FA/Passkey）和统一验证入口，支持 Passkey 断言认证流程。",
+      "tags": ["api", "authentication", "2fa", "passkey", "verification"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/auth/secure-verification/api.ts:checkVerificationMethods",
+      "type": "function",
+      "name": "checkVerificationMethods",
+      "filePath": "web/default/src/features/auth/secure-verification/api.ts",
+      "lineRange": [35, 64],
+      "summary": "并行检测用户可用的安全验证方法，同时查询 2FA 状态、Passkey 状态和浏览器 Passkey 支持情况。",
+      "tags": ["api", "authentication", "2fa", "passkey", "verification"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/secure-verification/api.ts:verify",
+      "type": "function",
+      "name": "verify",
+      "filePath": "web/default/src/features/auth/secure-verification/api.ts",
+      "lineRange": [69, 81],
+      "summary": "统一验证入口函数，根据方法类型（2FA 或 Passkey）分发到对应的验证处理函数。",
+      "tags": ["api", "authentication", "verification", "dispatcher"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "file:web/default/src/components/turnstile.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "file:web/default/src/components/ui/form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "file:web/default/src/features/auth/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "file:web/default/src/features/auth/hooks/use-turnstile.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "file:web/default/src/hooks/use-countdown.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "function:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx:ForgotPasswordForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "target": "function:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx:ForgotPasswordForm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx:ForgotPasswordForm",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx:ForgotPasswordForm",
+      "target": "function:web/default/src/features/auth/hooks/use-turnstile.ts:useTurnstile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/index.tsx",
+      "target": "file:web/default/src/features/auth/auth-layout.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/index.tsx",
+      "target": "file:web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/index.tsx",
+      "target": "function:web/default/src/features/auth/forgot-password/index.tsx:ForgotPassword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/forgot-password/index.tsx",
+      "target": "function:web/default/src/features/auth/forgot-password/index.tsx:ForgotPassword",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "target": "file:web/default/src/features/auth/lib/storage.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "target": "file:web/default/src/features/users/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "target": "function:web/default/src/features/auth/hooks/use-auth-redirect.ts:useAuthRedirect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "target": "function:web/default/src/features/auth/hooks/use-auth-redirect.ts:useAuthRedirect",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/hooks/use-auth-redirect.ts:useAuthRedirect",
+      "target": "file:web/default/src/features/auth/lib/storage.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/hooks/use-auth-redirect.ts:useAuthRedirect",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/hooks/use-auth-redirect.ts:useAuthRedirect",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-email-verification.ts",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-email-verification.ts",
+      "target": "file:web/default/src/features/auth/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-email-verification.ts",
+      "target": "file:web/default/src/hooks/use-countdown.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-email-verification.ts",
+      "target": "function:web/default/src/features/auth/hooks/use-email-verification.ts:useEmailVerification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-email-verification.ts",
+      "target": "function:web/default/src/features/auth/hooks/use-email-verification.ts:useEmailVerification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/hooks/use-email-verification.ts:useEmailVerification",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "target": "file:web/default/src/features/auth/lib/oauth.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "target": "file:web/default/src/features/auth/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "target": "function:web/default/src/features/auth/hooks/use-oauth-login.ts:useOAuthLogin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "target": "function:web/default/src/features/auth/hooks/use-oauth-login.ts:useOAuthLogin",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/hooks/use-oauth-login.ts:useOAuthLogin",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/hooks/use-oauth-login.ts:useOAuthLogin",
+      "target": "file:web/default/src/features/auth/lib/oauth.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/hooks/use-oauth-login.ts:useOAuthLogin",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-turnstile.ts",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-turnstile.ts",
+      "target": "function:web/default/src/features/auth/hooks/use-turnstile.ts:useTurnstile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/hooks/use-turnstile.ts",
+      "target": "function:web/default/src/features/auth/hooks/use-turnstile.ts:useTurnstile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/oauth.ts",
+      "target": "file:web/default/src/features/auth/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/oauth.ts",
+      "target": "function:web/default/src/features/auth/lib/oauth.ts:getAvailableOAuthProviders",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/oauth.ts",
+      "target": "function:web/default/src/features/auth/lib/oauth.ts:hasOAuthProviders",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/oauth.ts",
+      "target": "function:web/default/src/features/auth/lib/oauth.ts:getAvailableOAuthProviders",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/oauth.ts",
+      "target": "function:web/default/src/features/auth/lib/oauth.ts:hasOAuthProviders",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/storage.ts",
+      "target": "function:web/default/src/features/auth/lib/storage.ts:getUserId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/storage.ts",
+      "target": "function:web/default/src/features/auth/lib/storage.ts:getAffiliateCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/storage.ts",
+      "target": "function:web/default/src/features/auth/lib/storage.ts:getUserId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/storage.ts",
+      "target": "function:web/default/src/features/auth/lib/storage.ts:getAffiliateCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/validation.ts",
+      "target": "file:web/default/src/features/auth/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/validation.ts",
+      "target": "function:web/default/src/features/auth/lib/validation.ts:formatBackupCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/lib/validation.ts",
+      "target": "function:web/default/src/features/auth/lib/validation.ts:formatBackupCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/components/ui/form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/components/ui/input-otp.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/features/auth/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/features/auth/lib/storage.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/features/auth/lib/validation.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/features/users/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "function:web/default/src/features/auth/otp/components/otp-form.tsx:OtpForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "target": "function:web/default/src/features/auth/otp/components/otp-form.tsx:OtpForm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/otp/components/otp-form.tsx:OtpForm",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/otp/components/otp-form.tsx:OtpForm",
+      "target": "file:web/default/src/features/auth/lib/validation.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/otp/components/otp-form.tsx:OtpForm",
+      "target": "function:web/default/src/features/auth/hooks/use-auth-redirect.ts:useAuthRedirect",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/otp/components/otp-form.tsx:OtpForm",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/index.tsx",
+      "target": "file:web/default/src/features/auth/auth-layout.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/index.tsx",
+      "target": "file:web/default/src/features/auth/otp/components/otp-form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/index.tsx",
+      "target": "function:web/default/src/features/auth/otp/index.tsx:Otp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/otp/index.tsx",
+      "target": "function:web/default/src/features/auth/otp/index.tsx:Otp",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/passkey/api.ts",
+      "target": "file:web/default/src/features/auth/passkey/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/passkey/api.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts",
+      "target": "file:web/default/src/features/auth/passkey/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts",
+      "target": "file:web/default/src/features/auth/passkey/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts",
+      "target": "file:web/default/src/lib/passkey.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts",
+      "target": "function:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts:usePasskeyManagement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts",
+      "target": "function:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts:usePasskeyManagement",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts:usePasskeyManagement",
+      "target": "file:web/default/src/features/auth/passkey/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/passkey/hooks/use-passkey-management.ts:usePasskeyManagement",
+      "target": "file:web/default/src/lib/passkey.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "file:web/default/src/components/ui/alert.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "file:web/default/src/features/auth/auth-layout.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "file:web/default/src/hooks/use-countdown.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "file:web/default/src/lib/copy-to-clipboard.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "function:web/default/src/features/auth/reset-password-confirm/index.tsx:ResetPasswordConfirm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "target": "function:web/default/src/features/auth/reset-password-confirm/index.tsx:ResetPasswordConfirm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/reset-password-confirm/index.tsx:ResetPasswordConfirm",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/reset-password-confirm/index.tsx:ResetPasswordConfirm",
+      "target": "file:web/default/src/lib/copy-to-clipboard.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "target": "file:web/default/src/features/auth/passkey/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "target": "file:web/default/src/features/auth/secure-verification/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "target": "file:web/default/src/lib/passkey.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "target": "function:web/default/src/features/auth/secure-verification/api.ts:checkVerificationMethods",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "target": "function:web/default/src/features/auth/secure-verification/api.ts:verify",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "target": "function:web/default/src/features/auth/secure-verification/api.ts:checkVerificationMethods",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "target": "function:web/default/src/features/auth/secure-verification/api.ts:verify",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/secure-verification/api.ts:checkVerificationMethods",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/secure-verification/api.ts:checkVerificationMethods",
+      "target": "file:web/default/src/features/auth/passkey/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/secure-verification/api.ts:verify",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/secure-verification/api.ts:verifyPasskey",
+      "target": "file:web/default/src/features/auth/passkey/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/secure-verification/api.ts:verifyPasskey",
+      "target": "file:web/default/src/lib/passkey.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

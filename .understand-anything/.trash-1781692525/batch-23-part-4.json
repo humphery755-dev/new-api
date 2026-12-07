@@ -1,0 +1,1566 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/models/constants.ts",
+      "type": "file",
+      "name": "constants.ts",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "summary": "模型功能常量定义模块，提供命名规则、模型状态、同步状态、部署状态、配额类型等枚举配置和选项生成函数。",
+      "tags": [
+        "constants",
+        "configuration",
+        "models",
+        "enums"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "type": "file",
+      "name": "use-model-deployment-settings.ts",
+      "filePath": "web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "summary": "模型部署设置Hook，获取部署功能开关配置并提供连接缓存清理功能，控制部署功能的可用性。",
+      "tags": [
+        "hook",
+        "deployment",
+        "settings",
+        "cache"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/models/index.tsx",
+      "summary": "模型功能页面入口组件，组合模型和部署两个标签页，根据部署设置开关决定是否显示部署标签，管理全局Provider和对话框。",
+      "tags": [
+        "entry-point",
+        "page",
+        "tabs",
+        "models",
+        "deployment"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/lib/deployments-utils.ts",
+      "type": "file",
+      "name": "deployments-utils.ts",
+      "filePath": "web/default/src/features/models/lib/deployments-utils.ts",
+      "summary": "部署工具函数模块，提供部署状态的标准化和剩余时间的格式化功能。",
+      "tags": [
+        "utility",
+        "deployment",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/models/lib/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/models/lib/index.ts",
+      "summary": "模型功能公共库的桶导出文件，统一从各子模块重导出类型、工具函数和操作处理函数。",
+      "tags": [
+        "barrel",
+        "exports",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/models/lib/model-actions.ts",
+      "type": "file",
+      "name": "model-actions.ts",
+      "filePath": "web/default/src/features/models/lib/model-actions.ts",
+      "summary": "模型操作处理函数模块，提供模型的启用、禁用、状态切换、删除和批量操作（批量启用/禁用/删除）的异步处理逻辑。",
+      "tags": [
+        "utility",
+        "model-actions",
+        "mutation",
+        "batch-operations"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/lib/model-form.ts",
+      "type": "file",
+      "name": "model-form.ts",
+      "filePath": "web/default/src/features/models/lib/model-form.ts",
+      "summary": "模型表单工具模块，提供表单数据的转换、校验和默认值生成，包括模型与供应商表单的有效载荷转换。",
+      "tags": [
+        "utility",
+        "form",
+        "validation",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/lib/model-utils.ts",
+      "type": "file",
+      "name": "model-utils.ts",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "summary": "模型通用工具函数集，提供时间格式化、标签解析、端点处理、命名规则、配额类型转换、模型名称校验等辅助函数。",
+      "tags": [
+        "utility",
+        "formatting",
+        "validation",
+        "parsing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getNameRuleOptions",
+      "type": "function",
+      "name": "getNameRuleOptions",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        32,
+        39
+      ],
+      "summary": "命名规则选项生成函数，返回可用命名规则的选项列表。",
+      "tags": [
+        "utility",
+        "constants",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getNameRuleConfig",
+      "type": "function",
+      "name": "getNameRuleConfig",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        41,
+        66
+      ],
+      "summary": "命名规则配置函数，根据规则类型返回对应的标签、颜色等配置。",
+      "tags": [
+        "utility",
+        "constants",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getModelStatusOptions",
+      "type": "function",
+      "name": "getModelStatusOptions",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        72,
+        78
+      ],
+      "summary": "模型状态选项生成函数，返回模型启用/禁用状态的选项列表。",
+      "tags": [
+        "utility",
+        "constants",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getModelStatusConfig",
+      "type": "function",
+      "name": "getModelStatusConfig",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        80,
+        87
+      ],
+      "summary": "模型状态配置函数，根据状态值返回对应的标签和颜色。",
+      "tags": [
+        "utility",
+        "constants",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getSyncStatusOptions",
+      "type": "function",
+      "name": "getSyncStatusOptions",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        93,
+        99
+      ],
+      "summary": "同步状态选项生成函数，返回同步状态的选项列表。",
+      "tags": [
+        "utility",
+        "constants",
+        "sync"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getDeploymentStatusOptions",
+      "type": "function",
+      "name": "getDeploymentStatusOptions",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        105,
+        115
+      ],
+      "summary": "部署状态选项生成函数，返回部署状态的筛选选项列表。",
+      "tags": [
+        "utility",
+        "constants",
+        "deployment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getDeploymentStatusConfig",
+      "type": "function",
+      "name": "getDeploymentStatusConfig",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        117,
+        139
+      ],
+      "summary": "部署状态配置函数，根据状态值返回展示标签和颜色方案。",
+      "tags": [
+        "utility",
+        "constants",
+        "deployment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getQuotaTypeConfig",
+      "type": "function",
+      "name": "getQuotaTypeConfig",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        145,
+        152
+      ],
+      "summary": "配额类型配置函数，根据配额类型返回对应的显示标签。",
+      "tags": [
+        "utility",
+        "constants",
+        "quota"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getSyncLocaleOptions",
+      "type": "function",
+      "name": "getSyncLocaleOptions",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        175,
+        181
+      ],
+      "summary": "同步范围选项生成函数，返回模型/供应商同步范围的选项列表。",
+      "tags": [
+        "utility",
+        "constants",
+        "sync"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/constants.ts:getSyncSourceOptions",
+      "type": "function",
+      "name": "getSyncSourceOptions",
+      "filePath": "web/default/src/features/models/constants.ts",
+      "lineRange": [
+        183,
+        198
+      ],
+      "summary": "同步来源选项生成函数，返回内部/上游供应商同步来源的选择列表。",
+      "tags": [
+        "utility",
+        "constants",
+        "sync"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/hooks/use-model-deployment-settings.ts:clearConnectionCache",
+      "type": "function",
+      "name": "clearConnectionCache",
+      "filePath": "web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "lineRange": [
+        48,
+        50
+      ],
+      "summary": "连接缓存清理函数，清除部署连接测试的缓存结果。",
+      "tags": [
+        "utility",
+        "cache",
+        "deployment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/hooks/use-model-deployment-settings.ts:useModelDeploymentSettings",
+      "type": "function",
+      "name": "useModelDeploymentSettings",
+      "filePath": "web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "lineRange": [
+        54,
+        192
+      ],
+      "summary": "模型部署设置Hook，获取部署功能的总开关配置和连接状态。",
+      "tags": [
+        "hook",
+        "deployment",
+        "settings"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/index.tsx:ModelsContent",
+      "type": "function",
+      "name": "ModelsContent",
+      "filePath": "web/default/src/features/models/index.tsx",
+      "lineRange": [
+        54,
+        127
+      ],
+      "summary": "模型标签页内容组件，组合Provider、表格、主操作按钮和对话框。",
+      "tags": [
+        "component",
+        "layout",
+        "models"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/index.tsx:DeploymentsSection",
+      "type": "function",
+      "name": "DeploymentsSection",
+      "filePath": "web/default/src/features/models/index.tsx",
+      "lineRange": [
+        129,
+        166
+      ],
+      "summary": "部署标签页内容组件，组合部署访问守卫、Provider和表格。",
+      "tags": [
+        "component",
+        "layout",
+        "deployment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/index.tsx:Models",
+      "type": "function",
+      "name": "Models",
+      "filePath": "web/default/src/features/models/index.tsx",
+      "lineRange": [
+        168,
+        174
+      ],
+      "summary": "模型功能页面根组件，提供模型和部署两个标签页，根据部署设置控制部署标签的可见性。",
+      "tags": [
+        "entry-point",
+        "page",
+        "tabs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/deployments-utils.ts:normalizeDeploymentStatus",
+      "type": "function",
+      "name": "normalizeDeploymentStatus",
+      "filePath": "web/default/src/features/models/lib/deployments-utils.ts",
+      "lineRange": [
+        19,
+        21
+      ],
+      "summary": "部署状态标准化函数，将原始状态文本转换为统一的枚举值。",
+      "tags": [
+        "utility",
+        "formatting",
+        "deployment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/deployments-utils.ts:formatRemainingMinutes",
+      "type": "function",
+      "name": "formatRemainingMinutes",
+      "filePath": "web/default/src/features/models/lib/deployments-utils.ts",
+      "lineRange": [
+        23,
+        42
+      ],
+      "summary": "剩余时长格式化函数，将分钟数格式化为人类可读的时间字符串。",
+      "tags": [
+        "utility",
+        "formatting",
+        "deployment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-actions.ts:handleEnableModel",
+      "type": "function",
+      "name": "handleEnableModel",
+      "filePath": "web/default/src/features/models/lib/model-actions.ts",
+      "lineRange": [
+        32,
+        51
+      ],
+      "summary": "启用模型处理函数，调用API启用指定模型并刷新查询缓存。",
+      "tags": [
+        "utility",
+        "model-actions",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-actions.ts:handleDisableModel",
+      "type": "function",
+      "name": "handleDisableModel",
+      "filePath": "web/default/src/features/models/lib/model-actions.ts",
+      "lineRange": [
+        56,
+        75
+      ],
+      "summary": "禁用模型处理函数，调用API禁用指定模型并刷新查询缓存。",
+      "tags": [
+        "utility",
+        "model-actions",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-actions.ts:handleToggleModelStatus",
+      "type": "function",
+      "name": "handleToggleModelStatus",
+      "filePath": "web/default/src/features/models/lib/model-actions.ts",
+      "lineRange": [
+        80,
+        91
+      ],
+      "summary": "切换模型状态处理函数，根据当前状态调用启用或禁用API。",
+      "tags": [
+        "utility",
+        "model-actions",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-actions.ts:handleDeleteModel",
+      "type": "function",
+      "name": "handleDeleteModel",
+      "filePath": "web/default/src/features/models/lib/model-actions.ts",
+      "lineRange": [
+        100,
+        119
+      ],
+      "summary": "删除模型处理函数，调用API删除指定模型并刷新查询缓存。",
+      "tags": [
+        "utility",
+        "model-actions",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-actions.ts:handleBatchDeleteModels",
+      "type": "function",
+      "name": "handleBatchDeleteModels",
+      "filePath": "web/default/src/features/models/lib/model-actions.ts",
+      "lineRange": [
+        124,
+        169
+      ],
+      "summary": "批量删除模型处理函数，批量调用删除API并刷新查询缓存。",
+      "tags": [
+        "utility",
+        "model-actions",
+        "batch-operations"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-actions.ts:handleBatchEnableModels",
+      "type": "function",
+      "name": "handleBatchEnableModels",
+      "filePath": "web/default/src/features/models/lib/model-actions.ts",
+      "lineRange": [
+        178,
+        221
+      ],
+      "summary": "批量启用模型处理函数，批量调用启用API并刷新查询缓存。",
+      "tags": [
+        "utility",
+        "model-actions",
+        "batch-operations"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-actions.ts:handleBatchDisableModels",
+      "type": "function",
+      "name": "handleBatchDisableModels",
+      "filePath": "web/default/src/features/models/lib/model-actions.ts",
+      "lineRange": [
+        226,
+        271
+      ],
+      "summary": "批量禁用模型处理函数，批量调用禁用API并刷新查询缓存。",
+      "tags": [
+        "utility",
+        "model-actions",
+        "batch-operations"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-form.ts:transformModelToFormDefaults",
+      "type": "function",
+      "name": "transformModelToFormDefaults",
+      "filePath": "web/default/src/features/models/lib/model-form.ts",
+      "lineRange": [
+        71,
+        86
+      ],
+      "summary": "模型数据转表单默认值函数，将API返回的模型数据映射为表单初始值。",
+      "tags": [
+        "utility",
+        "form",
+        "transformation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-form.ts:transformFormDataToModelPayload",
+      "type": "function",
+      "name": "transformFormDataToModelPayload",
+      "filePath": "web/default/src/features/models/lib/model-form.ts",
+      "lineRange": [
+        91,
+        108
+      ],
+      "summary": "表单数据转API负载函数，将表单值转换为创建/更新模型的请求体。",
+      "tags": [
+        "utility",
+        "form",
+        "transformation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-form.ts:formatTagsArray",
+      "type": "function",
+      "name": "formatTagsArray",
+      "filePath": "web/default/src/features/models/lib/model-form.ts",
+      "lineRange": [
+        117,
+        119
+      ],
+      "summary": "标签数组格式化函数，将标签字符串分割为数组。",
+      "tags": [
+        "utility",
+        "formatting",
+        "tags"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-form.ts:validateJSON",
+      "type": "function",
+      "name": "validateJSON",
+      "filePath": "web/default/src/features/models/lib/model-form.ts",
+      "lineRange": [
+        124,
+        133
+      ],
+      "summary": "JSON校验函数，验证字符串是否为有效的JSON格式。",
+      "tags": [
+        "utility",
+        "validation",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-form.ts:validateEndpoints",
+      "type": "function",
+      "name": "validateEndpoints",
+      "filePath": "web/default/src/features/models/lib/model-form.ts",
+      "lineRange": [
+        138,
+        140
+      ],
+      "summary": "端点校验函数，验证端点配置字符串的格式合法性。",
+      "tags": [
+        "utility",
+        "validation",
+        "endpoints"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:formatTimestamp",
+      "type": "function",
+      "name": "formatTimestamp",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        31,
+        34
+      ],
+      "summary": "时间戳格式化函数，将时间戳转换为标准日期时间字符串。",
+      "tags": [
+        "utility",
+        "formatting",
+        "timestamp"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:formatRelativeTime",
+      "type": "function",
+      "name": "formatRelativeTime",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        39,
+        55
+      ],
+      "summary": "相对时间格式化函数，将时间戳转换为人类可读的相对时间描述。",
+      "tags": [
+        "utility",
+        "formatting",
+        "time"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:parseModelTags",
+      "type": "function",
+      "name": "parseModelTags",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        64,
+        70
+      ],
+      "summary": "模型标签解析函数，将标签字符串解析为数组。",
+      "tags": [
+        "utility",
+        "parsing",
+        "tags"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:formatTagsString",
+      "type": "function",
+      "name": "formatTagsString",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        75,
+        77
+      ],
+      "summary": "标签字符串格式化函数，将标签数组连接为显示字符串。",
+      "tags": [
+        "utility",
+        "formatting",
+        "tags"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:parseEndpoints",
+      "type": "function",
+      "name": "parseEndpoints",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        86,
+        96
+      ],
+      "summary": "端点解析函数，将端点配置字符串解析为结构化对象。",
+      "tags": [
+        "utility",
+        "parsing",
+        "endpoints"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:formatEndpointsDisplay",
+      "type": "function",
+      "name": "formatEndpointsDisplay",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        101,
+        116
+      ],
+      "summary": "端点显示格式化函数，将端点对象格式化为可展示的文本。",
+      "tags": [
+        "utility",
+        "formatting",
+        "endpoints"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:getNameRuleLabelByRule",
+      "type": "function",
+      "name": "getNameRuleLabelByRule",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        125,
+        128
+      ],
+      "summary": "命名规则标签查询函数，根据规则值返回对应的显示标签。",
+      "tags": [
+        "utility",
+        "lookup",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:getNameRuleConfigByRule",
+      "type": "function",
+      "name": "getNameRuleConfigByRule",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        133,
+        136
+      ],
+      "summary": "命名规则配置查询函数，根据规则值返回对应的配置对象。",
+      "tags": [
+        "utility",
+        "lookup",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:formatQuotaTypes",
+      "type": "function",
+      "name": "formatQuotaTypes",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        145,
+        152
+      ],
+      "summary": "配额类型格式化函数，将配额类型值转换为显示标签。",
+      "tags": [
+        "utility",
+        "formatting",
+        "quota"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:validateModelName",
+      "type": "function",
+      "name": "validateModelName",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        161,
+        163
+      ],
+      "summary": "模型名称校验函数，验证模型名称格式的合法性。",
+      "tags": [
+        "utility",
+        "validation",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:validateEndpointsJSON",
+      "type": "function",
+      "name": "validateEndpointsJSON",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        168,
+        177
+      ],
+      "summary": "端点JSON校验函数，验证端点JSON配置的结构正确性。",
+      "tags": [
+        "utility",
+        "validation",
+        "endpoints"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:isModelEnabled",
+      "type": "function",
+      "name": "isModelEnabled",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        186,
+        188
+      ],
+      "summary": "模型启用状态判断函数，返回模型是否处于启用状态。",
+      "tags": [
+        "utility",
+        "models",
+        "status"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/lib/model-utils.ts:isModelSyncOfficial",
+      "type": "function",
+      "name": "isModelSyncOfficial",
+      "filePath": "web/default/src/features/models/lib/model-utils.ts",
+      "lineRange": [
+        193,
+        195
+      ],
+      "summary": "模型官方同步判断函数，判断模型是否来自官方同步源。",
+      "tags": [
+        "utility",
+        "models",
+        "sync"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getNameRuleOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getNameRuleConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getModelStatusOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getModelStatusConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getSyncStatusOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getDeploymentStatusOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getDeploymentStatusConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getQuotaTypeConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getSyncLocaleOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getSyncSourceOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "target": "function:web/default/src/features/models/hooks/use-model-deployment-settings.ts:clearConnectionCache",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "target": "function:web/default/src/features/models/hooks/use-model-deployment-settings.ts:useModelDeploymentSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "function:web/default/src/features/models/index.tsx:ModelsContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "function:web/default/src/features/models/index.tsx:DeploymentsSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "function:web/default/src/features/models/index.tsx:Models",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/deployments-utils.ts",
+      "target": "function:web/default/src/features/models/lib/deployments-utils.ts:normalizeDeploymentStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/deployments-utils.ts",
+      "target": "function:web/default/src/features/models/lib/deployments-utils.ts:formatRemainingMinutes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleEnableModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleDisableModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleToggleModelStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleDeleteModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleBatchDeleteModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleBatchEnableModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleBatchDisableModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:transformModelToFormDefaults",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:transformFormDataToModelPayload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:formatTagsArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:validateJSON",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:validateEndpoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatTimestamp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatRelativeTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:parseModelTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatTagsString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:parseEndpoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatEndpointsDisplay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:getNameRuleLabelByRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:getNameRuleConfigByRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatQuotaTypes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:validateModelName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:validateEndpointsJSON",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:isModelEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:isModelSyncOfficial",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getNameRuleOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getNameRuleConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getModelStatusOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getModelStatusConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getSyncStatusOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getDeploymentStatusOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getDeploymentStatusConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getQuotaTypeConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getSyncLocaleOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "function:web/default/src/features/models/constants.ts:getSyncSourceOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "target": "function:web/default/src/features/models/hooks/use-model-deployment-settings.ts:clearConnectionCache",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "target": "function:web/default/src/features/models/hooks/use-model-deployment-settings.ts:useModelDeploymentSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "function:web/default/src/features/models/index.tsx:Models",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/deployments-utils.ts",
+      "target": "function:web/default/src/features/models/lib/deployments-utils.ts:normalizeDeploymentStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/deployments-utils.ts",
+      "target": "function:web/default/src/features/models/lib/deployments-utils.ts:formatRemainingMinutes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleEnableModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleDisableModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleToggleModelStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleDeleteModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleBatchDeleteModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleBatchEnableModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "function:web/default/src/features/models/lib/model-actions.ts:handleBatchDisableModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:transformModelToFormDefaults",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:transformFormDataToModelPayload",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:formatTagsArray",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:validateJSON",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "function:web/default/src/features/models/lib/model-form.ts:validateEndpoints",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatTimestamp",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatRelativeTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:parseModelTags",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatTagsString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:parseEndpoints",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatEndpointsDisplay",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:getNameRuleLabelByRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:getNameRuleConfigByRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:formatQuotaTypes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:validateModelName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:validateEndpointsJSON",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:isModelEnabled",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "function:web/default/src/features/models/lib/model-utils.ts:isModelSyncOfficial",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/constants.ts",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/components/layout/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/components/ui/tabs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/components/deployment-access-guard.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/components/models-primary-buttons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/components/models-table.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/hooks/use-model-deployment-settings.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/index.tsx",
+      "target": "file:web/default/src/features/models/section-registry.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-actions.ts",
+      "target": "file:web/default/src/features/models/lib/query-keys.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "file:web/default/src/features/models/lib/model-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-form.ts",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "file:web/default/src/features/models/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/lib/model-utils.ts",
+      "target": "file:web/default/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

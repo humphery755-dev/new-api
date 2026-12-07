@@ -1,0 +1,596 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/context/Theme/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/context/Theme/index.jsx",
+      "summary": "主题 Context Provider，支持亮色/暗色/跟随系统三种模式，通过 localStorage 持久化并提供 useTheme/useSetTheme 钩子。",
+      "tags": [
+        "context",
+        "theme",
+        "provider",
+        "dark-mode"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/context/User/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/context/User/index.jsx",
+      "summary": "用户 Context Provider，管理用户登录状态、个人信息和语言偏好，初始化时从 localStorage 恢复用户数据。",
+      "tags": [
+        "context",
+        "user",
+        "provider",
+        "auth"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/context/User/reducer.js",
+      "type": "file",
+      "name": "reducer.js",
+      "filePath": "web/classic/src/context/User/reducer.js",
+      "summary": "用户状态 Reducer，处理 LOGIN、LOGOUT、SET_USER、SET_LANGUAGE 等 action，管理用户信息与语言切换。",
+      "tags": [
+        "reducer",
+        "user",
+        "auth",
+        "state-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/contexts/PlaygroundContext.jsx",
+      "type": "file",
+      "name": "PlaygroundContext.jsx",
+      "filePath": "web/classic/src/contexts/PlaygroundContext.jsx",
+      "summary": "Playground Context Provider，管理 API 密钥、可用模型、用户组、消息列表和系统提示词等 Playground 会话状态。",
+      "tags": [
+        "context",
+        "playground",
+        "provider",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/helpers/api.js",
+      "type": "file",
+      "name": "api.js",
+      "filePath": "web/classic/src/helpers/api.js",
+      "summary": "API 交互辅助函数集，封装 Axios 实例配置、请求拦截、OAuth 登入跳转（GitHub/Discord/OIDC/LinuxDO/自定义）、模型/分组数据处理和渠道模型加载。",
+      "tags": [
+        "utility",
+        "api",
+        "oauth",
+        "axios",
+        "http-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/context/Theme/index.jsx:ThemeProvider",
+      "type": "function",
+      "name": "ThemeProvider",
+      "filePath": "web/classic/src/context/Theme/index.jsx",
+      "lineRange": [
+        47,
+        114
+      ],
+      "summary": "主题 Context Provider，支持亮色/暗色/跟随系统三种模式，持久化到 localStorage。",
+      "tags": [
+        "context",
+        "provider",
+        "theme",
+        "dark-mode"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/context/User/index.jsx:UserProvider",
+      "type": "function",
+      "name": "UserProvider",
+      "filePath": "web/classic/src/context/User/index.jsx",
+      "lineRange": [
+        30,
+        57
+      ],
+      "summary": "用户 Context Provider，管理登录状态、用户信息和语言偏好，从本地存储恢复。",
+      "tags": [
+        "context",
+        "provider",
+        "user",
+        "auth"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/context/User/reducer.js:reducer",
+      "type": "function",
+      "name": "reducer",
+      "filePath": "web/classic/src/context/User/reducer.js",
+      "lineRange": [
+        20,
+        36
+      ],
+      "summary": "状态 Reducer 函数，根据 action type 处理状态变更并返回新状态对象。",
+      "tags": [
+        "reducer",
+        "state-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/contexts/PlaygroundContext.jsx:usePlayground",
+      "type": "function",
+      "name": "usePlayground",
+      "filePath": "web/classic/src/contexts/PlaygroundContext.jsx",
+      "lineRange": [
+        31,
+        43
+      ],
+      "summary": "Playground Context 消费 Hook，提供 API 密钥、模型列表、用户组、消息和系统提示词等会话状态。",
+      "tags": [
+        "context",
+        "hook",
+        "playground"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:updateAPI",
+      "type": "function",
+      "name": "updateAPI",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        83,
+        95
+      ],
+      "summary": "更新全局 Axios API 实例配置（如 baseURL 或认证信息），返回新的 API 实例。",
+      "tags": [
+        "utility",
+        "api",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:buildApiPayload",
+      "type": "function",
+      "name": "buildApiPayload",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        112,
+        170
+      ],
+      "summary": "构建 API 请求体，根据参数启停状态组装 messages、systemPrompt 和 inputs 字段。",
+      "tags": [
+        "utility",
+        "api",
+        "payload",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:handleApiError",
+      "type": "function",
+      "name": "handleApiError",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        173,
+        192
+      ],
+      "summary": "统一处理 API 错误响应，提取错误消息并返回结构化错误信息。",
+      "tags": [
+        "utility",
+        "api",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:processModelsData",
+      "type": "function",
+      "name": "processModelsData",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        195,
+        210
+      ],
+      "summary": "处理 API 返回的模型列表数据，匹配当前模型并格式化供前端展示。",
+      "tags": [
+        "utility",
+        "api",
+        "data-processing",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:processGroupsData",
+      "type": "function",
+      "name": "processGroupsData",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        213,
+        239
+      ],
+      "summary": "处理用户分组数据，匹配当前用户所属分组并格式化。",
+      "tags": [
+        "utility",
+        "api",
+        "data-processing",
+        "user-group"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:getOAuthState",
+      "type": "function",
+      "name": "getOAuthState",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        243,
+        257
+      ],
+      "summary": "生成 OAuth 授权状态参数（含 CSRF 防护 token），用于回调验证。",
+      "tags": [
+        "utility",
+        "oauth",
+        "state-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:onDiscordOAuthClicked",
+      "type": "function",
+      "name": "onDiscordOAuthClicked",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        271,
+        280
+      ],
+      "summary": "发起 Discord OAuth 登录流程，构造授权 URL 并跳转。",
+      "tags": [
+        "utility",
+        "oauth",
+        "discord"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:onOIDCClicked",
+      "type": "function",
+      "name": "onOIDCClicked",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        282,
+        297
+      ],
+      "summary": "发起 OpenID Connect 登录流程，构造授权 URL 并跳转至 OIDC 提供商。",
+      "tags": [
+        "utility",
+        "oauth",
+        "oidc"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:onLinuxDOOAuthClicked",
+      "type": "function",
+      "name": "onLinuxDOOAuthClicked",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        307,
+        316
+      ],
+      "summary": "发起 LinuxDO OAuth 登录流程，构造授权 URL 并跳转。",
+      "tags": [
+        "utility",
+        "oauth",
+        "linuxdo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:onCustomOAuthClicked",
+      "type": "function",
+      "name": "onCustomOAuthClicked",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        328,
+        368
+      ],
+      "summary": "发起自定义 OAuth 提供商登录流程，支持动态配置的授权端点和参数。",
+      "tags": [
+        "utility",
+        "oauth",
+        "custom-provider"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/api.js:getChannelModels",
+      "type": "function",
+      "name": "getChannelModels",
+      "filePath": "web/classic/src/helpers/api.js",
+      "lineRange": [
+        381,
+        397
+      ],
+      "summary": "根据渠道类型获取该渠道可用的模型列表。",
+      "tags": [
+        "utility",
+        "api",
+        "channel",
+        "models"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/context/User/index.jsx",
+      "target": "file:web/classic/src/context/User/reducer.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/context/User/index.jsx",
+      "target": "file:web/classic/src/i18n/language.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/context/Theme/index.jsx",
+      "target": "function:web/classic/src/context/Theme/index.jsx:ThemeProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/context/User/index.jsx",
+      "target": "function:web/classic/src/context/User/index.jsx:UserProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/context/User/reducer.js",
+      "target": "function:web/classic/src/context/User/reducer.js:reducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/contexts/PlaygroundContext.jsx",
+      "target": "function:web/classic/src/contexts/PlaygroundContext.jsx:usePlayground",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:updateAPI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:buildApiPayload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:handleApiError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:processModelsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:processGroupsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:getOAuthState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:onDiscordOAuthClicked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:onOIDCClicked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:onLinuxDOOAuthClicked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:onCustomOAuthClicked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:getChannelModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/context/Theme/index.jsx",
+      "target": "function:web/classic/src/context/Theme/index.jsx:ThemeProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/context/User/index.jsx",
+      "target": "function:web/classic/src/context/User/index.jsx:UserProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/context/User/reducer.js",
+      "target": "function:web/classic/src/context/User/reducer.js:reducer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/contexts/PlaygroundContext.jsx",
+      "target": "function:web/classic/src/contexts/PlaygroundContext.jsx:usePlayground",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:updateAPI",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:buildApiPayload",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:handleApiError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:processModelsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:processGroupsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:getOAuthState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:onDiscordOAuthClicked",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:onOIDCClicked",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:onLinuxDOOAuthClicked",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:onCustomOAuthClicked",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/api.js",
+      "target": "function:web/classic/src/helpers/api.js:getChannelModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/api.js:getOAuthState",
+      "target": "function:web/classic/src/helpers/utils.jsx:showError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/helpers/api.js:onCustomOAuthClicked",
+      "target": "function:web/classic/src/helpers/utils.jsx:showError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/context/User/index.jsx",
+      "target": "file:web/classic/src/context/User/reducer.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

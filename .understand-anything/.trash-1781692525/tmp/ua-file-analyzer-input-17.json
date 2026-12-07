@@ -1,0 +1,342 @@
+{
+  "projectRoot": "/home/humphery/workspace/new-api-dev",
+  "batchFiles": [
+    {
+      "path": "web/default/src/components/ui/empty.tsx",
+      "language": "typescript",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/field.tsx",
+      "language": "typescript",
+      "sizeLines": 253,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/form.tsx",
+      "language": "typescript",
+      "sizeLines": 285,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/hover-card.tsx",
+      "language": "typescript",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/input-group.tsx",
+      "language": "typescript",
+      "sizeLines": 174,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/input-otp.tsx",
+      "language": "typescript",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/input.tsx",
+      "language": "typescript",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/item.tsx",
+      "language": "typescript",
+      "sizeLines": 218,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/kbd.tsx",
+      "language": "typescript",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/label.tsx",
+      "language": "typescript",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/markdown.tsx",
+      "language": "typescript",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/menubar.tsx",
+      "language": "typescript",
+      "sizeLines": 302,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/native-select.tsx",
+      "language": "typescript",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/navigation-menu.tsx",
+      "language": "typescript",
+      "sizeLines": 191,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/pagination.tsx",
+      "language": "typescript",
+      "sizeLines": 159,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/popover.tsx",
+      "language": "typescript",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/progress.tsx",
+      "language": "typescript",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/radio-group.tsx",
+      "language": "typescript",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/resizable.tsx",
+      "language": "typescript",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/scroll-area.tsx",
+      "language": "typescript",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/select.tsx",
+      "language": "typescript",
+      "sizeLines": 240,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/separator.tsx",
+      "language": "typescript",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/sheet.tsx",
+      "language": "typescript",
+      "sizeLines": 165,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/sidebar.tsx",
+      "language": "typescript",
+      "sizeLines": 744,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/skeleton.tsx",
+      "language": "typescript",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/slider.tsx",
+      "language": "typescript",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/sonner.tsx",
+      "language": "typescript",
+      "sizeLines": 108,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/spinner.tsx",
+      "language": "typescript",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/switch.tsx",
+      "language": "typescript",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/table.tsx",
+      "language": "typescript",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/tabs.tsx",
+      "language": "typescript",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/textarea.tsx",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/titled-card.tsx",
+      "language": "typescript",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/toggle-group.tsx",
+      "language": "typescript",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/default/src/components/ui/toggle.tsx",
+      "language": "typescript",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "web/default/src/components/ui/empty.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/field.tsx": [
+      "web/default/src/components/ui/label.tsx",
+      "web/default/src/components/ui/separator.tsx",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/form.tsx": [
+      "web/default/src/components/ui/label.tsx",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/hover-card.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/input-group.tsx": [
+      "web/default/src/components/ui/button.tsx",
+      "web/default/src/components/ui/input.tsx",
+      "web/default/src/components/ui/textarea.tsx",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/input-otp.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/input.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/item.tsx": [
+      "web/default/src/components/ui/separator.tsx",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/kbd.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/label.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/markdown.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/menubar.tsx": [
+      "web/default/src/components/ui/dropdown-menu.tsx",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/native-select.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/navigation-menu.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/pagination.tsx": [
+      "web/default/src/components/ui/button.tsx",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/popover.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/progress.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/radio-group.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/resizable.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/scroll-area.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/select.tsx": [
+      "web/default/src/hooks/index.ts",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/separator.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/sheet.tsx": [
+      "web/default/src/components/ui/button.tsx",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/sidebar.tsx": [
+      "web/default/src/components/ui/button.tsx",
+      "web/default/src/components/ui/input.tsx",
+      "web/default/src/components/ui/separator.tsx",
+      "web/default/src/components/ui/sheet.tsx",
+      "web/default/src/components/ui/skeleton.tsx",
+      "web/default/src/components/ui/tooltip.tsx",
+      "web/default/src/hooks/use-mobile.ts",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/skeleton.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/slider.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/sonner.tsx": [
+      "web/default/src/context/theme-provider.tsx"
+    ],
+    "web/default/src/components/ui/spinner.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/switch.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/table.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/tabs.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/textarea.tsx": [
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/titled-card.tsx": [
+      "web/default/src/components/ui/card.tsx",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/toggle-group.tsx": [
+      "web/default/src/components/ui/toggle.tsx",
+      "web/default/src/lib/utils.ts"
+    ],
+    "web/default/src/components/ui/toggle.tsx": [
+      "web/default/src/lib/utils.ts"
+    ]
+  }
+}

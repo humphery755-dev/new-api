@@ -1,0 +1,400 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx",
+      "type": "file",
+      "name": "useChannelUpstreamUpdates.jsx",
+      "filePath": "web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx",
+      "summary": "渠道上游更新同步 Hook，轮询检测上游 API 变更（新增/移除模型），支持手动忽略、批量接受或重置忽略列表。",
+      "tags": [
+        "hook",
+        "channel",
+        "upstream",
+        "sync",
+        "model-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "type": "file",
+      "name": "useChannelsData.jsx",
+      "filePath": "web/classic/src/hooks/channels/useChannelsData.jsx",
+      "summary": "渠道数据管理核心 Hook，管理渠道列表的搜索、筛选、分页、排序、批量操作（启用/禁用/删除）、模型编辑、上游同步及亲和力配置。",
+      "tags": [
+        "hook",
+        "channel",
+        "data-management",
+        "crud",
+        "pagination"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/chat/useTokenKeys.js",
+      "type": "file",
+      "name": "useTokenKeys.js",
+      "filePath": "web/classic/src/hooks/chat/useTokenKeys.js",
+      "summary": "聊天令牌密钥 Hook，根据令牌 ID 获取对应的 API Key 列表，支持加载状态和错误处理，供 Chat/Chat2Link 页面使用。",
+      "tags": [
+        "hook",
+        "chat",
+        "token",
+        "api-key"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useContainerWidth.js",
+      "type": "file",
+      "name": "useContainerWidth.js",
+      "filePath": "web/classic/src/hooks/common/useContainerWidth.js",
+      "summary": "容器宽度响应式 Hook，通过 ResizeObserver 监听容器元素宽度变化，用于自适应布局和文本截断计算。",
+      "tags": [
+        "hook",
+        "responsive",
+        "resize-observer",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "type": "file",
+      "name": "useHeaderBar.js",
+      "filePath": "web/classic/src/hooks/common/useHeaderBar.js",
+      "summary": "顶部导航栏状态管理 Hook，管理用户下拉菜单、语言切换、主题切换、通知弹窗、公告展示、安全验证和登出等功能。",
+      "tags": [
+        "hook",
+        "header",
+        "navigation",
+        "user-menu",
+        "theme"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx:useChannelUpstreamUpdates",
+      "type": "function",
+      "name": "useChannelUpstreamUpdates",
+      "filePath": "web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx",
+      "lineRange": [
+        41,
+        309
+      ],
+      "summary": "渠道上游更新同步 Hook，自动检测上游模型变更并提供批量操作界面。",
+      "tags": [
+        "hook",
+        "channel",
+        "upstream",
+        "sync"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/channels/useChannelsData.jsx:useChannelsData",
+      "type": "function",
+      "name": "useChannelsData",
+      "filePath": "web/classic/src/hooks/channels/useChannelsData.jsx",
+      "lineRange": [
+        43,
+        1257
+      ],
+      "summary": "渠道数据管理核心 Hook，封装渠道 CRUD、搜索筛选、分页排序、批量操作和上游同步逻辑。",
+      "tags": [
+        "hook",
+        "channel",
+        "data-management",
+        "crud"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/chat/useTokenKeys.js:useTokenKeys",
+      "type": "function",
+      "name": "useTokenKeys",
+      "filePath": "web/classic/src/hooks/chat/useTokenKeys.js",
+      "lineRange": [
+        24,
+        49
+      ],
+      "summary": "根据令牌ID获取对应 API Key 列表的 Hook，支持加载中/错误状态。",
+      "tags": [
+        "hook",
+        "chat",
+        "token",
+        "api-key"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useContainerWidth.js:useContainerWidth",
+      "type": "function",
+      "name": "useContainerWidth",
+      "filePath": "web/classic/src/hooks/common/useContainerWidth.js",
+      "lineRange": [
+        26,
+        52
+      ],
+      "summary": "响应式容器宽度监听 Hook，基于 ResizeObserver 实时跟踪元素宽度变化。",
+      "tags": [
+        "hook",
+        "responsive",
+        "layout",
+        "resize-observer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useHeaderBar.js:useHeaderBar",
+      "type": "function",
+      "name": "useHeaderBar",
+      "filePath": "web/classic/src/hooks/common/useHeaderBar.js",
+      "lineRange": [
+        32,
+        250
+      ],
+      "summary": "顶部导航栏状态管理 Hook，集成用户菜单、语言/主题切换、通知、公告和登出逻辑。",
+      "tags": [
+        "hook",
+        "header",
+        "navigation",
+        "user-menu"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx",
+      "target": "file:web/classic/src/hooks/channels/upstreamUpdateUtils.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "target": "file:web/classic/src/hooks/channels/upstreamUpdateUtils.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "target": "file:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/chat/useTokenKeys.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/chat/useTokenKeys.js",
+      "target": "file:web/classic/src/helpers/token.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "file:web/classic/src/context/Theme/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "file:web/classic/src/hooks/common/useSidebarCollapsed.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "file:web/classic/src/i18n/language.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx",
+      "target": "function:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx:useChannelUpstreamUpdates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "target": "function:web/classic/src/hooks/channels/useChannelsData.jsx:useChannelsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/chat/useTokenKeys.js",
+      "target": "function:web/classic/src/hooks/chat/useTokenKeys.js:useTokenKeys",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useContainerWidth.js",
+      "target": "function:web/classic/src/hooks/common/useContainerWidth.js:useContainerWidth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "function:web/classic/src/hooks/common/useHeaderBar.js:useHeaderBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx",
+      "target": "function:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx:useChannelUpstreamUpdates",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "target": "function:web/classic/src/hooks/channels/useChannelsData.jsx:useChannelsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/chat/useTokenKeys.js",
+      "target": "function:web/classic/src/hooks/chat/useTokenKeys.js:useTokenKeys",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useContainerWidth.js",
+      "target": "function:web/classic/src/hooks/common/useContainerWidth.js:useContainerWidth",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "target": "function:web/classic/src/hooks/common/useHeaderBar.js:useHeaderBar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/channels/useChannelsData.jsx:useChannelsData",
+      "target": "function:web/classic/src/helpers/utils.jsx:showError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/channels/useChannelsData.jsx:useChannelsData",
+      "target": "function:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx:useChannelUpstreamUpdates",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/useChannelUpstreamUpdates.jsx",
+      "target": "file:web/classic/src/hooks/channels/upstreamUpdateUtils.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/chat/useTokenKeys.js",
+      "target": "file:web/classic/src/helpers/token.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

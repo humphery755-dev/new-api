@@ -1,0 +1,1076 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/pages/Setting/Dashboard/SettingsAnnouncements.jsx",
+      "type": "file",
+      "name": "SettingsAnnouncements.jsx",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsAnnouncements.jsx",
+      "summary": "公告管理设置页面，提供系统公告的创建、编辑、删除和发布管理功能，支持富文本内容编辑。",
+      "tags": [
+        "page",
+        "settings",
+        "announcements",
+        "admin",
+        "content-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx",
+      "type": "file",
+      "name": "SettingsDataDashboard.jsx",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx",
+      "summary": "数据仪表盘设置页面，配置数据统计面板的展示内容和布局，提供数据可视化相关设置。",
+      "tags": [
+        "page",
+        "settings",
+        "data-dashboard",
+        "statistics",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Dashboard/SettingsFAQ.jsx",
+      "type": "file",
+      "name": "SettingsFAQ.jsx",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsFAQ.jsx",
+      "summary": "FAQ 管理设置页面，提供常见问题的创建、编辑、排序和删除功能，支持分类管理和富文本编辑。",
+      "tags": [
+        "page",
+        "settings",
+        "faq",
+        "content-management",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Dashboard/SettingsUptimeKuma.jsx",
+      "type": "file",
+      "name": "SettingsUptimeKuma.jsx",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsUptimeKuma.jsx",
+      "summary": "Uptime Kuma 集成设置页面，配置系统监控状态页面的嵌入展示，支持自定义监控 URL 和显示选项。",
+      "tags": [
+        "page",
+        "settings",
+        "monitoring",
+        "uptime-kuma",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx",
+      "type": "file",
+      "name": "SettingsDrawing.jsx",
+      "filePath": "web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx",
+      "summary": "绘图设置页面，管理 AI 图片生成（如 Midjourney）相关的配置参数和选项。",
+      "tags": [
+        "page",
+        "settings",
+        "drawing",
+        "image-generation",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx",
+      "type": "file",
+      "name": "SettingClaudeModel.jsx",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx",
+      "summary": "Claude 模型设置页面，配置 Anthropic Claude 系列模型的参数，包括模型选择、价格、配额和 Thinking 模式等。",
+      "tags": [
+        "page",
+        "settings",
+        "claude",
+        "model-configuration",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx",
+      "type": "file",
+      "name": "SettingGeminiModel.jsx",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx",
+      "summary": "Gemini 模型设置页面，配置 Google Gemini 系列模型的参数，包括模型选择、安全设置、价格和配额管理。",
+      "tags": [
+        "page",
+        "settings",
+        "gemini",
+        "model-configuration",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx",
+      "type": "file",
+      "name": "SettingGlobalModel.jsx",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx",
+      "summary": "全局模型设置页面，管理所有 AI 模型的全局默认配置，包括通用参数、价格比率、配额限制和模型分组。",
+      "tags": [
+        "page",
+        "settings",
+        "global-models",
+        "model-configuration",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Model/SettingGrokModel.jsx",
+      "type": "file",
+      "name": "SettingGrokModel.jsx",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingGrokModel.jsx",
+      "summary": "Grok 模型设置页面，配置 xAI Grok 系列模型的参数，包括模型选择、价格和配额管理。",
+      "tags": [
+        "page",
+        "settings",
+        "grok",
+        "model-configuration",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx",
+      "type": "file",
+      "name": "SettingModelDeployment.jsx",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx",
+      "summary": "模型部署设置页面，管理模型的部署配置，包括部署选项、环境变量和运行时参数设置。",
+      "tags": [
+        "page",
+        "settings",
+        "model-deployment",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "type": "file",
+      "name": "SettingsChannelAffinity.jsx",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "summary": "渠道亲和性设置页面，管理渠道匹配规则和优先级配置，支持 JSON 编辑、参数覆写和多种 CLI 头透传模板（Codex/Claude），是运营配置中最复杂的页面之一。",
+      "tags": [
+        "page",
+        "settings",
+        "channel-affinity",
+        "routing",
+        "admin",
+        "json-editor"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx",
+      "type": "file",
+      "name": "SettingsCheckin.jsx",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx",
+      "summary": "签到设置页面，配置用户签到奖励规则，包括签到周期、奖励额度和启用状态管理。",
+      "tags": [
+        "page",
+        "settings",
+        "checkin",
+        "rewards",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx",
+      "type": "file",
+      "name": "SettingsCreditLimit.jsx",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx",
+      "summary": "额度限制设置页面，配置用户信用额度上限和使用限制规则，支持批量设置和分组管理。",
+      "tags": [
+        "page",
+        "settings",
+        "credit-limit",
+        "quota-management",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx",
+      "type": "file",
+      "name": "SettingsGeneral.jsx",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx",
+      "summary": "通用运营设置页面，管理系统全局运营参数，包括注册控制、邀请机制、通知配置和基础运营策略。",
+      "tags": [
+        "page",
+        "settings",
+        "general-settings",
+        "operations",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx",
+      "type": "file",
+      "name": "SettingsHeaderNavModules.jsx",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx",
+      "summary": "页头导航模块设置页面，管理系统顶部导航栏的模块显示与排序，集成状态上下文以动态调整导航项。",
+      "tags": [
+        "page",
+        "settings",
+        "navigation",
+        "header",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Operation/SettingsLog.jsx",
+      "type": "file",
+      "name": "SettingsLog.jsx",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsLog.jsx",
+      "summary": "日志设置页面，配置系统日志的记录级别、存储策略和清理规则。",
+      "tags": [
+        "page",
+        "settings",
+        "logging",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx",
+      "type": "file",
+      "name": "SettingsMonitoring.jsx",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx",
+      "summary": "监控设置页面，配置系统监控参数，包括 HTTP 状态码规则、告警阈值和监控选项。",
+      "tags": [
+        "page",
+        "settings",
+        "monitoring",
+        "http-status",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Dashboard/SettingsAnnouncements.jsx:SettingsAnnouncements",
+      "type": "function",
+      "name": "SettingsAnnouncements",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsAnnouncements.jsx",
+      "lineRange": [
+        51,
+        632
+      ],
+      "summary": "公告管理设置页面的 React 函数组件，提供系统公告的增删改查和发布管理功能，支持富文本编辑。",
+      "tags": [
+        "component",
+        "settings",
+        "announcements",
+        "content-management",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx:DataDashboard",
+      "type": "function",
+      "name": "DataDashboard",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx",
+      "lineRange": [
+        31,
+        170
+      ],
+      "summary": "数据仪表盘设置页面的 React 函数组件，配置数据统计面板的展示内容和可视化选项。",
+      "tags": [
+        "component",
+        "settings",
+        "data-dashboard",
+        "statistics",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Dashboard/SettingsFAQ.jsx:SettingsFAQ",
+      "type": "function",
+      "name": "SettingsFAQ",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsFAQ.jsx",
+      "lineRange": [
+        43,
+        488
+      ],
+      "summary": "FAQ 管理设置页面的 React 函数组件，提供常见问题的创建、编辑、排序和分类管理功能。",
+      "tags": [
+        "component",
+        "settings",
+        "faq",
+        "content-management",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Dashboard/SettingsUptimeKuma.jsx:SettingsUptimeKuma",
+      "type": "function",
+      "name": "SettingsUptimeKuma",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsUptimeKuma.jsx",
+      "lineRange": [
+        42,
+        520
+      ],
+      "summary": "Uptime Kuma 集成设置页面的 React 函数组件，配置监控状态页面的嵌入 URL 和显示参数。",
+      "tags": [
+        "component",
+        "settings",
+        "monitoring",
+        "uptime-kuma",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx:SettingsDrawing",
+      "type": "function",
+      "name": "SettingsDrawing",
+      "filePath": "web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx",
+      "lineRange": [
+        31,
+        210
+      ],
+      "summary": "绘图设置页面的 React 函数组件，管理 AI 图片生成相关的配置参数，包括 Midjourney 等绘图服务的设置。",
+      "tags": [
+        "component",
+        "settings",
+        "drawing",
+        "image-generation",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx:SettingClaudeModel",
+      "type": "function",
+      "name": "SettingClaudeModel",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx",
+      "lineRange": [
+        59,
+        250
+      ],
+      "summary": "Claude 模型设置页面的 React 函数组件，配置 Anthropic Claude 系列模型的参数，包括模型选择、价格比率、配额和 Thinking 模式选项。",
+      "tags": [
+        "component",
+        "settings",
+        "claude",
+        "model-configuration",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx:SettingGeminiModel",
+      "type": "function",
+      "name": "SettingGeminiModel",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx",
+      "lineRange": [
+        51,
+        306
+      ],
+      "summary": "Gemini 模型设置页面的 React 函数组件，配置 Google Gemini 系列模型的参数，包括安全设置、价格和配额管理。",
+      "tags": [
+        "component",
+        "settings",
+        "gemini",
+        "model-configuration",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx:SettingGlobalModel",
+      "type": "function",
+      "name": "SettingGlobalModel",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx",
+      "lineRange": [
+        77,
+        416
+      ],
+      "summary": "全局模型设置页面的 React 函数组件，管理所有 AI 模型的全局默认配置，包括通用参数、价格比率、配额限制和模型分组策略。",
+      "tags": [
+        "component",
+        "settings",
+        "global-models",
+        "model-configuration",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Model/SettingGrokModel.jsx:SettingGrokModel",
+      "type": "function",
+      "name": "SettingGrokModel",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingGrokModel.jsx",
+      "lineRange": [
+        39,
+        174
+      ],
+      "summary": "Grok 模型设置页面的 React 函数组件，配置 xAI Grok 系列模型的参数，包括模型选择、价格和配额。",
+      "tags": [
+        "component",
+        "settings",
+        "grok",
+        "model-configuration",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx:SettingModelDeployment",
+      "type": "function",
+      "name": "SettingModelDeployment",
+      "filePath": "web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx",
+      "lineRange": [
+        42,
+        333
+      ],
+      "summary": "模型部署设置页面的 React 函数组件，管理模型的部署选项和环境配置，包括运行时参数和部署策略。",
+      "tags": [
+        "component",
+        "settings",
+        "model-deployment",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:parseRulesJson",
+      "type": "function",
+      "name": "parseRulesJson",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "lineRange": [
+        125,
+        136
+      ],
+      "summary": "解析渠道亲和规则 JSON 字符串的辅助函数，进行格式校验并返回解析后的规则对象。",
+      "tags": [
+        "utility",
+        "json-parsing",
+        "channel-affinity",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:normalizeKeySource",
+      "type": "function",
+      "name": "normalizeKeySource",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "lineRange": [
+        146,
+        156
+      ],
+      "summary": "标准化键来源标识的辅助函数，将多种输入格式统一转换为规范的键来源表示。",
+      "tags": [
+        "utility",
+        "normalization",
+        "channel-affinity"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:tryParseRulesJsonArray",
+      "type": "function",
+      "name": "tryParseRulesJsonArray",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "lineRange": [
+        168,
+        179
+      ],
+      "summary": "尝试解析渠道亲和规则 JSON 数组的辅助函数，支持容错解析并返回标准化结果。",
+      "tags": [
+        "utility",
+        "json-parsing",
+        "channel-affinity",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:parseOptionalObjectJson",
+      "type": "function",
+      "name": "parseOptionalObjectJson",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "lineRange": [
+        181,
+        196
+      ],
+      "summary": "解析可选 JSON 对象字段的辅助函数，支持容错处理并在解析失败时提供友好错误提示。",
+      "tags": [
+        "utility",
+        "json-parsing",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:buildChannelAffinityRulePayload",
+      "type": "function",
+      "name": "buildChannelAffinityRulePayload",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "lineRange": [
+        198,
+        226
+      ],
+      "summary": "构建渠道亲和规则 API 请求载荷的辅助函数，将前端表单数据转换为后端 API 所需的数据结构。",
+      "tags": [
+        "utility",
+        "data-transformation",
+        "channel-affinity",
+        "api"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:SettingsChannelAffinity",
+      "type": "function",
+      "name": "SettingsChannelAffinity",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "lineRange": [
+        228,
+        1442
+      ],
+      "summary": "渠道亲和性设置页面的 React 函数组件，管理渠道匹配规则和优先级配置，支持 JSON 编辑器、参数覆写和 CLI 头透传模板，是运营配置核心组件。",
+      "tags": [
+        "component",
+        "settings",
+        "channel-affinity",
+        "routing",
+        "admin",
+        "json-editor"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx:SettingsCheckin",
+      "type": "function",
+      "name": "SettingsCheckin",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx",
+      "lineRange": [
+        31,
+        152
+      ],
+      "summary": "签到设置页面的 React 函数组件，配置用户签到奖励规则，包括周期设定、奖励额度和启用状态。",
+      "tags": [
+        "component",
+        "settings",
+        "checkin",
+        "rewards",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx:SettingsCreditLimit",
+      "type": "function",
+      "name": "SettingsCreditLimit",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx",
+      "lineRange": [
+        31,
+        215
+      ],
+      "summary": "额度限制设置页面的 React 函数组件，配置用户信用额度上限和使用限制规则，支持批量操作。",
+      "tags": [
+        "component",
+        "settings",
+        "credit-limit",
+        "quota-management",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx:GeneralSettings",
+      "type": "function",
+      "name": "GeneralSettings",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx",
+      "lineRange": [
+        43,
+        436
+      ],
+      "summary": "通用运营设置页面的 React 函数组件，管理系统全局运营参数，包括注册控制、邀请机制、通知配置等。",
+      "tags": [
+        "component",
+        "settings",
+        "general-settings",
+        "operations",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx:SettingsHeaderNavModules",
+      "type": "function",
+      "name": "SettingsHeaderNavModules",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx",
+      "lineRange": [
+        36,
+        356
+      ],
+      "summary": "页头导航模块设置页面的 React 函数组件，管理顶部导航栏模块的显示、排序和行为配置，集成状态上下文。",
+      "tags": [
+        "component",
+        "settings",
+        "navigation",
+        "header",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsLog.jsx:SettingsLog",
+      "type": "function",
+      "name": "SettingsLog",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsLog.jsx",
+      "lineRange": [
+        43,
+        261
+      ],
+      "summary": "日志设置页面的 React 函数组件，配置系统日志的存储策略、级别过滤和自动清理规则。",
+      "tags": [
+        "component",
+        "settings",
+        "logging",
+        "admin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx:SettingsMonitoring",
+      "type": "function",
+      "name": "SettingsMonitoring",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx",
+      "lineRange": [
+        33,
+        290
+      ],
+      "summary": "监控设置页面的 React 函数组件，配置系统监控参数，包括 HTTP 状态码规则、告警阈值和通知选项。",
+      "tags": [
+        "component",
+        "settings",
+        "monitoring",
+        "http-status",
+        "admin"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsAnnouncements.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsFAQ.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsUptimeKuma.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingGrokModel.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "file:web/classic/src/constants/channel-affinity-template.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsLog.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx",
+      "target": "file:web/classic/src/components/settings/HttpStatusCodeRulesInput.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsAnnouncements.jsx",
+      "target": "function:web/classic/src/pages/Setting/Dashboard/SettingsAnnouncements.jsx:SettingsAnnouncements",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx",
+      "target": "function:web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx:DataDashboard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsFAQ.jsx",
+      "target": "function:web/classic/src/pages/Setting/Dashboard/SettingsFAQ.jsx:SettingsFAQ",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsUptimeKuma.jsx",
+      "target": "function:web/classic/src/pages/Setting/Dashboard/SettingsUptimeKuma.jsx:SettingsUptimeKuma",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx",
+      "target": "function:web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx:SettingsDrawing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx:SettingClaudeModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx:SettingGeminiModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx:SettingGlobalModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingGrokModel.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingGrokModel.jsx:SettingGrokModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx:SettingModelDeployment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:parseRulesJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:normalizeKeySource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:tryParseRulesJsonArray",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:parseOptionalObjectJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:buildChannelAffinityRulePayload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:SettingsChannelAffinity",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx:SettingsCheckin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx:SettingsCreditLimit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx:GeneralSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx:SettingsHeaderNavModules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsLog.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsLog.jsx:SettingsLog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx:SettingsMonitoring",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx",
+      "target": "function:web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx:DataDashboard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx",
+      "target": "function:web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx:SettingsDrawing",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx:SettingClaudeModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx:SettingGeminiModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx:SettingGlobalModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingGrokModel.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingGrokModel.jsx:SettingGrokModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx",
+      "target": "function:web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx:SettingModelDeployment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx:SettingsChannelAffinity",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx:SettingsCheckin",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx:SettingsCreditLimit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx:GeneralSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx:SettingsHeaderNavModules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsLog.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsLog.jsx:SettingsLog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx:SettingsMonitoring",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

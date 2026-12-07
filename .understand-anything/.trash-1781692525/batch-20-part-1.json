@@ -1,0 +1,1336 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "type": "file",
+      "name": "channel-actions.ts",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "summary": "频道操作处理函数集合，包含启用/禁用/删除/复制/测试等单个和批量操作，统一处理 toast 通知和缓存失效。",
+      "tags": [
+        "api-actions",
+        "channel-management",
+        "toast",
+        "cache-invalidation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts",
+      "type": "file",
+      "name": "use-channel-upstream-updates.ts",
+      "filePath": "web/default/src/features/channels/hooks/use-channel-upstream-updates.ts",
+      "summary": "频道上游模型更新 hook，管理模型变更检测、批量应用和全部检测等上游同步操作。",
+      "tags": [
+        "hook",
+        "upstream-update",
+        "model-sync",
+        "channel-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/drawers/sections/channel-basic-section.tsx",
+      "type": "file",
+      "name": "channel-basic-section.tsx",
+      "filePath": "web/default/src/features/channels/components/drawers/sections/channel-basic-section.tsx",
+      "summary": "频道侧边抽屉的基本信息区块，包含频道名称和分组等基础字段。",
+      "tags": [
+        "channel-management",
+        "drawer-section",
+        "basic-info",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/drawers/sections/channel-api-access-section.tsx",
+      "type": "file",
+      "name": "channel-api-access-section.tsx",
+      "filePath": "web/default/src/features/channels/components/drawers/sections/channel-api-access-section.tsx",
+      "summary": "频道侧边抽屉的 API 访问权限配置区块，渲染 Base URL 和 API Key 输入字段。",
+      "tags": [
+        "channel-management",
+        "drawer-section",
+        "api-configuration",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/drawers/sections/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/channels/components/drawers/sections/index.ts",
+      "summary": "频道抽屉区块模块的 barrel 导出文件，聚合导出所有 section 组件及 ChannelMutateDrawer 引用。",
+      "tags": [
+        "barrel",
+        "exports",
+        "channel-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/hooks/use-channel-mutate-form.ts",
+      "type": "file",
+      "name": "use-channel-mutate-form.ts",
+      "filePath": "web/default/src/features/channels/hooks/use-channel-mutate-form.ts",
+      "summary": "频道变更表单提交 hook，封装创建/更新频道的 mutation 逻辑、错误处理和成功回调。",
+      "tags": [
+        "hook",
+        "form-mutation",
+        "channel-management",
+        "api-integration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "type": "file",
+      "name": "model-mapping-editor.tsx",
+      "filePath": "web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "summary": "模型映射编辑器组件，支持表格编辑和 JSON 编辑两种模式，用于配置上游模型到本地模型的映射关系。",
+      "tags": [
+        "model-mapping",
+        "editor",
+        "json-editor",
+        "table-editor",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/channels/index.tsx",
+      "summary": "频道管理页面的入口组件，组合频道表格、对话框、操作按钮和 Provider。",
+      "tags": [
+        "entry-point",
+        "channel-management",
+        "page-component",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/constants.ts",
+      "type": "file",
+      "name": "constants.ts",
+      "filePath": "web/default/src/features/channels/constants.ts",
+      "summary": "频道模块的常量定义文件，包含频道类型、状态、多密钥模式、错误消息、默认值等所有常量配置。",
+      "tags": [
+        "constants",
+        "configuration",
+        "channel-management",
+        "type-definition"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/drawers/sections/channel-models-section.tsx",
+      "type": "file",
+      "name": "channel-models-section.tsx",
+      "filePath": "web/default/src/features/channels/components/drawers/sections/channel-models-section.tsx",
+      "summary": "频道侧边抽屉的模型配置区块，包含模型列表和模型映射等高级设置入口。",
+      "tags": [
+        "channel-management",
+        "drawer-section",
+        "model-config",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/numeric-spinner-input.tsx",
+      "type": "file",
+      "name": "numeric-spinner-input.tsx",
+      "filePath": "web/default/src/features/channels/components/numeric-spinner-input.tsx",
+      "summary": "带加减按钮的数字输入组件，支持直接编辑、步进增减和值范围钳制。",
+      "tags": [
+        "form-input",
+        "numeric",
+        "spinner",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/drawers/sections/channel-editor-loading-state.tsx",
+      "type": "file",
+      "name": "channel-editor-loading-state.tsx",
+      "filePath": "web/default/src/features/channels/components/drawers/sections/channel-editor-loading-state.tsx",
+      "summary": "频道编辑器加载状态的骨架屏组件，在频道数据加载时展示占位 UI。",
+      "tags": [
+        "loading-state",
+        "skeleton",
+        "ux",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/drawers/sections/channel-api-access-section.tsx:ChannelApiAccessSection",
+      "type": "function",
+      "name": "ChannelApiAccessSection",
+      "filePath": "web/default/src/features/channels/components/drawers/sections/channel-api-access-section.tsx",
+      "lineRange": [
+        31,
+        46
+      ],
+      "summary": "渲染频道 API 访问配置区块，包含 Base URL 和 API Key 的输入字段及 i18n 标签。",
+      "tags": [
+        "drawer-section",
+        "api-config",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/drawers/sections/channel-basic-section.tsx:ChannelBasicSection",
+      "type": "function",
+      "name": "ChannelBasicSection",
+      "filePath": "web/default/src/features/channels/components/drawers/sections/channel-basic-section.tsx",
+      "lineRange": [
+        31,
+        44
+      ],
+      "summary": "渲染频道基本信息区块，包含频道名称和分组选择器等基础字段。",
+      "tags": [
+        "drawer-section",
+        "basic-info",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/drawers/sections/channel-editor-loading-state.tsx:ChannelEditorLoadingState",
+      "type": "function",
+      "name": "ChannelEditorLoadingState",
+      "filePath": "web/default/src/features/channels/components/drawers/sections/channel-editor-loading-state.tsx",
+      "lineRange": [
+        22,
+        44
+      ],
+      "summary": "频道编辑器骨架屏加载组件，在数据加载期间展示占位 UI 和加载提示。",
+      "tags": [
+        "loading-state",
+        "skeleton",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/drawers/sections/channel-models-section.tsx:ChannelModelsSection",
+      "type": "function",
+      "name": "ChannelModelsSection",
+      "filePath": "web/default/src/features/channels/components/drawers/sections/channel-models-section.tsx",
+      "lineRange": [
+        31,
+        44
+      ],
+      "summary": "渲染频道模型配置区块，包含模型列表展示和模型映射入口。",
+      "tags": [
+        "drawer-section",
+        "model-config",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/model-mapping-editor.tsx:getDuplicateSources",
+      "type": "function",
+      "name": "getDuplicateSources",
+      "filePath": "web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "lineRange": [
+        45,
+        60
+      ],
+      "summary": "检测模型映射行中重复的源模型标识，返回重复项的 Set。",
+      "tags": [
+        "validation",
+        "duplicate-detection",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/model-mapping-editor.tsx:ModelMappingEditor",
+      "type": "function",
+      "name": "ModelMappingEditor",
+      "filePath": "web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "lineRange": [
+        62,
+        360
+      ],
+      "summary": "模型映射编辑器主组件，支持表格编辑和 JSON 编辑双模式，处理行增删改、JSON 解析和模板填充。",
+      "tags": [
+        "editor",
+        "model-mapping",
+        "json",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/numeric-spinner-input.tsx:NumericSpinnerInput",
+      "type": "function",
+      "name": "NumericSpinnerInput",
+      "filePath": "web/default/src/features/channels/components/numeric-spinner-input.tsx",
+      "lineRange": [
+        35,
+        195
+      ],
+      "summary": "带加减按钮的数字输入组件，支持直接编辑、步进增减、键盘提交和值范围钳制。",
+      "tags": [
+        "form-input",
+        "numeric",
+        "spinner",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/hooks/use-channel-mutate-form.ts:useChannelMutateForm",
+      "type": "function",
+      "name": "useChannelMutateForm",
+      "filePath": "web/default/src/features/channels/hooks/use-channel-mutate-form.ts",
+      "lineRange": [
+        63,
+        106
+      ],
+      "summary": "频道变更表单提交 hook，封装创建/更新 mutation、表单数据转换、错误消息提取和 toast 通知。",
+      "tags": [
+        "hook",
+        "form-mutation",
+        "api-integration",
+        "react-query"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts:useChannelUpstreamUpdates",
+      "type": "function",
+      "name": "useChannelUpstreamUpdates",
+      "filePath": "web/default/src/features/channels/hooks/use-channel-upstream-updates.ts",
+      "lineRange": [
+        47,
+        304
+      ],
+      "summary": "频道上游模型更新 hook，管理模型变更检测对话框、批量应用/检测异步操作和状态管理。",
+      "tags": [
+        "hook",
+        "upstream-update",
+        "model-sync",
+        "react-query"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/index.tsx:Channels",
+      "type": "function",
+      "name": "Channels",
+      "filePath": "web/default/src/features/channels/index.tsx",
+      "lineRange": [
+        26,
+        43
+      ],
+      "summary": "频道管理页面入口组件，组装 ChannelsProvider、ChannelsTable、ChannelsDialogs 和 ChannelsPrimaryButtons。",
+      "tags": [
+        "entry-point",
+        "page-component",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleEnableChannel",
+      "type": "function",
+      "name": "handleEnableChannel",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        62,
+        79
+      ],
+      "summary": "启用指定频道，更新状态并刷新缓存列表。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDisableChannel",
+      "type": "function",
+      "name": "handleDisableChannel",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        84,
+        103
+      ],
+      "summary": "禁用指定频道，更新状态并刷新缓存列表。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleToggleChannelStatus",
+      "type": "function",
+      "name": "handleToggleChannelStatus",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        108,
+        119
+      ],
+      "summary": "根据当前状态切换频道的启用/禁用。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDeleteChannel",
+      "type": "function",
+      "name": "handleDeleteChannel",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        124,
+        141
+      ],
+      "summary": "删除指定频道并刷新缓存列表。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateChannelField",
+      "type": "function",
+      "name": "handleUpdateChannelField",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        146,
+        173
+      ],
+      "summary": "更新频道的单个字段值（如名称、Base URL 等），动态生成成功消息。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateTagField",
+      "type": "function",
+      "name": "handleUpdateTagField",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        178,
+        207
+      ],
+      "summary": "更新指定标签下所有频道的单个字段值。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleTestChannel",
+      "type": "function",
+      "name": "handleTestChannel",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        212,
+        260
+      ],
+      "summary": "测试频道的连通性和模型可用性，支持自定义模型参数。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleCopyChannel",
+      "type": "function",
+      "name": "handleCopyChannel",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        265,
+        283
+      ],
+      "summary": "复制频道配置创建新频道。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateChannelBalance",
+      "type": "function",
+      "name": "handleUpdateChannelBalance",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        288,
+        318
+      ],
+      "summary": "更新频道余额并显示格式化后的余额信息。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchDelete",
+      "type": "function",
+      "name": "handleBatchDelete",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        327,
+        353
+      ],
+      "summary": "批量删除选中的频道。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchEnable",
+      "type": "function",
+      "name": "handleBatchEnable",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        358,
+        396
+      ],
+      "summary": "并行批量启用频道，使用 Promise.allSettled 统计成功/失败数。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchDisable",
+      "type": "function",
+      "name": "handleBatchDisable",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        401,
+        441
+      ],
+      "summary": "并行批量禁用频道，使用 Promise.allSettled 统计成功/失败数。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchSetTag",
+      "type": "function",
+      "name": "handleBatchSetTag",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        446,
+        469
+      ],
+      "summary": "批量为频道设置标签。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleEnableTagChannels",
+      "type": "function",
+      "name": "handleEnableTagChannels",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        478,
+        499
+      ],
+      "summary": "启用指定标签下的所有频道。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDisableTagChannels",
+      "type": "function",
+      "name": "handleDisableTagChannels",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        504,
+        525
+      ],
+      "summary": "禁用指定标签下的所有频道。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDeleteAllDisabled",
+      "type": "function",
+      "name": "handleDeleteAllDisabled",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        534,
+        556
+      ],
+      "summary": "删除所有已禁用的频道。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleFixAbilities",
+      "type": "function",
+      "name": "handleFixAbilities",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        561,
+        582
+      ],
+      "summary": "修复频道的能力配置。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleTestAllChannels",
+      "type": "function",
+      "name": "handleTestAllChannels",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        587,
+        609
+      ],
+      "summary": "测试所有频道的连通性。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateAllBalances",
+      "type": "function",
+      "name": "handleUpdateAllBalances",
+      "filePath": "web/default/src/features/channels/lib/channel-actions.ts",
+      "lineRange": [
+        614,
+        636
+      ],
+      "summary": "更新所有频道的余额。",
+      "tags": [
+        "api-action",
+        "channel-management",
+        "toast"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-api-access-section.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-basic-section.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-editor-loading-state.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-models-section.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "file:web/default/src/components/ui/alert.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "file:web/default/src/components/ui/tabs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/numeric-spinner-input.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/numeric-spinner-input.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-mutate-form.ts",
+      "target": "file:web/default/src/features/channels/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-mutate-form.ts",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-mutate-form.ts",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-mutate-form.ts",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts",
+      "target": "file:web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "file:web/default/src/components/layout/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "file:web/default/src/features/channels/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "file:web/default/src/lib/currency.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-api-access-section.tsx",
+      "target": "function:web/default/src/features/channels/components/drawers/sections/channel-api-access-section.tsx:ChannelApiAccessSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-api-access-section.tsx",
+      "target": "function:web/default/src/features/channels/components/drawers/sections/channel-api-access-section.tsx:ChannelApiAccessSection",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-basic-section.tsx",
+      "target": "function:web/default/src/features/channels/components/drawers/sections/channel-basic-section.tsx:ChannelBasicSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-basic-section.tsx",
+      "target": "function:web/default/src/features/channels/components/drawers/sections/channel-basic-section.tsx:ChannelBasicSection",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-editor-loading-state.tsx",
+      "target": "function:web/default/src/features/channels/components/drawers/sections/channel-editor-loading-state.tsx:ChannelEditorLoadingState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-editor-loading-state.tsx",
+      "target": "function:web/default/src/features/channels/components/drawers/sections/channel-editor-loading-state.tsx:ChannelEditorLoadingState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-models-section.tsx",
+      "target": "function:web/default/src/features/channels/components/drawers/sections/channel-models-section.tsx:ChannelModelsSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/drawers/sections/channel-models-section.tsx",
+      "target": "function:web/default/src/features/channels/components/drawers/sections/channel-models-section.tsx:ChannelModelsSection",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "function:web/default/src/features/channels/components/model-mapping-editor.tsx:getDuplicateSources",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "function:web/default/src/features/channels/components/model-mapping-editor.tsx:getDuplicateSources",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "function:web/default/src/features/channels/components/model-mapping-editor.tsx:ModelMappingEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/model-mapping-editor.tsx",
+      "target": "function:web/default/src/features/channels/components/model-mapping-editor.tsx:ModelMappingEditor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/numeric-spinner-input.tsx",
+      "target": "function:web/default/src/features/channels/components/numeric-spinner-input.tsx:NumericSpinnerInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/numeric-spinner-input.tsx",
+      "target": "function:web/default/src/features/channels/components/numeric-spinner-input.tsx:NumericSpinnerInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-mutate-form.ts",
+      "target": "function:web/default/src/features/channels/hooks/use-channel-mutate-form.ts:useChannelMutateForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-mutate-form.ts",
+      "target": "function:web/default/src/features/channels/hooks/use-channel-mutate-form.ts:useChannelMutateForm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts",
+      "target": "function:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts:useChannelUpstreamUpdates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts",
+      "target": "function:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts:useChannelUpstreamUpdates",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "function:web/default/src/features/channels/index.tsx:Channels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "function:web/default/src/features/channels/index.tsx:Channels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleEnableChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleEnableChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDisableChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDisableChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleToggleChannelStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleToggleChannelStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDeleteChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDeleteChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateChannelField",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateChannelField",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateTagField",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateTagField",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleTestChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleTestChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleCopyChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleCopyChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateChannelBalance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateChannelBalance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchDelete",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchDelete",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchEnable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchEnable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchDisable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchDisable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchSetTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleBatchSetTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleEnableTagChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleEnableTagChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDisableTagChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDisableTagChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDeleteAllDisabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDeleteAllDisabled",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleFixAbilities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleFixAbilities",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleTestAllChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleTestAllChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateAllBalances",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-actions.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleUpdateAllBalances",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/lib/channel-actions.ts:handleToggleChannelStatus",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleEnableChannel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/lib/channel-actions.ts:handleToggleChannelStatus",
+      "target": "function:web/default/src/features/channels/lib/channel-actions.ts:handleDisableChannel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts:useChannelUpstreamUpdates",
+      "target": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:normalizeModelList",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts:useChannelUpstreamUpdates",
+      "target": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:parseUpstreamUpdateMeta",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/hooks/use-channel-mutate-form.ts:useChannelMutateForm",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToCreatePayload",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/hooks/use-channel-mutate-form.ts:useChannelMutateForm",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToUpdatePayload",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/index.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

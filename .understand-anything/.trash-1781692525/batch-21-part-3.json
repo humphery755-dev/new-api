@@ -1,0 +1,546 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/errors/not-found-error.tsx",
+      "type": "file",
+      "name": "not-found-error.tsx",
+      "filePath": "web/default/src/features/errors/not-found-error.tsx",
+      "summary": "404未找到错误页面组件，展示页面不存在的提示，提供返回上一页和跳转首页的操作按钮。",
+      "tags": ["component", "error", "404", "not-found", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/errors/unauthorized-error.tsx",
+      "type": "file",
+      "name": "unauthorized-error.tsx",
+      "filePath": "web/default/src/features/errors/unauthorized-error.tsx",
+      "summary": "401未授权错误页面组件，展示需要登录或权限不足的提示，提供返回上一页和跳转登录页的操作。",
+      "tags": ["component", "error", "401", "unauthorized", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/home/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/default/src/features/home/api.ts",
+      "summary": "首页API调用模块，提供getHomePageContent函数从后端获取首页自定义内容配置。",
+      "tags": ["api", "home-page", "content", "frontend"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/home/components/connection-line.tsx",
+      "type": "file",
+      "name": "connection-line.tsx",
+      "filePath": "web/default/src/features/home/components/connection-line.tsx",
+      "summary": "连接线装饰组件，使用SVG绘制带发光动画效果的横向连接线，支持left/right方向。",
+      "tags": ["component", "ui", "decoration", "svg", "animation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/home/components/gateway-card.tsx",
+      "type": "file",
+      "name": "gateway-card.tsx",
+      "filePath": "web/default/src/features/home/components/gateway-card.tsx",
+      "summary": "网关介绍卡片组件，展示系统Logo、系统名称和核心功能特性列表。",
+      "tags": ["component", "ui", "gateway", "card", "home-page"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/home/components/hero-buttons.tsx",
+      "type": "file",
+      "name": "hero-buttons.tsx",
+      "filePath": "web/default/src/features/home/components/hero-buttons.tsx",
+      "summary": "首页Hero区域的操作按钮组件，根据用户认证状态显示不同的CTA按钮（开始使用/查看文档或登录/注册）。",
+      "tags": ["component", "ui", "hero", "cta", "home-page"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "type": "file",
+      "name": "hero-terminal-demo.tsx",
+      "filePath": "web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "summary": "首页终端演示组件，模拟终端界面展示多语言(Shell/Python/JavaScript)API请求/响应示例，支持自动轮播和手动选择，具备JSON语法高亮。",
+      "tags": ["component", "ui", "terminal", "demo", "hero", "animation"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/home/components/icon-card.tsx",
+      "type": "file",
+      "name": "icon-card.tsx",
+      "filePath": "web/default/src/features/home/components/icon-card.tsx",
+      "summary": "图标卡片组件，展示带圆角背景的AI供应商Logo图标，使用Lobe图标库渲染。",
+      "tags": ["component", "ui", "icon", "card", "lobe-icons"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/home/components/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/home/components/index.ts",
+      "summary": "首页组件桶文件(barrel)，重新导出CTA、Features、Hero、HowItWorks、Stats等section组件的懒加载包装。",
+      "tags": ["barrel", "re-exports", "home-page", "components"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/home/components/scrolling-icons.tsx",
+      "type": "file",
+      "name": "scrolling-icons.tsx",
+      "filePath": "web/default/src/features/home/components/scrolling-icons.tsx",
+      "summary": "滚动图标展示组件，以无缝滚动动画效果展示AI供应商图标列表，支持up/down方向。",
+      "tags": ["component", "ui", "animation", "icons", "scrolling"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/home/components/sections/cta.tsx",
+      "type": "file",
+      "name": "cta.tsx",
+      "filePath": "web/default/src/features/home/components/sections/cta.tsx",
+      "summary": "首页Call-to-Action区域组件，展示号召性文案和操作按钮，使用渐变背景和AnimateInView入场动画。",
+      "tags": ["component", "ui", "cta", "hero", "home-page", "animation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/errors/not-found-error.tsx:NotFoundError",
+      "type": "function",
+      "name": "NotFoundError",
+      "filePath": "web/default/src/features/errors/not-found-error.tsx",
+      "lineRange": [23, 47],
+      "summary": "404未找到错误页面，展示页面不存在的图标和文字，提供返回上一页和前往首页的按钮。",
+      "tags": ["component", "react", "error", "404", "not-found"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/errors/unauthorized-error.tsx:UnauthorisedError",
+      "type": "function",
+      "name": "UnauthorisedError",
+      "filePath": "web/default/src/features/errors/unauthorized-error.tsx",
+      "lineRange": [23, 47],
+      "summary": "401未授权错误页面，展示需要登录的图标和提示文字，提供返回上一页和跳转登录的按钮。",
+      "tags": ["component", "react", "error", "401", "unauthorized"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/connection-line.tsx:ConnectionLine",
+      "type": "function",
+      "name": "ConnectionLine",
+      "filePath": "web/default/src/features/home/components/connection-line.tsx",
+      "lineRange": [28, 39],
+      "summary": "SVG连接线组件，绘制带发光渐变的水平连接线，支持左右方向切换。",
+      "tags": ["component", "react", "svg", "decoration", "animation"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/gateway-card.tsx:GatewayCard",
+      "type": "function",
+      "name": "GatewayCard",
+      "filePath": "web/default/src/features/home/components/gateway-card.tsx",
+      "lineRange": [31, 73],
+      "summary": "网关卡片组件，展示系统Logo和名称，渲染核心功能特性列表及分隔线。",
+      "tags": ["component", "react", "gateway", "card", "home-page"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/hero-buttons.tsx:HeroButtons",
+      "type": "function",
+      "name": "HeroButtons",
+      "filePath": "web/default/src/features/home/components/hero-buttons.tsx",
+      "lineRange": [31, 52],
+      "summary": "Hero区域操作按钮组，根据认证状态渲染开始使用/查看文档或登录/注册的CTA按钮组合。",
+      "tags": ["component", "react", "hero", "cta", "buttons"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:HeroTerminalDemo",
+      "type": "function",
+      "name": "HeroTerminalDemo",
+      "filePath": "web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "lineRange": [170, 316],
+      "summary": "终端演示主组件，模拟终端界面展示多语言API调用示例，支持自动轮播(5秒间隔)和手动选项卡切换，集成JSON语法高亮渲染。",
+      "tags": ["component", "react", "terminal", "demo", "animation", "hero"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:RequestBlock",
+      "type": "function",
+      "name": "RequestBlock",
+      "filePath": "web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "lineRange": [318, 355],
+      "summary": "请求块组件，渲染终端演示中的HTTP请求部分，包含请求头和请求体，使用颜色标记JSON语法。",
+      "tags": ["component", "react", "terminal", "request", "demo"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:ResponseBlock",
+      "type": "function",
+      "name": "ResponseBlock",
+      "filePath": "web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "lineRange": [357, 380],
+      "summary": "响应块组件，渲染终端演示中的HTTP响应部分，解析SSE流式数据并高亮显示。",
+      "tags": ["component", "react", "terminal", "response", "demo"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:renderResponseLine",
+      "type": "function",
+      "name": "renderResponseLine",
+      "filePath": "web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "lineRange": [398, 446],
+      "summary": "渲染单行响应内容，解析SSE data:前缀和JSON内容，将流式数据片段高亮为不同颜色的token。",
+      "tags": ["utility", "react", "sse", "json", "parsing", "highlighting"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:tokenize",
+      "type": "function",
+      "name": "tokenize",
+      "filePath": "web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "lineRange": [458, 487],
+      "summary": "JSON词法分析器，将JSON字符串解析为带类型标记的token数组，识别字符串、数字、布尔值、null、键名和标点符号。",
+      "tags": ["utility", "tokenizer", "json", "lexer", "parsing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:CodeLine",
+      "type": "function",
+      "name": "CodeLine",
+      "filePath": "web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "lineRange": [489, 502],
+      "summary": "代码行组件，渲染带缩进引导线的单行代码文本，用于终端演示的命令行显示。",
+      "tags": ["component", "react", "terminal", "code", "display"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/icon-card.tsx:IconCard",
+      "type": "function",
+      "name": "IconCard",
+      "filePath": "web/default/src/features/home/components/icon-card.tsx",
+      "lineRange": [31, 47],
+      "summary": "图标卡片组件，渲染带圆角背景的Lobe图标，支持自定义尺寸和样式类名。",
+      "tags": ["component", "react", "icon", "card", "lobe-icons"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/scrolling-icons.tsx:ScrollingIcons",
+      "type": "function",
+      "name": "ScrollingIcons",
+      "filePath": "web/default/src/features/home/components/scrolling-icons.tsx",
+      "lineRange": [31, 62],
+      "summary": "滚动图标组件，使用CSS动画实现图标的无缝垂直滚动效果，渲染两组图标实现无限循环视觉。",
+      "tags": ["component", "react", "animation", "scrolling", "icons"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/home/components/sections/cta.tsx:CTA",
+      "type": "function",
+      "name": "CTA",
+      "filePath": "web/default/src/features/home/components/sections/cta.tsx",
+      "lineRange": [30, 83],
+      "summary": "首页CTA区域组件，展示号召性标题、描述文案和操作按钮，使用径向渐变背景和AnimateInView滚动入场动画。",
+      "tags": ["component", "react", "cta", "hero", "animation"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/errors/not-found-error.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/errors/unauthorized-error.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/api.ts",
+      "target": "file:web/default/src/features/home/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/api.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/connection-line.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/gateway-card.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/gateway-card.tsx",
+      "target": "file:web/default/src/features/home/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-buttons.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/icon-card.tsx",
+      "target": "file:web/default/src/lib/lobe-icon.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/icon-card.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/scrolling-icons.tsx",
+      "target": "file:web/default/src/features/home/components/icon-card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/scrolling-icons.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/sections/cta.tsx",
+      "target": "file:web/default/src/components/animate-in-view.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/home/components/sections/cta.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/errors/not-found-error.tsx",
+      "target": "function:web/default/src/features/errors/not-found-error.tsx:NotFoundError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/errors/not-found-error.tsx",
+      "target": "function:web/default/src/features/errors/not-found-error.tsx:NotFoundError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/errors/unauthorized-error.tsx",
+      "target": "function:web/default/src/features/errors/unauthorized-error.tsx:UnauthorisedError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/errors/unauthorized-error.tsx",
+      "target": "function:web/default/src/features/errors/unauthorized-error.tsx:UnauthorisedError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/home/components/connection-line.tsx",
+      "target": "function:web/default/src/features/home/components/connection-line.tsx:ConnectionLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/connection-line.tsx",
+      "target": "function:web/default/src/features/home/components/connection-line.tsx:ConnectionLine",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/home/components/gateway-card.tsx",
+      "target": "function:web/default/src/features/home/components/gateway-card.tsx:GatewayCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/gateway-card.tsx",
+      "target": "function:web/default/src/features/home/components/gateway-card.tsx:GatewayCard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-buttons.tsx",
+      "target": "function:web/default/src/features/home/components/hero-buttons.tsx:HeroButtons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-buttons.tsx",
+      "target": "function:web/default/src/features/home/components/hero-buttons.tsx:HeroButtons",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:HeroTerminalDemo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:HeroTerminalDemo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:RequestBlock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:ResponseBlock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:renderResponseLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:tokenize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/hero-terminal-demo.tsx",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:CodeLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/icon-card.tsx",
+      "target": "function:web/default/src/features/home/components/icon-card.tsx:IconCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/icon-card.tsx",
+      "target": "function:web/default/src/features/home/components/icon-card.tsx:IconCard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/home/components/scrolling-icons.tsx",
+      "target": "function:web/default/src/features/home/components/scrolling-icons.tsx:ScrollingIcons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/scrolling-icons.tsx",
+      "target": "function:web/default/src/features/home/components/scrolling-icons.tsx:ScrollingIcons",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/home/components/sections/cta.tsx",
+      "target": "function:web/default/src/features/home/components/sections/cta.tsx:CTA",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/home/components/sections/cta.tsx",
+      "target": "function:web/default/src/features/home/components/sections/cta.tsx:CTA",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:HeroTerminalDemo",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:RequestBlock",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:HeroTerminalDemo",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:ResponseBlock",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:ResponseBlock",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:renderResponseLine",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:renderResponseLine",
+      "target": "function:web/default/src/features/home/components/hero-terminal-demo.tsx:tokenize",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/home/components/index.ts",
+      "target": "file:web/default/src/features/home/components/sections/cta.tsx",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

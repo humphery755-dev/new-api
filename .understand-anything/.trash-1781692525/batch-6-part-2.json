@@ -1,0 +1,1351 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "type": "file",
+      "name": "SubscriptionsColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "summary": "订阅计划表格列定义文件，包含计划标题、价格、时长、启用状态、支付配置和操作菜单的渲染函数。",
+      "tags": [
+        "column-definitions",
+        "table",
+        "subscription-management",
+        "render-helpers"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:formatDuration",
+      "type": "function",
+      "name": "formatDuration",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "lineRange": [
+        37,
+        50
+      ],
+      "summary": "格式化订阅计划时长，将数值和单位转换为可读的中文描述。",
+      "tags": [
+        "render-helper",
+        "formatting",
+        "duration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:formatResetPeriod",
+      "type": "function",
+      "name": "formatResetPeriod",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "lineRange": [
+        52,
+        65
+      ],
+      "summary": "格式化配额重置周期，将天/月/年数值转换为友好的中文描述。",
+      "tags": [
+        "render-helper",
+        "formatting",
+        "reset-period"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:renderPlanTitle",
+      "type": "function",
+      "name": "renderPlanTitle",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "lineRange": [
+        67,
+        126
+      ],
+      "summary": "渲染订阅计划标题列，展示计划名称、价格、时长和重置周期的组合信息。",
+      "tags": [
+        "render-helper",
+        "plan-display",
+        "composite"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:renderEnabled",
+      "type": "function",
+      "name": "renderEnabled",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "lineRange": [
+        149,
+        169
+      ],
+      "summary": "渲染订阅计划启用状态列，显示启用/禁用的开关组件。",
+      "tags": [
+        "render-helper",
+        "toggle",
+        "status-display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:renderPaymentConfig",
+      "type": "function",
+      "name": "renderPaymentConfig",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "lineRange": [
+        205,
+        229
+      ],
+      "summary": "渲染支付配置列，根据是否启用电子支付显示不同的支付方式标签。",
+      "tags": [
+        "render-helper",
+        "payment-config",
+        "tag"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:renderOperations",
+      "type": "function",
+      "name": "renderOperations",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "lineRange": [
+        231,
+        290
+      ],
+      "summary": "渲染订阅计划操作列，提供编辑、启停切换和操作菜单按钮。",
+      "tags": [
+        "render-helper",
+        "operations",
+        "action-menu"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:getSubscriptionsColumns",
+      "type": "function",
+      "name": "getSubscriptionsColumns",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "lineRange": [
+        292,
+        375
+      ],
+      "summary": "构建订阅计划表格的完整列定义数组，组装所有列的渲染函数和配置。",
+      "tags": [
+        "column-definitions",
+        "table-config",
+        "exported"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/subscriptions/SubscriptionsDescription.jsx",
+      "type": "file",
+      "name": "SubscriptionsDescription.jsx",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsDescription.jsx",
+      "summary": "订阅计划页面描述组件，显示订阅功能的说明文字和紧凑模式切换。",
+      "tags": [
+        "description",
+        "compact-mode",
+        "subscription-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/subscriptions/SubscriptionsTable.jsx",
+      "type": "file",
+      "name": "SubscriptionsTable.jsx",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsTable.jsx",
+      "summary": "订阅计划数据表格组件，使用CardTable展示订阅计划列表，根据上下文控制列的显示。",
+      "tags": [
+        "table",
+        "subscription-management",
+        "data-display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/SubscriptionsTable.jsx:SubscriptionsTable",
+      "type": "function",
+      "name": "SubscriptionsTable",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsTable.jsx",
+      "lineRange": [
+        29,
+        86
+      ],
+      "summary": "订阅计划表格组件，管理列可见性和列表数据显示。",
+      "tags": [
+        "react-component",
+        "table",
+        "data-display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/subscriptions/index.jsx",
+      "summary": "订阅计划管理页面入口组件，组装操作按钮、描述、表格和编辑弹窗，支持合规性状态检查。",
+      "tags": [
+        "entry-point",
+        "page",
+        "subscription-management",
+        "table"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/index.jsx:SubscriptionsPage",
+      "type": "function",
+      "name": "SubscriptionsPage",
+      "filePath": "web/classic/src/components/table/subscriptions/index.jsx",
+      "lineRange": [
+        33,
+        137
+      ],
+      "summary": "订阅计划管理主页面，集成数据加载、合规性检查、编辑弹窗和分页的容器组件。",
+      "tags": [
+        "react-component",
+        "page",
+        "subscription-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx",
+      "type": "file",
+      "name": "AddEditSubscriptionModal.jsx",
+      "filePath": "web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx",
+      "summary": "订阅计划编辑弹窗，提供完整的订阅计划创建和编辑表单，包括分组、配额、价格、时长、重置周期和支付配置。",
+      "tags": [
+        "modal",
+        "subscription-editing",
+        "form",
+        "configuration"
+      ],
+      "complexity": "complex",
+      "languageNotes": "大型表单组件，涵盖订阅计划的完整配置项：分组选择、配额设置、价格单位、时长模式、重置周期和支付方式。"
+    },
+    {
+      "id": "function:web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx:AddEditSubscriptionModal",
+      "type": "function",
+      "name": "AddEditSubscriptionModal",
+      "filePath": "web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx",
+      "lineRange": [
+        67,
+        551
+      ],
+      "summary": "订阅计划编辑/创建弹窗，管理计划的所有属性，包括分组、配额分配、价格配置和生命周期参数。",
+      "tags": [
+        "react-component",
+        "modal",
+        "form",
+        "subscription-configuration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/task-logs/TaskLogsActions.jsx",
+      "type": "file",
+      "name": "TaskLogsActions.jsx",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsActions.jsx",
+      "summary": "任务日志操作按钮组件，提供紧凑模式切换按钮。",
+      "tags": [
+        "actions",
+        "compact-mode",
+        "task-logs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "type": "file",
+      "name": "TaskLogsColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "summary": "任务日志表格列定义文件，包含时间戳、时长、类型、平台、状态等列的渲染函数和完整列配置。",
+      "tags": [
+        "column-definitions",
+        "table",
+        "task-logs",
+        "render-helpers"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderTimestamp",
+      "type": "function",
+      "name": "renderTimestamp",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "lineRange": [
+        67,
+        78
+      ],
+      "summary": "渲染时间戳列，将秒级时间戳转换为格式化的日期时间字符串。",
+      "tags": [
+        "render-helper",
+        "timestamp",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderDuration",
+      "type": "function",
+      "name": "renderDuration",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "lineRange": [
+        80,
+        91
+      ],
+      "summary": "渲染任务执行时长列，计算提交时间和完成时间之间的差值。",
+      "tags": [
+        "render-helper",
+        "duration",
+        "calculation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderType",
+      "type": "function",
+      "name": "renderType",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "lineRange": [
+        93,
+        144
+      ],
+      "summary": "渲染任务类型列，根据任务类型返回对应的中文标签和颜色。",
+      "tags": [
+        "render-helper",
+        "type-display",
+        "tag"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderPlatform",
+      "type": "function",
+      "name": "renderPlatform",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "lineRange": [
+        146,
+        171
+      ],
+      "summary": "渲染平台列，根据渠道值匹配对应的平台名称进行显示。",
+      "tags": [
+        "render-helper",
+        "platform-display",
+        "channel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderStatus",
+      "type": "function",
+      "name": "renderStatus",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "lineRange": [
+        173,
+        234
+      ],
+      "summary": "渲染任务状态列，根据任务类型和状态值返回对应的中文状态标签。",
+      "tags": [
+        "render-helper",
+        "status-display",
+        "tag"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:getTaskLogsColumns",
+      "type": "function",
+      "name": "getTaskLogsColumns",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "lineRange": [
+        236,
+        450
+      ],
+      "summary": "构建任务日志表格的完整列定义数组，包括所有列渲染、多媒体预览、条件操作菜单和自定义宽度。",
+      "tags": [
+        "column-definitions",
+        "table-config",
+        "exported"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/task-logs/TaskLogsFilters.jsx",
+      "type": "file",
+      "name": "TaskLogsFilters.jsx",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsFilters.jsx",
+      "summary": "任务日志筛选器组件，提供按日期范围、任务ID和模型名称进行搜索过滤的表单。",
+      "tags": [
+        "filters",
+        "search",
+        "task-logs",
+        "date-range"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/TaskLogsFilters.jsx:TaskLogsFilters",
+      "type": "function",
+      "name": "TaskLogsFilters",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsFilters.jsx",
+      "lineRange": [
+        26,
+        129
+      ],
+      "summary": "任务日志筛选表单组件，支持日期范围预设、任务ID精确搜索和模型名称模糊搜索。",
+      "tags": [
+        "react-component",
+        "filters",
+        "search-form",
+        "date-range"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/task-logs/TaskLogsTable.jsx",
+      "type": "file",
+      "name": "TaskLogsTable.jsx",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsTable.jsx",
+      "summary": "任务日志数据表格组件，使用CardTable展示任务日志列表，支持自定义列可见性管理。",
+      "tags": [
+        "table",
+        "task-logs",
+        "data-display",
+        "column-visibility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/TaskLogsTable.jsx:TaskLogsTable",
+      "type": "function",
+      "name": "TaskLogsTable",
+      "filePath": "web/classic/src/components/table/task-logs/TaskLogsTable.jsx",
+      "lineRange": [
+        29,
+        110
+      ],
+      "summary": "任务日志表格组件，管理列定义、可见列过滤和数据显示。",
+      "tags": [
+        "react-component",
+        "table",
+        "data-display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/task-logs/index.jsx",
+      "summary": "任务日志页面入口组件，组装操作按钮、筛选器、表格和多个弹窗（音频预览、列选择、内容查看）。",
+      "tags": [
+        "entry-point",
+        "page",
+        "task-logs",
+        "table"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/index.jsx:TaskLogsPage",
+      "type": "function",
+      "name": "TaskLogsPage",
+      "filePath": "web/classic/src/components/table/task-logs/index.jsx",
+      "lineRange": [
+        33,
+        76
+      ],
+      "summary": "任务日志主页面，集成数据加载、筛选、弹窗管理和分页的容器组件。",
+      "tags": [
+        "react-component",
+        "page",
+        "task-logs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx",
+      "type": "file",
+      "name": "AudioPreviewModal.jsx",
+      "filePath": "web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx",
+      "summary": "音频预览弹窗，展示任务日志中的音频片段列表，每个片段支持播放、复制链接和新窗口打开。",
+      "tags": [
+        "modal",
+        "audio-preview",
+        "media",
+        "task-logs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx:AudioClipCard",
+      "type": "function",
+      "name": "AudioClipCard",
+      "filePath": "web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx",
+      "lineRange": [
+        34,
+        147
+      ],
+      "summary": "音频片段卡片组件，管理单个音频的播放状态、错误处理和操作按钮（复制/新窗口打开）。",
+      "tags": [
+        "react-component",
+        "audio-player",
+        "media-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx:AudioPreviewModal",
+      "type": "function",
+      "name": "AudioPreviewModal",
+      "filePath": "web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx",
+      "lineRange": [
+        149,
+        179
+      ],
+      "summary": "音频预览弹窗容器，展示所有音频片段的列表并管理弹窗开关。",
+      "tags": [
+        "react-component",
+        "modal",
+        "audio-list"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/task-logs/modals/ColumnSelectorModal.jsx",
+      "type": "file",
+      "name": "ColumnSelectorModal.jsx",
+      "filePath": "web/classic/src/components/table/task-logs/modals/ColumnSelectorModal.jsx",
+      "summary": "列选择器弹窗，允许用户自定义任务日志表格中哪些列可见，支持全选/取消全选和单列切换。",
+      "tags": [
+        "modal",
+        "column-selector",
+        "customization",
+        "task-logs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "function",
+      "name": "ColumnSelectorModal",
+      "filePath": "web/classic/src/components/table/task-logs/modals/ColumnSelectorModal.jsx",
+      "lineRange": [
+        24,
+        101
+      ],
+      "summary": "列可见性选择弹窗，提供列的全选/取消全选和单列切换功能。",
+      "tags": [
+        "react-component",
+        "modal",
+        "column-visibility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/task-logs/modals/ContentModal.jsx",
+      "type": "file",
+      "name": "ContentModal.jsx",
+      "filePath": "web/classic/src/components/table/task-logs/modals/ContentModal.jsx",
+      "summary": "内容查看弹窗，用于展示任务日志中的图片和视频内容，支持复制URL和新窗口打开。",
+      "tags": [
+        "modal",
+        "content-viewer",
+        "media",
+        "task-logs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/task-logs/modals/ContentModal.jsx:ContentModal",
+      "type": "function",
+      "name": "ContentModal",
+      "filePath": "web/classic/src/components/table/task-logs/modals/ContentModal.jsx",
+      "lineRange": [
+        27,
+        177
+      ],
+      "summary": "多媒体内容查看弹窗，支持图片和视频的展示、复制链接和在新窗口中打开。",
+      "tags": [
+        "react-component",
+        "modal",
+        "media-viewer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/tokens/TokensActions.jsx",
+      "type": "file",
+      "name": "TokensActions.jsx",
+      "filePath": "web/classic/src/components/table/tokens/TokensActions.jsx",
+      "summary": "令牌操作按钮组件，提供新增令牌、批量复制和批量删除的按钮入口。",
+      "tags": [
+        "actions",
+        "button",
+        "token-management",
+        "batch-operations"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensActions.jsx:TokensActions",
+      "type": "function",
+      "name": "TokensActions",
+      "filePath": "web/classic/src/components/table/tokens/TokensActions.jsx",
+      "lineRange": [
+        26,
+        114
+      ],
+      "summary": "令牌操作栏组件，包含新增、批量复制和批量删除令牌的操作按钮，管理选中令牌的批量操作弹窗。",
+      "tags": [
+        "react-component",
+        "actions",
+        "batch-operations"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "type": "file",
+      "name": "TokensColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "summary": "令牌表格列定义文件，包含状态、分组、密钥、模型限制、IP限制、配额用量和操作菜单的渲染函数。",
+      "tags": [
+        "column-definitions",
+        "table",
+        "token-management",
+        "render-helpers"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderStatus",
+      "type": "function",
+      "name": "renderStatus",
+      "filePath": "web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "lineRange": [
+        64,
+        88
+      ],
+      "summary": "渲染令牌状态列，根据状态值显示对应的标签（启用/禁用/已过期等）。",
+      "tags": [
+        "render-helper",
+        "status-display",
+        "tag"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderGroupColumn",
+      "type": "function",
+      "name": "renderGroupColumn",
+      "filePath": "web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "lineRange": [
+        91,
+        118
+      ],
+      "summary": "渲染令牌分组列，显示令牌所属用户组信息，支持默认组标记。",
+      "tags": [
+        "render-helper",
+        "group-display",
+        "tag"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderTokenKey",
+      "type": "function",
+      "name": "renderTokenKey",
+      "filePath": "web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "lineRange": [
+        121,
+        194
+      ],
+      "summary": "渲染令牌密钥列，支持显示/隐藏切换、复制密钥和复制连接字符串功能。",
+      "tags": [
+        "render-helper",
+        "key-display",
+        "copy",
+        "security"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderModelLimits",
+      "type": "function",
+      "name": "renderModelLimits",
+      "filePath": "web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "lineRange": [
+        197,
+        255
+      ],
+      "summary": "渲染模型限制列，解析令牌的模型访问限制并分类展示已匹配和未匹配的模型。",
+      "tags": [
+        "render-helper",
+        "model-limits",
+        "categorization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderAllowIps",
+      "type": "function",
+      "name": "renderAllowIps",
+      "filePath": "web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "lineRange": [
+        258,
+        295
+      ],
+      "summary": "渲染IP白名单列，解析并展示允许访问的IP地址列表，支持超过阈值的折叠显示。",
+      "tags": [
+        "render-helper",
+        "ip-display",
+        "security"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderQuotaUsage",
+      "type": "function",
+      "name": "renderQuotaUsage",
+      "filePath": "web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "lineRange": [
+        298,
+        349
+      ],
+      "summary": "渲染配额用量列，展示令牌的配额使用进度条，包含已用/总量/剩余和百分比信息。",
+      "tags": [
+        "render-helper",
+        "quota-display",
+        "progress-bar"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderOperations",
+      "type": "function",
+      "name": "renderOperations",
+      "filePath": "web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "lineRange": [
+        352,
+        467
+      ],
+      "summary": "渲染令牌操作列，提供聊天链接、启停管理、编辑和删除等操作按钮。",
+      "tags": [
+        "render-helper",
+        "operations",
+        "action-menu"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:getTokensColumns",
+      "type": "function",
+      "name": "getTokensColumns",
+      "filePath": "web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "lineRange": [
+        469,
+        574
+      ],
+      "summary": "构建令牌表格的完整列定义数组，组装所有列的渲染函数、排序和筛选配置。",
+      "tags": [
+        "column-definitions",
+        "table-config",
+        "exported"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/tokens/TokensDescription.jsx",
+      "type": "file",
+      "name": "TokensDescription.jsx",
+      "filePath": "web/classic/src/components/table/tokens/TokensDescription.jsx",
+      "summary": "令牌页面描述组件，显示令牌功能的说明文字和紧凑模式切换。",
+      "tags": [
+        "description",
+        "compact-mode",
+        "token-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/tokens/TokensFilters.jsx",
+      "type": "file",
+      "name": "TokensFilters.jsx",
+      "filePath": "web/classic/src/components/table/tokens/TokensFilters.jsx",
+      "summary": "令牌筛选器组件，提供按令牌名称和密钥进行搜索过滤的表单。",
+      "tags": [
+        "filters",
+        "search",
+        "token-management",
+        "form"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensFilters.jsx:TokensFilters",
+      "type": "function",
+      "name": "TokensFilters",
+      "filePath": "web/classic/src/components/table/tokens/TokensFilters.jsx",
+      "lineRange": [
+        24,
+        104
+      ],
+      "summary": "令牌筛选表单组件，支持按名称模糊搜索和按密钥精确搜索，包含重置功能。",
+      "tags": [
+        "react-component",
+        "filters",
+        "search-form"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:formatDuration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:formatResetPeriod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:renderPlanTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:renderEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:renderPaymentConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:renderOperations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx:getSubscriptionsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsTable.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/SubscriptionsTable.jsx:SubscriptionsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/index.jsx:SubscriptionsPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx:AddEditSubscriptionModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderTimestamp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderDuration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderPlatform",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:renderStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx:getTaskLogsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsFilters.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/TaskLogsFilters.jsx:TaskLogsFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsTable.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/TaskLogsTable.jsx:TaskLogsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/index.jsx:TaskLogsPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx:AudioClipCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx:AudioPreviewModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/modals/ColumnSelectorModal.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/modals/ContentModal.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/modals/ContentModal.jsx:ContentModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensActions.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensActions.jsx:TokensActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderGroupColumn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderTokenKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderModelLimits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderAllowIps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderQuotaUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:renderOperations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensColumnDefs.jsx:getTokensColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensFilters.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensFilters.jsx:TokensFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsDescription.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/SubscriptionsTable.jsx",
+      "target": "file:web/classic/src/components/table/subscriptions/SubscriptionsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/components/table/subscriptions/SubscriptionsActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/components/table/subscriptions/SubscriptionsDescription.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/components/table/subscriptions/SubscriptionsTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "file:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx",
+      "target": "file:web/classic/src/helpers/quota.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsActions.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "target": "file:web/classic/src/constants/channel.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "target": "file:web/classic/src/constants/common.constant.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsFilters.jsx",
+      "target": "file:web/classic/src/constants/console.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/TaskLogsTable.jsx",
+      "target": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/task-logs/modals/ColumnSelectorModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/task-logs/modals/ContentModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/task-logs/TaskLogsActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/task-logs/TaskLogsFilters.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/task-logs/TaskLogsTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "file:web/classic/src/hooks/task-logs/useTaskLogsData.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/modals/ColumnSelectorModal.jsx",
+      "target": "file:web/classic/src/components/table/task-logs/TaskLogsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensActions.jsx",
+      "target": "file:web/classic/src/components/table/tokens/modals/CopyTokensModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensActions.jsx",
+      "target": "file:web/classic/src/components/table/tokens/modals/DeleteTokensModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensActions.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensDescription.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "target": "function:web/classic/src/components/table/subscriptions/modals/AddEditSubscriptionModal.jsx:AddEditSubscriptionModal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/modals/AudioPreviewModal.jsx:AudioPreviewModal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "target": "function:web/classic/src/components/table/task-logs/modals/ContentModal.jsx:ContentModal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

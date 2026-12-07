@@ -1,0 +1,1063 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "type": "file",
+      "name": "view-logs-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "summary": "部署日志查看对话框，支持按容器选择、自动刷新开关和日志级别过滤，实时展示部署运行日志。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "logs",
+        "real-time"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "type": "file",
+      "name": "model-mutate-drawer.tsx",
+      "filePath": "web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "summary": "模型编辑抽屉组件，提供完整的模型创建和编辑表单，包含基础信息、配额设置、端点配置、标签管理等多区域表单。",
+      "tags": [
+        "component",
+        "drawer",
+        "model",
+        "form",
+        "mutation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "type": "file",
+      "name": "prefill-group-form-drawer.tsx",
+      "filePath": "web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "summary": "预填组表单抽屉，提供预填组的创建和编辑表单，支持模型选择、端点配置和JSON编辑功能。",
+      "tags": [
+        "component",
+        "drawer",
+        "prefill-group",
+        "form",
+        "mutation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/models-columns.tsx",
+      "type": "file",
+      "name": "models-columns.tsx",
+      "filePath": "web/default/src/features/models/components/models-columns.tsx",
+      "summary": "模型数据表格列定义Hook，构建模型列表的完整列配置，包括名称、供应商、分组、状态、配额、标签等列的渲染和筛选逻辑。",
+      "tags": [
+        "hook",
+        "data-table",
+        "columns-definition",
+        "models"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "type": "file",
+      "name": "models-dialogs.tsx",
+      "filePath": "web/default/src/features/models/components/models-dialogs.tsx",
+      "summary": "模型对话框聚合组件，组合所有模型相关的对话框和编辑抽屉，作为对话框的总入口。",
+      "tags": [
+        "component",
+        "dialog-aggregation",
+        "composition",
+        "models"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/models-primary-buttons.tsx",
+      "type": "file",
+      "name": "models-primary-buttons.tsx",
+      "filePath": "web/default/src/features/models/components/models-primary-buttons.tsx",
+      "summary": "模型主操作按钮组件，提供创建模型/供应商的下拉菜单入口，触发对应的编辑抽屉和对话框。",
+      "tags": [
+        "component",
+        "action-buttons",
+        "dropdown-menu",
+        "models"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "file",
+      "name": "models-provider.tsx",
+      "filePath": "web/default/src/features/models/components/models-provider.tsx",
+      "summary": "模型功能Context Provider，通过React Context向下传递模型列表、操作处理函数、对话框状态管理等共享数据和回调。",
+      "tags": [
+        "component",
+        "context-provider",
+        "state-management",
+        "models"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/models-table.tsx",
+      "type": "file",
+      "name": "models-table.tsx",
+      "filePath": "web/default/src/features/models/components/models-table.tsx",
+      "summary": "模型列表主表格组件，集成搜索、筛选、批量操作、URL状态同步，连接API查询和Provider上下文。",
+      "tags": [
+        "component",
+        "data-table",
+        "models",
+        "state-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "type": "file",
+      "name": "prefill-group-shared.ts",
+      "filePath": "web/default/src/features/models/components/prefill-group-shared.ts",
+      "summary": "预填组共享工具模块，提供预填组数据的解析、序列化和端点键值转换函数，被多个预填组相关组件复用。",
+      "tags": [
+        "utility",
+        "prefill-group",
+        "serialization",
+        "shared"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx:ViewLogsDialog",
+      "type": "function",
+      "name": "ViewLogsDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "lineRange": [
+        42,
+        316
+      ],
+      "summary": "部署日志查看对话框，支持容器选择、日志级别过滤和自动刷新。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "logs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx:ModelMutateDrawer",
+      "type": "function",
+      "name": "ModelMutateDrawer",
+      "filePath": "web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "lineRange": [
+        119,
+        1300
+      ],
+      "summary": "模型编辑抽屉，提供完整的模型创建/编辑多区域表单（基础信息、配额、端点、标签、价格等）。",
+      "tags": [
+        "component",
+        "drawer",
+        "model",
+        "form"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx:PrefillGroupFormDrawer",
+      "type": "function",
+      "name": "PrefillGroupFormDrawer",
+      "filePath": "web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "lineRange": [
+        88,
+        410
+      ],
+      "summary": "预填组表单抽屉，提供预填组的创建/编辑表单，支持模型选择和端点配置。",
+      "tags": [
+        "component",
+        "drawer",
+        "prefill-group",
+        "form"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/models-columns.tsx:useModelsColumns",
+      "type": "function",
+      "name": "useModelsColumns",
+      "filePath": "web/default/src/features/models/components/models-columns.tsx",
+      "lineRange": [
+        54,
+        473
+      ],
+      "summary": "模型表格列定义Hook，返回模型列表的完整列配置，含名称、供应商、分组、状态、配额等可筛选排序的列。",
+      "tags": [
+        "hook",
+        "columns-definition",
+        "models"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/models-dialogs.tsx:ModelsDialogs",
+      "type": "function",
+      "name": "ModelsDialogs",
+      "filePath": "web/default/src/features/models/components/models-dialogs.tsx",
+      "lineRange": [
+        28,
+        92
+      ],
+      "summary": "模型对话框聚合组件，组合所有模型相关对话框和编辑抽屉的入口。",
+      "tags": [
+        "component",
+        "dialog-aggregation",
+        "models"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/models-primary-buttons.tsx:ModelsPrimaryButtons",
+      "type": "function",
+      "name": "ModelsPrimaryButtons",
+      "filePath": "web/default/src/features/models/components/models-primary-buttons.tsx",
+      "lineRange": [
+        39,
+        111
+      ],
+      "summary": "模型页面主操作按钮，提供创建模型/供应商的下拉菜单入口。",
+      "tags": [
+        "component",
+        "action-buttons",
+        "models"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/models-provider.tsx:ModelsProvider",
+      "type": "function",
+      "name": "ModelsProvider",
+      "filePath": "web/default/src/features/models/components/models-provider.tsx",
+      "lineRange": [
+        79,
+        124
+      ],
+      "summary": "模型功能Context Provider，提供模型数据、操作处理和对话框状态的全局共享。",
+      "tags": [
+        "component",
+        "context-provider",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/models-provider.tsx:useModels",
+      "type": "function",
+      "name": "useModels",
+      "filePath": "web/default/src/features/models/components/models-provider.tsx",
+      "lineRange": [
+        130,
+        136
+      ],
+      "summary": "模型上下文Hook，获取Provider提供的模型数据和操作函数。",
+      "tags": [
+        "hook",
+        "context",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/models-table.tsx:ModelsTable",
+      "type": "function",
+      "name": "ModelsTable",
+      "filePath": "web/default/src/features/models/components/models-table.tsx",
+      "lineRange": [
+        39,
+        236
+      ],
+      "summary": "模型列表主表格组件，集成搜索筛选、批量操作、URL状态同步和分页。",
+      "tags": [
+        "component",
+        "data-table",
+        "models"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/prefill-group-shared.ts:parseStringItems",
+      "type": "function",
+      "name": "parseStringItems",
+      "filePath": "web/default/src/features/models/components/prefill-group-shared.ts",
+      "lineRange": [
+        68,
+        91
+      ],
+      "summary": "预填组字符串项解析函数，将以分隔符连接的字符串解析为项数组。",
+      "tags": [
+        "utility",
+        "parsing",
+        "prefill-group"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/prefill-group-shared.ts:parseEndpointKeys",
+      "type": "function",
+      "name": "parseEndpointKeys",
+      "filePath": "web/default/src/features/models/components/prefill-group-shared.ts",
+      "lineRange": [
+        93,
+        116
+      ],
+      "summary": "预填组端点键解析函数，解析端点相关的键值对配置。",
+      "tags": [
+        "utility",
+        "parsing",
+        "prefill-group"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/prefill-group-shared.ts:serializeEndpointItems",
+      "type": "function",
+      "name": "serializeEndpointItems",
+      "filePath": "web/default/src/features/models/components/prefill-group-shared.ts",
+      "lineRange": [
+        118,
+        128
+      ],
+      "summary": "预填组端点项序列化函数，将端点对象数组序列化为接口格式。",
+      "tags": [
+        "utility",
+        "serialization",
+        "prefill-group"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx:ViewLogsDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "function:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx:ModelMutateDrawer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "function:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx:PrefillGroupFormDrawer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "function:web/default/src/features/models/components/models-columns.tsx:useModelsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "function:web/default/src/features/models/components/models-dialogs.tsx:ModelsDialogs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-primary-buttons.tsx",
+      "target": "function:web/default/src/features/models/components/models-primary-buttons.tsx:ModelsPrimaryButtons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-provider.tsx",
+      "target": "function:web/default/src/features/models/components/models-provider.tsx:ModelsProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-provider.tsx",
+      "target": "function:web/default/src/features/models/components/models-provider.tsx:useModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "function:web/default/src/features/models/components/models-table.tsx:ModelsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "target": "function:web/default/src/features/models/components/prefill-group-shared.ts:parseStringItems",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "target": "function:web/default/src/features/models/components/prefill-group-shared.ts:parseEndpointKeys",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "target": "function:web/default/src/features/models/components/prefill-group-shared.ts:serializeEndpointItems",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx:ViewLogsDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "function:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx:ModelMutateDrawer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "function:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx:PrefillGroupFormDrawer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "function:web/default/src/features/models/components/models-columns.tsx:useModelsColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "function:web/default/src/features/models/components/models-dialogs.tsx:ModelsDialogs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-primary-buttons.tsx",
+      "target": "function:web/default/src/features/models/components/models-primary-buttons.tsx:ModelsPrimaryButtons",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-provider.tsx",
+      "target": "function:web/default/src/features/models/components/models-provider.tsx:ModelsProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-provider.tsx",
+      "target": "function:web/default/src/features/models/components/models-provider.tsx:useModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "function:web/default/src/features/models/components/models-table.tsx:ModelsTable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "target": "function:web/default/src/features/models/components/prefill-group-shared.ts:parseStringItems",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "target": "function:web/default/src/features/models/components/prefill-group-shared.ts:parseEndpointKeys",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "target": "function:web/default/src/features/models/components/prefill-group-shared.ts:serializeEndpointItems",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "target": "file:web/default/src/components/ui/switch.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/json-editor.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/tag-input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/radio-group.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/sheet.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/switch.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/features/models/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/features/system-settings/hooks/use-system-options.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/features/system-settings/hooks/use-update-option.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/features/system-settings/models/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/features/system-settings/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "target": "file:web/default/src/features/system-settings/utils/json-parser.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/json-editor.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/tag-input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/ui/form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/ui/sheet.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/features/models/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/components/group-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/components/provider-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/components/table-id.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/features/models/components/description-cell.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/features/models/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-columns.tsx",
+      "target": "file:web/default/src/lib/lobe-icon.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/description-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/prefill-group-management.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "file:web/default/src/features/models/components/drawers/model-mutate-drawer.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-dialogs.tsx",
+      "target": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-primary-buttons.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-primary-buttons.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-primary-buttons.tsx",
+      "target": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-provider.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "file:web/default/src/features/models/components/models-columns.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "file:web/default/src/features/models/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "file:web/default/src/hooks/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/models-table.tsx",
+      "target": "file:web/default/src/hooks/use-table-url-state.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

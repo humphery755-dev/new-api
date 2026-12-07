@@ -1,0 +1,348 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/topup/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/topup/index.jsx",
+      "summary": "经典前端 充值/订阅 主页面组件，集成支付方式选择、金额输入、Stripe/Waffo 支付、优惠码兑换、充值历史及转账等完整充值流程。",
+      "tags": [
+        "component",
+        "payment",
+        "stripe",
+        "topup",
+        "api-handler"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/topup/modals/PaymentConfirmModal.jsx",
+      "type": "file",
+      "name": "PaymentConfirmModal.jsx",
+      "filePath": "web/classic/src/components/topup/modals/PaymentConfirmModal.jsx",
+      "summary": "支付确认弹窗，展示订单金额、支付方式详情，并引导用户在新窗口完成外部支付（如 Stripe Checkout）。",
+      "tags": [
+        "modal",
+        "payment",
+        "confirmation",
+        "stripe"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx",
+      "type": "file",
+      "name": "SubscriptionPurchaseModal.jsx",
+      "filePath": "web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx",
+      "summary": "订阅购买弹窗，展示订阅计划详情、价格、配额信息，支持按周期购买并处理支付结果回调。",
+      "tags": [
+        "modal",
+        "subscription",
+        "payment",
+        "quota"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/topup/modals/TopupHistoryModal.jsx",
+      "type": "file",
+      "name": "TopupHistoryModal.jsx",
+      "filePath": "web/classic/src/components/topup/modals/TopupHistoryModal.jsx",
+      "summary": "充值历史弹窗，分页展示用户历史充值/订单记录，包含订单号、金额、支付方式、时间和状态等列。",
+      "tags": [
+        "modal",
+        "history",
+        "topup",
+        "pagination"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/topup/modals/TransferModal.jsx",
+      "type": "file",
+      "name": "TransferModal.jsx",
+      "filePath": "web/classic/src/components/topup/modals/TransferModal.jsx",
+      "summary": "余额转账弹窗，允许用户输入目标用户ID和转账金额，将账户余额转给其他用户。",
+      "tags": [
+        "modal",
+        "transfer",
+        "balance",
+        "user"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/topup/index.jsx:TopUp",
+      "type": "function",
+      "name": "TopUp",
+      "filePath": "web/classic/src/components/topup/index.jsx",
+      "lineRange": [
+        60,
+        1032
+      ],
+      "summary": "充值/订阅主页面组件，管理支付方式选择、金额计算、Stripe/Waffo 支付、优惠码兑换、历史查询和转账全流程。",
+      "tags": [
+        "component",
+        "payment",
+        "topup",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/topup/modals/PaymentConfirmModal.jsx:PaymentConfirmModal",
+      "type": "function",
+      "name": "PaymentConfirmModal",
+      "filePath": "web/classic/src/components/topup/modals/PaymentConfirmModal.jsx",
+      "lineRange": [
+        27,
+        219
+      ],
+      "summary": "支付确认弹窗，展示订单金额和支付详情，引导用户跳转外部支付页面完成交易。",
+      "tags": [
+        "modal",
+        "payment",
+        "confirmation",
+        "stripe"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx:SubscriptionPurchaseModal",
+      "type": "function",
+      "name": "SubscriptionPurchaseModal",
+      "filePath": "web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx",
+      "lineRange": [
+        43,
+        257
+      ],
+      "summary": "订阅购买弹窗，展示计划详情和价格，处理购买确认和支付结果回调。",
+      "tags": [
+        "modal",
+        "subscription",
+        "payment",
+        "quota"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/topup/modals/TopupHistoryModal.jsx:TopupHistoryModal",
+      "type": "function",
+      "name": "TopupHistoryModal",
+      "filePath": "web/classic/src/components/topup/modals/TopupHistoryModal.jsx",
+      "lineRange": [
+        59,
+        300
+      ],
+      "summary": "充值历史弹窗，分页展示用户充值订单记录，含订单号、金额、支付方式、时间和状态。",
+      "tags": [
+        "modal",
+        "history",
+        "topup",
+        "pagination"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/topup/modals/TransferModal.jsx:TransferModal",
+      "type": "function",
+      "name": "TransferModal",
+      "filePath": "web/classic/src/components/topup/modals/TransferModal.jsx",
+      "lineRange": [
+        24,
+        75
+      ],
+      "summary": "余额转账弹窗，支持输入目标用户ID和金额完成账户间余额转移。",
+      "tags": [
+        "modal",
+        "transfer",
+        "balance"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/topup/index.jsx",
+      "target": "file:web/classic/src/components/topup/InvitationCard.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/index.jsx",
+      "target": "file:web/classic/src/components/topup/modals/PaymentConfirmModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/index.jsx",
+      "target": "file:web/classic/src/components/topup/modals/TopupHistoryModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/index.jsx",
+      "target": "file:web/classic/src/components/topup/modals/TransferModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/index.jsx",
+      "target": "file:web/classic/src/components/topup/RechargeCard.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/index.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/index.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/index.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx",
+      "target": "file:web/classic/src/helpers/subscriptionFormat.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/TopupHistoryModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/TopupHistoryModal.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/TopupHistoryModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/index.jsx",
+      "target": "function:web/classic/src/components/topup/index.jsx:TopUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/PaymentConfirmModal.jsx",
+      "target": "function:web/classic/src/components/topup/modals/PaymentConfirmModal.jsx:PaymentConfirmModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx",
+      "target": "function:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx:SubscriptionPurchaseModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/TopupHistoryModal.jsx",
+      "target": "function:web/classic/src/components/topup/modals/TopupHistoryModal.jsx:TopupHistoryModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/topup/modals/TransferModal.jsx",
+      "target": "function:web/classic/src/components/topup/modals/TransferModal.jsx:TransferModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "function:web/classic/src/components/topup/modals/PaymentConfirmModal.jsx:PaymentConfirmModal",
+      "target": "function:web/classic/src/helpers/render.jsx:renderQuotaWithAmount",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx:SubscriptionPurchaseModal",
+      "target": "function:web/classic/src/helpers/render.jsx:getCurrencyConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx:SubscriptionPurchaseModal",
+      "target": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionDuration",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx:SubscriptionPurchaseModal",
+      "target": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionResetPeriod",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx:SubscriptionPurchaseModal",
+      "target": "function:web/classic/src/helpers/render.jsx:renderQuota",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/topup/modals/TopupHistoryModal.jsx:TopupHistoryModal",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/topup/modals/TransferModal.jsx:TransferModal",
+      "target": "function:web/classic/src/helpers/render.jsx:renderQuota",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

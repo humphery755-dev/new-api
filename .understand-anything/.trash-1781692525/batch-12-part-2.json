@@ -1,0 +1,1379 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/assets/clerk-logo.tsx",
+      "type": "file",
+      "name": "clerk-logo.tsx",
+      "filePath": "web/default/src/assets/clerk-logo.tsx",
+      "summary": "Clerk 认证服务 Logo SVG 组件，用于登录页面展示 Clerk 品牌标识，支持 className 和 SVG 属性透传。",
+      "tags": [
+        "component",
+        "logo",
+        "svg",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/assets/clerk-logo.tsx:ClerkLogo",
+      "type": "function",
+      "name": "ClerkLogo",
+      "filePath": "web/default/src/assets/clerk-logo.tsx",
+      "summary": "渲染 Clerk 品牌 Logo 的 React 函数组件，使用 cn 工具函数合并 CSS 类名。",
+      "tags": [
+        "component",
+        "logo",
+        "svg"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-dir.tsx",
+      "type": "file",
+      "name": "icon-dir.tsx",
+      "filePath": "web/default/src/assets/custom/icon-dir.tsx",
+      "summary": "文本方向（LTR/RTL）切换图标组件，根据 DirectionProvider 上下文渲染对应的 SVG，用于配置面板中切换文字方向。",
+      "tags": [
+        "component",
+        "icon",
+        "layout",
+        "direction",
+        "rtl"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-dir.tsx:IconDir",
+      "type": "function",
+      "name": "IconDir",
+      "filePath": "web/default/src/assets/custom/icon-dir.tsx",
+      "summary": "渲染 IconDir 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "根据 useDirection 上下文动态选择 LTR 或 RTL 方向的 SVG 路径渲染。"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-layout-compact.tsx",
+      "type": "file",
+      "name": "icon-layout-compact.tsx",
+      "filePath": "web/default/src/assets/custom/icon-layout-compact.tsx",
+      "summary": "紧凑布局图标 SVG 组件，用矩形和线条可视化紧凑的页面布局结构，用于配置面板中选择布局模式。",
+      "tags": [
+        "component",
+        "icon",
+        "layout",
+        "compact"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-layout-compact.tsx:IconLayoutCompact",
+      "type": "function",
+      "name": "IconLayoutCompact",
+      "filePath": "web/default/src/assets/custom/icon-layout-compact.tsx",
+      "summary": "渲染 IconLayoutCompact 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-layout-default.tsx",
+      "type": "file",
+      "name": "icon-layout-default.tsx",
+      "filePath": "web/default/src/assets/custom/icon-layout-default.tsx",
+      "summary": "默认布局图标 SVG 组件，可视化标准三栏页面布局结构，用于配置面板中选择默认布局模式。",
+      "tags": [
+        "component",
+        "icon",
+        "layout",
+        "default"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-layout-default.tsx:IconLayoutDefault",
+      "type": "function",
+      "name": "IconLayoutDefault",
+      "filePath": "web/default/src/assets/custom/icon-layout-default.tsx",
+      "summary": "渲染 IconLayoutDefault 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-layout-full.tsx",
+      "type": "file",
+      "name": "icon-layout-full.tsx",
+      "filePath": "web/default/src/assets/custom/icon-layout-full.tsx",
+      "summary": "全宽布局图标 SVG 组件，可视化全宽单栏页面布局结构，用于配置面板中选择全宽布局模式。",
+      "tags": [
+        "component",
+        "icon",
+        "layout",
+        "full-width"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-layout-full.tsx:IconLayoutFull",
+      "type": "function",
+      "name": "IconLayoutFull",
+      "filePath": "web/default/src/assets/custom/icon-layout-full.tsx",
+      "summary": "渲染 IconLayoutFull 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-sidebar-floating.tsx",
+      "type": "file",
+      "name": "icon-sidebar-floating.tsx",
+      "filePath": "web/default/src/assets/custom/icon-sidebar-floating.tsx",
+      "summary": "浮动侧边栏图标 SVG 组件，可视化侧边栏浮动在主内容之上的布局样式，用于配置面板中选择侧边栏模式。",
+      "tags": [
+        "component",
+        "icon",
+        "sidebar",
+        "layout",
+        "floating"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-sidebar-floating.tsx:IconSidebarFloating",
+      "type": "function",
+      "name": "IconSidebarFloating",
+      "filePath": "web/default/src/assets/custom/icon-sidebar-floating.tsx",
+      "summary": "渲染 IconSidebarFloating 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-sidebar-inset.tsx",
+      "type": "file",
+      "name": "icon-sidebar-inset.tsx",
+      "filePath": "web/default/src/assets/custom/icon-sidebar-inset.tsx",
+      "summary": "内嵌侧边栏图标 SVG 组件，可视化侧边栏与头部内嵌的布局样式，用于配置面板中选择侧边栏模式。",
+      "tags": [
+        "component",
+        "icon",
+        "sidebar",
+        "layout",
+        "inset"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-sidebar-inset.tsx:IconSidebarInset",
+      "type": "function",
+      "name": "IconSidebarInset",
+      "filePath": "web/default/src/assets/custom/icon-sidebar-inset.tsx",
+      "summary": "渲染 IconSidebarInset 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-sidebar-sidebar.tsx",
+      "type": "file",
+      "name": "icon-sidebar-sidebar.tsx",
+      "filePath": "web/default/src/assets/custom/icon-sidebar-sidebar.tsx",
+      "summary": "经典侧边栏图标 SVG 组件，可视化传统左侧边栏布局样式，用于配置面板中选择侧边栏模式。",
+      "tags": [
+        "component",
+        "icon",
+        "sidebar",
+        "layout"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-sidebar-sidebar.tsx:IconSidebarSidebar",
+      "type": "function",
+      "name": "IconSidebarSidebar",
+      "filePath": "web/default/src/assets/custom/icon-sidebar-sidebar.tsx",
+      "summary": "渲染 IconSidebarSidebar 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-theme-dark.tsx",
+      "type": "file",
+      "name": "icon-theme-dark.tsx",
+      "filePath": "web/default/src/assets/custom/icon-theme-dark.tsx",
+      "summary": "暗色主题图标 SVG 组件，使用月亮/星星等暗色主题视觉元素，用于主题切换器中切换至暗色模式。",
+      "tags": [
+        "component",
+        "icon",
+        "theme",
+        "dark-mode"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-theme-dark.tsx:IconThemeDark",
+      "type": "function",
+      "name": "IconThemeDark",
+      "filePath": "web/default/src/assets/custom/icon-theme-dark.tsx",
+      "summary": "渲染 IconThemeDark 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-theme-light.tsx",
+      "type": "file",
+      "name": "icon-theme-light.tsx",
+      "filePath": "web/default/src/assets/custom/icon-theme-light.tsx",
+      "summary": "亮色主题图标 SVG 组件，使用太阳等亮色主题视觉元素，用于主题切换器中切换至亮色模式。",
+      "tags": [
+        "component",
+        "icon",
+        "theme",
+        "light-mode"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-theme-light.tsx:IconThemeLight",
+      "type": "function",
+      "name": "IconThemeLight",
+      "filePath": "web/default/src/assets/custom/icon-theme-light.tsx",
+      "summary": "渲染 IconThemeLight 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/assets/custom/icon-theme-system.tsx",
+      "type": "file",
+      "name": "icon-theme-system.tsx",
+      "filePath": "web/default/src/assets/custom/icon-theme-system.tsx",
+      "summary": "系统主题图标 SVG 组件，同时展示亮/暗视觉元素表示跟随系统主题，支持 className 定制，用于主题切换器中切换至系统默认模式。",
+      "tags": [
+        "component",
+        "icon",
+        "theme",
+        "system"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/assets/custom/icon-theme-system.tsx:IconThemeSystem",
+      "type": "function",
+      "name": "IconThemeSystem",
+      "filePath": "web/default/src/assets/custom/icon-theme-system.tsx",
+      "summary": "渲染 IconThemeSystem 的 React SVG 函数组件，用于配置面板中的视觉设置选项。",
+      "tags": [
+        "component",
+        "icon",
+        "custom"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "使用 cn 工具函数合并 CSS 类名以支持样式定制。"
+    },
+    {
+      "id": "file:web/default/src/assets/logo.tsx",
+      "type": "file",
+      "name": "logo.tsx",
+      "filePath": "web/default/src/assets/logo.tsx",
+      "summary": "应用主 Logo SVG 组件，用于导航栏、登录页面等位置展示项目品牌标识，支持 className 和 SVG 属性透传。",
+      "tags": [
+        "component",
+        "logo",
+        "svg",
+        "brand"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/assets/logo.tsx:Logo",
+      "type": "function",
+      "name": "Logo",
+      "filePath": "web/default/src/assets/logo.tsx",
+      "summary": "渲染应用主 Logo 的 React 函数组件，使用 cn 工具函数合并 CSS 类名。",
+      "tags": [
+        "component",
+        "logo",
+        "brand"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/actions.tsx",
+      "type": "file",
+      "name": "actions.tsx",
+      "filePath": "web/default/src/components/ai-elements/actions.tsx",
+      "summary": "AI 对话操作栏组件，提供 Actions 容器和 Action 按钮，支持 tooltip 提示和多种按钮变体样式。",
+      "tags": [
+        "component",
+        "ai-elements",
+        "actions",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/actions.tsx:Actions",
+      "type": "function",
+      "name": "Actions",
+      "filePath": "web/default/src/components/ai-elements/actions.tsx",
+      "summary": "AI 对话操作按钮容器组件，提供 flex 布局包裹多个 Action 子组件。",
+      "tags": [
+        "component",
+        "container",
+        "actions"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/actions.tsx:Action",
+      "type": "function",
+      "name": "Action",
+      "filePath": "web/default/src/components/ai-elements/actions.tsx",
+      "summary": "AI 对话单个操作按钮组件，集成 Tooltip 提示和 Button 按钮，支持 ghost 变体和多种尺寸。",
+      "tags": [
+        "component",
+        "button",
+        "tooltip",
+        "actions"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "type": "file",
+      "name": "artifact.tsx",
+      "filePath": "web/default/src/components/ai-elements/artifact.tsx",
+      "summary": "AI Artifact 展示组件，采用组合模式提供 Artifact 容器、Header、Title、Description、Actions、Close 等子组件，用于展示 AI 生成的代码/文档 Artifact。",
+      "tags": [
+        "component",
+        "ai-elements",
+        "artifact",
+        "compound-component"
+      ],
+      "complexity": "complex",
+      "languageNotes": "采用 React 组合模式（Compound Component），将 Artifact 分解为多个语义化子组件以提供灵活的 UI 组合能力。"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/artifact.tsx:Artifact",
+      "type": "function",
+      "name": "Artifact",
+      "filePath": "web/default/src/components/ai-elements/artifact.tsx",
+      "summary": "Artifact 容器根组件，提供基础样式和布局。",
+      "tags": [
+        "component",
+        "artifact",
+        "compound-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactHeader",
+      "type": "function",
+      "name": "ArtifactHeader",
+      "filePath": "web/default/src/components/ai-elements/artifact.tsx",
+      "summary": "Artifact 头部区域组件，包裹标题、描述和操作按钮。",
+      "tags": [
+        "component",
+        "artifact",
+        "compound-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactClose",
+      "type": "function",
+      "name": "ArtifactClose",
+      "filePath": "web/default/src/components/ai-elements/artifact.tsx",
+      "summary": "Artifact 关闭按钮组件，集成 Tooltip 提示和国际化文案支持。",
+      "tags": [
+        "component",
+        "artifact",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactTitle",
+      "type": "function",
+      "name": "ArtifactTitle",
+      "filePath": "web/default/src/components/ai-elements/artifact.tsx",
+      "summary": "Artifact 标题文本组件。",
+      "tags": [
+        "component",
+        "artifact",
+        "compound-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactDescription",
+      "type": "function",
+      "name": "ArtifactDescription",
+      "filePath": "web/default/src/components/ai-elements/artifact.tsx",
+      "summary": "Artifact 描述文本组件。",
+      "tags": [
+        "component",
+        "artifact",
+        "compound-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactActions",
+      "type": "function",
+      "name": "ArtifactActions",
+      "filePath": "web/default/src/components/ai-elements/artifact.tsx",
+      "summary": "Artifact 操作按钮组容器组件。",
+      "tags": [
+        "component",
+        "artifact",
+        "compound-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactAction",
+      "type": "function",
+      "name": "ArtifactAction",
+      "filePath": "web/default/src/components/ai-elements/artifact.tsx",
+      "summary": "Artifact 单个操作按钮组件，支持图标、Tooltip 和国际化标签。",
+      "tags": [
+        "component",
+        "artifact",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactContent",
+      "type": "function",
+      "name": "ArtifactContent",
+      "filePath": "web/default/src/components/ai-elements/artifact.tsx",
+      "summary": "Artifact 内容区域容器组件。",
+      "tags": [
+        "component",
+        "artifact",
+        "compound-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/branch.tsx",
+      "type": "file",
+      "name": "branch.tsx",
+      "filePath": "web/default/src/components/ai-elements/branch.tsx",
+      "summary": "AI 对话分支管理组件，使用 React Context 实现分支切换功能，提供 Branch 容器、BranchMessages 消息列表、BranchSelector 选择器，以及前进/后退导航控制。",
+      "tags": [
+        "component",
+        "ai-elements",
+        "branch",
+        "context",
+        "conversation"
+      ],
+      "complexity": "complex",
+      "languageNotes": "使用 React Context + useState 实现分支状态管理，通过 useBranch 自定义 Hook 暴露分支上下文供子组件消费。"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/branch.tsx:Branch",
+      "type": "function",
+      "name": "Branch",
+      "filePath": "web/default/src/components/ai-elements/branch.tsx",
+      "summary": "分支管理根组件，通过 React Context 提供分支状态，支持 defaultBranch 和 onBranchChange 回调。",
+      "tags": [
+        "component",
+        "branch",
+        "context"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/branch.tsx:BranchMessages",
+      "type": "function",
+      "name": "BranchMessages",
+      "filePath": "web/default/src/components/ai-elements/branch.tsx",
+      "summary": "分支消息容器组件，自动检测 children 数组并将每条消息包裹为可选择的分支页面。",
+      "tags": [
+        "component",
+        "branch",
+        "context"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/branch.tsx:BranchSelector",
+      "type": "function",
+      "name": "BranchSelector",
+      "filePath": "web/default/src/components/ai-elements/branch.tsx",
+      "summary": "分支选择器组件，从分支上下文读取 branches 数组并渲染分页指示器。",
+      "tags": [
+        "component",
+        "branch",
+        "context"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/branch.tsx:BranchPrevious",
+      "type": "function",
+      "name": "BranchPrevious",
+      "filePath": "web/default/src/components/ai-elements/branch.tsx",
+      "summary": "上一个分支导航按钮组件，集成国际化文案和 Tooltip 提示。",
+      "tags": [
+        "component",
+        "branch",
+        "context"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/branch.tsx:BranchNext",
+      "type": "function",
+      "name": "BranchNext",
+      "filePath": "web/default/src/components/ai-elements/branch.tsx",
+      "summary": "下一个分支导航按钮组件，集成国际化文案和 Tooltip 提示。",
+      "tags": [
+        "component",
+        "branch",
+        "context"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/branch.tsx:BranchPage",
+      "type": "function",
+      "name": "BranchPage",
+      "filePath": "web/default/src/components/ai-elements/branch.tsx",
+      "summary": "分支页面组件，纯展示型容器，提供统一的分支页面样式。",
+      "tags": [
+        "component",
+        "branch",
+        "context"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/canvas.tsx",
+      "type": "file",
+      "name": "canvas.tsx",
+      "filePath": "web/default/src/components/ai-elements/canvas.tsx",
+      "summary": "AI Canvas 容器组件，为 AI 对话界面提供主画布区域，内部渲染 Controls 控制组件和子内容。",
+      "tags": [
+        "component",
+        "ai-elements",
+        "canvas",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/canvas.tsx:Canvas",
+      "type": "function",
+      "name": "Canvas",
+      "filePath": "web/default/src/components/ai-elements/canvas.tsx",
+      "summary": "AI Canvas 画布根组件，包裹 Controls 和子内容，提供全高 flex 列布局。",
+      "tags": [
+        "component",
+        "canvas",
+        "container"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/assets/clerk-logo.tsx",
+      "target": "function:web/default/src/assets/clerk-logo.tsx:ClerkLogo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/clerk-logo.tsx",
+      "target": "function:web/default/src/assets/clerk-logo.tsx:ClerkLogo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/clerk-logo.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/assets/clerk-logo.tsx:ClerkLogo",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-dir.tsx",
+      "target": "function:web/default/src/assets/custom/icon-dir.tsx:IconDir",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-dir.tsx",
+      "target": "function:web/default/src/assets/custom/icon-dir.tsx:IconDir",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-layout-compact.tsx",
+      "target": "function:web/default/src/assets/custom/icon-layout-compact.tsx:IconLayoutCompact",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-layout-compact.tsx",
+      "target": "function:web/default/src/assets/custom/icon-layout-compact.tsx:IconLayoutCompact",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-layout-default.tsx",
+      "target": "function:web/default/src/assets/custom/icon-layout-default.tsx:IconLayoutDefault",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-layout-default.tsx",
+      "target": "function:web/default/src/assets/custom/icon-layout-default.tsx:IconLayoutDefault",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-layout-full.tsx",
+      "target": "function:web/default/src/assets/custom/icon-layout-full.tsx:IconLayoutFull",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-layout-full.tsx",
+      "target": "function:web/default/src/assets/custom/icon-layout-full.tsx:IconLayoutFull",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-sidebar-floating.tsx",
+      "target": "function:web/default/src/assets/custom/icon-sidebar-floating.tsx:IconSidebarFloating",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-sidebar-floating.tsx",
+      "target": "function:web/default/src/assets/custom/icon-sidebar-floating.tsx:IconSidebarFloating",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-sidebar-inset.tsx",
+      "target": "function:web/default/src/assets/custom/icon-sidebar-inset.tsx:IconSidebarInset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-sidebar-inset.tsx",
+      "target": "function:web/default/src/assets/custom/icon-sidebar-inset.tsx:IconSidebarInset",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-sidebar-sidebar.tsx",
+      "target": "function:web/default/src/assets/custom/icon-sidebar-sidebar.tsx:IconSidebarSidebar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-sidebar-sidebar.tsx",
+      "target": "function:web/default/src/assets/custom/icon-sidebar-sidebar.tsx:IconSidebarSidebar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-dark.tsx",
+      "target": "function:web/default/src/assets/custom/icon-theme-dark.tsx:IconThemeDark",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-dark.tsx",
+      "target": "function:web/default/src/assets/custom/icon-theme-dark.tsx:IconThemeDark",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-light.tsx",
+      "target": "function:web/default/src/assets/custom/icon-theme-light.tsx:IconThemeLight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-light.tsx",
+      "target": "function:web/default/src/assets/custom/icon-theme-light.tsx:IconThemeLight",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-system.tsx",
+      "target": "function:web/default/src/assets/custom/icon-theme-system.tsx:IconThemeSystem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-system.tsx",
+      "target": "function:web/default/src/assets/custom/icon-theme-system.tsx:IconThemeSystem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-dir.tsx",
+      "target": "file:web/default/src/context/direction-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-dir.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-system.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/assets/custom/icon-dir.tsx:IconDir",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/assets/custom/icon-theme-system.tsx:IconThemeSystem",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-dir.tsx",
+      "target": "file:web/default/src/context/direction-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-dir.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-layout-compact.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-layout-default.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-layout-full.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-sidebar-floating.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-sidebar-inset.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-sidebar-sidebar.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-dark.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-light.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/custom/icon-theme-system.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/assets/logo.tsx",
+      "target": "function:web/default/src/assets/logo.tsx:Logo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/assets/logo.tsx",
+      "target": "function:web/default/src/assets/logo.tsx:Logo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/assets/logo.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/assets/logo.tsx:Logo",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/actions.tsx",
+      "target": "function:web/default/src/components/ai-elements/actions.tsx:Actions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/actions.tsx",
+      "target": "function:web/default/src/components/ai-elements/actions.tsx:Action",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/actions.tsx",
+      "target": "function:web/default/src/components/ai-elements/actions.tsx:Actions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/actions.tsx",
+      "target": "function:web/default/src/components/ai-elements/actions.tsx:Action",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/actions.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/actions.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/actions.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/actions.tsx:Actions",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/actions.tsx:Action",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/actions.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/actions.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:Artifact",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:Artifact",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactClose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactClose",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactAction",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/artifact.tsx:Artifact",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactHeader",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactClose",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactTitle",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactDescription",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactActions",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactAction",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/artifact.tsx:ArtifactContent",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/artifact.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:Branch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:Branch",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchMessages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchMessages",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchSelector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchSelector",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchPrevious",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchPrevious",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchNext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchNext",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "function:web/default/src/components/ai-elements/branch.tsx:BranchPage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/branch.tsx:Branch",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/branch.tsx:BranchMessages",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/branch.tsx:BranchSelector",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/branch.tsx:BranchPrevious",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/branch.tsx:BranchNext",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ai-elements/branch.tsx:BranchPage",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/branch.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/canvas.tsx",
+      "target": "function:web/default/src/components/ai-elements/canvas.tsx:Canvas",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/canvas.tsx",
+      "target": "function:web/default/src/components/ai-elements/canvas.tsx:Canvas",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/canvas.tsx",
+      "target": "file:web/default/src/components/ai-elements/controls.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/canvas.tsx",
+      "target": "file:web/default/src/components/ai-elements/controls.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

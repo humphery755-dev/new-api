@@ -1,0 +1,2499 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/ai-elements/message.tsx",
+      "type": "file",
+      "name": "message.tsx",
+      "filePath": "web/default/src/components/ai-elements/message.tsx",
+      "summary": "消息组件，展示单条对话消息，包含内容区和头像，是对话界面的基础构成单元。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "message",
+        "chat-message",
+        "avatar"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/message.tsx:Message",
+      "type": "function",
+      "name": "Message",
+      "filePath": "web/default/src/components/ai-elements/message.tsx",
+      "lineRange": [
+        29,
+        38
+      ],
+      "summary": "组件/函数：Message",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/message.tsx:MessageContent",
+      "type": "function",
+      "name": "MessageContent",
+      "filePath": "web/default/src/components/ai-elements/message.tsx",
+      "lineRange": [
+        65,
+        77
+      ],
+      "summary": "内容区组件：MessageContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/message.tsx:MessageAvatar",
+      "type": "function",
+      "name": "MessageAvatar",
+      "filePath": "web/default/src/components/ai-elements/message.tsx",
+      "lineRange": [
+        84,
+        94
+      ],
+      "summary": "组件/函数：MessageAvatar",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/node.tsx",
+      "type": "file",
+      "name": "node.tsx",
+      "filePath": "web/default/src/components/ai-elements/node.tsx",
+      "summary": "节点卡片组件，提供标题、描述、操作按钮、内容和页脚的完整卡片布局。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "node",
+        "card",
+        "header"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/node.tsx:Node",
+      "type": "function",
+      "name": "Node",
+      "filePath": "web/default/src/components/ai-elements/node.tsx",
+      "lineRange": [
+        39,
+        51
+      ],
+      "summary": "组件/函数：Node",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/node.tsx:NodeHeader",
+      "type": "function",
+      "name": "NodeHeader",
+      "filePath": "web/default/src/components/ai-elements/node.tsx",
+      "lineRange": [
+        55,
+        60
+      ],
+      "summary": "头部组件：NodeHeader",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/node.tsx:NodeFooter",
+      "type": "function",
+      "name": "NodeFooter",
+      "filePath": "web/default/src/components/ai-elements/node.tsx",
+      "lineRange": [
+        84,
+        89
+      ],
+      "summary": "页脚组件：NodeFooter",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "footer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "type": "file",
+      "name": "open-in-chat.tsx",
+      "filePath": "web/default/src/components/ai-elements/open-in-chat.tsx",
+      "summary": "\"在其他平台打开\"组件，支持将对话导出至 ChatGPT、Claude、T3、Scira、v0、Cursor 等外部 AI 平台。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "external-integration",
+        "chat-platform"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInContent",
+      "type": "function",
+      "name": "OpenInContent",
+      "filePath": "web/default/src/components/ai-elements/open-in-chat.tsx",
+      "lineRange": [
+        225,
+        231
+      ],
+      "summary": "内容区组件：OpenInContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInTrigger",
+      "type": "function",
+      "name": "OpenInTrigger",
+      "filePath": "web/default/src/components/ai-elements/open-in-chat.tsx",
+      "lineRange": [
+        253,
+        270
+      ],
+      "summary": "触发器组件：OpenInTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInChatGPT",
+      "type": "function",
+      "name": "OpenInChatGPT",
+      "filePath": "web/default/src/components/ai-elements/open-in-chat.tsx",
+      "lineRange": [
+        274,
+        293
+      ],
+      "summary": "组件/函数：OpenInChatGPT",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInClaude",
+      "type": "function",
+      "name": "OpenInClaude",
+      "filePath": "web/default/src/components/ai-elements/open-in-chat.tsx",
+      "lineRange": [
+        297,
+        316
+      ],
+      "summary": "组件/函数：OpenInClaude",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInT3",
+      "type": "function",
+      "name": "OpenInT3",
+      "filePath": "web/default/src/components/ai-elements/open-in-chat.tsx",
+      "lineRange": [
+        320,
+        339
+      ],
+      "summary": "组件/函数：OpenInT3",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInScira",
+      "type": "function",
+      "name": "OpenInScira",
+      "filePath": "web/default/src/components/ai-elements/open-in-chat.tsx",
+      "lineRange": [
+        343,
+        362
+      ],
+      "summary": "组件/函数：OpenInScira",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInv0",
+      "type": "function",
+      "name": "OpenInv0",
+      "filePath": "web/default/src/components/ai-elements/open-in-chat.tsx",
+      "lineRange": [
+        366,
+        385
+      ],
+      "summary": "组件/函数：OpenInv0",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInCursor",
+      "type": "function",
+      "name": "OpenInCursor",
+      "filePath": "web/default/src/components/ai-elements/open-in-chat.tsx",
+      "lineRange": [
+        389,
+        408
+      ],
+      "summary": "组件/函数：OpenInCursor",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/panel.tsx",
+      "type": "file",
+      "name": "panel.tsx",
+      "filePath": "web/default/src/components/ai-elements/panel.tsx",
+      "summary": "面板容器组件，提供统一的卡片面板布局，作为其他 AI 元素的外层包装容器。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "panel",
+        "container",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/panel.tsx:Panel",
+      "type": "function",
+      "name": "Panel",
+      "filePath": "web/default/src/components/ai-elements/panel.tsx",
+      "lineRange": [
+        25,
+        33
+      ],
+      "summary": "组件/函数：Panel",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/plan.tsx",
+      "type": "file",
+      "name": "plan.tsx",
+      "filePath": "web/default/src/components/ai-elements/plan.tsx",
+      "summary": "计划展示组件，用于呈现 AI Agent 的任务执行计划，支持折叠展开、步骤描述和操作按钮。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "plan",
+        "task-planning",
+        "collapsible"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/plan.tsx:Plan",
+      "type": "function",
+      "name": "Plan",
+      "filePath": "web/default/src/components/ai-elements/plan.tsx",
+      "lineRange": [
+        60,
+        75
+      ],
+      "summary": "组件/函数：Plan",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/plan.tsx:PlanHeader",
+      "type": "function",
+      "name": "PlanHeader",
+      "filePath": "web/default/src/components/ai-elements/plan.tsx",
+      "lineRange": [
+        79,
+        85
+      ],
+      "summary": "头部组件：PlanHeader",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/plan.tsx:PlanTitle",
+      "type": "function",
+      "name": "PlanTitle",
+      "filePath": "web/default/src/components/ai-elements/plan.tsx",
+      "lineRange": [
+        94,
+        102
+      ],
+      "summary": "标题组件：PlanTitle",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "title"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/plan.tsx:PlanDescription",
+      "type": "function",
+      "name": "PlanDescription",
+      "filePath": "web/default/src/components/ai-elements/plan.tsx",
+      "lineRange": [
+        111,
+        127
+      ],
+      "summary": "组件/函数：PlanDescription",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/plan.tsx:PlanTrigger",
+      "type": "function",
+      "name": "PlanTrigger",
+      "filePath": "web/default/src/components/ai-elements/plan.tsx",
+      "lineRange": [
+        151,
+        169
+      ],
+      "summary": "触发器组件：PlanTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "type": "file",
+      "name": "prompt-input.tsx",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "summary": "AI 对话提示输入组件，提供完整的输入框、附件管理、模型选择、语音输入等功能，是 ai-elements 库中最复杂的组件。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "input",
+        "chat-interface"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:usePromptInputController",
+      "type": "function",
+      "name": "usePromptInputController",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        129,
+        137
+      ],
+      "summary": "React Hook：usePromptInputController，获取相关上下文状态。",
+      "tags": [
+        "hook",
+        "context",
+        "state-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:useProviderAttachments",
+      "type": "function",
+      "name": "useProviderAttachments",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        142,
+        150
+      ],
+      "summary": "React Hook：useProviderAttachments，获取相关上下文状态。",
+      "tags": [
+        "hook",
+        "context",
+        "state-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputProvider",
+      "type": "function",
+      "name": "PromptInputProvider",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        163,
+        254
+      ],
+      "summary": "Context Provider 组件：PromptInputProvider，为子组件提供共享状态。",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "context-provider"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:usePromptInputAttachments",
+      "type": "function",
+      "name": "usePromptInputAttachments",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        262,
+        273
+      ],
+      "summary": "React Hook：usePromptInputAttachments，获取相关上下文状态。",
+      "tags": [
+        "hook",
+        "context",
+        "state-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputAttachment",
+      "type": "function",
+      "name": "PromptInputAttachment",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        280,
+        372
+      ],
+      "summary": "组件/函数：PromptInputAttachment",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputAttachments",
+      "type": "function",
+      "name": "PromptInputAttachments",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        381,
+        393
+      ],
+      "summary": "组件/函数：PromptInputAttachments",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionAddAttachments",
+      "type": "function",
+      "name": "PromptInputActionAddAttachments",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        401,
+        420
+      ],
+      "summary": "组件/函数：PromptInputActionAddAttachments",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInput",
+      "type": "function",
+      "name": "PromptInput",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        455,
+        799
+      ],
+      "summary": "组件/函数：PromptInput",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputBody",
+      "type": "function",
+      "name": "PromptInputBody",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        803,
+        808
+      ],
+      "summary": "组件/函数：PromptInputBody",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTextarea",
+      "type": "function",
+      "name": "PromptInputTextarea",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        812,
+        902
+      ],
+      "summary": "组件/函数：PromptInputTextarea",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputHeader",
+      "type": "function",
+      "name": "PromptInputHeader",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        909,
+        918
+      ],
+      "summary": "头部组件：PromptInputHeader",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputFooter",
+      "type": "function",
+      "name": "PromptInputFooter",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        925,
+        934
+      ],
+      "summary": "页脚组件：PromptInputFooter",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "footer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTools",
+      "type": "function",
+      "name": "PromptInputTools",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        938,
+        943
+      ],
+      "summary": "组件/函数：PromptInputTools",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputButton",
+      "type": "function",
+      "name": "PromptInputButton",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        947,
+        965
+      ],
+      "summary": "按钮组件：PromptInputButton",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "button"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionMenuTrigger",
+      "type": "function",
+      "name": "PromptInputActionMenuTrigger",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        974,
+        984
+      ],
+      "summary": "触发器组件：PromptInputActionMenuTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionMenuContent",
+      "type": "function",
+      "name": "PromptInputActionMenuContent",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        989,
+        994
+      ],
+      "summary": "内容区组件：PromptInputActionMenuContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionMenuItem",
+      "type": "function",
+      "name": "PromptInputActionMenuItem",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        999,
+        1004
+      ],
+      "summary": "列表项组件：PromptInputActionMenuItem",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputSubmit",
+      "type": "function",
+      "name": "PromptInputSubmit",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1013,
+        1044
+      ],
+      "summary": "组件/函数：PromptInputSubmit",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputSpeechButton",
+      "type": "function",
+      "name": "PromptInputSpeechButton",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1106,
+        1204
+      ],
+      "summary": "按钮组件：PromptInputSpeechButton",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "button"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectTrigger",
+      "type": "function",
+      "name": "PromptInputModelSelectTrigger",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1216,
+        1230
+      ],
+      "summary": "触发器组件：PromptInputModelSelectTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectContent",
+      "type": "function",
+      "name": "PromptInputModelSelectContent",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1236,
+        1241
+      ],
+      "summary": "内容区组件：PromptInputModelSelectContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectItem",
+      "type": "function",
+      "name": "PromptInputModelSelectItem",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1245,
+        1250
+      ],
+      "summary": "列表项组件：PromptInputModelSelectItem",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectValue",
+      "type": "function",
+      "name": "PromptInputModelSelectValue",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1256,
+        1261
+      ],
+      "summary": "组件/函数：PromptInputModelSelectValue",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputHoverCardTrigger",
+      "type": "function",
+      "name": "PromptInputHoverCardTrigger",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1273,
+        1279
+      ],
+      "summary": "触发器组件：PromptInputHoverCardTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputHoverCardContent",
+      "type": "function",
+      "name": "PromptInputHoverCardContent",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1285,
+        1290
+      ],
+      "summary": "内容区组件：PromptInputHoverCardContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTabLabel",
+      "type": "function",
+      "name": "PromptInputTabLabel",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1308,
+        1319
+      ],
+      "summary": "组件/函数：PromptInputTabLabel",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTabBody",
+      "type": "function",
+      "name": "PromptInputTabBody",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1323,
+        1328
+      ],
+      "summary": "组件/函数：PromptInputTabBody",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTabItem",
+      "type": "function",
+      "name": "PromptInputTabItem",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1332,
+        1343
+      ],
+      "summary": "列表项组件：PromptInputTabItem",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandInput",
+      "type": "function",
+      "name": "PromptInputCommandInput",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1354,
+        1359
+      ],
+      "summary": "组件/函数：PromptInputCommandInput",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandList",
+      "type": "function",
+      "name": "PromptInputCommandList",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1363,
+        1368
+      ],
+      "summary": "组件/函数：PromptInputCommandList",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandEmpty",
+      "type": "function",
+      "name": "PromptInputCommandEmpty",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1372,
+        1377
+      ],
+      "summary": "组件/函数：PromptInputCommandEmpty",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandGroup",
+      "type": "function",
+      "name": "PromptInputCommandGroup",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1381,
+        1386
+      ],
+      "summary": "组件/函数：PromptInputCommandGroup",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandItem",
+      "type": "function",
+      "name": "PromptInputCommandItem",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1390,
+        1395
+      ],
+      "summary": "列表项组件：PromptInputCommandItem",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandSeparator",
+      "type": "function",
+      "name": "PromptInputCommandSeparator",
+      "filePath": "web/default/src/components/ai-elements/prompt-input.tsx",
+      "lineRange": [
+        1401,
+        1406
+      ],
+      "summary": "组件/函数：PromptInputCommandSeparator",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/queue.tsx",
+      "type": "file",
+      "name": "queue.tsx",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "summary": "任务队列组件，提供队列项展示、分组折叠、附件预览和操作按钮，适用于 AI Agent 任务流程展示。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "task-queue",
+        "collapsible"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueItem",
+      "type": "function",
+      "name": "QueueItem",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        54,
+        62
+      ],
+      "summary": "列表项组件：QueueItem",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemIndicator",
+      "type": "function",
+      "name": "QueueItemIndicator",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        68,
+        83
+      ],
+      "summary": "列表项组件：QueueItemIndicator",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemContent",
+      "type": "function",
+      "name": "QueueItemContent",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        89,
+        104
+      ],
+      "summary": "内容区组件：QueueItemContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemDescription",
+      "type": "function",
+      "name": "QueueItemDescription",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        110,
+        125
+      ],
+      "summary": "列表项组件：QueueItemDescription",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemActions",
+      "type": "function",
+      "name": "QueueItemActions",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        129,
+        134
+      ],
+      "summary": "列表项组件：QueueItemActions",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemAction",
+      "type": "function",
+      "name": "QueueItemAction",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        141,
+        155
+      ],
+      "summary": "列表项组件：QueueItemAction",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemAttachment",
+      "type": "function",
+      "name": "QueueItemAttachment",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        159,
+        164
+      ],
+      "summary": "列表项组件：QueueItemAttachment",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemImage",
+      "type": "function",
+      "name": "QueueItemImage",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        168,
+        179
+      ],
+      "summary": "列表项组件：QueueItemImage",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemFile",
+      "type": "function",
+      "name": "QueueItemFile",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        183,
+        198
+      ],
+      "summary": "列表项组件：QueueItemFile",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueList",
+      "type": "function",
+      "name": "QueueList",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        202,
+        212
+      ],
+      "summary": "组件/函数：QueueList",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueSection",
+      "type": "function",
+      "name": "QueueSection",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        217,
+        223
+      ],
+      "summary": "组件/函数：QueueSection",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueSectionTrigger",
+      "type": "function",
+      "name": "QueueSectionTrigger",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        228,
+        248
+      ],
+      "summary": "触发器组件：QueueSectionTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueSectionLabel",
+      "type": "function",
+      "name": "QueueSectionLabel",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        257,
+        271
+      ],
+      "summary": "组件/函数：QueueSectionLabel",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:QueueSectionContent",
+      "type": "function",
+      "name": "QueueSectionContent",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        276,
+        281
+      ],
+      "summary": "内容区组件：QueueSectionContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/queue.tsx:Queue",
+      "type": "function",
+      "name": "Queue",
+      "filePath": "web/default/src/components/ai-elements/queue.tsx",
+      "lineRange": [
+        285,
+        293
+      ],
+      "summary": "组件/函数：Queue",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/reasoning.tsx",
+      "type": "file",
+      "name": "reasoning.tsx",
+      "filePath": "web/default/src/components/ai-elements/reasoning.tsx",
+      "summary": "推理过程展示组件，以折叠面板形式呈现 AI 的思考过程，支持受控和非受控展开状态管理。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "reasoning",
+        "thinking",
+        "collapsible"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/reasoning.tsx:getThinkingMessage",
+      "type": "function",
+      "name": "getThinkingMessage",
+      "filePath": "web/default/src/components/ai-elements/reasoning.tsx",
+      "lineRange": [
+        141,
+        150
+      ],
+      "summary": "组件/函数：getThinkingMessage",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/response.tsx",
+      "type": "file",
+      "name": "response.tsx",
+      "filePath": "web/default/src/components/ai-elements/response.tsx",
+      "summary": "AI 响应容器组件，包裹 AI 文本回复内容，提供一致的样式和间距。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "response",
+        "ai-response",
+        "container"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/ai-elements/message.tsx",
+      "target": "function:web/default/src/components/ai-elements/message.tsx:Message",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/message.tsx",
+      "target": "function:web/default/src/components/ai-elements/message.tsx:Message",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/message.tsx",
+      "target": "function:web/default/src/components/ai-elements/message.tsx:MessageContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/message.tsx",
+      "target": "function:web/default/src/components/ai-elements/message.tsx:MessageContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/message.tsx",
+      "target": "function:web/default/src/components/ai-elements/message.tsx:MessageAvatar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/message.tsx",
+      "target": "function:web/default/src/components/ai-elements/message.tsx:MessageAvatar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/message.tsx",
+      "target": "file:web/default/src/components/ui/avatar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/message.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/node.tsx",
+      "target": "function:web/default/src/components/ai-elements/node.tsx:Node",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/node.tsx",
+      "target": "function:web/default/src/components/ai-elements/node.tsx:Node",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/node.tsx",
+      "target": "function:web/default/src/components/ai-elements/node.tsx:NodeHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/node.tsx",
+      "target": "function:web/default/src/components/ai-elements/node.tsx:NodeHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/node.tsx",
+      "target": "function:web/default/src/components/ai-elements/node.tsx:NodeFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/node.tsx",
+      "target": "function:web/default/src/components/ai-elements/node.tsx:NodeFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/node.tsx",
+      "target": "file:web/default/src/components/ui/card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/node.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInChatGPT",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInChatGPT",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInClaude",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInClaude",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInT3",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInT3",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInScira",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInScira",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInv0",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInv0",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInCursor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "function:web/default/src/components/ai-elements/open-in-chat.tsx:OpenInCursor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/open-in-chat.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/panel.tsx",
+      "target": "function:web/default/src/components/ai-elements/panel.tsx:Panel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/panel.tsx",
+      "target": "function:web/default/src/components/ai-elements/panel.tsx:Panel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/panel.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:Plan",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:Plan",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:PlanHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:PlanHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:PlanTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:PlanTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:PlanDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:PlanDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:PlanTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "function:web/default/src/components/ai-elements/plan.tsx:PlanTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "file:web/default/src/components/ai-elements/shimmer.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "file:web/default/src/components/ui/card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/plan.tsx",
+      "target": "file:web/default/src/components/ai-elements/shimmer.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:usePromptInputController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:usePromptInputController",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:useProviderAttachments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:useProviderAttachments",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:usePromptInputAttachments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:usePromptInputAttachments",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputAttachment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputAttachment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputAttachments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputAttachments",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionAddAttachments",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionAddAttachments",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputBody",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTextarea",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTextarea",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTools",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTools",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionMenuTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionMenuTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionMenuContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionMenuContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionMenuItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputActionMenuItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputSubmit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputSubmit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputSpeechButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputSpeechButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputModelSelectValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputHoverCardTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputHoverCardTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputHoverCardContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputHoverCardContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTabLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTabLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTabBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTabBody",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTabItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputTabItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandEmpty",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "function:web/default/src/components/ai-elements/prompt-input.tsx:PromptInputCommandSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "file:web/default/src/components/ui/command.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "file:web/default/src/components/ui/hover-card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "file:web/default/src/components/ui/input-group.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemIndicator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemIndicator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemAction",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemAttachment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemAttachment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemImage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemImage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueItemFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueSection",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueSectionTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueSectionTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueSectionLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueSectionLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueSectionContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:QueueSectionContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:Queue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "function:web/default/src/components/ai-elements/queue.tsx:Queue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/queue.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/reasoning.tsx",
+      "target": "function:web/default/src/components/ai-elements/reasoning.tsx:getThinkingMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/reasoning.tsx",
+      "target": "file:web/default/src/components/ai-elements/response.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/reasoning.tsx",
+      "target": "file:web/default/src/components/ai-elements/shimmer.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/reasoning.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/reasoning.tsx",
+      "target": "file:web/default/src/lib/use-controllable-state.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/reasoning.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/reasoning.tsx",
+      "target": "file:web/default/src/components/ai-elements/response.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/reasoning.tsx",
+      "target": "file:web/default/src/components/ai-elements/shimmer.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/response.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

@@ -1,0 +1,1177 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "file",
+      "name": "useIsMobile.js",
+      "filePath": "web/classic/src/hooks/common/useIsMobile.js",
+      "summary": "自定义 React Hook，使用 window.matchMedia 监听屏幕宽度变化，判断当前是否为移动端视口，并导出移动端断点常量。",
+      "tags": [
+        "hook",
+        "responsive",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "file",
+      "name": "useMinimumLoadingTime.js",
+      "filePath": "web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "summary": "自定义 Hook，保证加载状态至少持续指定的最小时间（300ms），避免数据加载过快导致骨架屏闪烁，提升用户体验。",
+      "tags": [
+        "hook",
+        "loading",
+        "ux",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useNavigation.js",
+      "type": "file",
+      "name": "useNavigation.js",
+      "filePath": "web/classic/src/hooks/common/useNavigation.js",
+      "summary": "自定义 Hook，根据权限和国际化生成管理后台的导航菜单结构，支持动态过滤可见模块和文档链接。",
+      "tags": [
+        "hook",
+        "navigation",
+        "sidebar",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useNotifications.js",
+      "type": "file",
+      "name": "useNotifications.js",
+      "filePath": "web/classic/src/hooks/common/useNotifications.js",
+      "summary": "自定义 Hook，管理系统公告通知的未读计数、弹窗显示与已读状态持久化（localStorage），支持多公告场景。",
+      "tags": [
+        "hook",
+        "notifications",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useSecureVerification.jsx",
+      "type": "file",
+      "name": "useSecureVerification.jsx",
+      "filePath": "web/classic/src/hooks/common/useSecureVerification.jsx",
+      "summary": "安全验证 Hook，封装敏感操作（如查看密钥）的二次验证流程——检测验证需求、展示验证弹窗、执行验证 API 调用，并在验证通过后重试原始请求。",
+      "tags": [
+        "hook",
+        "security",
+        "verification",
+        "api-handler"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useSidebar.js",
+      "type": "file",
+      "name": "useSidebar.js",
+      "filePath": "web/classic/src/hooks/common/useSidebar.js",
+      "summary": "侧边栏核心 Hook，管理管理后台侧边栏的模块配置——加载用户自定义配置并与管理员默认配置合并，支持模块可见性切换、配置持久化及跨组件刷新事件。",
+      "tags": [
+        "hook",
+        "sidebar",
+        "configuration",
+        "state-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useSidebarCollapsed.js",
+      "type": "file",
+      "name": "useSidebarCollapsed.js",
+      "filePath": "web/classic/src/hooks/common/useSidebarCollapsed.js",
+      "summary": "自定义 Hook，管理侧边栏的折叠/展开状态，并将状态持久化到 localStorage，支持程序化切换和回调。",
+      "tags": [
+        "hook",
+        "sidebar",
+        "ui-state",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "file",
+      "name": "useTableCompactMode.js",
+      "filePath": "web/classic/src/hooks/common/useTableCompactMode.js",
+      "summary": "自定义 Hook，管理表格紧凑模式开关——读取 localStorage 初始值，监听 storage 事件同步跨标签页变更，并提供切换回调。",
+      "tags": [
+        "hook",
+        "table",
+        "ui-state",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/hooks/common/useUserPermissions.js",
+      "type": "file",
+      "name": "useUserPermissions.js",
+      "filePath": "web/classic/src/hooks/common/useUserPermissions.js",
+      "summary": "自定义 Hook，从后端加载当前用户的权限数据，并提供侧边栏模块和页面访问权限的判断工具函数。",
+      "tags": [
+        "hook",
+        "permissions",
+        "authorization",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "type": "file",
+      "name": "useDashboardCharts.jsx",
+      "filePath": "web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "summary": "仪表盘图表 Hook，处理用量数据的聚合、统计和图表规格生成——包括额度消耗、请求次数、Token 消耗、模型分布饼图、趋势折线图及用户排名。",
+      "tags": [
+        "hook",
+        "dashboard",
+        "charts",
+        "data-analysis",
+        "visualization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "type": "file",
+      "name": "useDashboardData.js",
+      "filePath": "web/classic/src/hooks/dashboard/useDashboardData.js",
+      "summary": "仪表盘数据管理 Hook，统筹仪表盘页面的数据获取、时间范围选择、模型过滤和用户排名查询，协调 useIsMobile 和 useMinimumLoadingTime 等子 Hook。",
+      "tags": [
+        "hook",
+        "dashboard",
+        "data-fetching",
+        "state-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/dashboard/useDashboardStats.jsx",
+      "type": "file",
+      "name": "useDashboardStats.jsx",
+      "filePath": "web/classic/src/hooks/dashboard/useDashboardStats.jsx",
+      "summary": "仪表盘统计 Hook，获取并管理仪表盘的关键指标数据——请求次数、Token 消耗、活跃用户、模型使用排名和费用概览。",
+      "tags": [
+        "hook",
+        "dashboard",
+        "statistics",
+        "data-fetching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/mj-logs/useMjLogsData.js",
+      "type": "file",
+      "name": "useMjLogsData.js",
+      "filePath": "web/classic/src/hooks/mj-logs/useMjLogsData.js",
+      "summary": "Midjourney 日志数据 Hook，管理 MJ 任务日志的查询、分页、筛选和批量操作（重试、删除），集成表格紧凑模式和状态提示。",
+      "tags": [
+        "hook",
+        "mj-logs",
+        "data-fetching",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/model-deployments/useDeploymentResources.js",
+      "type": "file",
+      "name": "useDeploymentResources.js",
+      "filePath": "web/classic/src/hooks/model-deployments/useDeploymentResources.js",
+      "summary": "模型部署资源查询 Hook，加载部署所需的 GPU 型号、区域、镜像等资源配置列表，支持关键词搜索过滤。",
+      "tags": [
+        "hook",
+        "deployment",
+        "resources",
+        "data-fetching"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx",
+      "type": "file",
+      "name": "useDeploymentsData.jsx",
+      "filePath": "web/classic/src/hooks/model-deployments/useDeploymentsData.jsx",
+      "summary": "模型部署数据管理 Hook，管理部署列表的增删改查、分页、筛选、表格紧凑模式，以及部署相关的批量操作和状态更新。",
+      "tags": [
+        "hook",
+        "deployment",
+        "data-fetching",
+        "table",
+        "crud"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/model-deployments/useEnhancedDeploymentActions.jsx",
+      "type": "file",
+      "name": "useEnhancedDeploymentActions.jsx",
+      "filePath": "web/classic/src/hooks/model-deployments/useEnhancedDeploymentActions.jsx",
+      "summary": "增强部署操作 Hook，封装模型部署的高级操作——启动/停止实例、切换自动扩缩容、查看日志、SSH 连接等动作及其确认对话框。",
+      "tags": [
+        "hook",
+        "deployment",
+        "actions",
+        "ui-state"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js",
+      "type": "file",
+      "name": "useModelDeploymentSettings.js",
+      "filePath": "web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js",
+      "summary": "模型部署设置 Hook，管理模型部署页面的全局设置——包括默认部署配置、资源配额模板和部署策略偏好。",
+      "tags": [
+        "hook",
+        "deployment",
+        "settings",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "type": "file",
+      "name": "useModelPricingData.jsx",
+      "filePath": "web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "summary": "模型定价数据 Hook，管理模型定价页面的完整数据流——获取模型价格列表、用户配额信息，支持视图切换和分页。",
+      "tags": [
+        "hook",
+        "pricing",
+        "data-fetching",
+        "state-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "function",
+      "name": "useIsMobile",
+      "filePath": "web/classic/src/hooks/common/useIsMobile.js",
+      "lineRange": [
+        24,
+        35
+      ],
+      "summary": "监听 window.matchMedia 查询，使用 useSyncExternalStore 订阅媒体查询变化，返回当前是否为移动端视口的布尔值。",
+      "tags": [
+        "hook",
+        "responsive",
+        "media-query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useMinimumLoadingTime.js:useMinimumLoadingTime",
+      "type": "function",
+      "name": "useMinimumLoadingTime",
+      "filePath": "web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "lineRange": [
+        28,
+        50
+      ],
+      "summary": "接收 loading 状态，若实际加载时间短于最小阈值则返回 true 以维持骨架屏展示，避免内容闪烁。",
+      "tags": [
+        "hook",
+        "loading",
+        "ux",
+        "skeleton"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useNavigation.js:useNavigation",
+      "type": "function",
+      "name": "useNavigation",
+      "filePath": "web/classic/src/hooks/common/useNavigation.js",
+      "lineRange": [
+        22,
+        87
+      ],
+      "summary": "根据翻译函数、文档链接和导航模块配置，使用 useMemo 生成经过权限过滤的侧边栏导航链接列表。",
+      "tags": [
+        "hook",
+        "navigation",
+        "sidebar",
+        "memoization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useNotifications.js:useNotifications",
+      "type": "function",
+      "name": "useNotifications",
+      "filePath": "web/classic/src/hooks/common/useNotifications.js",
+      "lineRange": [
+        22,
+        94
+      ],
+      "summary": "管理公告通知——使用 useState 追踪未读计数和弹窗可见性，通过 localStorage 持久化已读状态。",
+      "tags": [
+        "hook",
+        "notifications",
+        "local-storage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useSecureVerification.jsx:useSecureVerification",
+      "type": "function",
+      "name": "useSecureVerification",
+      "filePath": "web/classic/src/hooks/common/useSecureVerification.jsx",
+      "lineRange": [
+        34,
+        274
+      ],
+      "summary": "封装安全二次验证完整流程——检测可用验证方式、展示验证弹窗、执行验证 API、成功后重试原始请求，集成错误处理和状态重置。",
+      "tags": [
+        "hook",
+        "security",
+        "verification",
+        "2fa",
+        "api-handler"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useSidebar.js:mergeAdminConfig",
+      "type": "function",
+      "name": "mergeAdminConfig",
+      "filePath": "web/classic/src/hooks/common/useSidebar.js",
+      "lineRange": [
+        61,
+        77
+      ],
+      "summary": "将管理员侧边栏默认配置与用户保存的配置合并，用户配置中的模块可见性覆盖默认值。",
+      "tags": [
+        "utility",
+        "sidebar",
+        "configuration",
+        "merge"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useSidebar.js:useSidebar",
+      "type": "function",
+      "name": "useSidebar",
+      "filePath": "web/classic/src/hooks/common/useSidebar.js",
+      "lineRange": [
+        79,
+        301
+      ],
+      "summary": "侧边栏核心状态管理——从 API 加载用户侧边栏配置，与管理员配置合并，支持模块可见性切换、持久化保存和跨组件事件广播。",
+      "tags": [
+        "hook",
+        "sidebar",
+        "state-management",
+        "configuration",
+        "persistence"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useSidebarCollapsed.js:useSidebarCollapsed",
+      "type": "function",
+      "name": "useSidebarCollapsed",
+      "filePath": "web/classic/src/hooks/common/useSidebarCollapsed.js",
+      "lineRange": [
+        24,
+        43
+      ],
+      "summary": "使用 useState 和 localStorage 管理侧边栏折叠状态，提供切换和直接设置两种操作方式。",
+      "tags": [
+        "hook",
+        "sidebar",
+        "ui-state",
+        "local-storage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "function",
+      "name": "useTableCompactMode",
+      "filePath": "web/classic/src/hooks/common/useTableCompactMode.js",
+      "lineRange": [
+        29,
+        58
+      ],
+      "summary": "表格紧凑模式状态管理——从 localStorage 读取初始值，监听 storage 事件同步跨标签页变更，提供切换回调。",
+      "tags": [
+        "hook",
+        "table",
+        "ui-state",
+        "local-storage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/common/useUserPermissions.js:useUserPermissions",
+      "type": "function",
+      "name": "useUserPermissions",
+      "filePath": "web/classic/src/hooks/common/useUserPermissions.js",
+      "lineRange": [
+        26,
+        117
+      ],
+      "summary": "从 API 加载用户权限，提供侧边栏模块和页面访问权限的判断方法（isSidebarSectionAllowed、isSidebarModuleAllowed、canAccessPage）。",
+      "tags": [
+        "hook",
+        "permissions",
+        "authorization",
+        "acl"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/hooks/dashboard/useDashboardCharts.jsx:useDashboardCharts",
+      "type": "function",
+      "name": "useDashboardCharts",
+      "filePath": "web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "lineRange": [
+        45,
+        628
+      ],
+      "summary": "仪表盘图表核心逻辑——处理原始数据聚合为时间序列、模型分布饼图、趋势折线图和用户排名，使用 VChart 渲染统计图表。",
+      "tags": [
+        "hook",
+        "dashboard",
+        "charts",
+        "vchart",
+        "data-visualization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/dashboard/useDashboardData.js:useDashboardData",
+      "type": "function",
+      "name": "useDashboardData",
+      "filePath": "web/classic/src/hooks/dashboard/useDashboardData.js",
+      "lineRange": [
+        29,
+        346
+      ],
+      "summary": "仪表盘数据获取与状态统筹——管理时间范围选择、模型过滤、数据加载状态、用户排名查询，协调子 Hook（useIsMobile、useMinimumLoadingTime）。",
+      "tags": [
+        "hook",
+        "dashboard",
+        "data-fetching",
+        "coordination"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/dashboard/useDashboardStats.jsx:useDashboardStats",
+      "type": "function",
+      "name": "useDashboardStats",
+      "filePath": "web/classic/src/hooks/dashboard/useDashboardStats.jsx",
+      "lineRange": [
+        35,
+        153
+      ],
+      "summary": "获取仪表盘核心指标——请求次数、Token 消耗量、活跃用户数、模型分布、费用概览等关键统计数据的加载与状态管理。",
+      "tags": [
+        "hook",
+        "dashboard",
+        "statistics",
+        "kpi"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/hooks/mj-logs/useMjLogsData.js:useMjLogsData",
+      "type": "function",
+      "name": "useMjLogsData",
+      "filePath": "web/classic/src/hooks/mj-logs/useMjLogsData.js",
+      "lineRange": [
+        34,
+        338
+      ],
+      "summary": "Midjourney 任务日志管理——分页查询、状态筛选、批量重试/删除、表格紧凑模式集成。",
+      "tags": [
+        "hook",
+        "mj-logs",
+        "data-fetching",
+        "batch-operations"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/model-deployments/useDeploymentResources.js:useDeploymentResources",
+      "type": "function",
+      "name": "useDeploymentResources",
+      "filePath": "web/classic/src/hooks/model-deployments/useDeploymentResources.js",
+      "lineRange": [
+        24,
+        310
+      ],
+      "summary": "部署资源查询——加载 GPU 型号、区域、镜像等可用资源配置，支持关键词过滤和分页。",
+      "tags": [
+        "hook",
+        "deployment",
+        "resources",
+        "gpu",
+        "data-fetching"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx:useDeploymentsData",
+      "type": "function",
+      "name": "useDeploymentsData",
+      "filePath": "web/classic/src/hooks/model-deployments/useDeploymentsData.jsx",
+      "lineRange": [
+        26,
+        522
+      ],
+      "summary": "部署实例全生命周期管理——创建、编辑、删除、查询部署，批量操作，表格紧凑模式和状态提示。",
+      "tags": [
+        "hook",
+        "deployment",
+        "crud",
+        "batch-operations",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/model-deployments/useEnhancedDeploymentActions.jsx:useEnhancedDeploymentActions",
+      "type": "function",
+      "name": "useEnhancedDeploymentActions",
+      "filePath": "web/classic/src/hooks/model-deployments/useEnhancedDeploymentActions.jsx",
+      "lineRange": [
+        23,
+        284
+      ],
+      "summary": "部署高级操作封装——启动/停止实例、自动扩缩容切换、查看日志、SSH 连接及其确认对话框逻辑。",
+      "tags": [
+        "hook",
+        "deployment",
+        "actions",
+        "lifecycle"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js:useModelDeploymentSettings",
+      "type": "function",
+      "name": "useModelDeploymentSettings",
+      "filePath": "web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js",
+      "lineRange": [
+        23,
+        137
+      ],
+      "summary": "部署全局设置管理——默认部署配置、资源模板和策略偏好的读取与保存。",
+      "tags": [
+        "hook",
+        "deployment",
+        "settings",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/hooks/model-pricing/useModelPricingData.jsx:useModelPricingData",
+      "type": "function",
+      "name": "useModelPricingData",
+      "filePath": "web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "lineRange": [
+        27,
+        408
+      ],
+      "summary": "模型定价页数据管理——获取定价列表、用户配额信息，支持列表/卡片视图切换、分页和状态同步。",
+      "tags": [
+        "hook",
+        "pricing",
+        "data-fetching",
+        "view-mode"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "target": "function:web/classic/src/hooks/common/useMinimumLoadingTime.js:useMinimumLoadingTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useNavigation.js",
+      "target": "function:web/classic/src/hooks/common/useNavigation.js:useNavigation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useNotifications.js",
+      "target": "function:web/classic/src/hooks/common/useNotifications.js:useNotifications",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSecureVerification.jsx",
+      "target": "function:web/classic/src/hooks/common/useSecureVerification.jsx:useSecureVerification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSidebar.js",
+      "target": "function:web/classic/src/hooks/common/useSidebar.js:mergeAdminConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSidebar.js",
+      "target": "function:web/classic/src/hooks/common/useSidebar.js:useSidebar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSidebarCollapsed.js",
+      "target": "function:web/classic/src/hooks/common/useSidebarCollapsed.js:useSidebarCollapsed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useUserPermissions.js",
+      "target": "function:web/classic/src/hooks/common/useUserPermissions.js:useUserPermissions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "target": "function:web/classic/src/hooks/dashboard/useDashboardCharts.jsx:useDashboardCharts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "target": "function:web/classic/src/hooks/dashboard/useDashboardData.js:useDashboardData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardStats.jsx",
+      "target": "function:web/classic/src/hooks/dashboard/useDashboardStats.jsx:useDashboardStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/mj-logs/useMjLogsData.js",
+      "target": "function:web/classic/src/hooks/mj-logs/useMjLogsData.js:useMjLogsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useDeploymentResources.js",
+      "target": "function:web/classic/src/hooks/model-deployments/useDeploymentResources.js:useDeploymentResources",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx",
+      "target": "function:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx:useDeploymentsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useEnhancedDeploymentActions.jsx",
+      "target": "function:web/classic/src/hooks/model-deployments/useEnhancedDeploymentActions.jsx:useEnhancedDeploymentActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js",
+      "target": "function:web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js:useModelDeploymentSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "target": "function:web/classic/src/hooks/model-pricing/useModelPricingData.jsx:useModelPricingData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSecureVerification.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSecureVerification.jsx",
+      "target": "file:web/classic/src/helpers/secureApiCall.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSecureVerification.jsx",
+      "target": "file:web/classic/src/services/secureVerification.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSidebar.js",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSidebar.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useUserPermissions.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "target": "file:web/classic/src/constants/dashboard.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardStats.jsx",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardStats.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/mj-logs/useMjLogsData.js",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/mj-logs/useMjLogsData.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/mj-logs/useMjLogsData.js",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useDeploymentResources.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useEnhancedDeploymentActions.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "target": "function:web/classic/src/hooks/common/useMinimumLoadingTime.js:useMinimumLoadingTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useNavigation.js",
+      "target": "function:web/classic/src/hooks/common/useNavigation.js:useNavigation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useNotifications.js",
+      "target": "function:web/classic/src/hooks/common/useNotifications.js:useNotifications",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSecureVerification.jsx",
+      "target": "function:web/classic/src/hooks/common/useSecureVerification.jsx:useSecureVerification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSidebar.js",
+      "target": "function:web/classic/src/hooks/common/useSidebar.js:mergeAdminConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSidebar.js",
+      "target": "function:web/classic/src/hooks/common/useSidebar.js:useSidebar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useSidebarCollapsed.js",
+      "target": "function:web/classic/src/hooks/common/useSidebarCollapsed.js:useSidebarCollapsed",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/common/useUserPermissions.js",
+      "target": "function:web/classic/src/hooks/common/useUserPermissions.js:useUserPermissions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "target": "function:web/classic/src/hooks/dashboard/useDashboardCharts.jsx:useDashboardCharts",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "target": "function:web/classic/src/hooks/dashboard/useDashboardData.js:useDashboardData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardStats.jsx",
+      "target": "function:web/classic/src/hooks/dashboard/useDashboardStats.jsx:useDashboardStats",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/mj-logs/useMjLogsData.js",
+      "target": "function:web/classic/src/hooks/mj-logs/useMjLogsData.js:useMjLogsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useDeploymentResources.js",
+      "target": "function:web/classic/src/hooks/model-deployments/useDeploymentResources.js:useDeploymentResources",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx",
+      "target": "function:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx:useDeploymentsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useEnhancedDeploymentActions.jsx",
+      "target": "function:web/classic/src/hooks/model-deployments/useEnhancedDeploymentActions.jsx:useEnhancedDeploymentActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js",
+      "target": "function:web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js:useModelDeploymentSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "target": "function:web/classic/src/hooks/model-pricing/useModelPricingData.jsx:useModelPricingData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/dashboard/useDashboardData.js:useDashboardData",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/dashboard/useDashboardData.js:useDashboardData",
+      "target": "function:web/classic/src/hooks/common/useMinimumLoadingTime.js:useMinimumLoadingTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/mj-logs/useMjLogsData.js:useMjLogsData",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx:useDeploymentsData",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/common/useSidebar.js:useSidebar",
+      "target": "function:web/classic/src/hooks/common/useSidebar.js:mergeAdminConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "target": "file:web/classic/src/constants/dashboard.constants.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:web/classic/src/hooks/dashboard/useDashboardData.js:useDashboardData",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/dashboard/useDashboardCharts.jsx:useDashboardCharts",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/dashboard/useDashboardStats.jsx:useDashboardStats",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/common/useSecureVerification.jsx:useSecureVerification",
+      "target": "file:web/classic/src/helpers/secureApiCall.js",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/common/useSecureVerification.jsx:useSecureVerification",
+      "target": "file:web/classic/src/services/secureVerification.js",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

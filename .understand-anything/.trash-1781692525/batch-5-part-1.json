@@ -1,0 +1,1123 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/modals/ViewLogsModal.jsx",
+      "type": "file",
+      "name": "ViewLogsModal.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ViewLogsModal.jsx",
+      "summary": "模型部署日志查看弹窗组件，支持容器选择、实时日志拉取（轮询）、日志搜索过滤、日志下载和复制功能，提供容器状态展示和详情面板。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal",
+        "deployment"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/modals/ViewLogsModal.jsx:ViewLogsModal",
+      "type": "function",
+      "name": "ViewLogsModal",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ViewLogsModal.jsx",
+      "lineRange": [
+        59,
+        721
+      ],
+      "summary": "模型部署日志查看弹窗组件的主函数，管理容器列表、日志轮询拉取、搜索过滤、下载和复制等全部状态与交互逻辑（663 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/filter/PricingDisplaySettings.jsx",
+      "type": "file",
+      "name": "PricingDisplaySettings.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingDisplaySettings.jsx",
+      "summary": "定价显示设置过滤器组件，控制计费方式（按次/按量）、是否显示倍率、视图模式（卡片/表格）和 Token 单位等展示选项。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "filter",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/filter/PricingDisplaySettings.jsx:PricingDisplaySettings",
+      "type": "function",
+      "name": "PricingDisplaySettings",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingDisplaySettings.jsx",
+      "lineRange": [
+        23,
+        121
+      ],
+      "summary": "定价显示设置过滤组件，控制计费方式、倍率显示、视图模式和 Token 单位的切换（99 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx",
+      "type": "file",
+      "name": "PricingEndpointTypes.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx",
+      "summary": "定价端点类型过滤器组件，从所有模型中提取支持的端点类型并以可选择的按钮组展示，支持全部/按类型筛选并显示匹配数量。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "filter",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx:PricingEndpointTypes",
+      "type": "function",
+      "name": "PricingEndpointTypes",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx",
+      "lineRange": [
+        31,
+        101
+      ],
+      "summary": "定价端点类型过滤组件，从模型数据中提取并展示所有支持的端点类型选项（71 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx",
+      "type": "file",
+      "name": "PricingGroups.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx",
+      "summary": "定价分组过滤器组件，按模型的价格分组（usableGroup）筛选，展示每个分组的模型数量。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "filter",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx:PricingGroups",
+      "type": "function",
+      "name": "PricingGroups",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx",
+      "lineRange": [
+        33,
+        82
+      ],
+      "summary": "定价分组过滤组件，按模型价格分组筛选并显示各组的模型数量（50 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx",
+      "type": "file",
+      "name": "PricingQuotaTypes.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx",
+      "summary": "定价配额类型过滤器组件，支持按量计费（pay-per-token）和按次计费（pay-per-call）的切换筛选，显示各类型的模型数量。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "filter",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx:PricingQuotaTypes",
+      "type": "function",
+      "name": "PricingQuotaTypes",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx",
+      "lineRange": [
+        31,
+        59
+      ],
+      "summary": "定价配额类型过滤组件，提供按量计费和按次计费两种类型的切换筛选（29 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/filter/PricingTags.jsx",
+      "type": "file",
+      "name": "PricingTags.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingTags.jsx",
+      "summary": "定价标签过滤器组件，从模型 tags 字段中解析所有标签并以可选择按钮组展示，支持多选和数量统计。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "filter",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/filter/PricingTags.jsx:PricingTags",
+      "type": "function",
+      "name": "PricingTags",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingTags.jsx",
+      "lineRange": [
+        32,
+        107
+      ],
+      "summary": "定价标签过滤组件，解析模型标签并以可选择按钮组展示，支持多选和计数（76 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "type": "file",
+      "name": "PricingVendors.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "summary": "定价供应商过滤器组件，提取所有模型的供应商列表，展示供应商图标（LobeHub 图标集），支持搜索和数量统计。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "filter",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx:PricingVendors",
+      "type": "function",
+      "name": "PricingVendors",
+      "filePath": "web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "lineRange": [
+        33,
+        125
+      ],
+      "summary": "定价供应商过滤组件，提取所有供应商列表、图标和数量统计（93 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "type": "file",
+      "name": "PricingPage.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "summary": "模型定价页面主布局组件，整合侧边栏、内容区和模型详情侧边抽屉，支持移动端自适应布局。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "layout",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx:PricingPage",
+      "type": "function",
+      "name": "PricingPage",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "lineRange": [
+        28,
+        84
+      ],
+      "summary": "模型定价页面主布局组件，整合侧边栏、内容区和详情面板（57 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "type": "file",
+      "name": "PricingSidebar.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "summary": "定价页面侧边栏组件，整合所有定价过滤器（供应商、端点类型、分组、配额类型、标签）并提供重置筛选按钮。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "layout",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx:PricingSidebar",
+      "type": "function",
+      "name": "PricingSidebar",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "lineRange": [
+        31,
+        153
+      ],
+      "summary": "定价页面侧边栏组件，整合所有定价过滤器并提供重置功能（123 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "type": "file",
+      "name": "PricingContent.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "summary": "定价内容区容器组件，组合顶部搜索/厂商介绍区（PricingTopSection）和定价视图区（PricingView）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "layout",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx:PricingContent",
+      "type": "function",
+      "name": "PricingContent",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "lineRange": [
+        24,
+        58
+      ],
+      "summary": "定价内容区容器组件，组合顶部区和视图区（35 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/layout/content/PricingView.jsx",
+      "type": "file",
+      "name": "PricingView.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/content/PricingView.jsx",
+      "summary": "定价视图切换组件，根据视图模式（卡片/表格）条件渲染 PricingCardView 或 PricingTable。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "layout",
+        "pricing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "type": "file",
+      "name": "PricingTopSection.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "summary": "定价页面顶部区域组件，整合厂商介绍区域（带骨架屏）、搜索操作栏和筛选弹窗。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "layout",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "type": "file",
+      "name": "PricingVendorIntro.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "summary": "厂商介绍组件，展示供应商信息：头像（支持 LobeHub 图标或首字母回退）、模型总数、最低/最高价格区间，含未知厂商处理逻辑和加载完成回调。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "layout",
+        "pricing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx:createAvatarContent",
+      "type": "function",
+      "name": "createAvatarContent",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "lineRange": [
+        105,
+        118
+      ],
+      "summary": "创建供应商头像内容的辅助函数，优先使用 LobeHub 图标，回退到背景色+首字母（14 行）。",
+      "tags": [
+        "utility",
+        "render-helper",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx:renderVendorAvatar",
+      "type": "function",
+      "name": "renderVendorAvatar",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "lineRange": [
+        120,
+        133
+      ],
+      "summary": "渲染供应商头像的辅助函数，包装头像创建逻辑（14 行）。",
+      "tags": [
+        "utility",
+        "render-helper",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroSkeleton.jsx",
+      "type": "file",
+      "name": "PricingVendorIntroSkeleton.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroSkeleton.jsx",
+      "summary": "厂商介绍组件的骨架屏占位组件，为信息卡片区域提供加载时的动画占位效果，模拟真实内容布局。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "layout",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroWithSkeleton.jsx",
+      "type": "file",
+      "name": "PricingVendorIntroWithSkeleton.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroWithSkeleton.jsx",
+      "summary": "厂商介绍包装组件，在数据加载期间显示骨架屏（PricingVendorIntroSkeleton），加载完成后切换为实际内容组件（PricingVendorIntro），使用 useMinimumLoadingTime 确保最小加载时长。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "layout",
+        "pricing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/layout/header/SearchActions.jsx",
+      "type": "file",
+      "name": "SearchActions.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/layout/header/SearchActions.jsx",
+      "summary": "搜索操作栏组件，提供模型搜索输入框（带防抖）、供应商筛选下拉和模型详情打开触发功能，显示模型总数信息。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "layout",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "type": "file",
+      "name": "ModelDetailSideSheet.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "summary": "模型详情侧边抽屉面板组件，整合模型头部信息、基本信息、端点列表和定价表，支持移动端全屏和桌面端侧边栏显示。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal",
+        "detail-panel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx:ModelDetailSideSheet",
+      "type": "function",
+      "name": "ModelDetailSideSheet",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "lineRange": [
+        33,
+        130
+      ],
+      "summary": "模型详情侧边抽屉面板组件，整合头部、基本信息、端点和定价表（98 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "type": "file",
+      "name": "PricingFilterModal.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "summary": "定价筛选弹窗组件，以模态框形式呈现所有筛选器内容（FilterModalContent）和底部操作按钮（FilterModalFooter），支持重置筛选。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx:PricingFilterModal",
+      "type": "function",
+      "name": "PricingFilterModal",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "lineRange": [
+        26,
+        65
+      ],
+      "summary": "定价筛选弹窗组件，以模态框形式展示所有筛选器（40 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/ViewLogsModal.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/ViewLogsModal.jsx:ViewLogsModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/ViewLogsModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingDisplaySettings.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/filter/PricingDisplaySettings.jsx:PricingDisplaySettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingDisplaySettings.jsx",
+      "target": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx:PricingEndpointTypes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx",
+      "target": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx:PricingGroups",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx",
+      "target": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx:PricingQuotaTypes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx",
+      "target": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingTags.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/filter/PricingTags.jsx:PricingTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingTags.jsx",
+      "target": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx:PricingVendors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "target": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx:PricingPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "target": "file:web/classic/src/hooks/model-pricing/useModelPricingData.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx:PricingSidebar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingTags.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx:PricingContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/content/PricingView.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/content/PricingView.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/content/PricingView.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroWithSkeleton.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/SearchActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx:createAvatarContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx:renderVendorAvatar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/SearchActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroWithSkeleton.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroWithSkeleton.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroSkeleton.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroWithSkeleton.jsx",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx:ModelDetailSideSheet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/ModelBasicInfo.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/ModelEndpoints.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/ModelHeader.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/ModelPricingTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx:PricingFilterModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalFooter.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx:PricingSidebar",
+      "target": "function:web/classic/src/helpers/utils.jsx:resetPricingFilters",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx:PricingSidebar",
+      "target": "function:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js:usePricingFilterCounts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx:PricingFilterModal",
+      "target": "function:web/classic/src/helpers/utils.jsx:resetPricingFilters",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx:PricingPage",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx:PricingPage",
+      "target": "function:web/classic/src/hooks/model-pricing/useModelPricingData.jsx:useModelPricingData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx:ModelDetailSideSheet",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/modals/ViewLogsModal.jsx:ViewLogsModal",
+      "target": "function:web/classic/src/helpers/index.js:timestamp2string",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/content/PricingView.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/content/PricingContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/content/PricingView.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/content/PricingView.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroWithSkeleton.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/SearchActions.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingTopSection.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroWithSkeleton.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroWithSkeleton.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntroSkeleton.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/header/PricingVendorIntro.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/header/SearchActions.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingTags.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/layout/PricingSidebar.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/ModelBasicInfo.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/ModelEndpoints.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/ModelHeader.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/ModelDetailSideSheet.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/ModelPricingTable.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/PricingFilterModal.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalFooter.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

@@ -1,0 +1,1089 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/json-code-editor.tsx",
+      "type": "file",
+      "name": "json-code-editor.tsx",
+      "filePath": "web/default/src/components/json-code-editor.tsx",
+      "summary": "JSON代码编辑器组件，支持语法高亮、格式化、验证和复制功能。",
+      "tags": [
+        "json-editor",
+        "code-editor",
+        "form",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/json-code-editor.tsx:JsonCodeEditor",
+      "type": "function",
+      "name": "JsonCodeEditor",
+      "filePath": "web/default/src/components/json-code-editor.tsx",
+      "lineRange": [
+        39,
+        284
+      ],
+      "summary": "JSON代码编辑器，支持语法高亮显示、格式化、验证和复制JSON内容。",
+      "tags": [
+        "json-editor",
+        "code-editor",
+        "syntax-highlight",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/json-editor.tsx",
+      "type": "file",
+      "name": "json-editor.tsx",
+      "filePath": "web/default/src/components/json-editor.tsx",
+      "summary": "JSON编辑器组件（非代码模式），以表单形式编辑JSON键值对，支持添加、删除和验证。",
+      "tags": [
+        "json-editor",
+        "form",
+        "key-value",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/json-editor.tsx:JsonEditor",
+      "type": "function",
+      "name": "JsonEditor",
+      "filePath": "web/default/src/components/json-editor.tsx",
+      "lineRange": [
+        46,
+        299
+      ],
+      "summary": "可视化JSON编辑器，以键值对表单形式编辑JSON，支持添加、编辑、删除和验证字段。",
+      "tags": [
+        "json-editor",
+        "form",
+        "key-value",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/language-switcher.tsx",
+      "type": "file",
+      "name": "language-switcher.tsx",
+      "filePath": "web/default/src/components/language-switcher.tsx",
+      "summary": "语言切换器组件，通过下拉菜单切换应用界面语言，并同步用户偏好到后端。",
+      "tags": [
+        "language-switcher",
+        "i18n",
+        "dropdown",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/language-switcher.tsx:LanguageSwitcher",
+      "type": "function",
+      "name": "LanguageSwitcher",
+      "filePath": "web/default/src/components/language-switcher.tsx",
+      "lineRange": [
+        37,
+        83
+      ],
+      "summary": "语言切换器，通过下拉菜单选择界面语言，自动同步用户偏好到后端。",
+      "tags": [
+        "language-switcher",
+        "i18n",
+        "dropdown",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/layout/components/app-header.tsx",
+      "type": "file",
+      "name": "app-header.tsx",
+      "filePath": "web/default/src/components/layout/components/app-header.tsx",
+      "summary": "应用顶部导航栏组件，整合Logo、搜索、通知、语言切换和用户菜单。",
+      "tags": [
+        "layout",
+        "header",
+        "navigation",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/app-header.tsx:AppHeader",
+      "type": "function",
+      "name": "AppHeader",
+      "filePath": "web/default/src/components/layout/components/app-header.tsx",
+      "lineRange": [
+        95,
+        149
+      ],
+      "summary": "应用顶部导航栏，集成侧边栏触发按钮、Logo、搜索、通知、语言切换和用户菜单。",
+      "tags": [
+        "layout",
+        "header",
+        "navigation",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "type": "file",
+      "name": "app-sidebar.tsx",
+      "filePath": "web/default/src/components/layout/components/app-sidebar.tsx",
+      "summary": "应用侧边栏组件，集成导航菜单组和侧边栏视图切换功能。",
+      "tags": [
+        "layout",
+        "sidebar",
+        "navigation",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/app-sidebar.tsx:AppSidebar",
+      "type": "function",
+      "name": "AppSidebar",
+      "filePath": "web/default/src/components/layout/components/app-sidebar.tsx",
+      "lineRange": [
+        44,
+        75
+      ],
+      "summary": "应用侧边栏，集成导航组和侧边栏视图头部。",
+      "tags": [
+        "layout",
+        "sidebar",
+        "navigation",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "type": "file",
+      "name": "authenticated-layout.tsx",
+      "filePath": "web/default/src/components/layout/components/authenticated-layout.tsx",
+      "summary": "认证后的页面布局组件，组合AppHeader、AppSidebar和主内容区，提供统一的认证用户界面框架。",
+      "tags": [
+        "layout",
+        "authenticated",
+        "page-layout",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/authenticated-layout.tsx:AuthenticatedLayout",
+      "type": "function",
+      "name": "AuthenticatedLayout",
+      "filePath": "web/default/src/components/layout/components/authenticated-layout.tsx",
+      "lineRange": [
+        33,
+        59
+      ],
+      "summary": "认证用户的页面布局，组合Header、Sidebar、主内容区和页脚。",
+      "tags": [
+        "layout",
+        "authenticated",
+        "page-layout",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "type": "file",
+      "name": "chat-presets-item.tsx",
+      "filePath": "web/default/src/components/layout/components/chat-presets-item.tsx",
+      "summary": "聊天预设侧边栏项组件，展示和管理聊天预设列表，支持下拉操作菜单。",
+      "tags": [
+        "layout",
+        "sidebar",
+        "chat",
+        "presets",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/chat-presets-item.tsx:ChatMenuItem",
+      "type": "function",
+      "name": "ChatMenuItem",
+      "filePath": "web/default/src/components/layout/components/chat-presets-item.tsx",
+      "lineRange": [
+        56,
+        111
+      ],
+      "summary": "聊天预设的侧边栏菜单项，渲染可折叠的导航链接。",
+      "tags": [
+        "layout",
+        "sidebar",
+        "chat",
+        "navigation",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/chat-presets-item.tsx:DropdownPresetItem",
+      "type": "function",
+      "name": "DropdownPresetItem",
+      "filePath": "web/default/src/components/layout/components/chat-presets-item.tsx",
+      "lineRange": [
+        116,
+        150
+      ],
+      "summary": "聊天预设的下拉菜单操作项，提供重命名和删除等快捷操作。",
+      "tags": [
+        "layout",
+        "sidebar",
+        "chat",
+        "dropdown",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/chat-presets-item.tsx:ChatPresetsItem",
+      "type": "function",
+      "name": "ChatPresetsItem",
+      "filePath": "web/default/src/components/layout/components/chat-presets-item.tsx",
+      "lineRange": [
+        155,
+        284
+      ],
+      "summary": "聊天预设侧边栏列表项，管理预设列表的展开/折叠和下拉菜单状态。",
+      "tags": [
+        "layout",
+        "sidebar",
+        "chat",
+        "presets",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/layout/components/footer.tsx",
+      "type": "file",
+      "name": "footer.tsx",
+      "filePath": "web/default/src/components/layout/components/footer.tsx",
+      "summary": "页面页脚组件，显示法律链接、项目归属和系统状态信息。",
+      "tags": [
+        "layout",
+        "footer",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/footer.tsx:FooterLinkItem",
+      "type": "function",
+      "name": "FooterLinkItem",
+      "filePath": "web/default/src/components/layout/components/footer.tsx",
+      "lineRange": [
+        50,
+        76
+      ],
+      "summary": "页脚链接项组件，渲染带有间距分隔的链接列表。",
+      "tags": [
+        "layout",
+        "footer",
+        "link",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/footer.tsx:LegalLinks",
+      "type": "function",
+      "name": "LegalLinks",
+      "filePath": "web/default/src/components/layout/components/footer.tsx",
+      "lineRange": [
+        81,
+        121
+      ],
+      "summary": "法律相关链接组件，显示隐私政策、服务条款等页面链接。",
+      "tags": [
+        "layout",
+        "footer",
+        "legal",
+        "links",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/footer.tsx:ProjectAttribution",
+      "type": "function",
+      "name": "ProjectAttribution",
+      "filePath": "web/default/src/components/layout/components/footer.tsx",
+      "lineRange": [
+        125,
+        149
+      ],
+      "summary": "项目归属标识组件，显示项目名称和版权信息。",
+      "tags": [
+        "layout",
+        "footer",
+        "branding",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/footer.tsx:Footer",
+      "type": "function",
+      "name": "Footer",
+      "filePath": "web/default/src/components/layout/components/footer.tsx",
+      "lineRange": [
+        151,
+        307
+      ],
+      "summary": "页面页脚主组件，组合项目归属、状态信息和法律链接。",
+      "tags": [
+        "layout",
+        "footer",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/layout/components/glow.tsx",
+      "type": "file",
+      "name": "glow.tsx",
+      "filePath": "web/default/src/components/layout/components/glow.tsx",
+      "summary": "背景发光效果组件，渲染渐变光晕装饰元素。",
+      "tags": [
+        "layout",
+        "visual-effect",
+        "decoration",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/glow.tsx:Glow",
+      "type": "function",
+      "name": "Glow",
+      "filePath": "web/default/src/components/layout/components/glow.tsx",
+      "lineRange": [
+        43,
+        64
+      ],
+      "summary": "页面背景发光效果组件，渲染渐变光晕装饰。",
+      "tags": [
+        "layout",
+        "visual-effect",
+        "gradient",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/layout/components/header-logo.tsx",
+      "type": "file",
+      "name": "header-logo.tsx",
+      "filePath": "web/default/src/components/layout/components/header-logo.tsx",
+      "summary": "头部Logo组件，显示应用品牌Logo和标语。",
+      "tags": [
+        "layout",
+        "header",
+        "logo",
+        "branding",
+        "react"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/header-logo.tsx:HeaderLogo",
+      "type": "function",
+      "name": "HeaderLogo",
+      "filePath": "web/default/src/components/layout/components/header-logo.tsx",
+      "lineRange": [
+        33,
+        51
+      ],
+      "summary": "应用头部Logo组件，显示品牌Logo标识和标语。",
+      "tags": [
+        "layout",
+        "header",
+        "logo",
+        "branding",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/layout/components/header.tsx",
+      "type": "file",
+      "name": "header.tsx",
+      "filePath": "web/default/src/components/layout/components/header.tsx",
+      "summary": "基础Header包装组件，提供侧边栏触发按钮和头部通用布局。",
+      "tags": [
+        "layout",
+        "header",
+        "sidebar-trigger",
+        "react"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/layout/components/header.tsx:Header",
+      "type": "function",
+      "name": "Header",
+      "filePath": "web/default/src/components/layout/components/header.tsx",
+      "lineRange": [
+        24,
+        39
+      ],
+      "summary": "基础Header布局组件，提供侧边栏触发器和导航占位区域。",
+      "tags": [
+        "layout",
+        "header",
+        "react-component"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/json-code-editor.tsx",
+      "target": "function:web/default/src/components/json-code-editor.tsx:JsonCodeEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/json-editor.tsx",
+      "target": "function:web/default/src/components/json-editor.tsx:JsonEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/language-switcher.tsx",
+      "target": "function:web/default/src/components/language-switcher.tsx:LanguageSwitcher",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "function:web/default/src/components/layout/components/app-header.tsx:AppHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "target": "function:web/default/src/components/layout/components/app-sidebar.tsx:AppSidebar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "function:web/default/src/components/layout/components/authenticated-layout.tsx:AuthenticatedLayout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "function:web/default/src/components/layout/components/chat-presets-item.tsx:ChatMenuItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "function:web/default/src/components/layout/components/chat-presets-item.tsx:DropdownPresetItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "function:web/default/src/components/layout/components/chat-presets-item.tsx:ChatPresetsItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/footer.tsx",
+      "target": "function:web/default/src/components/layout/components/footer.tsx:FooterLinkItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/footer.tsx",
+      "target": "function:web/default/src/components/layout/components/footer.tsx:LegalLinks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/footer.tsx",
+      "target": "function:web/default/src/components/layout/components/footer.tsx:ProjectAttribution",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/footer.tsx",
+      "target": "function:web/default/src/components/layout/components/footer.tsx:Footer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/glow.tsx",
+      "target": "function:web/default/src/components/layout/components/glow.tsx:Glow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/header-logo.tsx",
+      "target": "function:web/default/src/components/layout/components/header-logo.tsx:HeaderLogo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/header.tsx",
+      "target": "function:web/default/src/components/layout/components/header.tsx:Header",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/json-code-editor.tsx",
+      "target": "function:web/default/src/components/json-code-editor.tsx:JsonCodeEditor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/json-editor.tsx",
+      "target": "function:web/default/src/components/json-editor.tsx:JsonEditor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/language-switcher.tsx",
+      "target": "function:web/default/src/components/language-switcher.tsx:LanguageSwitcher",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "function:web/default/src/components/layout/components/app-header.tsx:AppHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "target": "function:web/default/src/components/layout/components/app-sidebar.tsx:AppSidebar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "function:web/default/src/components/layout/components/authenticated-layout.tsx:AuthenticatedLayout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "function:web/default/src/components/layout/components/chat-presets-item.tsx:ChatPresetsItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/footer.tsx",
+      "target": "function:web/default/src/components/layout/components/footer.tsx:Footer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/glow.tsx",
+      "target": "function:web/default/src/components/layout/components/glow.tsx:Glow",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/header-logo.tsx",
+      "target": "function:web/default/src/components/layout/components/header-logo.tsx:HeaderLogo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/header.tsx",
+      "target": "function:web/default/src/components/layout/components/header.tsx:Header",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/json-code-editor.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/json-code-editor.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/json-code-editor.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/json-editor.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/json-editor.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/json-editor.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/json-editor.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/language-switcher.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/language-switcher.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/language-switcher.tsx",
+      "target": "file:web/default/src/i18n/languages.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/language-switcher.tsx",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/language-switcher.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/language-switcher.tsx",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/config-drawer.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/language-switcher.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/layout/components/header.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/layout/components/system-brand.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/layout/components/top-nav.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/layout/config/top-nav.config.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/layout/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/notification-popover.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/profile-dropdown.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/search.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/hooks/use-notifications.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/hooks/use-top-nav-links.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "target": "file:web/default/src/components/layout/components/nav-group.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "target": "file:web/default/src/components/layout/components/sidebar-view-header.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "target": "file:web/default/src/components/ui/sidebar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "target": "file:web/default/src/context/layout-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "target": "file:web/default/src/hooks/use-sidebar-view.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "target": "file:web/default/src/lib/motion.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/components/layout/components/app-header.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/components/page-transition.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/components/skip-to-main.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/components/ui/sidebar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/context/layout-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/context/search-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/lib/cookies.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "file:web/default/src/components/layout/lib/url-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "file:web/default/src/components/layout/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "file:web/default/src/components/ui/sidebar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "file:web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "file:web/default/src/features/chat/hooks/use-chat-presets.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "target": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/footer.tsx",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/footer.tsx",
+      "target": "file:web/default/src/hooks/use-system-config.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/footer.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/glow.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/header-logo.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/header.tsx",
+      "target": "file:web/default/src/components/ui/sidebar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/header.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/layout/components/chat-presets-item.tsx:ChatPresetsItem",
+      "target": "function:web/default/src/components/layout/components/chat-presets-item.tsx:ChatMenuItem",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/layout/components/chat-presets-item.tsx:ChatPresetsItem",
+      "target": "function:web/default/src/components/layout/components/chat-presets-item.tsx:DropdownPresetItem",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/components/layout/components/app-header.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/authenticated-layout.tsx",
+      "target": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/json-editor.tsx",
+      "target": "file:web/default/src/components/json-code-editor.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/language-switcher.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/layout/components/header.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-header.tsx",
+      "target": "file:web/default/src/components/layout/components/header-logo.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/layout/components/app-sidebar.tsx",
+      "target": "file:web/default/src/components/layout/components/chat-presets-item.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

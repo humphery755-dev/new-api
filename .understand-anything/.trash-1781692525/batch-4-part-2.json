@@ -1,0 +1,1480 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "type": "file",
+      "name": "ParamOverrideEditorModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "summary": "参数覆写编辑器模态框（3500+ 行业务最复杂的编辑器组件），提供可视化规则编辑器，支持路径匹配、请求头透传、响应错误替换、对象修剪、同步目标等操作的条件化配置。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "parameter-override",
+        "rule-editor",
+        "complex-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx",
+      "type": "file",
+      "name": "SingleModelSelectModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx",
+      "summary": "单选模型模态框，简化版的模型选择器，用于仅需选择单个模型的场景，支持搜索和分页。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "model-selection",
+        "single-select"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "type": "file",
+      "name": "StatusCodeRiskGuardModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "summary": "状态码风控确认模态框的入口组件，包装 RiskAcknowledgementModal 并集成 statusCodeRiskGuard 校验逻辑，在启用高危状态码重定向规则前进行风险确认。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "risk-guard",
+        "status-code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "type": "file",
+      "name": "statusCodeRiskGuard.js",
+      "filePath": "web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "summary": "状态码风控校验工具模块，提供高危状态码重定向规则的解析、校验和风险检测函数，导出常量配置和多个校验函数供 StatusCodeRiskGuardModal 使用。",
+      "tags": [
+        "channel-management",
+        "utility",
+        "validation",
+        "risk-detection",
+        "status-code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/mj-logs/MjLogsActions.jsx",
+      "type": "file",
+      "name": "MjLogsActions.jsx",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsActions.jsx",
+      "summary": "Midjourney 日志页面的操作栏组件，提供刷新、紧凑模式切换等操作按钮。",
+      "tags": [
+        "mj-logs",
+        "actions",
+        "toolbar",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "type": "file",
+      "name": "MjLogsColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "summary": "Midjourney 日志表格的列定义模块，导出 getMjLogsColumns 函数，定义类型、状态码、时间戳、耗时等列的渲染逻辑。",
+      "tags": [
+        "mj-logs",
+        "column-definitions",
+        "table-config",
+        "rendering"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/mj-logs/MjLogsFilters.jsx",
+      "type": "file",
+      "name": "MjLogsFilters.jsx",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsFilters.jsx",
+      "summary": "Midjourney 日志页面的筛选器组件，提供日期范围、状态等筛选条件。",
+      "tags": [
+        "mj-logs",
+        "filters",
+        "date-range",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/mj-logs/MjLogsTable.jsx",
+      "type": "file",
+      "name": "MjLogsTable.jsx",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsTable.jsx",
+      "summary": "Midjourney 日志表格组件，渲染任务日志数据，支持紧凑模式和列自定义显示。",
+      "tags": [
+        "mj-logs",
+        "table",
+        "data-display",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/mj-logs/index.jsx",
+      "summary": "Midjourney 日志页面的主入口组件，组合日志表格、筛选器、操作栏和弹窗，提供完整的日志查看界面。",
+      "tags": [
+        "mj-logs",
+        "entry-point",
+        "table-page",
+        "log-viewer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx",
+      "type": "file",
+      "name": "ColumnSelectorModal.jsx",
+      "filePath": "web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx",
+      "summary": "Midjourney 日志表格的列选择器模态框，允许自定义显示列配置。",
+      "tags": [
+        "mj-logs",
+        "modal",
+        "column-selector",
+        "table-config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/mj-logs/modals/ContentModal.jsx",
+      "type": "file",
+      "name": "ContentModal.jsx",
+      "filePath": "web/classic/src/components/table/mj-logs/modals/ContentModal.jsx",
+      "summary": "Midjourney 日志内容详情模态框，展示单条日志记录的完整内容信息。",
+      "tags": [
+        "mj-logs",
+        "modal",
+        "content-viewer",
+        "detail"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/DeploymentsActions.jsx",
+      "type": "file",
+      "name": "DeploymentsActions.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsActions.jsx",
+      "summary": "模型部署页面的操作栏组件，提供创建部署、刷新等操作入口。",
+      "tags": [
+        "model-deployments",
+        "actions",
+        "toolbar",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:getModeValueLabel",
+      "type": "function",
+      "name": "getModeValueLabel",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        216,
+        231
+      ],
+      "summary": "根据操作模式返回对应的值输入标签文案（如替换内容、修剪键列表等）。",
+      "tags": [
+        "parameter-override",
+        "utility",
+        "label",
+        "localization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:getModeValuePlaceholder",
+      "type": "function",
+      "name": "getModeValuePlaceholder",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        244,
+        271
+      ],
+      "summary": "根据操作模式返回对应的输入框占位提示文本。",
+      "tags": [
+        "parameter-override",
+        "utility",
+        "placeholder",
+        "localization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parsePassHeaderNames",
+      "type": "function",
+      "name": "parsePassHeaderNames",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        517,
+        542
+      ],
+      "summary": "解析透传请求头名称配置，支持逗号分隔和数组两种输入格式。",
+      "tags": [
+        "parameter-override",
+        "parsing",
+        "header-passthrough"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parseReturnErrorDraft",
+      "type": "function",
+      "name": "parseReturnErrorDraft",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        544,
+        589
+      ],
+      "summary": "解析响应错误替换的草稿数据，将 UI 编辑器的中间状态转换为标准化的错误替换规则。",
+      "tags": [
+        "parameter-override",
+        "parsing",
+        "error-replacement"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:buildReturnErrorValueText",
+      "type": "function",
+      "name": "buildReturnErrorValueText",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        591,
+        613
+      ],
+      "summary": "将响应错误替换规则序列化为可读的文本描述，用于摘要展示。",
+      "tags": [
+        "parameter-override",
+        "serialization",
+        "text-display"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parsePruneObjectsDraft",
+      "type": "function",
+      "name": "parsePruneObjectsDraft",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        624,
+        714
+      ],
+      "summary": "解析对象修剪的草稿数据，将前端编辑器的修剪规则转换为后端可用的标准化配置。",
+      "tags": [
+        "parameter-override",
+        "parsing",
+        "object-pruning"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:buildPruneObjectsValueText",
+      "type": "function",
+      "name": "buildPruneObjectsValueText",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        716,
+        761
+      ],
+      "summary": "将对象修剪规则序列化为可读摘要文本。",
+      "tags": [
+        "parameter-override",
+        "serialization",
+        "text-display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parseSyncTargetSpec",
+      "type": "function",
+      "name": "parseSyncTargetSpec",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        763,
+        774
+      ],
+      "summary": "解析同步目标配置，验证路径格式的合法性。",
+      "tags": [
+        "parameter-override",
+        "parsing",
+        "sync-target"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:normalizeOperation",
+      "type": "function",
+      "name": "normalizeOperation",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        794,
+        807
+      ],
+      "summary": "标准化单条操作规则的数据结构，补全缺失字段并设置默认值。",
+      "tags": [
+        "parameter-override",
+        "data-normalization",
+        "operation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:reorderOperations",
+      "type": "function",
+      "name": "reorderOperations",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        811,
+        841
+      ],
+      "summary": "重新排序操作规则列表，移动指定规则到新位置，用于拖拽排序功能。",
+      "tags": [
+        "parameter-override",
+        "reordering",
+        "drag-and-drop"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:getOperationSummary",
+      "type": "function",
+      "name": "getOperationSummary",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        843,
+        855
+      ],
+      "summary": "生成单条操作规则的简短摘要文本，用于规则列表中的预览展示。",
+      "tags": [
+        "parameter-override",
+        "summary",
+        "text-display"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parseInitialState",
+      "type": "function",
+      "name": "parseInitialState",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        866,
+        932
+      ],
+      "summary": "解析后端保存的参数覆写规则 JSON，将其转换为编辑器可用的初始状态（含草稿和校验状态）。",
+      "tags": [
+        "parameter-override",
+        "parsing",
+        "state-initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:isOperationBlank",
+      "type": "function",
+      "name": "isOperationBlank",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        934,
+        952
+      ],
+      "summary": "检查单条操作规则是否为空（所有关键字段均未填写），用于过滤无效规则。",
+      "tags": [
+        "parameter-override",
+        "validation",
+        "blank-check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:buildConditionPayload",
+      "type": "function",
+      "name": "buildConditionPayload",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        954,
+        965
+      ],
+      "summary": "构建条件规则的数据载荷，将编辑器状态序列化为 API 请求格式。",
+      "tags": [
+        "parameter-override",
+        "serialization",
+        "api-payload"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:validateOperations",
+      "type": "function",
+      "name": "validateOperations",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        967,
+        1066
+      ],
+      "summary": "校验所有操作规则的完整性和合法性，返回错误列表供 UI 展示。",
+      "tags": [
+        "parameter-override",
+        "validation",
+        "error-checking"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "type": "function",
+      "name": "ParamOverrideEditorModal",
+      "filePath": "web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "lineRange": [
+        1068,
+        3509
+      ],
+      "summary": "参数覆写编辑器核心模态框（项目中最复杂的编辑器组件），提供可视化规则编辑器，支持路径匹配、请求头透传、响应错误替换、对象修剪、同步目标等多种操作的条件化配置，含拖拽排序和实时校验。",
+      "tags": [
+        "parameter-override",
+        "modal",
+        "rule-editor",
+        "complex-component",
+        "visual-editor"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx:SingleModelSelectModal",
+      "type": "function",
+      "name": "SingleModelSelectModal",
+      "filePath": "web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx",
+      "lineRange": [
+        38,
+        193
+      ],
+      "summary": "单选模型模态框，简化的模型选择器，适用于仅需选择单个模型的场景。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "model-selection",
+        "single-select"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:parseStatusCodeKey",
+      "type": "function",
+      "name": "parseStatusCodeKey",
+      "filePath": "web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "lineRange": [
+        21,
+        30
+      ],
+      "summary": "解析和校验状态码键值，确保格式为有效的 3 位 HTTP 状态码。",
+      "tags": [
+        "validation",
+        "status-code",
+        "parsing",
+        "risk-guard"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:parseStatusCodeMappingTarget",
+      "type": "function",
+      "name": "parseStatusCodeMappingTarget",
+      "filePath": "web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "lineRange": [
+        32,
+        45
+      ],
+      "summary": "解析状态码映射目标值，支持数字和字符串格式，验证范围为 100-599。",
+      "tags": [
+        "validation",
+        "status-code",
+        "parsing",
+        "risk-guard"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectInvalidStatusCodeEntries",
+      "type": "function",
+      "name": "collectInvalidStatusCodeEntries",
+      "filePath": "web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "lineRange": [
+        47,
+        76
+      ],
+      "summary": "收集状态码映射中的无效条目（非法状态码或非法目标），返回错误列表。",
+      "tags": [
+        "validation",
+        "status-code",
+        "error-collection",
+        "risk-guard"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectDisallowedStatusCodeRedirects",
+      "type": "function",
+      "name": "collectDisallowedStatusCodeRedirects",
+      "filePath": "web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "lineRange": [
+        78,
+        114
+      ],
+      "summary": "检测状态码映射中不允许的重定向规则（如 504/524 重定向到非 5xx 状态码），返回风险条目。",
+      "tags": [
+        "validation",
+        "status-code",
+        "redirect-detection",
+        "risk-guard"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectNewDisallowedStatusCodeRedirects",
+      "type": "function",
+      "name": "collectNewDisallowedStatusCodeRedirects",
+      "filePath": "web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "lineRange": [
+        116,
+        132
+      ],
+      "summary": "比较新旧状态码映射，检测新增的不允许重定向规则。",
+      "tags": [
+        "validation",
+        "status-code",
+        "diff-detection",
+        "risk-guard"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/MjLogsActions.jsx:MjLogsActions",
+      "type": "function",
+      "name": "MjLogsActions",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsActions.jsx",
+      "lineRange": [
+        28,
+        67
+      ],
+      "summary": "Midjourney 日志操作栏组件，提供刷新按钮和紧凑模式切换。",
+      "tags": [
+        "mj-logs",
+        "actions",
+        "toolbar",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderType",
+      "type": "function",
+      "name": "renderType",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "lineRange": [
+        69,
+        194
+      ],
+      "summary": "渲染 Midjourney 任务类型列，将类型码映射为中文标签并附加颜色标识。",
+      "tags": [
+        "mj-logs",
+        "column-renderer",
+        "type-mapping",
+        "localization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderCode",
+      "type": "function",
+      "name": "renderCode",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "lineRange": [
+        196,
+        233
+      ],
+      "summary": "渲染 Midjourney 状态码列，将状态码映射为对应的中文状态描述和颜色。",
+      "tags": [
+        "mj-logs",
+        "column-renderer",
+        "status-code",
+        "localization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderStatus",
+      "type": "function",
+      "name": "renderStatus",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "lineRange": [
+        235,
+        288
+      ],
+      "summary": "渲染 Midjourney 任务执行状态列，支持进度条和多种状态标签。",
+      "tags": [
+        "mj-logs",
+        "column-renderer",
+        "status-display",
+        "progress"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderTimestamp",
+      "type": "function",
+      "name": "renderTimestamp",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "lineRange": [
+        290,
+        300
+      ],
+      "summary": "渲染时间戳列，将 Unix 时间戳格式化为可读的日期时间字符串。",
+      "tags": [
+        "mj-logs",
+        "column-renderer",
+        "timestamp",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderDuration",
+      "type": "function",
+      "name": "renderDuration",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "lineRange": [
+        302,
+        316
+      ],
+      "summary": "渲染任务耗时列，将毫秒数格式化为可读的时长字符串。",
+      "tags": [
+        "mj-logs",
+        "column-renderer",
+        "duration",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:getMjLogsColumns",
+      "type": "function",
+      "name": "getMjLogsColumns",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "lineRange": [
+        318,
+        511
+      ],
+      "summary": "导出函数，构建 Midjourney 日志表格的完整列定义数组，组合各列的渲染器、筛选器和排序配置。",
+      "tags": [
+        "mj-logs",
+        "column-definitions",
+        "exported-function",
+        "table-config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/MjLogsFilters.jsx:MjLogsFilters",
+      "type": "function",
+      "name": "MjLogsFilters",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsFilters.jsx",
+      "lineRange": [
+        26,
+        128
+      ],
+      "summary": "Midjourney 日志筛选器组件，提供日期范围预设、类型、状态等多条件筛选。",
+      "tags": [
+        "mj-logs",
+        "filters",
+        "date-range",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/MjLogsTable.jsx:MjLogsTable",
+      "type": "function",
+      "name": "MjLogsTable",
+      "filePath": "web/classic/src/components/table/mj-logs/MjLogsTable.jsx",
+      "lineRange": [
+        29,
+        106
+      ],
+      "summary": "Midjourney 日志数据表格组件，集成列定义和紧凑模式，支持内容点击查看详情。",
+      "tags": [
+        "mj-logs",
+        "table",
+        "data-display",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/index.jsx:MjLogsPage",
+      "type": "function",
+      "name": "MjLogsPage",
+      "filePath": "web/classic/src/components/table/mj-logs/index.jsx",
+      "lineRange": [
+        32,
+        63
+      ],
+      "summary": "Midjourney 日志页面主组件，组合表格、筛选器和所有弹窗，管理页面级状态和数据流。",
+      "tags": [
+        "mj-logs",
+        "entry-point",
+        "table-page",
+        "log-viewer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "function",
+      "name": "ColumnSelectorModal",
+      "filePath": "web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx",
+      "lineRange": [
+        24,
+        107
+      ],
+      "summary": "Midjourney 日志表格列选择器，允许用户自定义显示/隐藏列。",
+      "tags": [
+        "mj-logs",
+        "modal",
+        "column-selector",
+        "table-config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/mj-logs/modals/ContentModal.jsx:ContentModal",
+      "type": "function",
+      "name": "ContentModal",
+      "filePath": "web/classic/src/components/table/mj-logs/modals/ContentModal.jsx",
+      "lineRange": [
+        23,
+        53
+      ],
+      "summary": "Midjourney 日志内容详情模态框，展示单条日志的完整 JSON 内容。",
+      "tags": [
+        "mj-logs",
+        "modal",
+        "content-viewer",
+        "detail"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsActions.jsx:DeploymentsActions",
+      "type": "function",
+      "name": "DeploymentsActions",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsActions.jsx",
+      "lineRange": [
+        24,
+        107
+      ],
+      "summary": "模型部署操作栏组件，提供创建部署入口和紧凑模式切换。",
+      "tags": [
+        "model-deployments",
+        "actions",
+        "toolbar",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:getModeValueLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:getModeValuePlaceholder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parsePassHeaderNames",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parseReturnErrorDraft",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:buildReturnErrorValueText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parsePruneObjectsDraft",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:buildPruneObjectsValueText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parseSyncTargetSpec",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:normalizeOperation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:reorderOperations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:getOperationSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parseInitialState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:isOperationBlank",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:buildConditionPayload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:validateOperations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx:SingleModelSelectModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:parseStatusCodeKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:parseStatusCodeMappingTarget",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectInvalidStatusCodeEntries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectDisallowedStatusCodeRedirects",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectNewDisallowedStatusCodeRedirects",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsActions.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsActions.jsx:MjLogsActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderTimestamp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderDuration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:getMjLogsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsFilters.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsFilters.jsx:MjLogsFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsTable.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsTable.jsx:MjLogsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/index.jsx:MjLogsPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/modals/ContentModal.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/modals/ContentModal.jsx:ContentModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsActions.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsActions.jsx:DeploymentsActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "file:web/classic/src/constants/channel-affinity-template.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "target": "file:web/classic/src/components/common/modals/RiskAcknowledgementModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsActions.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsActions.jsx",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsFilters.jsx",
+      "target": "file:web/classic/src/constants/console.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsTable.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsFilters.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/modals/ContentModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/hooks/mj-logs/useMjLogsData.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsActions.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:STATUS_CODE_RISK_I18N_KEYS",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:STATUS_CODE_RISK_CHECKLIST_KEYS",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectInvalidStatusCodeEntries",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectDisallowedStatusCodeRedirects",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectNewDisallowedStatusCodeRedirects",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:getMjLogsColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/mj-logs/index.jsx:MjLogsPage",
+      "target": "function:web/classic/src/hooks/mj-logs/useMjLogsData.js:useMjLogsData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/mj-logs/index.jsx:MjLogsPage",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx:SingleModelSelectModal",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/mj-logs/MjLogsActions.jsx:MjLogsActions",
+      "target": "function:web/classic/src/hooks/common/useMinimumLoadingTime.js:useMinimumLoadingTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsActions.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsFilters.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsTable.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/modals/ContentModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/MjLogsTable.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/mj-logs/modals/ColumnSelectorModal.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:getModeValueLabel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:getModeValuePlaceholder",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parsePassHeaderNames",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parseReturnErrorDraft",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:buildReturnErrorValueText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parsePruneObjectsDraft",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:buildPruneObjectsValueText",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parseSyncTargetSpec",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:normalizeOperation",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:reorderOperations",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:getOperationSummary",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:parseInitialState",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:isOperationBlank",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:buildConditionPayload",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:ParamOverrideEditorModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx:validateOperations",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:getMjLogsColumns",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderType",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:getMjLogsColumns",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderCode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:getMjLogsColumns",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:getMjLogsColumns",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderTimestamp",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:getMjLogsColumns",
+      "target": "function:web/classic/src/components/table/mj-logs/MjLogsColumnDefs.jsx:renderDuration",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectInvalidStatusCodeEntries",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectDisallowedStatusCodeRedirects",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js:collectNewDisallowedStatusCodeRedirects",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

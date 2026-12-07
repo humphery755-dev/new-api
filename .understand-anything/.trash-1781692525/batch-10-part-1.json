@@ -1,0 +1,915 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/pages/About/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/About/index.jsx",
+      "summary": "关于页面组件，从后端获取 Markdown 格式的关于内容，使用 marked 库渲染后展示，支持本地缓存以优化加载体验。",
+      "tags": [
+        "page",
+        "about",
+        "markdown-renderer",
+        "caching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Channel/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Channel/index.jsx",
+      "summary": "渠道管理页面，渲染渠道列表表格组件，供管理员查看和管理 API 渠道。",
+      "tags": [
+        "page",
+        "channel-management",
+        "admin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Chat/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Chat/index.jsx",
+      "summary": "聊天页面，集成 Token 密钥管理 Hook，提供聊天界面入口。",
+      "tags": [
+        "page",
+        "chat",
+        "token-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Chat2Link/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Chat2Link/index.jsx",
+      "summary": "Chat2Link 页面，提供聊天会话链接分享功能，支持从 URL 参数加载预配置的聊天参数。",
+      "tags": [
+        "page",
+        "chat",
+        "link-sharing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Dashboard/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Dashboard/index.jsx",
+      "summary": "仪表盘页面，渲染数据看板组件，展示系统使用统计和概览信息。",
+      "tags": [
+        "page",
+        "dashboard",
+        "statistics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Forbidden/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Forbidden/index.jsx",
+      "summary": "403 禁止访问页面，当用户无权限访问特定资源时展示，提供返回首页的导航。",
+      "tags": [
+        "page",
+        "error-page",
+        "access-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Home/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Home/index.jsx",
+      "summary": "首页组件，集成公告弹窗、状态上下文、主题切换和移动端适配，展示系统公告和欢迎信息，是用户登录后的主入口页面。",
+      "tags": [
+        "page",
+        "home",
+        "announcement",
+        "theme",
+        "mobile-responsive"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Log/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Log/index.jsx",
+      "summary": "使用日志页面，渲染用量日志表格组件，展示 API 消费记录。",
+      "tags": [
+        "page",
+        "usage-logs",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Midjourney/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Midjourney/index.jsx",
+      "summary": "Midjourney 日志页面，渲染 Midjourney 图片生成日志表格组件。",
+      "tags": [
+        "page",
+        "midjourney",
+        "image-generation",
+        "logs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Model/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Model/index.jsx",
+      "summary": "模型管理页面，渲染模型列表表格组件，供管理员查看和管理 AI 模型配置。",
+      "tags": [
+        "page",
+        "model-management",
+        "admin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/ModelDeployment/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/ModelDeployment/index.jsx",
+      "summary": "模型部署页面，集成部署权限守卫组件和模型部署设置 Hook，控制对部署管理功能的访问。",
+      "tags": [
+        "page",
+        "model-deployment",
+        "access-control",
+        "admin"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/NotFound/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/NotFound/index.jsx",
+      "summary": "404 未找到页面，当用户访问不存在的路由时展示，提供返回首页的导航。",
+      "tags": [
+        "page",
+        "error-page",
+        "routing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Playground/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Playground/index.jsx",
+      "summary": "Playground 交互式测试页面，提供完整的 AI API 测试环境，包含聊天区域、消息管理、调试面板、设置面板和 API 请求功能，支持多轮对话和消息编辑。",
+      "tags": [
+        "page",
+        "playground",
+        "api-testing",
+        "chat",
+        "debugging"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Pricing/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Pricing/index.jsx",
+      "summary": "定价页面，渲染模型定价表格组件，展示各 AI 模型的使用价格信息。",
+      "tags": [
+        "page",
+        "pricing",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/PrivacyPolicy/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/PrivacyPolicy/index.jsx",
+      "summary": "隐私政策页面，渲染静态文档内容，向用户展示平台的隐私保护条款。",
+      "tags": [
+        "page",
+        "privacy-policy",
+        "legal"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Redemption/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Redemption/index.jsx",
+      "summary": "兑换码页面，渲染兑换码列表表格组件，供用户查看和管理额度兑换记录。",
+      "tags": [
+        "page",
+        "redemption",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Chat/SettingsChats.jsx",
+      "type": "file",
+      "name": "SettingsChats.jsx",
+      "filePath": "web/classic/src/pages/Setting/Chat/SettingsChats.jsx",
+      "summary": "聊天设置页面，提供聊天相关配置项的管理界面，包括聊天参数、会话设置等完整配置功能。",
+      "tags": [
+        "page",
+        "settings",
+        "chat-configuration",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Dashboard/SettingsAPIInfo.jsx",
+      "type": "file",
+      "name": "SettingsAPIInfo.jsx",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsAPIInfo.jsx",
+      "summary": "API 信息设置页面，管理 API 相关配置的展示和编辑，包括 API 文档链接、端点信息等仪表盘展示配置。",
+      "tags": [
+        "page",
+        "settings",
+        "api-configuration",
+        "dashboard",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/About/index.jsx:About",
+      "type": "function",
+      "name": "About",
+      "filePath": "web/classic/src/pages/About/index.jsx",
+      "lineRange": [
+        30,
+        176
+      ],
+      "summary": "关于页面的 React 函数组件，从 API 获取 Markdown 内容并使用 marked 渲染，实现本地缓存策略以优化加载性能。",
+      "tags": [
+        "component",
+        "page",
+        "markdown-renderer",
+        "caching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Chat/index.jsx:ChatPage",
+      "type": "function",
+      "name": "ChatPage",
+      "filePath": "web/classic/src/pages/Chat/index.jsx",
+      "lineRange": [
+        26,
+        81
+      ],
+      "summary": "聊天页面的 React 函数组件，集成 Token 密钥管理功能，提供聊天界面入口和会话管理。",
+      "tags": [
+        "component",
+        "page",
+        "chat",
+        "token-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Chat2Link/index.jsx:chat2page",
+      "type": "function",
+      "name": "chat2page",
+      "filePath": "web/classic/src/pages/Chat2Link/index.jsx",
+      "lineRange": [
+        23,
+        43
+      ],
+      "summary": "Chat2Link 页面的 React 函数组件，支持从 URL 参数解析聊天配置并初始化会话链接分享。",
+      "tags": [
+        "component",
+        "page",
+        "chat",
+        "link-sharing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Forbidden/index.jsx:Forbidden",
+      "type": "function",
+      "name": "Forbidden",
+      "filePath": "web/classic/src/pages/Forbidden/index.jsx",
+      "lineRange": [
+        28,
+        41
+      ],
+      "summary": "403 禁止访问页面的 React 函数组件，展示无权限访问提示和返回首页导航。",
+      "tags": [
+        "component",
+        "error-page",
+        "access-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Home/index.jsx:Home",
+      "type": "function",
+      "name": "Home",
+      "filePath": "web/classic/src/pages/Home/index.jsx",
+      "lineRange": [
+        68,
+        354
+      ],
+      "summary": "首页 React 函数组件，集成公告弹窗、主题切换、移动端适配和状态管理，是用户登录后的主入口页面。",
+      "tags": [
+        "component",
+        "page",
+        "home",
+        "announcement",
+        "theme",
+        "mobile"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/ModelDeployment/index.jsx:ModelDeploymentPage",
+      "type": "function",
+      "name": "ModelDeploymentPage",
+      "filePath": "web/classic/src/pages/ModelDeployment/index.jsx",
+      "lineRange": [
+        25,
+        49
+      ],
+      "summary": "模型部署页面的 React 函数组件，集成权限守卫和部署设置 Hook，控制对部署管理功能的访问。",
+      "tags": [
+        "component",
+        "page",
+        "model-deployment",
+        "access-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/NotFound/index.jsx:NotFound",
+      "type": "function",
+      "name": "NotFound",
+      "filePath": "web/classic/src/pages/NotFound/index.jsx",
+      "lineRange": [
+        28,
+        41
+      ],
+      "summary": "404 未找到页面的 React 函数组件，展示页面不存在提示和返回首页导航。",
+      "tags": [
+        "component",
+        "error-page",
+        "routing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Playground/index.jsx:generateAvatarDataUrl",
+      "type": "function",
+      "name": "generateAvatarDataUrl",
+      "filePath": "web/classic/src/pages/Playground/index.jsx",
+      "lineRange": [
+        65,
+        78
+      ],
+      "summary": "根据用户名生成 SVG 头像 Data URL 的工具函数，使用 Canvas API 绘制字母头像并导出为 PNG 格式。",
+      "tags": [
+        "utility",
+        "avatar",
+        "svg",
+        "canvas"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Playground/index.jsx:Playground",
+      "type": "function",
+      "name": "Playground",
+      "filePath": "web/classic/src/pages/Playground/index.jsx",
+      "lineRange": [
+        80,
+        563
+      ],
+      "summary": "Playground 的 React 函数组件，提供完整的 AI API 交互式测试环境，包含消息管理、API 请求、调试面板和设置面板等核心功能。",
+      "tags": [
+        "component",
+        "playground",
+        "api-testing",
+        "chat",
+        "debugging"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/PrivacyPolicy/index.jsx:PrivacyPolicy",
+      "type": "function",
+      "name": "PrivacyPolicy",
+      "filePath": "web/classic/src/pages/PrivacyPolicy/index.jsx",
+      "lineRange": [
+        24,
+        35
+      ],
+      "summary": "隐私政策页面的 React 函数组件，渲染静态隐私政策文档内容。",
+      "tags": [
+        "component",
+        "page",
+        "privacy-policy"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Chat/SettingsChats.jsx:SettingsChats",
+      "type": "function",
+      "name": "SettingsChats",
+      "filePath": "web/classic/src/pages/Setting/Chat/SettingsChats.jsx",
+      "lineRange": [
+        53,
+        563
+      ],
+      "summary": "聊天设置页面的 React 函数组件，提供聊天相关参数的完整配置管理界面，包括会话设置、Token 管理和聊天行为配置。",
+      "tags": [
+        "component",
+        "settings",
+        "chat-configuration",
+        "admin"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Dashboard/SettingsAPIInfo.jsx:SettingsAPIInfo",
+      "type": "function",
+      "name": "SettingsAPIInfo",
+      "filePath": "web/classic/src/pages/Setting/Dashboard/SettingsAPIInfo.jsx",
+      "lineRange": [
+        44,
+        512
+      ],
+      "summary": "API 信息设置页面的 React 函数组件，管理 API 文档链接、端点信息和仪表盘展示配置。",
+      "tags": [
+        "component",
+        "settings",
+        "api-configuration",
+        "dashboard",
+        "admin"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/pages/About/index.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Channel/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Chat/index.jsx",
+      "target": "file:web/classic/src/hooks/chat/useTokenKeys.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Chat2Link/index.jsx",
+      "target": "file:web/classic/src/hooks/chat/useTokenKeys.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Dashboard/index.jsx",
+      "target": "file:web/classic/src/components/dashboard/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Home/index.jsx",
+      "target": "file:web/classic/src/components/layout/NoticeModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Home/index.jsx",
+      "target": "file:web/classic/src/constants/common.constant.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Home/index.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Home/index.jsx",
+      "target": "file:web/classic/src/context/Theme/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Home/index.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Home/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Log/index.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Midjourney/index.jsx",
+      "target": "file:web/classic/src/components/table/mj-logs/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Model/index.jsx",
+      "target": "file:web/classic/src/components/table/models/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/ModelDeployment/index.jsx",
+      "target": "file:web/classic/src/components/model-deployments/DeploymentAccessGuard.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/ModelDeployment/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/ModelDeployment/index.jsx",
+      "target": "file:web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/components/playground/ChatArea.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/components/playground/FloatingButtons.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/contexts/PlaygroundContext.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/hooks/playground/useApiRequest.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/hooks/playground/useDataLoader.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/hooks/playground/useMessageActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/hooks/playground/useMessageEdit.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/hooks/playground/usePlaygroundState.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Pricing/index.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/layout/PricingPage.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/PrivacyPolicy/index.jsx",
+      "target": "file:web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Redemption/index.jsx",
+      "target": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Chat/SettingsChats.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsAPIInfo.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/About/index.jsx",
+      "target": "function:web/classic/src/pages/About/index.jsx:About",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Chat/index.jsx",
+      "target": "function:web/classic/src/pages/Chat/index.jsx:ChatPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Chat2Link/index.jsx",
+      "target": "function:web/classic/src/pages/Chat2Link/index.jsx:chat2page",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Forbidden/index.jsx",
+      "target": "function:web/classic/src/pages/Forbidden/index.jsx:Forbidden",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Home/index.jsx",
+      "target": "function:web/classic/src/pages/Home/index.jsx:Home",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/ModelDeployment/index.jsx",
+      "target": "function:web/classic/src/pages/ModelDeployment/index.jsx:ModelDeploymentPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/NotFound/index.jsx",
+      "target": "function:web/classic/src/pages/NotFound/index.jsx:NotFound",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "function:web/classic/src/pages/Playground/index.jsx:generateAvatarDataUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "function:web/classic/src/pages/Playground/index.jsx:Playground",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/PrivacyPolicy/index.jsx",
+      "target": "function:web/classic/src/pages/PrivacyPolicy/index.jsx:PrivacyPolicy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Chat/SettingsChats.jsx",
+      "target": "function:web/classic/src/pages/Setting/Chat/SettingsChats.jsx:SettingsChats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Dashboard/SettingsAPIInfo.jsx",
+      "target": "function:web/classic/src/pages/Setting/Dashboard/SettingsAPIInfo.jsx:SettingsAPIInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Chat/SettingsChats.jsx",
+      "target": "function:web/classic/src/pages/Setting/Chat/SettingsChats.jsx:SettingsChats",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Chat/index.jsx:ChatPage",
+      "target": "function:web/classic/src/hooks/chat/useTokenKeys.js:useTokenKeys",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Chat2Link/index.jsx:chat2page",
+      "target": "function:web/classic/src/hooks/chat/useTokenKeys.js:useTokenKeys",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Home/index.jsx:Home",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/ModelDeployment/index.jsx:ModelDeploymentPage",
+      "target": "function:web/classic/src/hooks/model-deployments/useModelDeploymentSettings.js:useModelDeploymentSettings",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Playground/index.jsx:Playground",
+      "target": "function:web/classic/src/hooks/playground/useApiRequest.jsx:useApiRequest",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Playground/index.jsx:Playground",
+      "target": "function:web/classic/src/hooks/playground/useDataLoader.js:useDataLoader",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Playground/index.jsx:Playground",
+      "target": "function:web/classic/src/hooks/playground/useMessageActions.jsx:useMessageActions",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Playground/index.jsx:Playground",
+      "target": "function:web/classic/src/hooks/playground/useMessageEdit.jsx:useMessageEdit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Playground/index.jsx:Playground",
+      "target": "function:web/classic/src/hooks/playground/usePlaygroundState.js:usePlaygroundState",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Playground/index.jsx:Playground",
+      "target": "function:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js:useSyncMessageAndCustomBody",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/pages/Playground/index.jsx:Playground",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Home/index.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/pages/Home/index.jsx",
+      "target": "file:web/classic/src/context/Theme/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/pages/Playground/index.jsx",
+      "target": "file:web/classic/src/contexts/PlaygroundContext.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

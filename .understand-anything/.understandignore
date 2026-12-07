@@ -1,0 +1,52 @@
+# .understandignore — patterns for files/dirs to exclude from analysis
+# Syntax: same as .gitignore (globs, # comments, ! negation, trailing / for dirs)
+# Lines below are suggestions — uncomment to activate.
+# Use ! prefix to force-include something excluded by defaults.
+#
+# Built-in defaults (always excluded unless negated):
+#   node_modules/, .git/, dist/, build/, obj/, *.lock, *.min.js, etc.
+#
+# --- From .gitignore (confirmed exclusions) ---
+
+.zed
+.history
+upload
+*.exe
+*.db
+*.db-journal
+logs
+web/default/dist
+web/classic/dist
+web/node_modules
+web/dist
+.env
+one-api
+new-api
+__debug_bin*
+.DS_Store
+tiktoken_cache
+.eslintcache
+.gocache
+.gomodcache/
+plans
+.claude
+.cursor
+electron/node_modules
+electron/dist
+data/
+.gocache-temp
+.gopath
+.test
+token_estimator_test.go
+skills-lock.json
+.playwright-mcp
+
+# --- Detected directories (exclude from analysis) ---
+
+docs/
+
+# --- Test file patterns (exclude from analysis) ---
+
+*.test.*
+*.spec.*
+*.snap

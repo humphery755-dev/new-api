@@ -1,0 +1,836 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "type": "file",
+      "name": "data-table-bulk-actions.tsx",
+      "filePath": "web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "summary": "模型数据表格批量操作组件，提供启用/禁用/删除/复制名称等批量操作功能，包含确认对话框和操作反馈。",
+      "tags": [
+        "component",
+        "batch-operations",
+        "data-table",
+        "models-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "type": "file",
+      "name": "data-table-row-actions.tsx",
+      "filePath": "web/default/src/features/models/components/data-table-row-actions.tsx",
+      "summary": "模型数据表格行操作组件，提供单行模型的编辑、启用/禁用状态切换和删除操作的下拉菜单。",
+      "tags": [
+        "component",
+        "row-actions",
+        "dropdown-menu",
+        "models-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/deployment-access-guard.tsx",
+      "type": "file",
+      "name": "deployment-access-guard.tsx",
+      "filePath": "web/default/src/features/models/components/deployment-access-guard.tsx",
+      "summary": "部署访问守卫组件，在进入部署页面前验证部署设置和连接状态，展示加载步骤，未配置时引导跳转到设置页。",
+      "tags": [
+        "component",
+        "access-guard",
+        "deployment",
+        "loading-state"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "type": "file",
+      "name": "deployments-columns.tsx",
+      "filePath": "web/default/src/features/models/components/deployments-columns.tsx",
+      "summary": "部署数据表格列定义Hook，构建部署列表的列配置，包括状态、时间、剩余时长、操作按钮等列的渲染逻辑。",
+      "tags": [
+        "hook",
+        "data-table",
+        "columns-definition",
+        "deployment"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "type": "file",
+      "name": "deployments-table.tsx",
+      "filePath": "web/default/src/features/models/components/deployments-table.tsx",
+      "summary": "部署列表主表格组件，集成搜索、筛选、URL状态同步，管理各操作对话框的开关状态。",
+      "tags": [
+        "component",
+        "data-table",
+        "deployment",
+        "state-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/description-cell.tsx",
+      "type": "file",
+      "name": "description-cell.tsx",
+      "filePath": "web/default/src/features/models/components/description-cell.tsx",
+      "summary": "模型描述单元格组件，在表格中展示模型描述，点击可打开详情对话框查看完整描述内容。",
+      "tags": [
+        "component",
+        "table-cell",
+        "description"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "type": "file",
+      "name": "create-deployment-drawer.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "summary": "创建部署抽屉组件，提供完整的部署创建表单，包括硬件类型选择、地域选择、副本数量、资源配置、环境变量、容器镜像等字段。",
+      "tags": [
+        "component",
+        "drawer",
+        "deployment",
+        "form",
+        "creation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/description-dialog.tsx",
+      "type": "file",
+      "name": "description-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/description-dialog.tsx",
+      "summary": "模型描述对话框，以弹窗形式展示模型名称和完整的Markdown格式描述内容。",
+      "tags": [
+        "component",
+        "dialog",
+        "description",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "type": "file",
+      "name": "extend-deployment-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "summary": "部署延期对话框，显示当前部署剩余时间，允许用户输入延期时长并调用API延长部署有效期。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "extend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/data-table-bulk-actions.tsx:DataTableBulkActions",
+      "type": "function",
+      "name": "DataTableBulkActions",
+      "filePath": "web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "lineRange": [
+        45,
+        210
+      ],
+      "summary": "数据表格批量操作下拉菜单组件，支持选中行的批量启用/禁用/删除和复制模型名称操作。",
+      "tags": [
+        "component",
+        "batch-operations",
+        "dropdown-menu"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/data-table-row-actions.tsx:DataTableRowActions",
+      "type": "function",
+      "name": "DataTableRowActions",
+      "filePath": "web/default/src/features/models/components/data-table-row-actions.tsx",
+      "lineRange": [
+        46,
+        140
+      ],
+      "summary": "单行模型操作下拉菜单组件，提供编辑、启用/禁用切换和删除操作。",
+      "tags": [
+        "component",
+        "row-actions",
+        "dropdown-menu"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/deployment-access-guard.tsx:LoadingStep",
+      "type": "function",
+      "name": "LoadingStep",
+      "filePath": "web/default/src/features/models/components/deployment-access-guard.tsx",
+      "lineRange": [
+        64,
+        92
+      ],
+      "summary": "加载步骤指示器，展示部署设置验证过程中的单个步骤状态（等待中/加载中/完成/错误）。",
+      "tags": [
+        "component",
+        "loading-state",
+        "deployment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/deployment-access-guard.tsx:DeploymentAccessGuard",
+      "type": "function",
+      "name": "DeploymentAccessGuard",
+      "filePath": "web/default/src/features/models/components/deployment-access-guard.tsx",
+      "lineRange": [
+        94,
+        202
+      ],
+      "summary": "部署访问守卫组件，验证部署设置和连接状态，根据状态展示加载界面、错误提示或允许访问子组件。",
+      "tags": [
+        "component",
+        "access-guard",
+        "deployment"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/deployments-columns.tsx:useDeploymentsColumns",
+      "type": "function",
+      "name": "useDeploymentsColumns",
+      "filePath": "web/default/src/features/models/components/deployments-columns.tsx",
+      "lineRange": [
+        33,
+        305
+      ],
+      "summary": "部署表格列定义Hook，返回部署列表的完整列配置，含状态、时间、剩余时长、操作等列。",
+      "tags": [
+        "hook",
+        "columns-definition",
+        "deployment"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/deployments-table.tsx:DeploymentsTable",
+      "type": "function",
+      "name": "DeploymentsTable",
+      "filePath": "web/default/src/features/models/components/deployments-table.tsx",
+      "lineRange": [
+        50,
+        320
+      ],
+      "summary": "部署列表主表格组件，管理搜索、筛选、分页和所有操作对话框的状态。",
+      "tags": [
+        "component",
+        "data-table",
+        "deployment"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/description-cell.tsx:DescriptionCell",
+      "type": "function",
+      "name": "DescriptionCell",
+      "filePath": "web/default/src/features/models/components/description-cell.tsx",
+      "lineRange": [
+        27,
+        53
+      ],
+      "summary": "模型描述表格单元格，点击可展开描述对话框查看完整内容。",
+      "tags": [
+        "component",
+        "table-cell",
+        "description"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx:CreateDeploymentDrawer",
+      "type": "function",
+      "name": "CreateDeploymentDrawer",
+      "filePath": "web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "lineRange": [
+        101,
+        787
+      ],
+      "summary": "创建部署抽屉组件，提供多步骤部署创建表单，包括硬件类型、地域、副本、资源配置、环境变量等。",
+      "tags": [
+        "component",
+        "drawer",
+        "deployment",
+        "form"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/description-dialog.tsx:DescriptionDialog",
+      "type": "function",
+      "name": "DescriptionDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/description-dialog.tsx",
+      "lineRange": [
+        30,
+        56
+      ],
+      "summary": "模型描述弹窗，展示模型名称和Markdown格式的完整描述。",
+      "tags": [
+        "component",
+        "dialog",
+        "description"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx:ExtendDeploymentDialog",
+      "type": "function",
+      "name": "ExtendDeploymentDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "lineRange": [
+        36,
+        233
+      ],
+      "summary": "部署延期对话框，显示当前剩余时间并允许用户输入延期小时数。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "extend"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "target": "function:web/default/src/features/models/components/data-table-bulk-actions.tsx:DataTableBulkActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "target": "function:web/default/src/features/models/components/data-table-row-actions.tsx:DataTableRowActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployment-access-guard.tsx",
+      "target": "function:web/default/src/features/models/components/deployment-access-guard.tsx:LoadingStep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployment-access-guard.tsx",
+      "target": "function:web/default/src/features/models/components/deployment-access-guard.tsx:DeploymentAccessGuard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "target": "function:web/default/src/features/models/components/deployments-columns.tsx:useDeploymentsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "function:web/default/src/features/models/components/deployments-table.tsx:DeploymentsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/description-cell.tsx",
+      "target": "function:web/default/src/features/models/components/description-cell.tsx:DescriptionCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx:CreateDeploymentDrawer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/description-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/description-dialog.tsx:DescriptionDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx:ExtendDeploymentDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "target": "function:web/default/src/features/models/components/data-table-bulk-actions.tsx:DataTableBulkActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "target": "function:web/default/src/features/models/components/data-table-row-actions.tsx:DataTableRowActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployment-access-guard.tsx",
+      "target": "function:web/default/src/features/models/components/deployment-access-guard.tsx:DeploymentAccessGuard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "target": "function:web/default/src/features/models/components/deployments-columns.tsx:useDeploymentsColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "function:web/default/src/features/models/components/deployments-table.tsx:DeploymentsTable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/description-cell.tsx",
+      "target": "function:web/default/src/features/models/components/description-cell.tsx:DescriptionCell",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx:CreateDeploymentDrawer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/description-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/description-dialog.tsx:DescriptionDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx:ExtendDeploymentDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/lib/copy-to-clipboard.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/components/confirm-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployment-access-guard.tsx",
+      "target": "file:web/default/src/components/ui/alert.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployment-access-guard.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployment-access-guard.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "target": "file:web/default/src/components/table-id.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "target": "file:web/default/src/features/models/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "target": "file:web/default/src/features/models/lib/deployments-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "target": "file:web/default/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/components/deployments-columns.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/view-logs-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/hooks/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/deployments-table.tsx",
+      "target": "file:web/default/src/hooks/use-table-url-state.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/description-cell.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/description-cell.tsx",
+      "target": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/components/multi-select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/components/ui/form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/components/ui/sheet.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/create-deployment-drawer.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/description-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/description-dialog.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/extend-deployment-dialog.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

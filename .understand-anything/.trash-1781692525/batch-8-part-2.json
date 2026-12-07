@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/constants/channel-affinity-template.constants.js",
+      "type": "file",
+      "name": "channel-affinity-template.constants.js",
+      "filePath": "web/classic/src/constants/channel-affinity-template.constants.js",
+      "summary": "渠道亲和力规则模板常量，定义 Codex CLI 和 Claude CLI 的请求头透传模板及默认亲和力规则配置。",
+      "tags": [
+        "constants",
+        "channel",
+        "affinity",
+        "template"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/constants/channel.constants.js",
+      "type": "file",
+      "name": "channel.constants.js",
+      "filePath": "web/classic/src/constants/channel.constants.js",
+      "summary": "渠道相关常量定义，包含渠道类型选项列表、支持拉取模型的渠道类型及模型表格分页大小配置。",
+      "tags": [
+        "constants",
+        "channel",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/constants/common.constant.js",
+      "type": "file",
+      "name": "common.constant.js",
+      "filePath": "web/classic/src/constants/common.constant.js",
+      "summary": "通用常量，定义每页条数、默认 API 端点、表格紧凑模式存储键、API 端点映射及任务操作类型常量。",
+      "tags": [
+        "constants",
+        "configuration",
+        "pagination",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/constants/console.constants.js",
+      "type": "file",
+      "name": "console.constants.js",
+      "filePath": "web/classic/src/constants/console.constants.js",
+      "summary": "控制台日志页面常量，定义日期范围预设选项（今天、昨天、近7天、近30天等）供筛选器使用。",
+      "tags": [
+        "constants",
+        "console",
+        "date-range",
+        "filter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/constants/dashboard.constants.js",
+      "type": "file",
+      "name": "dashboard.constants.js",
+      "filePath": "web/classic/src/constants/dashboard.constants.js",
+      "summary": "仪表盘常量配置，包含图表配置、卡片属性、时间选项、默认时间范围、图表规格、公告图例和运行状态映射。",
+      "tags": [
+        "constants",
+        "dashboard",
+        "chart",
+        "configuration"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

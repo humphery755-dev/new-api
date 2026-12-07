@@ -1,0 +1,1476 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/table/channels/ChannelsTabs.jsx",
+      "type": "file",
+      "name": "ChannelsTabs.jsx",
+      "filePath": "web/classic/src/components/table/channels/ChannelsTabs.jsx",
+      "summary": "渠道管理页面的类型切换标签组件，根据可用的渠道类型动态渲染标签页，支持类型筛选和分页重置。",
+      "tags": [
+        "channel-management",
+        "tabs",
+        "filtering",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/channels/index.jsx",
+      "summary": "渠道管理页面的主入口组件，组合渠道表格、筛选器、操作栏和所有弹窗模态框，提供完整的渠道 CRUD 管理界面。",
+      "tags": [
+        "channel-management",
+        "entry-point",
+        "table-page",
+        "crud"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/BatchTagModal.jsx",
+      "type": "file",
+      "name": "BatchTagModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/BatchTagModal.jsx",
+      "summary": "批量设置渠道标签的模态框组件，支持对选中渠道进行统一的标签赋值操作。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "batch-operation",
+        "tagging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx",
+      "type": "file",
+      "name": "ChannelUpstreamUpdateModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx",
+      "summary": "渠道上游模型更新模态框，提供双面板界面用于选择要从渠道中添加或移除的模型，支持关键字搜索和部分提交确认。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "model-management",
+        "upstream-update"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "type": "file",
+      "name": "CodexUsageModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "summary": "Codex 渠道用量统计模态框，展示账户信息、速率限制窗口、用量进度条等详细的 Codex API 使用情况，支持移动端自适应布局。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "codex",
+        "usage-statistics",
+        "rate-limit"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx",
+      "type": "file",
+      "name": "ColumnSelectorModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx",
+      "summary": "渠道表格列选择器模态框，允许用户自定义显示或隐藏表格列，配置持久化到本地存储。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "column-selector",
+        "table-config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "type": "file",
+      "name": "EditChannelModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "summary": "渠道编辑主模态框（近 4000 行业务最复杂的组件），涵盖渠道基本信息配置、模型映射管理、密钥管理、参数覆写、状态码风控、计费设置等完整渠道配置功能。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "configuration",
+        "complex-component",
+        "crud"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/EditTagModal.jsx",
+      "type": "file",
+      "name": "EditTagModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/EditTagModal.jsx",
+      "summary": "编辑渠道标签的模态框组件，提供标签的增删改功能，支持标签的颜色、名称等属性编辑。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "tag-management",
+        "crud"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/ModelSelectModal.jsx",
+      "type": "file",
+      "name": "ModelSelectModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/ModelSelectModal.jsx",
+      "summary": "模型选择模态框，展示可用模型列表供用户选择，支持搜索、分页和按渠道类型筛选模型。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "model-selection",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/ModelTestModal.jsx",
+      "type": "file",
+      "name": "ModelTestModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/ModelTestModal.jsx",
+      "summary": "模型测试模态框，允许用户在编辑渠道时对所选模型发起测试请求，实时验证模型可用性和响应。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "model-testing",
+        "validation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/MultiKeyManageModal.jsx",
+      "type": "file",
+      "name": "MultiKeyManageModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/MultiKeyManageModal.jsx",
+      "summary": "多渠道密钥管理模态框，支持为单个渠道配置多组 API 密钥，提供密钥的轮询、优先级设置和负载均衡管理。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "key-management",
+        "multi-key"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "type": "file",
+      "name": "OllamaModelModal.jsx",
+      "filePath": "web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "summary": "Ollama 模型获取模态框，从 Ollama 服务端拉取可用模型列表，支持自定义 Base URL、模型解析和 JSON 格式化导入。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "ollama",
+        "model-fetching"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsTabs.jsx:ChannelsTabs",
+      "type": "function",
+      "name": "ChannelsTabs",
+      "filePath": "web/classic/src/components/table/channels/ChannelsTabs.jsx",
+      "lineRange": [
+        25,
+        95
+      ],
+      "summary": "渠道类型切换标签组件，根据可用渠道类型动态渲染标签页，处理标签切换时分页重置和渠道数据重新加载。",
+      "tags": [
+        "channel-management",
+        "tabs",
+        "filtering",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/index.jsx:ChannelsPage",
+      "type": "function",
+      "name": "ChannelsPage",
+      "filePath": "web/classic/src/components/table/channels/index.jsx",
+      "lineRange": [
+        39,
+        114
+      ],
+      "summary": "渠道管理页面主组件，集成渠道表格、筛选器、操作栏及所有弹窗，协调各子组件间的状态管理和数据流。",
+      "tags": [
+        "channel-management",
+        "entry-point",
+        "table-page",
+        "state-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/BatchTagModal.jsx:BatchTagModal",
+      "type": "function",
+      "name": "BatchTagModal",
+      "filePath": "web/classic/src/components/table/channels/modals/BatchTagModal.jsx",
+      "lineRange": [
+        23,
+        61
+      ],
+      "summary": "批量标签设置模态框，对选中的多个渠道统一设置标签值。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "batch-operation",
+        "tagging"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx:filterByKeyword",
+      "type": "function",
+      "name": "filterByKeyword",
+      "filePath": "web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx",
+      "lineRange": [
+        44,
+        54
+      ],
+      "summary": "根据关键字过滤模型列表的工具函数，支持大小写不敏感的模糊匹配。",
+      "tags": [
+        "utility",
+        "filtering",
+        "keyword-search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx:ChannelUpstreamUpdateModal",
+      "type": "function",
+      "name": "ChannelUpstreamUpdateModal",
+      "filePath": "web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx",
+      "lineRange": [
+        56,
+        311
+      ],
+      "summary": "渠道上游模型更新模态框，双面板 UI 支持添加/移除模型，含关键字搜索、全选切换和部分提交确认机制。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "model-management",
+        "upstream-update"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:resolveRateLimitWindows",
+      "type": "function",
+      "name": "resolveRateLimitWindows",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        66,
+        111
+      ],
+      "summary": "解析和聚合 Codex API 速率限制窗口数据，按窗口持续时间进行分类。",
+      "tags": [
+        "codex",
+        "rate-limit",
+        "data-processing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:formatDurationSeconds",
+      "type": "function",
+      "name": "formatDurationSeconds",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        113,
+        124
+      ],
+      "summary": "将秒数格式化为可读的时长字符串（天/时/分/秒）。",
+      "tags": [
+        "utility",
+        "formatting",
+        "time"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:getCodexUsageModalLayout",
+      "type": "function",
+      "name": "getCodexUsageModalLayout",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        144,
+        173
+      ],
+      "summary": "根据视口宽度自适应确定 Codex 用量模态框的布局尺寸（居中或全屏）。",
+      "tags": [
+        "codex",
+        "layout",
+        "responsive"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:formatAccountTypeLabel",
+      "type": "function",
+      "name": "formatAccountTypeLabel",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        175,
+        192
+      ],
+      "summary": "将账户类型枚举值格式化为中文显示标签。",
+      "tags": [
+        "utility",
+        "formatting",
+        "localization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:getAccountTypeTagColor",
+      "type": "function",
+      "name": "getAccountTypeTagColor",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        194,
+        210
+      ],
+      "summary": "根据账户类型返回对应的标签颜色，用于视觉区分不同账户等级。",
+      "tags": [
+        "utility",
+        "styling",
+        "color-mapping"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:resolveUsageStatusTag",
+      "type": "function",
+      "name": "resolveUsageStatusTag",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        212,
+        221
+      ],
+      "summary": "根据用量百分比解析对应的状态标签（正常/警告/超限）。",
+      "tags": [
+        "codex",
+        "usage-status",
+        "tag"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:AccountInfoValue",
+      "type": "function",
+      "name": "AccountInfoValue",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        223,
+        249
+      ],
+      "summary": "账户信息展示子组件，统一渲染账户详情的键值对。",
+      "tags": [
+        "codex",
+        "ui-component",
+        "account-info"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:RateLimitWindowCard",
+      "type": "function",
+      "name": "RateLimitWindowCard",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        251,
+        300
+      ],
+      "summary": "速率限制窗口卡片子组件，展示单个时间窗口内的请求限制、已用和剩余额度及进度条。",
+      "tags": [
+        "codex",
+        "ui-component",
+        "rate-limit",
+        "progress"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:RateLimitWindowGrid",
+      "type": "function",
+      "name": "RateLimitWindowGrid",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        302,
+        319
+      ],
+      "summary": "速率限制窗口网格布局子组件，响应式排列多个 RateLimitWindowCard。",
+      "tags": [
+        "codex",
+        "ui-component",
+        "grid-layout",
+        "responsive"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:RateLimitGroupSection",
+      "type": "function",
+      "name": "RateLimitGroupSection",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        321,
+        369
+      ],
+      "summary": "速率限制分组区域子组件，按窗口类型分组展示速率限制信息。",
+      "tags": [
+        "codex",
+        "ui-component",
+        "rate-limit",
+        "grouping"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "type": "function",
+      "name": "CodexUsageView",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        371,
+        559
+      ],
+      "summary": "Codex 用量详情视图组件，聚合展示账户信息、速率限制窗口和用量统计。",
+      "tags": [
+        "codex",
+        "ui-component",
+        "usage-view",
+        "dashboard"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageLoader",
+      "type": "function",
+      "name": "CodexUsageLoader",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        561,
+        645
+      ],
+      "summary": "Codex 用量加载器组件，管理数据加载状态（加载中/成功/失败），获取数据后渲染 CodexUsageView。",
+      "tags": [
+        "codex",
+        "ui-component",
+        "loader",
+        "data-fetching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:openCodexUsageModal",
+      "type": "function",
+      "name": "openCodexUsageModal",
+      "filePath": "web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "lineRange": [
+        647,
+        673
+      ],
+      "summary": "导出函数，以编程方式打开 Codex 用量模态框，接收渠道数据和回调参数。",
+      "tags": [
+        "codex",
+        "modal",
+        "exported-function",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "function",
+      "name": "ColumnSelectorModal",
+      "filePath": "web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx",
+      "lineRange": [
+        24,
+        126
+      ],
+      "summary": "渠道表格列选择器，允许用户勾选/取消表格列，配置持久化到本地存储。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "column-selector",
+        "table-config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/EditChannelModal.jsx:type2secretPrompt",
+      "type": "function",
+      "name": "type2secretPrompt",
+      "filePath": "web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "lineRange": [
+        136,
+        160
+      ],
+      "summary": "根据渠道类型生成对应的密钥输入提示文案，引导用户正确填写 API 密钥。",
+      "tags": [
+        "channel-management",
+        "utility",
+        "key-prompt",
+        "localization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/EditChannelModal.jsx:EditChannelModal",
+      "type": "function",
+      "name": "EditChannelModal",
+      "filePath": "web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "lineRange": [
+        162,
+        3925
+      ],
+      "summary": "渠道编辑核心模态框（项目中最复杂的单文件组件之一），涵盖渠道基本信息、模型映射、多密钥管理、参数覆写、状态码风控、计费模型等完整的渠道配置功能。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "configuration",
+        "complex-component",
+        "crud"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/EditTagModal.jsx:EditTagModal",
+      "type": "function",
+      "name": "EditTagModal",
+      "filePath": "web/classic/src/components/table/channels/modals/EditTagModal.jsx",
+      "lineRange": [
+        59,
+        752
+      ],
+      "summary": "渠道标签编辑模态框，支持标签的增删改操作，包括名称、颜色、描述等属性的完整编辑功能。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "tag-management",
+        "crud"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ModelSelectModal.jsx:ModelSelectModal",
+      "type": "function",
+      "name": "ModelSelectModal",
+      "filePath": "web/classic/src/components/table/channels/modals/ModelSelectModal.jsx",
+      "lineRange": [
+        41,
+        466
+      ],
+      "summary": "模型选择模态框，展示可用模型列表，支持关键字搜索、渠道类型筛选和分页加载。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "model-selection",
+        "search",
+        "pagination"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/ModelTestModal.jsx:ModelTestModal",
+      "type": "function",
+      "name": "ModelTestModal",
+      "filePath": "web/classic/src/components/table/channels/modals/ModelTestModal.jsx",
+      "lineRange": [
+        37,
+        394
+      ],
+      "summary": "模型测试模态框，发起测试请求验证模型可用性，实时展示请求/响应和耗时统计。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "model-testing",
+        "validation",
+        "debugging"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/MultiKeyManageModal.jsx:MultiKeyManageModal",
+      "type": "function",
+      "name": "MultiKeyManageModal",
+      "filePath": "web/classic/src/components/table/channels/modals/MultiKeyManageModal.jsx",
+      "lineRange": [
+        53,
+        740
+      ],
+      "summary": "多渠道密钥管理模态框，支持为单个渠道配置多组 API 密钥，提供密钥轮询策略和优先级设置。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "key-management",
+        "multi-key",
+        "load-balancing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:parseMaybeJSON",
+      "type": "function",
+      "name": "parseMaybeJSON",
+      "filePath": "web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "lineRange": [
+        58,
+        69
+      ],
+      "summary": "尝试将字符串解析为 JSON 对象，用于处理 Ollama 接口返回的混合格式数据。",
+      "tags": [
+        "utility",
+        "json-parsing",
+        "ollama"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:resolveOllamaBaseUrl",
+      "type": "function",
+      "name": "resolveOllamaBaseUrl",
+      "filePath": "web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "lineRange": [
+        71,
+        99
+      ],
+      "summary": "解析和规范化 Ollama 服务的 Base URL，处理各种输入格式并去除尾部斜杠。",
+      "tags": [
+        "utility",
+        "url-resolution",
+        "ollama"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:normalizeModels",
+      "type": "function",
+      "name": "normalizeModels",
+      "filePath": "web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "lineRange": [
+        101,
+        160
+      ],
+      "summary": "将 Ollama 接口返回的原始模型数据标准化为统一的模型名称列表，去重并排序。",
+      "tags": [
+        "utility",
+        "data-normalization",
+        "ollama",
+        "model-list"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:OllamaModelModal",
+      "type": "function",
+      "name": "OllamaModelModal",
+      "filePath": "web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "lineRange": [
+        162,
+        776
+      ],
+      "summary": "Ollama 模型获取模态框，从指定 Ollama 服务端拉取可用模型列表，支持自定义 Base URL 和 JSON 格式化展示。",
+      "tags": [
+        "channel-management",
+        "modal",
+        "ollama",
+        "model-fetching"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsTabs.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsTabs.jsx:ChannelsTabs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "function:web/classic/src/components/table/channels/index.jsx:ChannelsPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/BatchTagModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/BatchTagModal.jsx:BatchTagModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx:filterByKeyword",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx:ChannelUpstreamUpdateModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:resolveRateLimitWindows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:formatDurationSeconds",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:getCodexUsageModalLayout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:formatAccountTypeLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:getAccountTypeTagColor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:resolveUsageStatusTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:AccountInfoValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:RateLimitWindowCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:RateLimitWindowGrid",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:RateLimitGroupSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:openCodexUsageModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/EditChannelModal.jsx:type2secretPrompt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/EditChannelModal.jsx:EditChannelModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditTagModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/EditTagModal.jsx:EditTagModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ModelSelectModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ModelSelectModal.jsx:ModelSelectModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ModelTestModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/ModelTestModal.jsx:ModelTestModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/MultiKeyManageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/MultiKeyManageModal.jsx:MultiKeyManageModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:parseMaybeJSON",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:resolveOllamaBaseUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:normalizeModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:OllamaModelModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsTabs.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsTabs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/ChannelsActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/ChannelsFilters.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/ChannelsTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/ChannelsTabs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/BatchTagModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/EditTagModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ModelTestModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/MultiKeyManageModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/hooks/channels/useChannelsData.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/common/modals/SecureVerificationModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/common/ui/JSONEditor.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ModelSelectModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/helpers/token.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useSecureVerification.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/services/secureVerification.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditTagModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ModelSelectModal.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ModelSelectModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ModelTestModal.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ModelTestModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/MultiKeyManageModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:openCodexUsageModal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/index.jsx:ChannelsPage",
+      "target": "function:web/classic/src/hooks/channels/useChannelsData.jsx:useChannelsData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/index.jsx:ChannelsPage",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/index.jsx:ChannelsPage",
+      "target": "function:web/classic/src/helpers/utils.jsx:createCardProPagination",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx:ChannelUpstreamUpdateModal",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/EditChannelModal.jsx:EditChannelModal",
+      "target": "function:web/classic/src/hooks/common/useSecureVerification.jsx:useSecureVerification",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ChannelsTabs.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/BatchTagModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/EditTagModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ModelTestModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/MultiKeyManageModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/index.jsx",
+      "target": "file:web/classic/src/components/table/channels/ChannelsTabs.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ModelSelectModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/ParamOverrideEditorModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/SingleModelSelectModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/statusCodeRiskGuard.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/EditChannelModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/modals/StatusCodeRiskGuardModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/modals/ColumnSelectorModal.jsx",
+      "target": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/EditChannelModal.jsx:EditChannelModal",
+      "target": "function:web/classic/src/components/table/channels/modals/EditChannelModal.jsx:type2secretPrompt",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx:ChannelUpstreamUpdateModal",
+      "target": "function:web/classic/src/components/table/channels/modals/ChannelUpstreamUpdateModal.jsx:filterByKeyword",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:OllamaModelModal",
+      "target": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:parseMaybeJSON",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:OllamaModelModal",
+      "target": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:resolveOllamaBaseUrl",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:OllamaModelModal",
+      "target": "function:web/classic/src/components/table/channels/modals/OllamaModelModal.jsx:normalizeModels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:resolveRateLimitWindows",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:formatDurationSeconds",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:getCodexUsageModalLayout",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:formatAccountTypeLabel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:getAccountTypeTagColor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:resolveUsageStatusTag",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:openCodexUsageModal",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageLoader",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageLoader",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:AccountInfoValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:RateLimitWindowCard",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:RateLimitWindowGrid",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:CodexUsageView",
+      "target": "function:web/classic/src/components/table/channels/modals/CodexUsageModal.jsx:RateLimitGroupSection",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

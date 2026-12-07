@@ -1,0 +1,114 @@
+{"ts":"2026-06-24T07:09:45.324Z","cmd":"goto","args":"http://localhost:3000/login?expired=true","origin":"http://localhost:3000/login?expired=true","durationMs":584,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:09:49.193Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/login?expired=true","durationMs":56,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:09:49.989Z","cmd":"console","args":"","origin":"http://localhost:3000/login?expired=true","durationMs":2,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:10:06.090Z","cmd":"console","args":"--level error","origin":"http://localhost:3000/login?expired=true","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:10:13.241Z","cmd":"eval","args":"window.location.href","origin":"http://localhost:3000/console","durationMs":1,"status":"error","hasCookies":false,"mode":"headed","error":"File not found: window.location.href"}
+{"ts":"2026-06-24T07:10:30.953Z","cmd":"eval","args":"window.location.pathname","origin":"http://localhost:3000/console","durationMs":1,"status":"error","hasCookies":false,"mode":"headed","error":"File not found: window.location.pathname"}
+{"ts":"2026-06-24T07:10:37.431Z","cmd":"eval","args":"window.location.href","origin":"http://localhost:3000/console","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"File not found: window.location.href"}
+{"ts":"2026-06-24T07:10:38.140Z","cmd":"network","args":"","origin":"http://localhost:3000/console","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:11:04.536Z","cmd":"eval","args":"localStorage.clear(); sessionStorage.clear();","origin":"http://localhost:3000/console","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"File not found: localStorage.clear(); sessionStorage.clear();"}
+{"ts":"2026-06-24T07:11:44.282Z","cmd":"status","args":"","origin":"http://127.0.0.1:34567/welcome","durationMs":5,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:11:48.248Z","cmd":"goto","args":"http://localhost:3000/login?expired=true","origin":"http://localhost:3000/login?expired=true","durationMs":508,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:11:51.798Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/console","durationMs":63,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:11:52.425Z","cmd":"console","args":"","origin":"http://localhost:3000/console","durationMs":2,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:12:09.257Z","cmd":"network","args":"","origin":"http://localhost:3000/console","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:12:09.965Z","cmd":"network","args":"","origin":"http://localhost:3000/console","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:19:02.604Z","cmd":"goto","args":"http://localhost:3000/login?expired=true","origin":"http://localhost:3000/login?expired=true","durationMs":139,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:19:18.642Z","cmd":"console","args":"","origin":"http://localhost:3000/login?expired=true","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:19:19.433Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/login?expired=true","durationMs":36,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:19:31.368Z","cmd":"network","args":"","origin":"http://localhost:3000/login?expired=true","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:49:53.925Z","cmd":"status","args":"","origin":"http://127.0.0.1:34567/welcome","durationMs":5,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:49:59.213Z","cmd":"goto","args":"http://localhost:3000","origin":"http://localhost:3000/","durationMs":545,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:50:02.280Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/","durationMs":43,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:50:08.144Z","cmd":"goto","args":"http://localhost:3000/","origin":"http://localhost:3000/","durationMs":85,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:50:10.217Z","cmd":"click","args":"@e3","origin":"http://localhost:3000/","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"Ref @e3 not found. Run 'snapshot' to get fresh refs."}
+{"ts":"2026-06-24T07:50:15.211Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/login?expired=true","durationMs":28,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:50:50.602Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/console","durationMs":34,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:50:55.483Z","cmd":"click","args":"@e13","origin":"http://localhost:3000/console","durationMs":49,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:50:58.561Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/console","durationMs":25,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:51:06.698Z","cmd":"screenshot","args":"","origin":"http://localhost:3000/console","durationMs":715,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:51:15.727Z","cmd":"console","args":"","origin":"http://localhost:3000/console","durationMs":2,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:52:30.422Z","cmd":"goto","args":"http://localhost:3000/console","origin":"http://localhost:3000/console","durationMs":372,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:52:33.490Z","cmd":"console","args":"","origin":"http://localhost:3000/login?expired=true","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:52:45.501Z","cmd":"goto","args":"http://localhost:3000/console","origin":"http://localhost:3000/console","durationMs":66,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:52:48.580Z","cmd":"console","args":"","origin":"http://localhost:3000/login?expired=true","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:53:03.582Z","cmd":"eval","args":"window.location.reload(true)","origin":"http://localhost:3000/login?expired=true","durationMs":1,"status":"error","hasCookies":false,"mode":"headed","error":"File not found: window.location.reload(true)"}
+{"ts":"2026-06-24T07:53:09.185Z","cmd":"goto","args":"http://localhost:3000/console?v=1782287589","origin":"http://localhost:3000/console?v=1782287589","durationMs":81,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:53:13.237Z","cmd":"console","args":"","origin":"http://localhost:3000/login?expired=true","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:53:31.143Z","cmd":"status","args":"","origin":"http://127.0.0.1:34567/welcome","durationMs":5,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:53:38.115Z","cmd":"goto","args":"http://localhost:3000/console","origin":"http://localhost:3000/console","durationMs":577,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:53:42.190Z","cmd":"console","args":"","origin":"http://localhost:3000/login?expired=true","durationMs":1,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:53:47.724Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/login?expired=true","durationMs":46,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:53:58.593Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/login?expired=true","durationMs":11,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:54:14.630Z","cmd":"screenshot","args":"","origin":"http://localhost:3000/console","durationMs":120,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:54:18.392Z","cmd":"snapshot","args":"","origin":"http://localhost:3000/console","durationMs":14,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:54:18.427Z","cmd":"console","args":"","origin":"http://localhost:3000/console","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:55:07.739Z","cmd":"goto","args":"http://localhost:3000/console","origin":"http://localhost:3000/console","durationMs":178,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T07:55:10.810Z","cmd":"console","args":"","origin":"http://localhost:3000/console","durationMs":0,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T08:14:08.941Z","cmd":"status","args":"","origin":"http://127.0.0.1:34567/welcome","durationMs":11,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T08:14:14.524Z","cmd":"goto","args":"http://localhost:3000/console","origin":"http://localhost:3000/console","durationMs":671,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-06-24T08:14:19.598Z","cmd":"console","args":"","origin":"http://localhost:3000/login?expired=true","durationMs":2,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-07-08T08:51:15.246Z","cmd":"status","args":"","origin":"about:blank","durationMs":16,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:51:22.164Z","cmd":"goto","args":"http://localhost:3001/","origin":"http://localhost:3001/","durationMs":1426,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:51:25.883Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3001/","durationMs":61,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:51:31.228Z","cmd":"click","args":"@e10","origin":"http://localhost:3001/sign-in","durationMs":228,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:51:34.325Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3001/sign-in","durationMs":26,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:51:55.351Z","cmd":"fill","args":"@e3 browsetest2026","origin":"http://localhost:3001/sign-in","durationMs":20,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:51:55.404Z","cmd":"fill","args":"@e4 Test123456","origin":"http://localhost:3001/sign-in","durationMs":16,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:51:55.495Z","cmd":"click","args":"@e7","origin":"http://localhost:3001/sign-in","durationMs":53,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:52:00.015Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3001/dashboard/overview","durationMs":55,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:52:05.309Z","cmd":"click","args":"@e21","origin":"http://localhost:3001/wallet","durationMs":215,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:52:11.061Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3001/wallet","durationMs":42,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:52:17.851Z","cmd":"click","args":"@e36","origin":"http://localhost:3001/wallet","durationMs":25,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:52:21.709Z","cmd":"snapshot","args":"-i -D","origin":"http://localhost:3001/wallet","durationMs":43,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T08:52:28.877Z","cmd":"snapshot","args":"-a -i -o /tmp/wallet-dropdown-fixed.png","origin":"http://localhost:3001/wallet","durationMs":111,"status":"error","hasCookies":false,"mode":"launched","error":"box: Error: strict mode violation: getByRole('link', { name: 'Home' }) resolved to 2 elements:\n    1) <a href=\"/\" aria-label=\"Go to home\" class=\"text-foreground inline-flex h-7 items-center gap-1.5 rounded-md px-1.5 text-sm font-medium transition-colors outline-none select-none hover:bg-accent focus…"}
+{"ts":"2026-07-08T08:52:33.398Z","cmd":"screenshot","args":"/tmp/wallet-dropdown-fixed.png","origin":"http://localhost:3001/wallet","durationMs":1348,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:25:09.890Z","cmd":"status","args":"","origin":"about:blank","durationMs":9,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:25:20.047Z","cmd":"goto","args":"http://localhost:3000/sign-in","origin":"http://localhost:3000/sign-in","durationMs":5331,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:25:24.030Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/setup","durationMs":88,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:13.328Z","cmd":"goto","args":"http://localhost:3000/sign-in","origin":"http://localhost:3000/sign-in","durationMs":994,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:18.556Z","cmd":"snapshot","args":"-i","origin":"about:blank","durationMs":365,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:23.370Z","cmd":"url","args":"","origin":"about:blank","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:23.411Z","cmd":"text","args":"","origin":"about:blank","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:28.987Z","cmd":"goto","args":"http://localhost:3000/","origin":"http://localhost:3000/","durationMs":314,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:33.460Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/setup","durationMs":24,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:41.735Z","cmd":"click","args":"@e2","origin":"http://localhost:3000/setup","durationMs":68,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:45.991Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/setup","durationMs":7,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:51.144Z","cmd":"fill","args":"@e2 admin","origin":"http://localhost:3000/setup","durationMs":12,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:51.195Z","cmd":"fill","args":"@e3 Admin123456","origin":"http://localhost:3000/setup","durationMs":13,"status":"error","hasCookies":false,"mode":"launched","error":"fill: Error: strict mode violation: getByRole('textbox', { name: 'Password' }) resolved to 2 elements:\n    1) <input value=\"\" type=\"password\" name=\"password\" id=\"_r_8_-form-item\" aria-invalid=\"false\" data-slot=\"form-control\" autocomplete=\"new-password\" data-form-root=\"form-_r_5_\" aria-describedby=\"_…"}
+{"ts":"2026-07-08T09:30:58.971Z","cmd":"fill","args":"@e3 Admin123456","origin":"http://localhost:3000/setup","durationMs":6,"status":"error","hasCookies":false,"mode":"launched","error":"fill: Error: strict mode violation: getByRole('textbox', { name: 'Password' }) resolved to 2 elements:\n    1) <input value=\"\" type=\"password\" name=\"password\" id=\"_r_8_-form-item\" aria-invalid=\"false\" data-slot=\"form-control\" autocomplete=\"new-password\" data-form-root=\"form-_r_5_\" aria-describedby=\"_…"}
+{"ts":"2026-07-08T09:30:59.016Z","cmd":"fill","args":"@e5 Admin123456","origin":"http://localhost:3000/setup","durationMs":12,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:30:59.088Z","cmd":"click","args":"@e8","origin":"http://localhost:3000/setup","durationMs":36,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:33.386Z","cmd":"goto","args":"http://localhost:3000/","origin":"http://localhost:3000/","durationMs":101,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:33.751Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/","durationMs":63,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:38.757Z","cmd":"click","args":"@e11","origin":"http://localhost:3000/sign-in","durationMs":37,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:42.988Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/sign-in","durationMs":7,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:47.641Z","cmd":"fill","args":"@e3 admin","origin":"http://localhost:3000/sign-in","durationMs":8,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:47.688Z","cmd":"fill","args":"@e4 Admin123456","origin":"http://localhost:3000/sign-in","durationMs":8,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:47.770Z","cmd":"click","args":"@e7","origin":"http://localhost:3000/sign-in","durationMs":40,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:53.040Z","cmd":"text","args":"","origin":"http://localhost:3000/dashboard/overview","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:58.433Z","cmd":"goto","args":"http://localhost:3000/wallet","origin":"http://localhost:3000/wallet","durationMs":54,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:31:58.488Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/wallet","durationMs":13,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:32:03.334Z","cmd":"wait","args":"--load","origin":"http://localhost:3000/wallet","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:32:05.410Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/wallet","durationMs":18,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:42:33.918Z","cmd":"goto","args":"http://localhost:3000/sign-in","origin":"http://localhost:3000/sign-in","durationMs":81,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:42:38.254Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/dashboard/overview","durationMs":100,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:42:38.391Z","cmd":"fill","args":"@e3 admin","origin":"http://localhost:3000/dashboard/overview","durationMs":30,"status":"error","hasCookies":false,"mode":"launched","error":"fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Go to home' })\u001b[22m\n\u001b[2m    - locator resolved to <a href=\"/\" aria-label=\"Go to home\" class=\"text-foreground in…"}
+{"ts":"2026-07-08T09:42:43.479Z","cmd":"goto","args":"http://localhost:3000/wallet","origin":"http://localhost:3000/wallet","durationMs":120,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:42:43.588Z","cmd":"wait","args":"--load","origin":"http://localhost:3000/wallet","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:42:45.680Z","cmd":"snapshot","args":"-i","origin":"http://localhost:3000/wallet","durationMs":43,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:42:53.623Z","cmd":"text","args":"","origin":"http://localhost:3000/wallet","durationMs":37,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:43:05.846Z","cmd":"text","args":"","origin":"http://localhost:3000/wallet","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:43:48.781Z","cmd":"reload","args":"","origin":"http://localhost:3000/wallet","durationMs":63,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:43:48.821Z","cmd":"wait","args":"--load","origin":"http://localhost:3000/wallet","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:43:50.867Z","cmd":"text","args":"","origin":"http://localhost:3000/wallet","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:43:56.445Z","cmd":"screenshot","args":"/tmp/wallet-page.png","origin":"http://localhost:3000/wallet","durationMs":1521,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:44:05.356Z","cmd":"console","args":"","origin":"http://localhost:3000/wallet","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:44:05.447Z","cmd":"snapshot","args":"","origin":"http://localhost:3000/wallet","durationMs":29,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:45:17.872Z","cmd":"js","args":"window.location.reload(true)","origin":"http://localhost:3000/wallet","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:47:53.289Z","cmd":"goto","args":"http://localhost:3000/wallet","origin":"http://localhost:3000/wallet","durationMs":2344,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:48:00.124Z","cmd":"wait","args":"--load","origin":"http://localhost:3000/sign-in?redirect=%2Fwallet","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:48:02.498Z","cmd":"text","args":"","origin":"http://localhost:3000/sign-in?redirect=%2Fwallet","durationMs":4,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:50:36.960Z","cmd":"text","args":"","origin":"http://localhost:3000/sign-in?redirect=%2Fwallet","durationMs":541,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:50:37.538Z","cmd":"text","args":"","origin":"http://localhost:3000/sign-in?redirect=%2Fwallet","durationMs":5,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-08T09:50:43.577Z","cmd":"url","args":"","origin":"http://localhost:3000/sign-in?redirect=%2Fwallet","durationMs":33,"status":"ok","hasCookies":false,"mode":"launched"}

@@ -1,0 +1,1111 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/ai-elements/shimmer.tsx",
+      "type": "file",
+      "name": "shimmer.tsx",
+      "filePath": "web/default/src/components/ai-elements/shimmer.tsx",
+      "summary": "骨架屏/闪烁加载占位组件，用于内容加载时的视觉占位，展现闪烁动画效果。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "skeleton",
+        "loading",
+        "placeholder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/shimmer.tsx:ShimmerComponent",
+      "type": "function",
+      "name": "ShimmerComponent",
+      "filePath": "web/default/src/components/ai-elements/shimmer.tsx",
+      "lineRange": [
+        35,
+        71
+      ],
+      "summary": "组件/函数：ShimmerComponent",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/sources.tsx",
+      "type": "file",
+      "name": "sources.tsx",
+      "filePath": "web/default/src/components/ai-elements/sources.tsx",
+      "summary": "信息来源展示组件，以折叠面板形式呈现 AI 回答的信息来源，包含触发按钮和内容区域。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "source-reference",
+        "search-results"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/sources.tsx:Sources",
+      "type": "function",
+      "name": "Sources",
+      "filePath": "web/default/src/components/ai-elements/sources.tsx",
+      "lineRange": [
+        33,
+        38
+      ],
+      "summary": "组件/函数：Sources",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/sources.tsx:SourcesTrigger",
+      "type": "function",
+      "name": "SourcesTrigger",
+      "filePath": "web/default/src/components/ai-elements/sources.tsx",
+      "lineRange": [
+        44,
+        66
+      ],
+      "summary": "触发器组件：SourcesTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/sources.tsx:SourcesContent",
+      "type": "function",
+      "name": "SourcesContent",
+      "filePath": "web/default/src/components/ai-elements/sources.tsx",
+      "lineRange": [
+        70,
+        82
+      ],
+      "summary": "内容区组件：SourcesContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/sources.tsx:Source",
+      "type": "function",
+      "name": "Source",
+      "filePath": "web/default/src/components/ai-elements/sources.tsx",
+      "lineRange": [
+        86,
+        101
+      ],
+      "summary": "组件/函数：Source",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/suggestion.tsx",
+      "type": "file",
+      "name": "suggestion.tsx",
+      "filePath": "web/default/src/components/ai-elements/suggestion.tsx",
+      "summary": "建议快捷回复组件，提供建议列表的横向滚动展示和单项操作按钮，用于引导用户后续对话方向。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "suggestion",
+        "quick-reply",
+        "scroll"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/suggestion.tsx:Suggestions",
+      "type": "function",
+      "name": "Suggestions",
+      "filePath": "web/default/src/components/ai-elements/suggestion.tsx",
+      "lineRange": [
+        28,
+        39
+      ],
+      "summary": "组件/函数：Suggestions",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/suggestion.tsx:Suggestion",
+      "type": "function",
+      "name": "Suggestion",
+      "filePath": "web/default/src/components/ai-elements/suggestion.tsx",
+      "lineRange": [
+        46,
+        71
+      ],
+      "summary": "组件/函数：Suggestion",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/task.tsx",
+      "type": "file",
+      "name": "task.tsx",
+      "filePath": "web/default/src/components/ai-elements/task.tsx",
+      "summary": "Agent 任务项组件，支持任务文件附件展示、折叠面板和内容区域，用于呈现 AI Agent 具体任务。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "task",
+        "agent-task",
+        "collapsible"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/task.tsx:TaskItemFile",
+      "type": "function",
+      "name": "TaskItemFile",
+      "filePath": "web/default/src/components/ai-elements/task.tsx",
+      "lineRange": [
+        32,
+        46
+      ],
+      "summary": "列表项组件：TaskItemFile",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/task.tsx:Task",
+      "type": "function",
+      "name": "Task",
+      "filePath": "web/default/src/components/ai-elements/task.tsx",
+      "lineRange": [
+        58,
+        64
+      ],
+      "summary": "组件/函数：Task",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/task.tsx:TaskTrigger",
+      "type": "function",
+      "name": "TaskTrigger",
+      "filePath": "web/default/src/components/ai-elements/task.tsx",
+      "lineRange": [
+        70,
+        91
+      ],
+      "summary": "触发器组件：TaskTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/task.tsx:TaskContent",
+      "type": "function",
+      "name": "TaskContent",
+      "filePath": "web/default/src/components/ai-elements/task.tsx",
+      "lineRange": [
+        95,
+        111
+      ],
+      "summary": "内容区组件：TaskContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/tool.tsx",
+      "type": "file",
+      "name": "tool.tsx",
+      "filePath": "web/default/src/components/ai-elements/tool.tsx",
+      "summary": "工具调用展示组件，可视化呈现 AI Agent 的工具调用过程，包括输入参数、输出结果和执行状态。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "tool-call",
+        "function-call",
+        "collapsible"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/tool.tsx:Tool",
+      "type": "function",
+      "name": "Tool",
+      "filePath": "web/default/src/components/ai-elements/tool.tsx",
+      "lineRange": [
+        50,
+        55
+      ],
+      "summary": "组件/函数：Tool",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/tool.tsx:getStatusBadge",
+      "type": "function",
+      "name": "getStatusBadge",
+      "filePath": "web/default/src/components/ai-elements/tool.tsx",
+      "lineRange": [
+        64,
+        91
+      ],
+      "summary": "组件/函数：getStatusBadge",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/tool.tsx:ToolHeader",
+      "type": "function",
+      "name": "ToolHeader",
+      "filePath": "web/default/src/components/ai-elements/tool.tsx",
+      "lineRange": [
+        93,
+        116
+      ],
+      "summary": "头部组件：ToolHeader",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/tool.tsx:ToolContent",
+      "type": "function",
+      "name": "ToolContent",
+      "filePath": "web/default/src/components/ai-elements/tool.tsx",
+      "lineRange": [
+        120,
+        128
+      ],
+      "summary": "内容区组件：ToolContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/tool.tsx:ToolInput",
+      "type": "function",
+      "name": "ToolInput",
+      "filePath": "web/default/src/components/ai-elements/tool.tsx",
+      "lineRange": [
+        134,
+        146
+      ],
+      "summary": "组件/函数：ToolInput",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/tool.tsx:ToolOutput",
+      "type": "function",
+      "name": "ToolOutput",
+      "filePath": "web/default/src/components/ai-elements/tool.tsx",
+      "lineRange": [
+        153,
+        191
+      ],
+      "summary": "组件/函数：ToolOutput",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/toolbar.tsx",
+      "type": "file",
+      "name": "toolbar.tsx",
+      "filePath": "web/default/src/components/ai-elements/toolbar.tsx",
+      "summary": "工具调用展示组件，可视化呈现 AI Agent 的工具调用过程，包括输入参数、输出结果和执行状态。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "tool-call",
+        "function-call",
+        "collapsible"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/toolbar.tsx:Toolbar",
+      "type": "function",
+      "name": "Toolbar",
+      "filePath": "web/default/src/components/ai-elements/toolbar.tsx",
+      "lineRange": [
+        25,
+        34
+      ],
+      "summary": "组件/函数：Toolbar",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "type": "file",
+      "name": "web-preview.tsx",
+      "filePath": "web/default/src/components/ai-elements/web-preview.tsx",
+      "summary": "网页预览组件，内嵌 iframe 显示 URL 内容，支持导航控制、URL 编辑和控制台日志输出展示。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "webview",
+        "preview",
+        "console"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreview",
+      "type": "function",
+      "name": "WebPreview",
+      "filePath": "web/default/src/components/ai-elements/web-preview.tsx",
+      "lineRange": [
+        69,
+        104
+      ],
+      "summary": "组件/函数：WebPreview",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewNavigation",
+      "type": "function",
+      "name": "WebPreviewNavigation",
+      "filePath": "web/default/src/components/ai-elements/web-preview.tsx",
+      "lineRange": [
+        108,
+        119
+      ],
+      "summary": "组件/函数：WebPreviewNavigation",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewNavigationButton",
+      "type": "function",
+      "name": "WebPreviewNavigationButton",
+      "filePath": "web/default/src/components/ai-elements/web-preview.tsx",
+      "lineRange": [
+        125,
+        153
+      ],
+      "summary": "按钮组件：WebPreviewNavigationButton",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "button"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewUrl",
+      "type": "function",
+      "name": "WebPreviewUrl",
+      "filePath": "web/default/src/components/ai-elements/web-preview.tsx",
+      "lineRange": [
+        157,
+        195
+      ],
+      "summary": "组件/函数：WebPreviewUrl",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewBody",
+      "type": "function",
+      "name": "WebPreviewBody",
+      "filePath": "web/default/src/components/ai-elements/web-preview.tsx",
+      "lineRange": [
+        201,
+        222
+      ],
+      "summary": "组件/函数：WebPreviewBody",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewConsole",
+      "type": "function",
+      "name": "WebPreviewConsole",
+      "filePath": "web/default/src/components/ai-elements/web-preview.tsx",
+      "lineRange": [
+        232,
+        296
+      ],
+      "summary": "组件/函数：WebPreviewConsole",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/animate-in-view.tsx",
+      "type": "file",
+      "name": "animate-in-view.tsx",
+      "filePath": "web/default/src/components/animate-in-view.tsx",
+      "summary": "滚动入场动画组件，当元素进入视口时触发渐入动画效果，支持自定义延迟和一次性触发。",
+      "tags": [
+        "react-component",
+        "animation",
+        "scroll",
+        "fade-in"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/animate-in-view.tsx:AnimateInView",
+      "type": "function",
+      "name": "AnimateInView",
+      "filePath": "web/default/src/components/animate-in-view.tsx",
+      "lineRange": [
+        32,
+        84
+      ],
+      "summary": "组件/函数：AnimateInView",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/auto-skeleton.tsx",
+      "type": "file",
+      "name": "auto-skeleton.tsx",
+      "filePath": "web/default/src/components/auto-skeleton.tsx",
+      "summary": "智能骨架屏组件，根据内容类型自动选择合适的骨架屏样式，支持查询和内容两种加载占位模式。",
+      "tags": [
+        "react-component",
+        "skeleton",
+        "loading",
+        "auto-detect"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/auto-skeleton.tsx:ContentSkeleton",
+      "type": "function",
+      "name": "ContentSkeleton",
+      "filePath": "web/default/src/components/auto-skeleton.tsx",
+      "lineRange": [
+        34,
+        54
+      ],
+      "summary": "内容区组件：ContentSkeleton",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/auto-skeleton.tsx:QuerySkeleton",
+      "type": "function",
+      "name": "QuerySkeleton",
+      "filePath": "web/default/src/components/auto-skeleton.tsx",
+      "lineRange": [
+        64,
+        83
+      ],
+      "summary": "组件/函数：QuerySkeleton",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/ai-elements/shimmer.tsx",
+      "target": "function:web/default/src/components/ai-elements/shimmer.tsx:ShimmerComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/shimmer.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "function:web/default/src/components/ai-elements/sources.tsx:Sources",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "function:web/default/src/components/ai-elements/sources.tsx:Sources",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "function:web/default/src/components/ai-elements/sources.tsx:SourcesTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "function:web/default/src/components/ai-elements/sources.tsx:SourcesTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "function:web/default/src/components/ai-elements/sources.tsx:SourcesContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "function:web/default/src/components/ai-elements/sources.tsx:SourcesContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "function:web/default/src/components/ai-elements/sources.tsx:Source",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "function:web/default/src/components/ai-elements/sources.tsx:Source",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/sources.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/suggestion.tsx",
+      "target": "function:web/default/src/components/ai-elements/suggestion.tsx:Suggestions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/suggestion.tsx",
+      "target": "function:web/default/src/components/ai-elements/suggestion.tsx:Suggestions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/suggestion.tsx",
+      "target": "function:web/default/src/components/ai-elements/suggestion.tsx:Suggestion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/suggestion.tsx",
+      "target": "function:web/default/src/components/ai-elements/suggestion.tsx:Suggestion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/suggestion.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/suggestion.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/suggestion.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "function:web/default/src/components/ai-elements/task.tsx:TaskItemFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "function:web/default/src/components/ai-elements/task.tsx:TaskItemFile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "function:web/default/src/components/ai-elements/task.tsx:Task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "function:web/default/src/components/ai-elements/task.tsx:Task",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "function:web/default/src/components/ai-elements/task.tsx:TaskTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "function:web/default/src/components/ai-elements/task.tsx:TaskTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "function:web/default/src/components/ai-elements/task.tsx:TaskContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "function:web/default/src/components/ai-elements/task.tsx:TaskContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/task.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:Tool",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:Tool",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:getStatusBadge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:ToolHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:ToolHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:ToolContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:ToolContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:ToolInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:ToolInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:ToolOutput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "function:web/default/src/components/ai-elements/tool.tsx:ToolOutput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "file:web/default/src/components/ui/badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/tool.tsx",
+      "target": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/toolbar.tsx",
+      "target": "function:web/default/src/components/ai-elements/toolbar.tsx:Toolbar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/toolbar.tsx",
+      "target": "function:web/default/src/components/ai-elements/toolbar.tsx:Toolbar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/toolbar.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreview",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreview",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewNavigation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewNavigation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewNavigationButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewNavigationButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewUrl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewBody",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewConsole",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "function:web/default/src/components/ai-elements/web-preview.tsx:WebPreviewConsole",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "file:web/default/src/lib/dayjs.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/web-preview.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/animate-in-view.tsx",
+      "target": "function:web/default/src/components/animate-in-view.tsx:AnimateInView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/animate-in-view.tsx",
+      "target": "function:web/default/src/components/animate-in-view.tsx:AnimateInView",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/animate-in-view.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/auto-skeleton.tsx",
+      "target": "function:web/default/src/components/auto-skeleton.tsx:ContentSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/auto-skeleton.tsx",
+      "target": "function:web/default/src/components/auto-skeleton.tsx:ContentSkeleton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/auto-skeleton.tsx",
+      "target": "function:web/default/src/components/auto-skeleton.tsx:QuerySkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/auto-skeleton.tsx",
+      "target": "function:web/default/src/components/auto-skeleton.tsx:QuerySkeleton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/auto-skeleton.tsx",
+      "target": "file:web/default/src/components/error-state.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/auto-skeleton.tsx",
+      "target": "file:web/default/src/lib/theme-radius.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/auto-skeleton.tsx",
+      "target": "file:web/default/src/components/error-state.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

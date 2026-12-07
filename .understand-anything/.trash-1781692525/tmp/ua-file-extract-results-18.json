@@ -1,0 +1,4396 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 35,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "web/default/src/components/ui/tooltip.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 72,
+      "functions": [
+        {
+          "name": "TooltipProvider",
+          "startLine": 22,
+          "endLine": 33,
+          "params": [
+            "{\n  delay = 0,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "Tooltip",
+          "startLine": 35,
+          "endLine": 37,
+          "params": [
+            "{ ...props }"
+          ]
+        },
+        {
+          "name": "TooltipTrigger",
+          "startLine": 39,
+          "endLine": 41,
+          "params": [
+            "{ ...props }"
+          ]
+        },
+        {
+          "name": "TooltipContent",
+          "startLine": 43,
+          "endLine": 79,
+          "params": [
+            "{\n  className,\n  side = 'top',\n  sideOffset = 4,\n  align = 'center',\n  alignOffset = 0,\n  children,\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Tooltip",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "TooltipTrigger",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "TooltipContent",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "TooltipProvider",
+          "line": 81,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TooltipContent",
+          "callee": "cn",
+          "lineNumber": 67
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/config/fonts.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 33,
+      "exports": [
+        {
+          "name": "fonts",
+          "line": 37,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/context/direction-provider.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 79,
+      "nonEmptyLines": 65,
+      "functions": [
+        {
+          "name": "DirectionProvider",
+          "startLine": 38,
+          "endLine": 70,
+          "params": [
+            "{ children }"
+          ]
+        },
+        {
+          "name": "useDirection",
+          "startLine": 73,
+          "endLine": 79,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DirectionProvider",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "useDirection",
+          "line": 73,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DirectionProvider",
+          "callee": "useState",
+          "lineNumber": 39
+        },
+        {
+          "caller": "DirectionProvider",
+          "callee": "getCookie",
+          "lineNumber": 40
+        },
+        {
+          "caller": "DirectionProvider",
+          "callee": "useEffect",
+          "lineNumber": 43
+        },
+        {
+          "caller": "DirectionProvider",
+          "callee": "htmlElement.setAttribute",
+          "lineNumber": 45
+        },
+        {
+          "caller": "setDir",
+          "callee": "_setDir",
+          "lineNumber": 49
+        },
+        {
+          "caller": "setDir",
+          "callee": "setCookie",
+          "lineNumber": 50
+        },
+        {
+          "caller": "resetDir",
+          "callee": "_setDir",
+          "lineNumber": 54
+        },
+        {
+          "caller": "resetDir",
+          "callee": "removeCookie",
+          "lineNumber": 55
+        },
+        {
+          "caller": "useDirection",
+          "callee": "useContext",
+          "lineNumber": 74
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/context/font-provider.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 76,
+      "nonEmptyLines": 61,
+      "functions": [
+        {
+          "name": "FontProvider",
+          "startLine": 36,
+          "endLine": 67,
+          "params": [
+            "{ children }"
+          ]
+        },
+        {
+          "name": "useFont",
+          "startLine": 70,
+          "endLine": 76,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "FontProvider",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "useFont",
+          "line": 70,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FontProvider",
+          "callee": "useState",
+          "lineNumber": 37
+        },
+        {
+          "caller": "FontProvider",
+          "callee": "getCookie",
+          "lineNumber": 38
+        },
+        {
+          "caller": "FontProvider",
+          "callee": "fonts.includes",
+          "lineNumber": 39
+        },
+        {
+          "caller": "FontProvider",
+          "callee": "useEffect",
+          "lineNumber": 42
+        },
+        {
+          "caller": "applyFont",
+          "callee": "root.classList.forEach",
+          "lineNumber": 45
+        },
+        {
+          "caller": "applyFont",
+          "callee": "cls.startsWith",
+          "lineNumber": 46
+        },
+        {
+          "caller": "applyFont",
+          "callee": "root.classList.remove",
+          "lineNumber": 46
+        },
+        {
+          "caller": "applyFont",
+          "callee": "root.classList.add",
+          "lineNumber": 48
+        },
+        {
+          "caller": "FontProvider",
+          "callee": "applyFont",
+          "lineNumber": 51
+        },
+        {
+          "caller": "setFont",
+          "callee": "setCookie",
+          "lineNumber": 55
+        },
+        {
+          "caller": "setFont",
+          "callee": "_setFont",
+          "lineNumber": 56
+        },
+        {
+          "caller": "resetFont",
+          "callee": "removeCookie",
+          "lineNumber": 60
+        },
+        {
+          "caller": "resetFont",
+          "callee": "_setFont",
+          "lineNumber": 61
+        },
+        {
+          "caller": "useFont",
+          "callee": "useContext",
+          "lineNumber": 71
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/context/layout-provider.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 103,
+      "nonEmptyLines": 83,
+      "functions": [
+        {
+          "name": "LayoutProvider",
+          "startLine": 52,
+          "endLine": 93,
+          "params": [
+            "{ children }"
+          ]
+        },
+        {
+          "name": "useLayout",
+          "startLine": 97,
+          "endLine": 103,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "LayoutProvider",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "useLayout",
+          "line": 97,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LayoutProvider",
+          "callee": "useState",
+          "lineNumber": 53
+        },
+        {
+          "caller": "LayoutProvider",
+          "callee": "getCookie",
+          "lineNumber": 54
+        },
+        {
+          "caller": "LayoutProvider",
+          "callee": "useState",
+          "lineNumber": 58
+        },
+        {
+          "caller": "LayoutProvider",
+          "callee": "getCookie",
+          "lineNumber": 59
+        },
+        {
+          "caller": "setCollapsible",
+          "callee": "_setCollapsible",
+          "lineNumber": 64
+        },
+        {
+          "caller": "setCollapsible",
+          "callee": "setCookie",
+          "lineNumber": 65
+        },
+        {
+          "caller": "setVariant",
+          "callee": "_setVariant",
+          "lineNumber": 73
+        },
+        {
+          "caller": "setVariant",
+          "callee": "setCookie",
+          "lineNumber": 74
+        },
+        {
+          "caller": "resetLayout",
+          "callee": "setCollapsible",
+          "lineNumber": 78
+        },
+        {
+          "caller": "resetLayout",
+          "callee": "setVariant",
+          "lineNumber": 79
+        },
+        {
+          "caller": "useLayout",
+          "callee": "useContext",
+          "lineNumber": 98
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/context/search-provider.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "SearchProvider",
+          "startLine": 33,
+          "endLine": 53,
+          "params": [
+            "{ children }"
+          ]
+        },
+        {
+          "name": "useSearch",
+          "startLine": 56,
+          "endLine": 64,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SearchProvider",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "useSearch",
+          "line": 56,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SearchProvider",
+          "callee": "useState",
+          "lineNumber": 34
+        },
+        {
+          "caller": "SearchProvider",
+          "callee": "useEffect",
+          "lineNumber": 36
+        },
+        {
+          "caller": "down",
+          "callee": "e.preventDefault",
+          "lineNumber": 39
+        },
+        {
+          "caller": "down",
+          "callee": "setOpen",
+          "lineNumber": 40
+        },
+        {
+          "caller": "SearchProvider",
+          "callee": "document.addEventListener",
+          "lineNumber": 43
+        },
+        {
+          "caller": "SearchProvider",
+          "callee": "document.removeEventListener",
+          "lineNumber": 44
+        },
+        {
+          "caller": "useSearch",
+          "callee": "useContext",
+          "lineNumber": 57
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/context/theme-customization-provider.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 261,
+      "nonEmptyLines": 236,
+      "functions": [
+        {
+          "name": "readCookie",
+          "startLine": 47,
+          "endLine": 54,
+          "params": [
+            "name",
+            "allowed",
+            "fallback"
+          ]
+        },
+        {
+          "name": "applyAttribute",
+          "startLine": 56,
+          "endLine": 65,
+          "params": [
+            "name",
+            "value"
+          ]
+        },
+        {
+          "name": "ThemeCustomizationProvider",
+          "startLine": 96,
+          "endLine": 256,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "useThemeCustomization",
+          "startLine": 259,
+          "endLine": 261,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ThemeCustomizationProvider",
+          "line": 96,
+          "isDefault": false
+        },
+        {
+          "name": "useThemeCustomization",
+          "line": 259,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "readCookie",
+          "callee": "getCookie",
+          "lineNumber": 52
+        },
+        {
+          "caller": "readCookie",
+          "callee": "allowed.has",
+          "lineNumber": 53
+        },
+        {
+          "caller": "applyAttribute",
+          "callee": "body.removeAttribute",
+          "lineNumber": 61
+        },
+        {
+          "caller": "applyAttribute",
+          "callee": "body.setAttribute",
+          "lineNumber": 63
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useState",
+          "lineNumber": 99
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "readCookie",
+          "lineNumber": 100
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useState",
+          "lineNumber": 106
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "readCookie",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useState",
+          "lineNumber": 113
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "readCookie",
+          "lineNumber": 114
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useState",
+          "lineNumber": 120
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "readCookie",
+          "lineNumber": 121
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useState",
+          "lineNumber": 127
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "readCookie",
+          "lineNumber": 128
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useEffect",
+          "lineNumber": 137
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "applyAttribute",
+          "lineNumber": 138
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useEffect",
+          "lineNumber": 150
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "applyAttribute",
+          "lineNumber": 151
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "resolveThemeFont",
+          "lineNumber": 151
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useEffect",
+          "lineNumber": 154
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "applyAttribute",
+          "lineNumber": 155
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useEffect",
+          "lineNumber": 161
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "applyAttribute",
+          "lineNumber": 162
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useEffect",
+          "lineNumber": 168
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "applyAttribute",
+          "lineNumber": 169
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useCallback",
+          "lineNumber": 172
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "_setPreset",
+          "lineNumber": 173
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "removeCookie",
+          "lineNumber": 175
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setCookie",
+          "lineNumber": 177
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useCallback",
+          "lineNumber": 181
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "_setFont",
+          "lineNumber": 182
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "removeCookie",
+          "lineNumber": 184
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setCookie",
+          "lineNumber": 186
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useCallback",
+          "lineNumber": 190
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "_setRadius",
+          "lineNumber": 191
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "removeCookie",
+          "lineNumber": 193
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setCookie",
+          "lineNumber": 195
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useCallback",
+          "lineNumber": 199
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "_setScale",
+          "lineNumber": 200
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "removeCookie",
+          "lineNumber": 202
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setCookie",
+          "lineNumber": 204
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useCallback",
+          "lineNumber": 208
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "_setContentLayout",
+          "lineNumber": 209
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "removeCookie",
+          "lineNumber": 211
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setCookie",
+          "lineNumber": 213
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useCallback",
+          "lineNumber": 217
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setPreset",
+          "lineNumber": 218
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setFont",
+          "lineNumber": 219
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setRadius",
+          "lineNumber": 220
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setScale",
+          "lineNumber": 221
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "setContentLayout",
+          "lineNumber": 222
+        },
+        {
+          "caller": "ThemeCustomizationProvider",
+          "callee": "useMemo",
+          "lineNumber": 225
+        },
+        {
+          "caller": "useThemeCustomization",
+          "callee": "useContext",
+          "lineNumber": 260
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/context/theme-provider.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 146,
+      "nonEmptyLines": 120,
+      "functions": [
+        {
+          "name": "getSystemTheme",
+          "startLine": 61,
+          "endLine": 66,
+          "params": []
+        },
+        {
+          "name": "resolveTheme",
+          "startLine": 68,
+          "endLine": 70,
+          "params": [
+            "theme"
+          ]
+        },
+        {
+          "name": "getStoredTheme",
+          "startLine": 72,
+          "endLine": 75,
+          "params": [
+            "storageKey",
+            "fallback"
+          ]
+        },
+        {
+          "name": "ThemeProvider",
+          "startLine": 77,
+          "endLine": 137,
+          "params": [
+            "{\n  children,\n  defaultTheme = DEFAULT_THEME,\n  storageKey = THEME_COOKIE_NAME,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "useTheme",
+          "startLine": 140,
+          "endLine": 146,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ThemeProvider",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "useTheme",
+          "line": 140,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getSystemTheme",
+          "callee": "window.matchMedia",
+          "lineNumber": 63
+        },
+        {
+          "caller": "resolveTheme",
+          "callee": "getSystemTheme",
+          "lineNumber": 69
+        },
+        {
+          "caller": "getStoredTheme",
+          "callee": "getCookie",
+          "lineNumber": 73
+        },
+        {
+          "caller": "getStoredTheme",
+          "callee": "THEMES.has",
+          "lineNumber": 74
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "useState",
+          "lineNumber": 83
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "getStoredTheme",
+          "lineNumber": 84
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "useState",
+          "lineNumber": 86
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "resolveTheme",
+          "lineNumber": 87
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "getStoredTheme",
+          "lineNumber": 87
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "useEffect",
+          "lineNumber": 90
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "window.matchMedia",
+          "lineNumber": 92
+        },
+        {
+          "caller": "applyTheme",
+          "callee": "getSystemTheme",
+          "lineNumber": 95
+        },
+        {
+          "caller": "applyTheme",
+          "callee": "root.classList.remove",
+          "lineNumber": 96
+        },
+        {
+          "caller": "applyTheme",
+          "callee": "root.classList.add",
+          "lineNumber": 97
+        },
+        {
+          "caller": "applyTheme",
+          "callee": "setResolvedTheme",
+          "lineNumber": 98
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "applyTheme",
+          "lineNumber": 101
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "mediaQuery.addEventListener",
+          "lineNumber": 103
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "mediaQuery.removeEventListener",
+          "lineNumber": 105
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "useCallback",
+          "lineNumber": 108
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "setCookie",
+          "lineNumber": 110
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "_setTheme",
+          "lineNumber": 111
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "useCallback",
+          "lineNumber": 116
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "removeCookie",
+          "lineNumber": 117
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "_setTheme",
+          "lineNumber": 118
+        },
+        {
+          "caller": "ThemeProvider",
+          "callee": "useMemo",
+          "lineNumber": 121
+        },
+        {
+          "caller": "useTheme",
+          "callee": "useContext",
+          "lineNumber": 141
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/about/api.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 20,
+      "functions": [
+        {
+          "name": "getAboutContent",
+          "startLine": 22,
+          "endLine": 25,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "getAboutContent",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getAboutContent",
+          "callee": "await api.get",
+          "lineNumber": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/about/index.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 186,
+      "nonEmptyLines": 172,
+      "functions": [
+        {
+          "name": "isValidUrl",
+          "startLine": 27,
+          "endLine": 34,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "isLikelyHtml",
+          "startLine": 36,
+          "endLine": 38,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "EmptyAboutState",
+          "startLine": 40,
+          "endLine": 123,
+          "params": []
+        },
+        {
+          "name": "About",
+          "startLine": 125,
+          "endLine": 186,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "About",
+          "line": 125,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isLikelyHtml",
+          "callee": "/<\\/?[a-z][\\s\\S]*>/i.test",
+          "lineNumber": 37
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "useTranslation",
+          "lineNumber": 41
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "new Date().getFullYear",
+          "lineNumber": 42
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 51
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 53
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 60
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 67
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 77
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 86
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 88
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 95
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 104
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 108
+        },
+        {
+          "caller": "EmptyAboutState",
+          "callee": "t",
+          "lineNumber": 115
+        },
+        {
+          "caller": "About",
+          "callee": "useTranslation",
+          "lineNumber": 126
+        },
+        {
+          "caller": "About",
+          "callee": "useQuery",
+          "lineNumber": 127
+        },
+        {
+          "caller": "About",
+          "callee": "data?.data?.trim",
+          "lineNumber": 132
+        },
+        {
+          "caller": "About",
+          "callee": "isValidUrl",
+          "lineNumber": 134
+        },
+        {
+          "caller": "About",
+          "callee": "isLikelyHtml",
+          "lineNumber": 135
+        },
+        {
+          "caller": "About",
+          "callee": "t",
+          "lineNumber": 164
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/about/types.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 19,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/api.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 135,
+      "nonEmptyLines": 116,
+      "functions": [
+        {
+          "name": "login",
+          "startLine": 38,
+          "endLine": 48,
+          "params": [
+            "payload"
+          ]
+        },
+        {
+          "name": "login2fa",
+          "startLine": 51,
+          "endLine": 54,
+          "params": [
+            "payload"
+          ]
+        },
+        {
+          "name": "logout",
+          "startLine": 57,
+          "endLine": 60,
+          "params": []
+        },
+        {
+          "name": "sendPasswordResetEmail",
+          "startLine": 67,
+          "endLine": 75,
+          "params": [
+            "email",
+            "turnstile"
+          ]
+        },
+        {
+          "name": "githubOAuthStart",
+          "startLine": 82,
+          "endLine": 85,
+          "params": [
+            "clientId",
+            "state"
+          ]
+        },
+        {
+          "name": "getOAuthState",
+          "startLine": 88,
+          "endLine": 94,
+          "params": []
+        },
+        {
+          "name": "wechatLoginByCode",
+          "startLine": 97,
+          "endLine": 100,
+          "params": [
+            "code"
+          ]
+        },
+        {
+          "name": "register",
+          "startLine": 107,
+          "endLine": 112,
+          "params": [
+            "payload"
+          ]
+        },
+        {
+          "name": "sendEmailVerification",
+          "startLine": 115,
+          "endLine": 123,
+          "params": [
+            "email",
+            "turnstile"
+          ]
+        },
+        {
+          "name": "bindEmail",
+          "startLine": 126,
+          "endLine": 135,
+          "params": [
+            "email",
+            "code"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "login",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "login2fa",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "logout",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "sendPasswordResetEmail",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "githubOAuthStart",
+          "line": 82,
+          "isDefault": false
+        },
+        {
+          "name": "getOAuthState",
+          "line": 88,
+          "isDefault": false
+        },
+        {
+          "name": "wechatLoginByCode",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "register",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "sendEmailVerification",
+          "line": 115,
+          "isDefault": false
+        },
+        {
+          "name": "bindEmail",
+          "line": 126,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "login",
+          "callee": "await api.post",
+          "lineNumber": 40
+        },
+        {
+          "caller": "login2fa",
+          "callee": "await api.post",
+          "lineNumber": 52
+        },
+        {
+          "caller": "logout",
+          "callee": "api.get",
+          "lineNumber": 58
+        },
+        {
+          "caller": "sendPasswordResetEmail",
+          "callee": "api.get",
+          "lineNumber": 71
+        },
+        {
+          "caller": "githubOAuthStart",
+          "callee": "window.open",
+          "lineNumber": 84
+        },
+        {
+          "caller": "getOAuthState",
+          "callee": "localStorage.getItem",
+          "lineNumber": 90
+        },
+        {
+          "caller": "getOAuthState",
+          "callee": "api.get",
+          "lineNumber": 91
+        },
+        {
+          "caller": "wechatLoginByCode",
+          "callee": "api.get",
+          "lineNumber": 98
+        },
+        {
+          "caller": "register",
+          "callee": "api.post",
+          "lineNumber": 108
+        },
+        {
+          "caller": "sendEmailVerification",
+          "callee": "api.get",
+          "lineNumber": 119
+        },
+        {
+          "caller": "bindEmail",
+          "callee": "api.post",
+          "lineNumber": 130
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 10,
+        "functionCount": 10,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/auth-layout.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 62,
+      "nonEmptyLines": 55,
+      "functions": [
+        {
+          "name": "AuthLayout",
+          "startLine": 28,
+          "endLine": 62,
+          "params": [
+            "{ children }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AuthLayout",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AuthLayout",
+          "callee": "useTranslation",
+          "lineNumber": 29
+        },
+        {
+          "caller": "AuthLayout",
+          "callee": "useSystemConfig",
+          "lineNumber": 30
+        },
+        {
+          "caller": "AuthLayout",
+          "callee": "t",
+          "lineNumber": 44
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/components/legal-consent.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 95,
+      "nonEmptyLines": 86,
+      "functions": [
+        {
+          "name": "LegalConsent",
+          "startLine": 32,
+          "endLine": 95,
+          "params": [
+            "{\n  status,\n  checked,\n  onCheckedChange,\n  className,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "LegalConsent",
+          "line": 32,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LegalConsent",
+          "callee": "useTranslation",
+          "lineNumber": 38
+        },
+        {
+          "caller": "LegalConsent",
+          "callee": "Boolean",
+          "lineNumber": 39
+        },
+        {
+          "caller": "LegalConsent",
+          "callee": "Boolean",
+          "lineNumber": 40
+        },
+        {
+          "caller": "handleChange",
+          "callee": "onCheckedChange",
+          "lineNumber": 47
+        },
+        {
+          "caller": "LegalConsent",
+          "callee": "cn",
+          "lineNumber": 52
+        },
+        {
+          "caller": "LegalConsent",
+          "callee": "t",
+          "lineNumber": 68
+        },
+        {
+          "caller": "LegalConsent",
+          "callee": "t",
+          "lineNumber": 76
+        },
+        {
+          "caller": "LegalConsent",
+          "callee": "t",
+          "lineNumber": 87
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/components/oauth-callback-screen.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 124,
+      "nonEmptyLines": 110,
+      "functions": [
+        {
+          "name": "OAuthCallbackScreen",
+          "startLine": 58,
+          "endLine": 124,
+          "params": [
+            "{\n  provider,\n  mode,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OAuthCallbackScreen",
+          "line": 58,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "useTranslation",
+          "lineNumber": 62
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "useMemo",
+          "lineNumber": 63
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "provider?.toLowerCase",
+          "lineNumber": 64
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "t",
+          "lineNumber": 73
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "t",
+          "lineNumber": 77
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "t",
+          "lineNumber": 78
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "t",
+          "lineNumber": 81
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "t",
+          "lineNumber": 82
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "t",
+          "lineNumber": 85
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "t",
+          "lineNumber": 88
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "t",
+          "lineNumber": 112
+        },
+        {
+          "caller": "OAuthCallbackScreen",
+          "callee": "t",
+          "lineNumber": 116
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/components/oauth-providers.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 170,
+      "nonEmptyLines": 152,
+      "functions": [
+        {
+          "name": "OAuthProviders",
+          "startLine": 48,
+          "endLine": 170,
+          "params": [
+            "{\n  status,\n  disabled = false,\n  className,\n  onWeChatLogin,\n  isWeChatLoading = false,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OAuthProviders",
+          "line": 48,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OAuthProviders",
+          "callee": "useTranslation",
+          "lineNumber": 55
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "useOAuthLogin",
+          "lineNumber": 66
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "providerButtons.push",
+          "lineNumber": 71
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "t",
+          "lineNumber": 73
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "providerButtons.push",
+          "lineNumber": 81
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "t",
+          "lineNumber": 83
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "providerButtons.push",
+          "lineNumber": 91
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "t",
+          "lineNumber": 93
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "providerButtons.push",
+          "lineNumber": 100
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "t",
+          "lineNumber": 102
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "providerButtons.push",
+          "lineNumber": 108
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "t",
+          "lineNumber": 110
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "providerButtons.push",
+          "lineNumber": 117
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "t",
+          "lineNumber": 119
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "providerButtons.push",
+          "lineNumber": 128
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "t",
+          "lineNumber": 130
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "handleCustomOAuthLogin",
+          "lineNumber": 131
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "cn",
+          "lineNumber": 139
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "t",
+          "lineNumber": 146
+        },
+        {
+          "caller": "OAuthProviders",
+          "callee": "providerButtons.map",
+          "lineNumber": 152
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/components/terms-footer.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 92,
+      "nonEmptyLines": 80,
+      "functions": [
+        {
+          "name": "TermsFooter",
+          "startLine": 29,
+          "endLine": 92,
+          "params": [
+            "{\n  variant = 'sign-in',\n  className,\n  status,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "TermsFooter",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TermsFooter",
+          "callee": "useTranslation",
+          "lineNumber": 34
+        },
+        {
+          "caller": "TermsFooter",
+          "callee": "Boolean",
+          "lineNumber": 40
+        },
+        {
+          "caller": "TermsFooter",
+          "callee": "Boolean",
+          "lineNumber": 41
+        },
+        {
+          "caller": "TermsFooter",
+          "callee": "[\n          hasUserAgreement ? agreementLink : null,\n          hasPrivacyPolicy ? privacyLink : null,\n        ].filter",
+          "lineNumber": 58
+        },
+        {
+          "caller": "TermsFooter",
+          "callee": "cn",
+          "lineNumber": 67
+        },
+        {
+          "caller": "TermsFooter",
+          "callee": "t",
+          "lineNumber": 80
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/constants.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 66,
+      "exports": [
+        {
+          "name": "loginFormSchema",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "registerFormSchema",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "forgotPasswordFormSchema",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "otpFormSchema",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "PASSWORD_MIN_LENGTH",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "PASSWORD_MAX_LENGTH",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "OTP_LENGTH",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "BACKUP_CODE_LENGTH",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "BACKUP_CODE_REGEX",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "OTP_REGEX",
+          "line": 68,
+          "isDefault": false
+        },
+        {
+          "name": "EMAIL_VERIFICATION_COUNTDOWN",
+          "line": 74,
+          "isDefault": false
+        },
+        {
+          "name": "PASSWORD_RESET_COUNTDOWN",
+          "line": 75,
+          "isDefault": false
+        },
+        {
+          "name": "OAUTH_BIND_STORAGE_KEY",
+          "line": 81,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 13,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/forgot-password/components/forgot-password-form.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 135,
+      "nonEmptyLines": 123,
+      "functions": [
+        {
+          "name": "ForgotPasswordForm",
+          "startLine": 46,
+          "endLine": 135,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ForgotPasswordForm",
+          "line": 46,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "useTranslation",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "useState",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "useTurnstile",
+          "lineNumber": 59
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "useCountdown",
+          "lineNumber": 64
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "useForm",
+          "lineNumber": 66
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "zodResolver",
+          "lineNumber": 67
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "Boolean",
+          "lineNumber": 70
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "validateTurnstile",
+          "lineNumber": 73
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 75
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "sendPasswordResetEmail",
+          "lineNumber": 77
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "form.reset",
+          "lineNumber": 79
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "startCountdown",
+          "lineNumber": 80
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "toast.success",
+          "lineNumber": 81
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "t",
+          "lineNumber": 81
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "toast.error",
+          "lineNumber": 83
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "t",
+          "lineNumber": 83
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 88
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "form.handleSubmit",
+          "lineNumber": 95
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "cn",
+          "lineNumber": 96
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "t",
+          "lineNumber": 119
+        },
+        {
+          "caller": "ForgotPasswordForm",
+          "callee": "t",
+          "lineNumber": 120
+        }
+      ],
+      "metrics": {
+        "importCount": 9,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/forgot-password/index.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 48,
+      "functions": [
+        {
+          "name": "ForgotPassword",
+          "startLine": 24,
+          "endLine": 54,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ForgotPassword",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ForgotPassword",
+          "callee": "useTranslation",
+          "lineNumber": 25
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "t",
+          "lineNumber": 31
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "t",
+          "lineNumber": 34
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "t",
+          "lineNumber": 39
+        },
+        {
+          "caller": "ForgotPassword",
+          "callee": "t",
+          "lineNumber": 44
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 120,
+      "nonEmptyLines": 103,
+      "functions": [
+        {
+          "name": "getSavedLanguage",
+          "startLine": 26,
+          "endLine": 42,
+          "params": [
+            "user"
+          ]
+        },
+        {
+          "name": "useAuthRedirect",
+          "startLine": 47,
+          "endLine": 120,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "useAuthRedirect",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getSavedLanguage",
+          "callee": "JSON.parse",
+          "lineNumber": 37
+        },
+        {
+          "caller": "useAuthRedirect",
+          "callee": "useNavigate",
+          "lineNumber": 48
+        },
+        {
+          "caller": "useAuthRedirect",
+          "callee": "useAuthStore",
+          "lineNumber": 49
+        },
+        {
+          "caller": "handleLoginSuccess",
+          "callee": "saveUserId",
+          "lineNumber": 62
+        },
+        {
+          "caller": "handleLoginSuccess",
+          "callee": "getSelf",
+          "lineNumber": 67
+        },
+        {
+          "caller": "handleLoginSuccess",
+          "callee": "auth.setUser",
+          "lineNumber": 70
+        },
+        {
+          "caller": "handleLoginSuccess",
+          "callee": "saveUserId",
+          "lineNumber": 74
+        },
+        {
+          "caller": "handleLoginSuccess",
+          "callee": "getSavedLanguage",
+          "lineNumber": 78
+        },
+        {
+          "caller": "handleLoginSuccess",
+          "callee": "i18n.changeLanguage",
+          "lineNumber": 80
+        },
+        {
+          "caller": "handleLoginSuccess",
+          "callee": "console.error",
+          "lineNumber": 85
+        },
+        {
+          "caller": "handleLoginSuccess",
+          "callee": "navigate",
+          "lineNumber": 90
+        },
+        {
+          "caller": "redirectTo2FA",
+          "callee": "navigate",
+          "lineNumber": 97
+        },
+        {
+          "caller": "redirectToLogin",
+          "callee": "navigate",
+          "lineNumber": 104
+        },
+        {
+          "caller": "redirectToRegister",
+          "callee": "navigate",
+          "lineNumber": 111
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/hooks/use-email-verification.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 82,
+      "nonEmptyLines": 72,
+      "functions": [
+        {
+          "name": "useEmailVerification",
+          "startLine": 34,
+          "endLine": 82,
+          "params": [
+            "options"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "useEmailVerification",
+          "line": 34,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "useEmailVerification",
+          "callee": "useState",
+          "lineNumber": 35
+        },
+        {
+          "caller": "useEmailVerification",
+          "callee": "useCountdown",
+          "lineNumber": 40
+        },
+        {
+          "caller": "sendCode",
+          "callee": "toast.error",
+          "lineNumber": 47
+        },
+        {
+          "caller": "sendCode",
+          "callee": "i18next.t",
+          "lineNumber": 47
+        },
+        {
+          "caller": "sendCode",
+          "callee": "options.validateTurnstile",
+          "lineNumber": 52
+        },
+        {
+          "caller": "sendCode",
+          "callee": "setIsSending",
+          "lineNumber": 56
+        },
+        {
+          "caller": "sendCode",
+          "callee": "sendEmailVerification",
+          "lineNumber": 58
+        },
+        {
+          "caller": "sendCode",
+          "callee": "startCountdown",
+          "lineNumber": 60
+        },
+        {
+          "caller": "sendCode",
+          "callee": "toast.success",
+          "lineNumber": 61
+        },
+        {
+          "caller": "sendCode",
+          "callee": "i18next.t",
+          "lineNumber": 61
+        },
+        {
+          "caller": "sendCode",
+          "callee": "toast.error",
+          "lineNumber": 64
+        },
+        {
+          "caller": "sendCode",
+          "callee": "i18next.t",
+          "lineNumber": 65
+        },
+        {
+          "caller": "sendCode",
+          "callee": "setIsSending",
+          "lineNumber": 72
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 235,
+      "nonEmptyLines": 205,
+      "functions": [
+        {
+          "name": "useOAuthLogin",
+          "startLine": 41,
+          "endLine": 235,
+          "params": [
+            "status"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "useOAuthLogin",
+          "line": 41,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "useOAuthLogin",
+          "callee": "useTranslation",
+          "lineNumber": 42
+        },
+        {
+          "caller": "useOAuthLogin",
+          "callee": "useState",
+          "lineNumber": 43
+        },
+        {
+          "caller": "useOAuthLogin",
+          "callee": "useState",
+          "lineNumber": 44
+        },
+        {
+          "caller": "useOAuthLogin",
+          "callee": "useState",
+          "lineNumber": 45
+        },
+        {
+          "caller": "useOAuthLogin",
+          "callee": "useRef",
+          "lineNumber": 46
+        },
+        {
+          "caller": "useOAuthLogin",
+          "callee": "useAuthStore",
+          "lineNumber": 47
+        },
+        {
+          "caller": "useOAuthLogin",
+          "callee": "useEffect",
+          "lineNumber": 49
+        },
+        {
+          "caller": "useOAuthLogin",
+          "callee": "setGithubButtonText",
+          "lineNumber": 50
+        },
+        {
+          "caller": "useOAuthLogin",
+          "callee": "t",
+          "lineNumber": 50
+        },
+        {
+          "caller": "useOAuthLogin",
+          "callee": "clearTimeout",
+          "lineNumber": 54
+        },
+        {
+          "caller": "resetSession",
+          "callee": "auth.reset",
+          "lineNumber": 61
+        },
+        {
+          "caller": "resetSession",
+          "callee": "api.get",
+          "lineNumber": 66
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 78
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setGithubButtonDisabled",
+          "lineNumber": 79
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setGithubButtonText",
+          "lineNumber": 80
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "t",
+          "lineNumber": 80
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "clearTimeout",
+          "lineNumber": 83
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setTimeout",
+          "lineNumber": 86
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 87
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setGithubButtonText",
+          "lineNumber": 88
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "t",
+          "lineNumber": 89
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setGithubButtonDisabled",
+          "lineNumber": 91
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "resetSession",
+          "lineNumber": 95
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "getOAuthState",
+          "lineNumber": 96
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "toast.error",
+          "lineNumber": 98
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "t",
+          "lineNumber": 98
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "clearTimeout",
+          "lineNumber": 100
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 102
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setGithubButtonText",
+          "lineNumber": 103
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "t",
+          "lineNumber": 103
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setGithubButtonDisabled",
+          "lineNumber": 104
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "buildGitHubOAuthUrl",
+          "lineNumber": 108
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "window.open",
+          "lineNumber": 109
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "toast.error",
+          "lineNumber": 111
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "t",
+          "lineNumber": 111
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "clearTimeout",
+          "lineNumber": 113
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 115
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setGithubButtonText",
+          "lineNumber": 116
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "t",
+          "lineNumber": 116
+        },
+        {
+          "caller": "handleGitHubLogin",
+          "callee": "setGithubButtonDisabled",
+          "lineNumber": 117
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 124
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "resetSession",
+          "lineNumber": 126
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "getOAuthState",
+          "lineNumber": 127
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "toast.error",
+          "lineNumber": 129
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "t",
+          "lineNumber": 129
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "buildDiscordOAuthUrl",
+          "lineNumber": 133
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "window.open",
+          "lineNumber": 134
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "toast.error",
+          "lineNumber": 136
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "t",
+          "lineNumber": 136
+        },
+        {
+          "caller": "handleDiscordLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 138
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 145
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "resetSession",
+          "lineNumber": 147
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "getOAuthState",
+          "lineNumber": 148
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "toast.error",
+          "lineNumber": 150
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "t",
+          "lineNumber": 150
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "buildOIDCOAuthUrl",
+          "lineNumber": 154
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "window.open",
+          "lineNumber": 159
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "toast.error",
+          "lineNumber": 161
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "t",
+          "lineNumber": 161
+        },
+        {
+          "caller": "handleOIDCLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 163
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 170
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "resetSession",
+          "lineNumber": 172
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "getOAuthState",
+          "lineNumber": 173
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "toast.error",
+          "lineNumber": 175
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "t",
+          "lineNumber": 175
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "buildLinuxDOOAuthUrl",
+          "lineNumber": 179
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "window.open",
+          "lineNumber": 180
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "toast.error",
+          "lineNumber": 182
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "t",
+          "lineNumber": 182
+        },
+        {
+          "caller": "handleLinuxDOLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 184
+        },
+        {
+          "caller": "handleTelegramLogin",
+          "callee": "toast.info",
+          "lineNumber": 189
+        },
+        {
+          "caller": "handleTelegramLogin",
+          "callee": "t",
+          "lineNumber": 189
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 195
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "resetSession",
+          "lineNumber": 197
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "getOAuthState",
+          "lineNumber": 198
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "toast.error",
+          "lineNumber": 200
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "t",
+          "lineNumber": 200
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "url.searchParams.set",
+          "lineNumber": 206
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "url.searchParams.set",
+          "lineNumber": 207
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "url.searchParams.set",
+          "lineNumber": 208
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "url.searchParams.set",
+          "lineNumber": 209
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "url.searchParams.set",
+          "lineNumber": 211
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "window.open",
+          "lineNumber": 214
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "url.toString",
+          "lineNumber": 214
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "toast.error",
+          "lineNumber": 216
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "t",
+          "lineNumber": 217
+        },
+        {
+          "caller": "handleCustomOAuthLogin",
+          "callee": "setIsLoading",
+          "lineNumber": 220
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/hooks/use-turnstile.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 48,
+      "functions": [
+        {
+          "name": "useTurnstile",
+          "startLine": 27,
+          "endLine": 56,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "useTurnstile",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "useTurnstile",
+          "callee": "useStatus",
+          "lineNumber": 28
+        },
+        {
+          "caller": "useTurnstile",
+          "callee": "useState",
+          "lineNumber": 29
+        },
+        {
+          "caller": "validateTurnstile",
+          "callee": "toast.info",
+          "lineNumber": 41
+        },
+        {
+          "caller": "validateTurnstile",
+          "callee": "i18next.t",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/lib/oauth.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 103,
+      "nonEmptyLines": 88,
+      "functions": [
+        {
+          "name": "getAvailableOAuthProviders",
+          "startLine": 35,
+          "endLine": 88,
+          "params": [
+            "status"
+          ]
+        },
+        {
+          "name": "hasOAuthProviders",
+          "startLine": 93,
+          "endLine": 103,
+          "params": [
+            "status"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "buildGitHubOAuthUrl",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "buildDiscordOAuthUrl",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "buildOIDCOAuthUrl",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "buildLinuxDOOAuthUrl",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "getAvailableOAuthProviders",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "hasOAuthProviders",
+          "line": 93,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getAvailableOAuthProviders",
+          "callee": "providers.push",
+          "lineNumber": 43
+        },
+        {
+          "caller": "getAvailableOAuthProviders",
+          "callee": "providers.push",
+          "lineNumber": 52
+        },
+        {
+          "caller": "getAvailableOAuthProviders",
+          "callee": "providers.push",
+          "lineNumber": 61
+        },
+        {
+          "caller": "getAvailableOAuthProviders",
+          "callee": "providers.push",
+          "lineNumber": 71
+        },
+        {
+          "caller": "getAvailableOAuthProviders",
+          "callee": "providers.push",
+          "lineNumber": 80
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 6,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/lib/storage.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 106,
+      "nonEmptyLines": 93,
+      "functions": [
+        {
+          "name": "saveUserId",
+          "startLine": 40,
+          "endLine": 48,
+          "params": [
+            "userId"
+          ]
+        },
+        {
+          "name": "getUserId",
+          "startLine": 53,
+          "endLine": 62,
+          "params": []
+        },
+        {
+          "name": "removeUserId",
+          "startLine": 67,
+          "endLine": 75,
+          "params": []
+        },
+        {
+          "name": "getAffiliateCode",
+          "startLine": 84,
+          "endLine": 93,
+          "params": []
+        },
+        {
+          "name": "saveAffiliateCode",
+          "startLine": 98,
+          "endLine": 106,
+          "params": [
+            "code"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "saveUserId",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "getUserId",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "removeUserId",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "getAffiliateCode",
+          "line": 84,
+          "isDefault": false
+        },
+        {
+          "name": "saveAffiliateCode",
+          "line": 98,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "saveUserId",
+          "callee": "window.localStorage.setItem",
+          "lineNumber": 43
+        },
+        {
+          "caller": "saveUserId",
+          "callee": "String",
+          "lineNumber": 43
+        },
+        {
+          "caller": "saveUserId",
+          "callee": "console.error",
+          "lineNumber": 46
+        },
+        {
+          "caller": "getUserId",
+          "callee": "window.localStorage.getItem",
+          "lineNumber": 56
+        },
+        {
+          "caller": "getUserId",
+          "callee": "console.error",
+          "lineNumber": 59
+        },
+        {
+          "caller": "removeUserId",
+          "callee": "window.localStorage.removeItem",
+          "lineNumber": 70
+        },
+        {
+          "caller": "removeUserId",
+          "callee": "console.error",
+          "lineNumber": 73
+        },
+        {
+          "caller": "getAffiliateCode",
+          "callee": "window.localStorage.getItem",
+          "lineNumber": 87
+        },
+        {
+          "caller": "getAffiliateCode",
+          "callee": "console.error",
+          "lineNumber": 90
+        },
+        {
+          "caller": "saveAffiliateCode",
+          "callee": "window.localStorage.setItem",
+          "lineNumber": 101
+        },
+        {
+          "caller": "saveAffiliateCode",
+          "callee": "console.error",
+          "lineNumber": 104
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/lib/validation.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 65,
+      "functions": [
+        {
+          "name": "isValidOTP",
+          "startLine": 32,
+          "endLine": 34,
+          "params": [
+            "code"
+          ]
+        },
+        {
+          "name": "isValidBackupCode",
+          "startLine": 39,
+          "endLine": 41,
+          "params": [
+            "code"
+          ]
+        },
+        {
+          "name": "formatBackupCode",
+          "startLine": 46,
+          "endLine": 61,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "cleanBackupCode",
+          "startLine": 66,
+          "endLine": 68,
+          "params": [
+            "code"
+          ]
+        },
+        {
+          "name": "isValidEmail",
+          "startLine": 77,
+          "endLine": 80,
+          "params": [
+            "email"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "isValidOTP",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "isValidBackupCode",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "formatBackupCode",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "cleanBackupCode",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "isValidEmail",
+          "line": 77,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isValidOTP",
+          "callee": "OTP_REGEX.test",
+          "lineNumber": 33
+        },
+        {
+          "caller": "isValidBackupCode",
+          "callee": "BACKUP_CODE_REGEX.test",
+          "lineNumber": 40
+        },
+        {
+          "caller": "formatBackupCode",
+          "callee": "value.toUpperCase().replace",
+          "lineNumber": 48
+        },
+        {
+          "caller": "formatBackupCode",
+          "callee": "value.toUpperCase",
+          "lineNumber": 48
+        },
+        {
+          "caller": "formatBackupCode",
+          "callee": "cleaned.slice",
+          "lineNumber": 52
+        },
+        {
+          "caller": "formatBackupCode",
+          "callee": "cleaned.slice",
+          "lineNumber": 57
+        },
+        {
+          "caller": "formatBackupCode",
+          "callee": "cleaned.slice",
+          "lineNumber": 57
+        },
+        {
+          "caller": "cleanBackupCode",
+          "callee": "code.replace",
+          "lineNumber": 67
+        },
+        {
+          "caller": "isValidEmail",
+          "callee": "emailRegex.test",
+          "lineNumber": 79
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/otp/components/otp-form.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 237,
+      "nonEmptyLines": 215,
+      "functions": [
+        {
+          "name": "OtpForm",
+          "startLine": 63,
+          "endLine": 237,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "OtpForm",
+          "line": 63,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "OtpForm",
+          "callee": "useTranslation",
+          "lineNumber": 64
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "useState",
+          "lineNumber": 65
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "useState",
+          "lineNumber": 66
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "useAuthStore",
+          "lineNumber": 68
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "useAuthRedirect",
+          "lineNumber": 69
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "useForm",
+          "lineNumber": 71
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "zodResolver",
+          "lineNumber": 72
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "form.watch",
+          "lineNumber": 76
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "isValidBackupCode",
+          "lineNumber": 81
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "toast.error",
+          "lineNumber": 82
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "t",
+          "lineNumber": 82
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "isValidOTP",
+          "lineNumber": 86
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "toast.error",
+          "lineNumber": 87
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "t",
+          "lineNumber": 87
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 92
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "cleanBackupCode",
+          "lineNumber": 95
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "login2fa",
+          "lineNumber": 96
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "toast.error",
+          "lineNumber": 99
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "t",
+          "lineNumber": 99
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "auth.setUser",
+          "lineNumber": 110
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "saveUserId",
+          "lineNumber": 114
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "toast.success",
+          "lineNumber": 117
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "t",
+          "lineNumber": 117
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "redirectToLogin",
+          "lineNumber": 118
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "console.error",
+          "lineNumber": 121
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "t",
+          "lineNumber": 123
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "toast.error",
+          "lineNumber": 124
+        },
+        {
+          "caller": "onSubmit",
+          "callee": "setIsLoading",
+          "lineNumber": 126
+        },
+        {
+          "caller": "handleToggleMode",
+          "callee": "setUseBackupCode",
+          "lineNumber": 131
+        },
+        {
+          "caller": "handleToggleMode",
+          "callee": "form.setValue",
+          "lineNumber": 132
+        },
+        {
+          "caller": "handleBackToLogin",
+          "callee": "redirectToLogin",
+          "lineNumber": 136
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "form.handleSubmit",
+          "lineNumber": 146
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "cn",
+          "lineNumber": 147
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "t",
+          "lineNumber": 156
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "t",
+          "lineNumber": 156
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "t",
+          "lineNumber": 161
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "formatBackupCode",
+          "lineNumber": 167
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "field.onChange",
+          "lineNumber": 168
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "t",
+          "lineNumber": 196
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "t",
+          "lineNumber": 197
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "t",
+          "lineNumber": 210
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "t",
+          "lineNumber": 221
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "t",
+          "lineNumber": 221
+        },
+        {
+          "caller": "OtpForm",
+          "callee": "t",
+          "lineNumber": 231
+        }
+      ],
+      "metrics": {
+        "importCount": 12,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/otp/index.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 46,
+      "functions": [
+        {
+          "name": "Otp",
+          "startLine": 24,
+          "endLine": 52,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "Otp",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Otp",
+          "callee": "useTranslation",
+          "lineNumber": 25
+        },
+        {
+          "caller": "Otp",
+          "callee": "t",
+          "lineNumber": 31
+        },
+        {
+          "caller": "Otp",
+          "callee": "t",
+          "lineNumber": 34
+        },
+        {
+          "caller": "Otp",
+          "callee": "t",
+          "lineNumber": 37
+        },
+        {
+          "caller": "Otp",
+          "callee": "t",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/passkey/api.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 75,
+      "functions": [
+        {
+          "name": "getPasskeyStatus",
+          "startLine": 22,
+          "endLine": 25,
+          "params": []
+        },
+        {
+          "name": "beginPasskeyRegistration",
+          "startLine": 27,
+          "endLine": 34,
+          "params": []
+        },
+        {
+          "name": "finishPasskeyRegistration",
+          "startLine": 36,
+          "endLine": 44,
+          "params": [
+            "payload"
+          ]
+        },
+        {
+          "name": "deletePasskey",
+          "startLine": 46,
+          "endLine": 49,
+          "params": []
+        },
+        {
+          "name": "beginPasskeyLogin",
+          "startLine": 51,
+          "endLine": 58,
+          "params": []
+        },
+        {
+          "name": "finishPasskeyLogin",
+          "startLine": 60,
+          "endLine": 68,
+          "params": [
+            "payload"
+          ]
+        },
+        {
+          "name": "beginPasskeyVerification",
+          "startLine": 70,
+          "endLine": 77,
+          "params": []
+        },
+        {
+          "name": "finishPasskeyVerification",
+          "startLine": 79,
+          "endLine": 87,
+          "params": [
+            "payload"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getPasskeyStatus",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "beginPasskeyRegistration",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "finishPasskeyRegistration",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "deletePasskey",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "beginPasskeyLogin",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "finishPasskeyLogin",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "beginPasskeyVerification",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "finishPasskeyVerification",
+          "line": 79,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getPasskeyStatus",
+          "callee": "await api.get",
+          "lineNumber": 23
+        },
+        {
+          "caller": "beginPasskeyRegistration",
+          "callee": "await api.post",
+          "lineNumber": 30
+        },
+        {
+          "caller": "finishPasskeyRegistration",
+          "callee": "await api.post",
+          "lineNumber": 39
+        },
+        {
+          "caller": "deletePasskey",
+          "callee": "await api.delete",
+          "lineNumber": 47
+        },
+        {
+          "caller": "beginPasskeyLogin",
+          "callee": "await api.post",
+          "lineNumber": 54
+        },
+        {
+          "caller": "finishPasskeyLogin",
+          "callee": "await api.post",
+          "lineNumber": 63
+        },
+        {
+          "caller": "beginPasskeyVerification",
+          "callee": "await api.post",
+          "lineNumber": 73
+        },
+        {
+          "caller": "finishPasskeyVerification",
+          "callee": "await api.post",
+          "lineNumber": 82
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/passkey/hooks/use-passkey-management.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 187,
+      "nonEmptyLines": 166,
+      "functions": [
+        {
+          "name": "usePasskeyManagement",
+          "startLine": 40,
+          "endLine": 187,
+          "params": [
+            "options"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "usePasskeyManagement",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useState",
+          "lineNumber": 45
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useState",
+          "lineNumber": 46
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useState",
+          "lineNumber": 47
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useState",
+          "lineNumber": 48
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useState",
+          "lineNumber": 49
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useCallback",
+          "lineNumber": 51
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setLoading",
+          "lineNumber": 53
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "getPasskeyStatus",
+          "lineNumber": 54
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setStatus",
+          "lineNumber": 56
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "onStatusChange",
+          "lineNumber": 57
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setStatus",
+          "lineNumber": 59
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 60
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 60
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "console.error",
+          "lineNumber": 64
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 65
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 65
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setStatus",
+          "lineNumber": 66
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setLoading",
+          "lineNumber": 68
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useEffect",
+          "lineNumber": 72
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "fetchStatus",
+          "lineNumber": 73
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useEffect",
+          "lineNumber": 76
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "detectPasskeySupport()\n      .then(setSupported)\n      .catch",
+          "lineNumber": 77
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "detectPasskeySupport()\n      .then",
+          "lineNumber": 77
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "detectPasskeySupport",
+          "lineNumber": 77
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setSupported",
+          "lineNumber": 79
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useCallback",
+          "lineNumber": 82
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 84
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 84
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 88
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 88
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setRegistering",
+          "lineNumber": 92
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "beginPasskeyRegistration",
+          "lineNumber": 94
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 96
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 98
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "prepareCredentialCreationOptions",
+          "lineNumber": 103
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "createCredential",
+          "lineNumber": 107
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 111
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 111
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "buildRegistrationResult",
+          "lineNumber": 115
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 117
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 117
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "finishPasskeyRegistration",
+          "lineNumber": 121
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 123
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 124
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.success",
+          "lineNumber": 129
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 129
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "fetchStatus",
+          "lineNumber": 130
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.info",
+          "lineNumber": 134
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 134
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "console.error",
+          "lineNumber": 138
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 139
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 142
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setRegistering",
+          "lineNumber": 146
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useCallback",
+          "lineNumber": 150
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setRemoving",
+          "lineNumber": 151
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "deletePasskey",
+          "lineNumber": 153
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 155
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 155
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.success",
+          "lineNumber": 159
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 159
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "fetchStatus",
+          "lineNumber": 160
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "console.error",
+          "lineNumber": 164
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "toast.error",
+          "lineNumber": 165
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "i18next.t",
+          "lineNumber": 165
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "setRemoving",
+          "lineNumber": 168
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useMemo",
+          "lineNumber": 172
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "Boolean",
+          "lineNumber": 172
+        },
+        {
+          "caller": "usePasskeyManagement",
+          "callee": "useMemo",
+          "lineNumber": 173
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/passkey/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 17,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/passkey/types.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 32,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/reset-password-confirm/index.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 202,
+      "nonEmptyLines": 183,
+      "functions": [
+        {
+          "name": "ResetPasswordConfirm",
+          "startLine": 40,
+          "endLine": 202,
+          "params": [
+            "{\n  email,\n  token,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ResetPasswordConfirm",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "useTranslation",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "useNavigate",
+          "lineNumber": 45
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "useState",
+          "lineNumber": 46
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "useState",
+          "lineNumber": 47
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "useState",
+          "lineNumber": 48
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "useCountdown",
+          "lineNumber": 53
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "Boolean",
+          "lineNumber": 55
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "toast.error",
+          "lineNumber": 59
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "t",
+          "lineNumber": 59
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "startCountdown",
+          "lineNumber": 63
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 64
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "api.post",
+          "lineNumber": 66
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setNewPassword",
+          "lineNumber": 72
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "copyToClipboard",
+          "lineNumber": 73
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "toast.success",
+          "lineNumber": 75
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "t",
+          "lineNumber": 76
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "toast.success",
+          "lineNumber": 81
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "t",
+          "lineNumber": 81
+        },
+        {
+          "caller": "handleSubmit",
+          "callee": "setLoading",
+          "lineNumber": 87
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "copyToClipboard",
+          "lineNumber": 94
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "setCopied",
+          "lineNumber": 96
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "toast.success",
+          "lineNumber": 97
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "t",
+          "lineNumber": 98
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "setTimeout",
+          "lineNumber": 102
+        },
+        {
+          "caller": "handleCopy",
+          "callee": "setCopied",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 111
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 115
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 116
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 124
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 130
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 136
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 142
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 164
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "navigate",
+          "lineNumber": 173
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 181
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 183
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 186
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "navigate",
+          "lineNumber": 193
+        },
+        {
+          "caller": "ResetPasswordConfirm",
+          "callee": "t",
+          "lineNumber": 195
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/features/auth/secure-verification/api.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 161,
+      "nonEmptyLines": 141,
+      "functions": [
+        {
+          "name": "checkVerificationMethods",
+          "startLine": 35,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "verify",
+          "startLine": 69,
+          "endLine": 81,
+          "params": [
+            "method",
+            "code"
+          ]
+        },
+        {
+          "name": "verifyTwoFA",
+          "startLine": 86,
+          "endLine": 100,
+          "params": [
+            "code"
+          ]
+        },
+        {
+          "name": "verifyPasskey",
+          "startLine": 105,
+          "endLine": 161,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "checkVerificationMethods",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "verify",
+          "line": 69,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "checkVerificationMethods",
+          "callee": "Promise.all",
+          "lineNumber": 38
+        },
+        {
+          "caller": "checkVerificationMethods",
+          "callee": "get2FAStatus",
+          "lineNumber": 39
+        },
+        {
+          "caller": "checkVerificationMethods",
+          "callee": "getPasskeyStatus",
+          "lineNumber": 40
+        },
+        {
+          "caller": "checkVerificationMethods",
+          "callee": "detectPasskeySupport",
+          "lineNumber": 41
+        },
+        {
+          "caller": "checkVerificationMethods",
+          "callee": "Boolean",
+          "lineNumber": 45
+        },
+        {
+          "caller": "checkVerificationMethods",
+          "callee": "Boolean",
+          "lineNumber": 45
+        },
+        {
+          "caller": "checkVerificationMethods",
+          "callee": "Boolean",
+          "lineNumber": 47
+        },
+        {
+          "caller": "checkVerificationMethods",
+          "callee": "Boolean",
+          "lineNumber": 48
+        },
+        {
+          "caller": "checkVerificationMethods",
+          "callee": "console.error",
+          "lineNumber": 57
+        },
+        {
+          "caller": "verify",
+          "callee": "verifyTwoFA",
+          "lineNumber": 75
+        },
+        {
+          "caller": "verify",
+          "callee": "verifyPasskey",
+          "lineNumber": 77
+        },
+        {
+          "caller": "verifyTwoFA",
+          "callee": "code?.trim",
+          "lineNumber": 87
+        },
+        {
+          "caller": "verifyTwoFA",
+          "callee": "api.post",
+          "lineNumber": 92
+        },
+        {
+          "caller": "verifyPasskey",
+          "callee": "beginPasskeyVerification",
+          "lineNumber": 111
+        },
+        {
+          "caller": "verifyPasskey",
+          "callee": "prepareCredentialRequestOptions",
+          "lineNumber": 116
+        },
+        {
+          "caller": "verifyPasskey",
+          "callee": "navigator.credentials.get",
+          "lineNumber": 120
+        },
+        {
+          "caller": "verifyPasskey",
+          "callee": "buildAssertionResult",
+          "lineNumber": 128
+        },
+        {
+          "caller": "verifyPasskey",
+          "callee": "finishPasskeyVerification",
+          "lineNumber": 133
+        },
+        {
+          "caller": "verifyPasskey",
+          "callee": "api.post",
+          "lineNumber": 138
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 2,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    }
+  ]
+}

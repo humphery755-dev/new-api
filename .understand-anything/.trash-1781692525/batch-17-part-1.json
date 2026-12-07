@@ -1,0 +1,1752 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/ui/empty.tsx",
+      "type": "file",
+      "name": "empty.tsx",
+      "filePath": "web/default/src/components/ui/empty.tsx",
+      "summary": "空状态展示组件，提供 Empty、EmptyHeader、EmptyMedia、EmptyTitle、EmptyDescription、EmptyContent 等子组件，用于在列表或表格无数据时显示占位内容。",
+      "tags": [
+        "ui-component",
+        "empty-state",
+        "compound-component",
+        "placeholder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/empty.tsx:Empty",
+      "type": "function",
+      "name": "Empty",
+      "filePath": "web/default/src/components/ui/empty.tsx",
+      "lineRange": [
+        22,
+        33
+      ],
+      "summary": "Empty UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/empty.tsx:EmptyHeader",
+      "type": "function",
+      "name": "EmptyHeader",
+      "filePath": "web/default/src/components/ui/empty.tsx",
+      "lineRange": [
+        35,
+        43
+      ],
+      "summary": "EmptyHeader UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/empty.tsx:EmptyMedia",
+      "type": "function",
+      "name": "EmptyMedia",
+      "filePath": "web/default/src/components/ui/empty.tsx",
+      "lineRange": [
+        60,
+        73
+      ],
+      "summary": "空状态媒体图标显示组件，支持多种变体样式以适配不同的空状态场景。",
+      "tags": [
+        "empty-state",
+        "icon",
+        "placeholder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/empty.tsx:EmptyTitle",
+      "type": "function",
+      "name": "EmptyTitle",
+      "filePath": "web/default/src/components/ui/empty.tsx",
+      "lineRange": [
+        75,
+        83
+      ],
+      "summary": "EmptyTitle UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/empty.tsx:EmptyDescription",
+      "type": "function",
+      "name": "EmptyDescription",
+      "filePath": "web/default/src/components/ui/empty.tsx",
+      "lineRange": [
+        85,
+        96
+      ],
+      "summary": "EmptyDescription UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/empty.tsx:EmptyContent",
+      "type": "function",
+      "name": "EmptyContent",
+      "filePath": "web/default/src/components/ui/empty.tsx",
+      "lineRange": [
+        98,
+        109
+      ],
+      "summary": "EmptyContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/field.tsx",
+      "type": "file",
+      "name": "field.tsx",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "summary": "表单字段布局组件集，提供 FieldSet、FieldLegend、FieldGroup、Field、FieldLabel、FieldError 等子组件，用于构建结构化表单的字段分组和验证错误展示。",
+      "tags": [
+        "ui-component",
+        "form-layout",
+        "fieldset",
+        "validation",
+        "compound-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:FieldSet",
+      "type": "function",
+      "name": "FieldSet",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        25,
+        36
+      ],
+      "summary": "FieldSet UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:FieldLegend",
+      "type": "function",
+      "name": "FieldLegend",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        38,
+        54
+      ],
+      "summary": "FieldLegend UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:FieldGroup",
+      "type": "function",
+      "name": "FieldGroup",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        56,
+        67
+      ],
+      "summary": "FieldGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:Field",
+      "type": "function",
+      "name": "Field",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        87,
+        101
+      ],
+      "summary": "Field UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:FieldContent",
+      "type": "function",
+      "name": "FieldContent",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        103,
+        114
+      ],
+      "summary": "FieldContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:FieldLabel",
+      "type": "function",
+      "name": "FieldLabel",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        116,
+        131
+      ],
+      "summary": "FieldLabel UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:FieldTitle",
+      "type": "function",
+      "name": "FieldTitle",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        133,
+        144
+      ],
+      "summary": "FieldTitle UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:FieldDescription",
+      "type": "function",
+      "name": "FieldDescription",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        146,
+        159
+      ],
+      "summary": "FieldDescription UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:FieldSeparator",
+      "type": "function",
+      "name": "FieldSeparator",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        161,
+        189
+      ],
+      "summary": "字段分隔器组件，在表单字段间插入分隔符和 OR 文字，用于多字段互斥/并列关系展示。",
+      "tags": [
+        "field-separator",
+        "layout",
+        "form"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/field.tsx:FieldError",
+      "type": "function",
+      "name": "FieldError",
+      "filePath": "web/default/src/components/ui/field.tsx",
+      "lineRange": [
+        191,
+        240
+      ],
+      "summary": "字段错误展示组件，接收错误数组并去重后渲染每条错误消息，支持自定义样式。",
+      "tags": [
+        "field-error",
+        "validation",
+        "error-display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/form.tsx",
+      "type": "file",
+      "name": "form.tsx",
+      "filePath": "web/default/src/components/ui/form.tsx",
+      "summary": "表单容器与验证关联组件，封装 react-hook-form 的 FormProvider 并添加自动聚焦首个错误字段的 FormValidationFocus 功能，提供 FormItem、FormLabel、FormControl、FormMessage 等子组件。",
+      "tags": [
+        "ui-component",
+        "form",
+        "validation",
+        "react-hook-form",
+        "compound-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/form.tsx:Form",
+      "type": "function",
+      "name": "Form",
+      "filePath": "web/default/src/components/ui/form.tsx",
+      "lineRange": [
+        108,
+        126
+      ],
+      "summary": "表单容器组件，生成唯一 formId 并通过 FormProvider 提供表单上下文，内嵌 FormValidationFocus 实现自动错误聚焦。",
+      "tags": [
+        "form-provider",
+        "context",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/form.tsx:FormField",
+      "type": "function",
+      "name": "FormField",
+      "filePath": "web/default/src/components/ui/form.tsx",
+      "lineRange": [
+        139,
+        150
+      ],
+      "summary": "FormField UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/form.tsx:useFormField",
+      "type": "function",
+      "name": "useFormField",
+      "filePath": "web/default/src/components/ui/form.tsx",
+      "lineRange": [
+        152,
+        173
+      ],
+      "summary": "表单字段上下文 Hook，通过 React Context 获取当前表单域 ID、验证状态和错误信息。",
+      "tags": [
+        "custom-hook",
+        "form-context",
+        "validation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/form.tsx:FormItem",
+      "type": "function",
+      "name": "FormItem",
+      "filePath": "web/default/src/components/ui/form.tsx",
+      "lineRange": [
+        183,
+        197
+      ],
+      "summary": "FormItem UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/form.tsx:FormLabel",
+      "type": "function",
+      "name": "FormLabel",
+      "filePath": "web/default/src/components/ui/form.tsx",
+      "lineRange": [
+        199,
+        214
+      ],
+      "summary": "FormLabel UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/form.tsx:FormControl",
+      "type": "function",
+      "name": "FormControl",
+      "filePath": "web/default/src/components/ui/form.tsx",
+      "lineRange": [
+        216,
+        236
+      ],
+      "summary": "表单控件包装器，自动注入 aria 属性（aria-invalid、aria-describedby）并克隆子元素以传递验证状态。",
+      "tags": [
+        "form-control",
+        "accessibility",
+        "aria"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/form.tsx:FormDescription",
+      "type": "function",
+      "name": "FormDescription",
+      "filePath": "web/default/src/components/ui/form.tsx",
+      "lineRange": [
+        238,
+        249
+      ],
+      "summary": "FormDescription UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/form.tsx:FormMessage",
+      "type": "function",
+      "name": "FormMessage",
+      "filePath": "web/default/src/components/ui/form.tsx",
+      "lineRange": [
+        251,
+        274
+      ],
+      "summary": "表单错误消息组件，显示验证错误并支持 i18n 翻译，通过 FormMessageContext 获取表单域错误信息。",
+      "tags": [
+        "form-message",
+        "validation",
+        "i18n",
+        "error-display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/hover-card.tsx",
+      "type": "file",
+      "name": "hover-card.tsx",
+      "filePath": "web/default/src/components/ui/hover-card.tsx",
+      "summary": "悬浮卡片组件，提供 HoverCard、HoverCardTrigger、HoverCardContent 子组件，基于 Base UI HoverCard 封装，用于鼠标悬停时弹出上下文信息。",
+      "tags": [
+        "ui-component",
+        "hover-card",
+        "popup",
+        "tooltip"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/hover-card.tsx:HoverCardTrigger",
+      "type": "function",
+      "name": "HoverCardTrigger",
+      "filePath": "web/default/src/components/ui/hover-card.tsx",
+      "lineRange": [
+        28,
+        32
+      ],
+      "summary": "HoverCardTrigger UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/hover-card.tsx:HoverCardContent",
+      "type": "function",
+      "name": "HoverCardContent",
+      "filePath": "web/default/src/components/ui/hover-card.tsx",
+      "lineRange": [
+        34,
+        66
+      ],
+      "summary": "HoverCardContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/input-group.tsx",
+      "type": "file",
+      "name": "input-group.tsx",
+      "filePath": "web/default/src/components/ui/input-group.tsx",
+      "summary": "输入框组合组件，提供 InputGroup、InputGroupAddon、InputGroupButton、InputGroupText、InputGroupInput、InputGroupTextarea 子组件，用于构建带前缀/后缀装饰的输入框组。",
+      "tags": [
+        "ui-component",
+        "input-group",
+        "form-input",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-group.tsx:InputGroup",
+      "type": "function",
+      "name": "InputGroup",
+      "filePath": "web/default/src/components/ui/input-group.tsx",
+      "lineRange": [
+        28,
+        40
+      ],
+      "summary": "InputGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-group.tsx:InputGroupAddon",
+      "type": "function",
+      "name": "InputGroupAddon",
+      "filePath": "web/default/src/components/ui/input-group.tsx",
+      "lineRange": [
+        63,
+        83
+      ],
+      "summary": "输入框组附加元素，点击时自动聚焦关联的 input 元素，支持 inline-start/inline-end 对齐。",
+      "tags": [
+        "input-addon",
+        "focus-management",
+        "compound-input"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-group.tsx:InputGroupButton",
+      "type": "function",
+      "name": "InputGroupButton",
+      "filePath": "web/default/src/components/ui/input-group.tsx",
+      "lineRange": [
+        102,
+        121
+      ],
+      "summary": "InputGroupButton UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-group.tsx:InputGroupText",
+      "type": "function",
+      "name": "InputGroupText",
+      "filePath": "web/default/src/components/ui/input-group.tsx",
+      "lineRange": [
+        123,
+        133
+      ],
+      "summary": "InputGroupText UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-group.tsx:InputGroupInput",
+      "type": "function",
+      "name": "InputGroupInput",
+      "filePath": "web/default/src/components/ui/input-group.tsx",
+      "lineRange": [
+        135,
+        149
+      ],
+      "summary": "InputGroupInput UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-group.tsx:InputGroupTextarea",
+      "type": "function",
+      "name": "InputGroupTextarea",
+      "filePath": "web/default/src/components/ui/input-group.tsx",
+      "lineRange": [
+        151,
+        165
+      ],
+      "summary": "InputGroupTextarea UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/input-otp.tsx",
+      "type": "file",
+      "name": "input-otp.tsx",
+      "filePath": "web/default/src/components/ui/input-otp.tsx",
+      "summary": "一次性密码（OTP）输入组件，提供 InputOTP、InputOTPGroup、InputOTPSlot、InputOTPSeparator 子组件，基于 input-otp 库封装，用于验证码输入场景。",
+      "tags": [
+        "ui-component",
+        "otp-input",
+        "verification",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-otp.tsx:InputOTP",
+      "type": "function",
+      "name": "InputOTP",
+      "filePath": "web/default/src/components/ui/input-otp.tsx",
+      "lineRange": [
+        25,
+        44
+      ],
+      "summary": "OTP 输入容器，管理 OTP 输入的状态和分组布局，支持自定义容器样式。",
+      "tags": [
+        "otp-input",
+        "verification",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-otp.tsx:InputOTPGroup",
+      "type": "function",
+      "name": "InputOTPGroup",
+      "filePath": "web/default/src/components/ui/input-otp.tsx",
+      "lineRange": [
+        46,
+        57
+      ],
+      "summary": "InputOTPGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-otp.tsx:InputOTPSlot",
+      "type": "function",
+      "name": "InputOTPSlot",
+      "filePath": "web/default/src/components/ui/input-otp.tsx",
+      "lineRange": [
+        59,
+        87
+      ],
+      "summary": "OTP 单个字符槽位，通过 Context 获取激活状态和字符值，支持激活指示器和光标闪烁效果。",
+      "tags": [
+        "otp-slot",
+        "character-input",
+        "context-aware"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input-otp.tsx:InputOTPSeparator",
+      "type": "function",
+      "name": "InputOTPSeparator",
+      "filePath": "web/default/src/components/ui/input-otp.tsx",
+      "lineRange": [
+        89,
+        100
+      ],
+      "summary": "InputOTPSeparator UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "separator",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/input.tsx",
+      "type": "file",
+      "name": "input.tsx",
+      "filePath": "web/default/src/components/ui/input.tsx",
+      "summary": "基础输入框组件 Input，在原生 input 元素上添加统一的样式类和主题支持。",
+      "tags": [
+        "ui-component",
+        "input",
+        "form-control",
+        "atomic-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/input.tsx:Input",
+      "type": "function",
+      "name": "Input",
+      "filePath": "web/default/src/components/ui/input.tsx",
+      "lineRange": [
+        23,
+        35
+      ],
+      "summary": "Input UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/item.tsx",
+      "type": "file",
+      "name": "item.tsx",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "summary": "列表项复合组件，提供 Item、ItemGroup、ItemMedia、ItemContent、ItemTitle、ItemDescription、ItemActions、ItemHeader、ItemFooter 等子组件，用于构建结构化列表内容。",
+      "tags": [
+        "ui-component",
+        "list-item",
+        "compound-component",
+        "layout"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:ItemGroup",
+      "type": "function",
+      "name": "ItemGroup",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        26,
+        38
+      ],
+      "summary": "ItemGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:ItemSeparator",
+      "type": "function",
+      "name": "ItemSeparator",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        40,
+        52
+      ],
+      "summary": "ItemSeparator UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "separator",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:Item",
+      "type": "function",
+      "name": "Item",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        76,
+        98
+      ],
+      "summary": "基础列表项组件，支持 render 函数自定义渲染、多种变体和尺寸，通过 mergeProps 合并渲染属性。",
+      "tags": [
+        "list-item",
+        "render-prop",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:ItemMedia",
+      "type": "function",
+      "name": "ItemMedia",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        117,
+        130
+      ],
+      "summary": "ItemMedia UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:ItemContent",
+      "type": "function",
+      "name": "ItemContent",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        132,
+        143
+      ],
+      "summary": "ItemContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:ItemTitle",
+      "type": "function",
+      "name": "ItemTitle",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        145,
+        156
+      ],
+      "summary": "ItemTitle UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:ItemDescription",
+      "type": "function",
+      "name": "ItemDescription",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        158,
+        169
+      ],
+      "summary": "ItemDescription UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:ItemActions",
+      "type": "function",
+      "name": "ItemActions",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        171,
+        179
+      ],
+      "summary": "ItemActions UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:ItemHeader",
+      "type": "function",
+      "name": "ItemHeader",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        181,
+        192
+      ],
+      "summary": "ItemHeader UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/item.tsx:ItemFooter",
+      "type": "function",
+      "name": "ItemFooter",
+      "filePath": "web/default/src/components/ui/item.tsx",
+      "lineRange": [
+        194,
+        205
+      ],
+      "summary": "ItemFooter UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/kbd.tsx",
+      "type": "file",
+      "name": "kbd.tsx",
+      "filePath": "web/default/src/components/ui/kbd.tsx",
+      "summary": "键盘快捷键展示组件，提供 Kbd 和 KbdGroup 子组件，用于在 UI 中渲染键盘按键提示（如 Ctrl+C）。",
+      "tags": [
+        "ui-component",
+        "kbd",
+        "keyboard-shortcut",
+        "accessibility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/kbd.tsx:Kbd",
+      "type": "function",
+      "name": "Kbd",
+      "filePath": "web/default/src/components/ui/kbd.tsx",
+      "lineRange": [
+        21,
+        32
+      ],
+      "summary": "Kbd UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/kbd.tsx:KbdGroup",
+      "type": "function",
+      "name": "KbdGroup",
+      "filePath": "web/default/src/components/ui/kbd.tsx",
+      "lineRange": [
+        34,
+        42
+      ],
+      "summary": "KbdGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:Empty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyMedia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:Empty",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "function:web/default/src/components/ui/empty.tsx:EmptyMedia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/empty.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldLegend",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:Field",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:Field",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldLegend",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldSet",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "function:web/default/src/components/ui/field.tsx:FieldTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/field.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:Form",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormField",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:useFormField",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormControl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:useFormField",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:Form",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormControl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormMessage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "function:web/default/src/components/ui/form.tsx:FormField",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/form.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/hover-card.tsx",
+      "target": "function:web/default/src/components/ui/hover-card.tsx:HoverCardTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/hover-card.tsx",
+      "target": "function:web/default/src/components/ui/hover-card.tsx:HoverCardContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/hover-card.tsx",
+      "target": "function:web/default/src/components/ui/hover-card.tsx:HoverCardTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/hover-card.tsx",
+      "target": "function:web/default/src/components/ui/hover-card.tsx:HoverCardContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/hover-card.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupAddon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupTextarea",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupAddon",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "function:web/default/src/components/ui/input-group.tsx:InputGroupTextarea",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-group.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-otp.tsx",
+      "target": "function:web/default/src/components/ui/input-otp.tsx:InputOTP",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-otp.tsx",
+      "target": "function:web/default/src/components/ui/input-otp.tsx:InputOTPGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-otp.tsx",
+      "target": "function:web/default/src/components/ui/input-otp.tsx:InputOTPSlot",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-otp.tsx",
+      "target": "function:web/default/src/components/ui/input-otp.tsx:InputOTPSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-otp.tsx",
+      "target": "function:web/default/src/components/ui/input-otp.tsx:InputOTP",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-otp.tsx",
+      "target": "function:web/default/src/components/ui/input-otp.tsx:InputOTPGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-otp.tsx",
+      "target": "function:web/default/src/components/ui/input-otp.tsx:InputOTPSlot",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-otp.tsx",
+      "target": "function:web/default/src/components/ui/input-otp.tsx:InputOTPSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input-otp.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/input.tsx",
+      "target": "function:web/default/src/components/ui/input.tsx:Input",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/input.tsx",
+      "target": "function:web/default/src/components/ui/input.tsx:Input",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/input.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:Item",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemMedia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:Item",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemMedia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "function:web/default/src/components/ui/item.tsx:ItemFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/item.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/kbd.tsx",
+      "target": "function:web/default/src/components/ui/kbd.tsx:Kbd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/kbd.tsx",
+      "target": "function:web/default/src/components/ui/kbd.tsx:KbdGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/kbd.tsx",
+      "target": "function:web/default/src/components/ui/kbd.tsx:Kbd",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/kbd.tsx",
+      "target": "function:web/default/src/components/ui/kbd.tsx:KbdGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/kbd.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

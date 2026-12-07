@@ -1,0 +1,1403 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/search.tsx",
+      "type": "file",
+      "name": "search.tsx",
+      "filePath": "web/default/src/components/search.tsx",
+      "summary": "全局搜索触发组件，渲染搜索按钮并通过搜索上下文提供者激活搜索弹窗，支持键盘快捷键提示。",
+      "tags": [
+        "component",
+        "search",
+        "navigation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/search.tsx:Search",
+      "type": "function",
+      "name": "Search",
+      "filePath": "web/default/src/components/search.tsx",
+      "lineRange": [
+        31,
+        57
+      ],
+      "summary": "搜索触发组件，渲染搜索按钮并调用 useSearch 上下文打开搜索弹窗，支持 Ctrl+K 快捷键提示。",
+      "tags": [
+        "component",
+        "search",
+        "button",
+        "keyboard-shortcut"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/table-id.tsx",
+      "type": "file",
+      "name": "table-id.tsx",
+      "filePath": "web/default/src/components/table-id.tsx",
+      "summary": "表格 ID 列组件，用于在数据表格中渲染带复制功能的 ID 显示，支持截断和悬停提示。",
+      "tags": [
+        "component",
+        "table",
+        "id-display",
+        "copy"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/table-id.tsx:TableId",
+      "type": "function",
+      "name": "TableId",
+      "filePath": "web/default/src/components/table-id.tsx",
+      "lineRange": [
+        26,
+        37
+      ],
+      "summary": "表格 ID 显示组件，在数据表格中渲染带截断和复制功能的 ID，悬停时通过 Tooltip 显示完整 ID。",
+      "tags": [
+        "component",
+        "table",
+        "id",
+        "copy"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/truncated-text.tsx",
+      "type": "file",
+      "name": "truncated-text.tsx",
+      "filePath": "web/default/src/components/truncated-text.tsx",
+      "summary": "文本截断组件，当文本超出指定长度时截断并显示省略号，悬停时通过 Tooltip 展示完整内容。",
+      "tags": [
+        "component",
+        "text",
+        "truncation",
+        "tooltip"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/truncated-text.tsx:TruncatedText",
+      "type": "function",
+      "name": "TruncatedText",
+      "filePath": "web/default/src/components/truncated-text.tsx",
+      "lineRange": [
+        16,
+        38
+      ],
+      "summary": "文本截断组件，超出指定字符数时截断并附加省略号，悬停通过 Tooltip 展示完整文本内容。",
+      "tags": [
+        "component",
+        "text",
+        "truncation",
+        "tooltip"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/alert.tsx",
+      "type": "file",
+      "name": "alert.tsx",
+      "filePath": "web/default/src/components/ui/alert.tsx",
+      "summary": "警告提示 UI 组件，提供四种变体（default/destructive/success/warning），支持标题、描述和操作按钮。",
+      "tags": [
+        "component",
+        "ui",
+        "alert",
+        "notification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert.tsx:Alert",
+      "type": "function",
+      "name": "Alert",
+      "filePath": "web/default/src/components/ui/alert.tsx",
+      "lineRange": [
+        39,
+        52
+      ],
+      "summary": "警告提示根组件，根据 variant 属性应用不同样式（default/destructive/success/warning）。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert.tsx:AlertTitle",
+      "type": "function",
+      "name": "AlertTitle",
+      "filePath": "web/default/src/components/ui/alert.tsx",
+      "lineRange": [
+        54,
+        65
+      ],
+      "summary": "警告提示标题，渲染醒目的小标题。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert.tsx:AlertDescription",
+      "type": "function",
+      "name": "AlertDescription",
+      "filePath": "web/default/src/components/ui/alert.tsx",
+      "lineRange": [
+        67,
+        81
+      ],
+      "summary": "警告提示描述，渲染正文说明内容。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert.tsx:AlertAction",
+      "type": "function",
+      "name": "AlertAction",
+      "filePath": "web/default/src/components/ui/alert.tsx",
+      "lineRange": [
+        83,
+        91
+      ],
+      "summary": "警告提示操作按钮，在提示中提供可点击的操作入口。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "type": "file",
+      "name": "breadcrumb.tsx",
+      "filePath": "web/default/src/components/ui/breadcrumb.tsx",
+      "summary": "面包屑导航 UI 组件，提供 Breadcrumb、BreadcrumbList、BreadcrumbItem、BreadcrumbLink 等子组件，支持分隔符和省略号。",
+      "tags": [
+        "component",
+        "ui",
+        "breadcrumb",
+        "navigation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/breadcrumb.tsx:Breadcrumb",
+      "type": "function",
+      "name": "Breadcrumb",
+      "filePath": "web/default/src/components/ui/breadcrumb.tsx",
+      "lineRange": [
+        29,
+        38
+      ],
+      "summary": "面包屑导航根容器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbList",
+      "type": "function",
+      "name": "BreadcrumbList",
+      "filePath": "web/default/src/components/ui/breadcrumb.tsx",
+      "lineRange": [
+        40,
+        51
+      ],
+      "summary": "面包屑列表，渲染有序列表结构。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbItem",
+      "type": "function",
+      "name": "BreadcrumbItem",
+      "filePath": "web/default/src/components/ui/breadcrumb.tsx",
+      "lineRange": [
+        53,
+        61
+      ],
+      "summary": "面包屑项，列表中的单个层级。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbLink",
+      "type": "function",
+      "name": "BreadcrumbLink",
+      "filePath": "web/default/src/components/ui/breadcrumb.tsx",
+      "lineRange": [
+        63,
+        81
+      ],
+      "summary": "面包屑链接，可点击的导航链接项。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbPage",
+      "type": "function",
+      "name": "BreadcrumbPage",
+      "filePath": "web/default/src/components/ui/breadcrumb.tsx",
+      "lineRange": [
+        83,
+        94
+      ],
+      "summary": "面包屑当前页，表示当前所在页面的文本。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbSeparator",
+      "type": "function",
+      "name": "BreadcrumbSeparator",
+      "filePath": "web/default/src/components/ui/breadcrumb.tsx",
+      "lineRange": [
+        96,
+        112
+      ],
+      "summary": "面包屑分隔符，在各层级间渲染分隔图标。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbEllipsis",
+      "type": "function",
+      "name": "BreadcrumbEllipsis",
+      "filePath": "web/default/src/components/ui/breadcrumb.tsx",
+      "lineRange": [
+        114,
+        133
+      ],
+      "summary": "面包屑省略号，折叠中间层级时显示省略标记。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/card.tsx",
+      "type": "file",
+      "name": "card.tsx",
+      "filePath": "web/default/src/components/ui/card.tsx",
+      "summary": "卡片 UI 组件，提供 Card、CardHeader、CardTitle、CardDescription、CardContent、CardFooter 和 CardAction 子组件。",
+      "tags": [
+        "component",
+        "ui",
+        "card",
+        "layout"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/card.tsx:Card",
+      "type": "function",
+      "name": "Card",
+      "filePath": "web/default/src/components/ui/card.tsx",
+      "lineRange": [
+        22,
+        38
+      ],
+      "summary": "卡片根容器，提供圆角边框和阴影的基础容器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/card.tsx:CardHeader",
+      "type": "function",
+      "name": "CardHeader",
+      "filePath": "web/default/src/components/ui/card.tsx",
+      "lineRange": [
+        40,
+        51
+      ],
+      "summary": "卡片页眉，通常包含标题和描述的容器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/card.tsx:CardTitle",
+      "type": "function",
+      "name": "CardTitle",
+      "filePath": "web/default/src/components/ui/card.tsx",
+      "lineRange": [
+        53,
+        64
+      ],
+      "summary": "卡片标题，渲染醒目的标题文本。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/card.tsx:CardDescription",
+      "type": "function",
+      "name": "CardDescription",
+      "filePath": "web/default/src/components/ui/card.tsx",
+      "lineRange": [
+        66,
+        74
+      ],
+      "summary": "卡片描述，渲染次要说明文本。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/card.tsx:CardAction",
+      "type": "function",
+      "name": "CardAction",
+      "filePath": "web/default/src/components/ui/card.tsx",
+      "lineRange": [
+        76,
+        87
+      ],
+      "summary": "卡片操作区域，放置卡片右上角的操作按钮。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/card.tsx:CardContent",
+      "type": "function",
+      "name": "CardContent",
+      "filePath": "web/default/src/components/ui/card.tsx",
+      "lineRange": [
+        89,
+        97
+      ],
+      "summary": "卡片正文内容区域。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/card.tsx:CardFooter",
+      "type": "function",
+      "name": "CardFooter",
+      "filePath": "web/default/src/components/ui/card.tsx",
+      "lineRange": [
+        99,
+        110
+      ],
+      "summary": "卡片页脚，通常放置操作按钮的区域。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "file",
+      "name": "collapsible.tsx",
+      "filePath": "web/default/src/components/ui/collapsible.tsx",
+      "summary": "折叠面板 UI 组件，基于 Radix UI Collapsible 封装，提供 Collapsible、CollapsibleTrigger 和 CollapsibleContent 三个子组件。",
+      "tags": [
+        "component",
+        "ui",
+        "collapsible",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/collapsible.tsx:CollapsibleTrigger",
+      "type": "function",
+      "name": "CollapsibleTrigger",
+      "filePath": "web/default/src/components/ui/collapsible.tsx",
+      "lineRange": [
+        25,
+        29
+      ],
+      "summary": "折叠面板触发器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/collapsible.tsx:CollapsibleContent",
+      "type": "function",
+      "name": "CollapsibleContent",
+      "filePath": "web/default/src/components/ui/collapsible.tsx",
+      "lineRange": [
+        31,
+        35
+      ],
+      "summary": "折叠面板内容。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/context-menu.tsx",
+      "type": "file",
+      "name": "context-menu.tsx",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "summary": "右键菜单 UI 组件，基于 Radix UI ContextMenu 封装，提供完整的右键菜单功能，包括子菜单、复选框项、单选组和快捷键显示。",
+      "tags": [
+        "component",
+        "ui",
+        "context-menu",
+        "radix-ui"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuPortal",
+      "type": "function",
+      "name": "ContextMenuPortal",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        31,
+        35
+      ],
+      "summary": "右键菜单传送门。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuTrigger",
+      "type": "function",
+      "name": "ContextMenuTrigger",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        37,
+        48
+      ],
+      "summary": "右键菜单触发器，右键点击此元素时打开上下文菜单。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuContent",
+      "type": "function",
+      "name": "ContextMenuContent",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        50,
+        82
+      ],
+      "summary": "右键菜单内容，弹出菜单的容器面板，支持动画和侧边偏移。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuGroup",
+      "type": "function",
+      "name": "ContextMenuGroup",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        84,
+        88
+      ],
+      "summary": "右键菜单分组容器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuLabel",
+      "type": "function",
+      "name": "ContextMenuLabel",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        90,
+        108
+      ],
+      "summary": "右键菜单标签，菜单中的非交互标题文本。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuItem",
+      "type": "function",
+      "name": "ContextMenuItem",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        110,
+        131
+      ],
+      "summary": "右键菜单项，单个可点击的菜单选项，支持禁用状态。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSub",
+      "type": "function",
+      "name": "ContextMenuSub",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        133,
+        137
+      ],
+      "summary": "右键菜单子菜单根组件。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSubTrigger",
+      "type": "function",
+      "name": "ContextMenuSubTrigger",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        139,
+        165
+      ],
+      "summary": "右键菜单子菜单触发器，带展开指示器的菜单项，悬停打开子菜单。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSubContent",
+      "type": "function",
+      "name": "ContextMenuSubContent",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        167,
+        178
+      ],
+      "summary": "右键菜单子菜单内容，子菜单的弹出面板。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuCheckboxItem",
+      "type": "function",
+      "name": "ContextMenuCheckboxItem",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        180,
+        208
+      ],
+      "summary": "右键菜单复选框项，带选中状态标记的菜单项。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuRadioGroup",
+      "type": "function",
+      "name": "ContextMenuRadioGroup",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        210,
+        219
+      ],
+      "summary": "右键菜单单选组，管理多个单选菜单项之间的互斥选择。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuRadioItem",
+      "type": "function",
+      "name": "ContextMenuRadioItem",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        221,
+        247
+      ],
+      "summary": "右键菜单单选项目，单选组中的单个选项，带选中指示器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSeparator",
+      "type": "function",
+      "name": "ContextMenuSeparator",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        249,
+        260
+      ],
+      "summary": "右键菜单分隔符，菜单项之间的视觉分隔线。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuShortcut",
+      "type": "function",
+      "name": "ContextMenuShortcut",
+      "filePath": "web/default/src/components/ui/context-menu.tsx",
+      "lineRange": [
+        262,
+        276
+      ],
+      "summary": "右键菜单快捷键，在菜单项右侧显示快捷键提示。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/dropdown-menu.test.tsx",
+      "type": "file",
+      "name": "dropdown-menu.test.tsx",
+      "filePath": "web/default/src/components/ui/dropdown-menu.test.tsx",
+      "summary": "下拉菜单事件工具的单元测试，验证 handleDropdownMenuItemSelect 在不同场景下的行为，包括事件默认行为阻止和回调调用。",
+      "tags": [
+        "test",
+        "dropdown-menu",
+        "unit-test"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/dropdown-menu.test.tsx:createMenuEvent",
+      "type": "function",
+      "name": "createMenuEvent",
+      "filePath": "web/default/src/components/ui/dropdown-menu.test.tsx",
+      "lineRange": [
+        5,
+        25
+      ],
+      "summary": "测试辅助函数，创建模拟的菜单选择事件对象，用于单元测试中模拟用户交互。",
+      "tags": [
+        "test",
+        "utility"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/search.tsx",
+      "target": "function:web/default/src/components/search.tsx:Search",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/search.tsx",
+      "target": "function:web/default/src/components/search.tsx:Search",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/search.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/search.tsx",
+      "target": "file:web/default/src/context/search-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/search.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/search.tsx:Search",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/table-id.tsx",
+      "target": "function:web/default/src/components/table-id.tsx:TableId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/table-id.tsx",
+      "target": "function:web/default/src/components/table-id.tsx:TableId",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/table-id.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/truncated-text.tsx",
+      "target": "function:web/default/src/components/truncated-text.tsx:TruncatedText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/truncated-text.tsx",
+      "target": "function:web/default/src/components/truncated-text.tsx:TruncatedText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/truncated-text.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/truncated-text.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/truncated-text.tsx:TruncatedText",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert.tsx",
+      "target": "function:web/default/src/components/ui/alert.tsx:Alert",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert.tsx",
+      "target": "function:web/default/src/components/ui/alert.tsx:Alert",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert.tsx",
+      "target": "function:web/default/src/components/ui/alert.tsx:AlertTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert.tsx",
+      "target": "function:web/default/src/components/ui/alert.tsx:AlertTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert.tsx",
+      "target": "function:web/default/src/components/ui/alert.tsx:AlertDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert.tsx",
+      "target": "function:web/default/src/components/ui/alert.tsx:AlertDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert.tsx",
+      "target": "function:web/default/src/components/ui/alert.tsx:AlertAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert.tsx",
+      "target": "function:web/default/src/components/ui/alert.tsx:AlertAction",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:Breadcrumb",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:Breadcrumb",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbLink",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbLink",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbPage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbEllipsis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "function:web/default/src/components/ui/breadcrumb.tsx:BreadcrumbEllipsis",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/breadcrumb.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:Card",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:Card",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardAction",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "function:web/default/src/components/ui/card.tsx:CardFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/card.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/collapsible.tsx",
+      "target": "function:web/default/src/components/ui/collapsible.tsx:CollapsibleTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/collapsible.tsx",
+      "target": "function:web/default/src/components/ui/collapsible.tsx:CollapsibleTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/collapsible.tsx",
+      "target": "function:web/default/src/components/ui/collapsible.tsx:CollapsibleContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/collapsible.tsx",
+      "target": "function:web/default/src/components/ui/collapsible.tsx:CollapsibleContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuPortal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuPortal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSub",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSubTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSubTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSubContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSubContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuCheckboxItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuCheckboxItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuRadioGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuRadioGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuRadioItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuRadioItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuShortcut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "function:web/default/src/components/ui/context-menu.tsx:ContextMenuShortcut",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/context-menu.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/dropdown-menu.test.tsx",
+      "target": "function:web/default/src/components/ui/dropdown-menu.test.tsx:createMenuEvent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/dropdown-menu.test.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu-events.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

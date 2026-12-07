@@ -1,0 +1,783 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "file",
+      "name": "tooltip.tsx",
+      "filePath": "web/default/src/components/ui/tooltip.tsx",
+      "summary": "基于 Radix UI 的 Tooltip 组件封装，提供 TooltipProvider、TooltipTrigger 和 TooltipContent 等组合组件，支持位置、偏移和对齐配置。",
+      "tags": ["ui-component", "tooltip", "radix-ui", "component"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/tooltip.tsx:TooltipProvider",
+      "type": "function",
+      "name": "TooltipProvider",
+      "filePath": "web/default/src/components/ui/tooltip.tsx",
+      "lineRange": [22, 33],
+      "summary": "Tooltip 的上下文提供者组件，包装 Radix UI 的 TooltipProvider 并透传延迟等属性。",
+      "tags": ["ui-component", "context-provider", "wrapper"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/tooltip.tsx:TooltipContent",
+      "type": "function",
+      "name": "TooltipContent",
+      "filePath": "web/default/src/components/ui/tooltip.tsx",
+      "lineRange": [43, 79],
+      "summary": "Tooltip 内容弹出层组件，支持自定义样式类名、弹出方向、偏移量和对齐方式，使用 Portal 渲染。",
+      "tags": ["ui-component", "tooltip", "portal", "component"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/config/fonts.ts",
+      "type": "file",
+      "name": "fonts.ts",
+      "filePath": "web/default/src/config/fonts.ts",
+      "summary": "字体配置文件，定义应用中可用的字体族列表，每个字体包含名称和 CSS font-family 值。",
+      "tags": ["configuration", "theme", "fonts", "typography"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/context/direction-provider.tsx",
+      "type": "file",
+      "name": "direction-provider.tsx",
+      "filePath": "web/default/src/context/direction-provider.tsx",
+      "summary": "文本方向（LTR/RTL）上下文提供者，通过 Cookie 持久化方向偏好，并提供 setDir、resetDir 和 useDirection 接口。",
+      "tags": ["context-provider", "i18n", "direction", "rtl"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/context/direction-provider.tsx:DirectionProvider",
+      "type": "function",
+      "name": "DirectionProvider",
+      "filePath": "web/default/src/context/direction-provider.tsx",
+      "lineRange": [38, 70],
+      "summary": "方向上下文提供者组件，从 Cookie 读取初始方向，提供 setDir/resetDir 切换函数并同步更新 HTML dir 属性和 Cookie。",
+      "tags": ["context-provider", "direction", "rtl-ltr", "cookie"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/context/font-provider.tsx",
+      "type": "file",
+      "name": "font-provider.tsx",
+      "filePath": "web/default/src/context/font-provider.tsx",
+      "summary": "字体设置上下文提供者，管理应用字体选择，支持从 Cookie 恢复字体偏好并动态切换根元素字体类名。",
+      "tags": ["context-provider", "theme", "fonts", "cookie"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/context/font-provider.tsx:FontProvider",
+      "type": "function",
+      "name": "FontProvider",
+      "filePath": "web/default/src/context/font-provider.tsx",
+      "lineRange": [36, 67],
+      "summary": "字体上下文提供者组件，初始化字体状态并从 Cookie 恢复，提供 setFont/resetFont 函数并操作 DOM classList 应用字体。",
+      "tags": ["context-provider", "fonts", "theme", "dom-manipulation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/context/layout-provider.tsx",
+      "type": "file",
+      "name": "layout-provider.tsx",
+      "filePath": "web/default/src/context/layout-provider.tsx",
+      "summary": "布局设置上下文提供者，管理侧边栏可折叠状态和布局变体（sidebar/header），状态通过 Cookie 持久化。",
+      "tags": ["context-provider", "layout", "sidebar", "cookie"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/context/layout-provider.tsx:LayoutProvider",
+      "type": "function",
+      "name": "LayoutProvider",
+      "filePath": "web/default/src/context/layout-provider.tsx",
+      "lineRange": [52, 93],
+      "summary": "布局上下文提供者组件，管理侧边栏可折叠状态和布局变体，提供 setCollapsible、setVariant 和 resetLayout 方法。",
+      "tags": ["context-provider", "layout", "sidebar", "cookie"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/context/search-provider.tsx",
+      "type": "file",
+      "name": "search-provider.tsx",
+      "filePath": "web/default/src/context/search-provider.tsx",
+      "summary": "搜索功能上下文提供者，管理全局搜索弹窗的开关状态，通过键盘快捷键（Ctrl+K/Cmd+K）触发搜索。",
+      "tags": ["context-provider", "search", "keyboard-shortcut"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/context/search-provider.tsx:SearchProvider",
+      "type": "function",
+      "name": "SearchProvider",
+      "filePath": "web/default/src/context/search-provider.tsx",
+      "lineRange": [33, 53],
+      "summary": "搜索上下文提供者组件，监听全局键盘事件（Ctrl+K/Cmd+K）切换搜索面板开关状态，并提供 open/setOpen 上下文值。",
+      "tags": ["context-provider", "search", "keyboard-event"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/context/theme-customization-provider.tsx",
+      "type": "file",
+      "name": "theme-customization-provider.tsx",
+      "filePath": "web/default/src/context/theme-customization-provider.tsx",
+      "summary": "主题定制上下文提供者，管理主题预设、字体、圆角、缩放和内容布局等 CSS 变量级别的定制化设置，支持从 Cookie 恢复和持久化。",
+      "tags": ["context-provider", "theme", "customization", "css-variables", "cookie"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/context/theme-customization-provider.tsx:ThemeCustomizationProvider",
+      "type": "function",
+      "name": "ThemeCustomizationProvider",
+      "filePath": "web/default/src/context/theme-customization-provider.tsx",
+      "lineRange": [96, 256],
+      "summary": "主题定制核心提供者组件，管理 preset、font、radius、scale、contentLayout 五项定制维度，每项独立从 Cookie 读取并支持单独设置/重置，通过 useCallback 和 useMemo 优化性能。",
+      "tags": ["context-provider", "theme", "customization", "css-variables", "cookie"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/context/theme-provider.tsx",
+      "type": "file",
+      "name": "theme-provider.tsx",
+      "filePath": "web/default/src/context/theme-provider.tsx",
+      "summary": "主题（亮色/暗色）上下文提供者，支持 light/dark/system 三种模式，通过 Cookie 持久化主题偏好，自动响应系统主题变化。",
+      "tags": ["context-provider", "theme", "dark-mode", "system-theme", "cookie"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/context/theme-provider.tsx:ThemeProvider",
+      "type": "function",
+      "name": "ThemeProvider",
+      "filePath": "web/default/src/context/theme-provider.tsx",
+      "lineRange": [77, 137],
+      "summary": "主题上下文核心提供者，从 Cookie 恢复主题状态，支持 light/dark/system 模式并通过 matchMedia 监听系统主题变化自动切换。",
+      "tags": ["context-provider", "theme", "dark-mode", "system-theme"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/about/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/default/src/features/about/api.ts",
+      "summary": "关于页面的 API 层，提供从后端获取关于页面内容的接口函数。",
+      "tags": ["api", "about", "data-fetching"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/about/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/about/index.tsx",
+      "summary": "关于页面主组件，从 API 获取内容并根据类型（HTML/Markdown/纯文本/URL）渲染不同展示方式，包含空状态展示。",
+      "tags": ["page", "about", "markdown", "api-handler"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/about/index.tsx:About",
+      "type": "function",
+      "name": "About",
+      "filePath": "web/default/src/features/about/index.tsx",
+      "lineRange": [125, 186],
+      "summary": "关于页面主组件，使用 react-query 获取内容数据，根据内容类型（HTML/URL/Markdown/文本）智能渲染，支持加载骨架屏和错误状态。",
+      "tags": ["page", "about", "data-fetching", "react-query"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/about/index.tsx:EmptyAboutState",
+      "type": "function",
+      "name": "EmptyAboutState",
+      "filePath": "web/default/src/features/about/index.tsx",
+      "lineRange": [40, 123],
+      "summary": "关于页面空状态展示组件，当后端未配置关于内容时显示项目简介、版本信息和技术栈等预设内容。",
+      "tags": ["page", "about", "empty-state", "presentation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/about/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "web/default/src/features/about/types.ts",
+      "summary": "关于功能的类型定义文件，定义 API 响应的数据结构类型。",
+      "tags": ["type-definition", "about", "data-model"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/auth/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/default/src/features/auth/api.ts",
+      "summary": "认证模块的 API 层，提供登录、注册、OAuth、密码重置、邮箱验证和 2FA 等全部认证相关的 HTTP 接口函数。",
+      "tags": ["api", "authentication", "oauth", "registration"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/api.ts:login",
+      "type": "function",
+      "name": "login",
+      "filePath": "web/default/src/features/auth/api.ts",
+      "lineRange": [38, 48],
+      "summary": "用户登录 API 调用，向后端发送用户名和密码凭证，返回认证令牌。",
+      "tags": ["api", "authentication", "login"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/auth/auth-layout.tsx",
+      "type": "file",
+      "name": "auth-layout.tsx",
+      "filePath": "web/default/src/features/auth/auth-layout.tsx",
+      "summary": "认证页面通用布局组件，提供登录/注册等页面的外层结构，包含系统名称展示和加载骨架屏。",
+      "tags": ["layout", "authentication", "skeleton", "component"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/auth/auth-layout.tsx:AuthLayout",
+      "type": "function",
+      "name": "AuthLayout",
+      "filePath": "web/default/src/features/auth/auth-layout.tsx",
+      "lineRange": [28, 62],
+      "summary": "认证页面布局组件，渲染应用 Logo 和标题，配置加载时显示 Skeleton 骨架屏，底部展示版权信息。",
+      "tags": ["layout", "authentication", "skeleton"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/components/legal-consent.tsx",
+      "type": "file",
+      "name": "legal-consent.tsx",
+      "filePath": "web/default/src/features/auth/components/legal-consent.tsx",
+      "summary": "法律同意条款组件，在注册流程中展示用户协议和隐私政策的勾选框，支持从系统配置动态获取链接和状态。",
+      "tags": ["authentication", "legal", "consent", "checkbox", "component"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/components/legal-consent.tsx:LegalConsent",
+      "type": "function",
+      "name": "LegalConsent",
+      "filePath": "web/default/src/features/auth/components/legal-consent.tsx",
+      "lineRange": [32, 95],
+      "summary": "法律同意条款表单组件，根据系统配置状态展示用户协议和隐私政策的勾选确认，未配置时自动隐藏。",
+      "tags": ["authentication", "legal", "consent", "form-element"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/components/oauth-callback-screen.tsx",
+      "type": "file",
+      "name": "oauth-callback-screen.tsx",
+      "filePath": "web/default/src/features/auth/components/oauth-callback-screen.tsx",
+      "summary": "OAuth 回调等待屏幕组件，在 OAuth 登录过程中展示加载状态和提示信息，支持绑定和登录两种模式。",
+      "tags": ["authentication", "oauth", "callback", "loading", "component"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/components/oauth-callback-screen.tsx:OAuthCallbackScreen",
+      "type": "function",
+      "name": "OAuthCallbackScreen",
+      "filePath": "web/default/src/features/auth/components/oauth-callback-screen.tsx",
+      "lineRange": [58, 124],
+      "summary": "OAuth 回调屏幕组件，根据 provider 和 mode 参数展示对应的加载状态图标和提示文本，处理回调等待体验。",
+      "tags": ["authentication", "oauth", "callback", "ui"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "type": "file",
+      "name": "oauth-providers.tsx",
+      "filePath": "web/default/src/features/auth/components/oauth-providers.tsx",
+      "summary": "OAuth 第三方登录提供商按钮组件，根据系统配置动态展示 GitHub、Discord、OIDC、LinuxDo、Telegram、微信等 OAuth 登录入口。",
+      "tags": ["authentication", "oauth", "social-login", "component"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/auth/components/oauth-providers.tsx:OAuthProviders",
+      "type": "function",
+      "name": "OAuthProviders",
+      "filePath": "web/default/src/features/auth/components/oauth-providers.tsx",
+      "lineRange": [48, 170],
+      "summary": "OAuth 提供商按钮组件，根据系统配置状态动态构建各 OAuth 提供商按钮列表，支持 GitHub/Discord/OIDC/LinuxDo/Telegram/微信登录及自定义 OAuth。",
+      "tags": ["authentication", "oauth", "social-login", "dynamic-rendering"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/auth/components/terms-footer.tsx",
+      "type": "file",
+      "name": "terms-footer.tsx",
+      "filePath": "web/default/src/features/auth/components/terms-footer.tsx",
+      "summary": "认证页面底部条款组件，在登录/注册页面底部展示用户协议和隐私政策链接，根据系统配置动态显示。",
+      "tags": ["authentication", "legal", "footer", "component"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/components/terms-footer.tsx:TermsFooter",
+      "type": "function",
+      "name": "TermsFooter",
+      "filePath": "web/default/src/features/auth/components/terms-footer.tsx",
+      "lineRange": [29, 92],
+      "summary": "认证页底部条款组件，根据系统配置状态和变体（sign-in/sign-up）展示用户协议和隐私政策的链接。",
+      "tags": ["authentication", "legal", "footer"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/auth/constants.ts",
+      "type": "file",
+      "name": "constants.ts",
+      "filePath": "web/default/src/features/auth/constants.ts",
+      "summary": "认证模块常量定义文件，导出 Zod 表单验证 Schema（登录/注册/忘记密码/OTP）、密码规则常量和倒计时配置。",
+      "tags": ["constants", "validation", "schema", "zod", "authentication"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/ui/tooltip.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/tooltip.tsx",
+      "target": "function:web/default/src/components/ui/tooltip.tsx:TooltipProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/tooltip.tsx",
+      "target": "function:web/default/src/components/ui/tooltip.tsx:TooltipContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/tooltip.tsx",
+      "target": "function:web/default/src/components/ui/tooltip.tsx:TooltipProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/tooltip.tsx",
+      "target": "function:web/default/src/components/ui/tooltip.tsx:TooltipContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/tooltip.tsx:TooltipContent",
+      "target": "function:web/default/src/lib/utils.ts:cn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/context/direction-provider.tsx",
+      "target": "file:web/default/src/lib/cookies.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/context/direction-provider.tsx",
+      "target": "function:web/default/src/context/direction-provider.tsx:DirectionProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/context/direction-provider.tsx",
+      "target": "function:web/default/src/context/direction-provider.tsx:DirectionProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/context/font-provider.tsx",
+      "target": "file:web/default/src/config/fonts.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/context/font-provider.tsx",
+      "target": "file:web/default/src/lib/cookies.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/context/font-provider.tsx",
+      "target": "function:web/default/src/context/font-provider.tsx:FontProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/context/font-provider.tsx",
+      "target": "function:web/default/src/context/font-provider.tsx:FontProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/context/layout-provider.tsx",
+      "target": "file:web/default/src/lib/cookies.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/context/layout-provider.tsx",
+      "target": "function:web/default/src/context/layout-provider.tsx:LayoutProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/context/layout-provider.tsx",
+      "target": "function:web/default/src/context/layout-provider.tsx:LayoutProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/context/search-provider.tsx",
+      "target": "file:web/default/src/components/command-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/context/search-provider.tsx",
+      "target": "function:web/default/src/context/search-provider.tsx:SearchProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/context/search-provider.tsx",
+      "target": "function:web/default/src/context/search-provider.tsx:SearchProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/context/theme-customization-provider.tsx",
+      "target": "file:web/default/src/lib/cookies.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/context/theme-customization-provider.tsx",
+      "target": "file:web/default/src/lib/theme-customization.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/context/theme-customization-provider.tsx",
+      "target": "function:web/default/src/context/theme-customization-provider.tsx:ThemeCustomizationProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/context/theme-customization-provider.tsx",
+      "target": "function:web/default/src/context/theme-customization-provider.tsx:ThemeCustomizationProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/context/theme-provider.tsx",
+      "target": "file:web/default/src/lib/cookies.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/context/theme-provider.tsx",
+      "target": "function:web/default/src/context/theme-provider.tsx:ThemeProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/context/theme-provider.tsx",
+      "target": "function:web/default/src/context/theme-provider.tsx:ThemeProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/about/api.ts",
+      "target": "file:web/default/src/features/about/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/about/api.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/about/index.tsx",
+      "target": "file:web/default/src/components/layout/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/about/index.tsx",
+      "target": "file:web/default/src/components/ui/markdown.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/about/index.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/about/index.tsx",
+      "target": "file:web/default/src/features/about/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/about/index.tsx",
+      "target": "function:web/default/src/features/about/index.tsx:About",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/about/index.tsx",
+      "target": "function:web/default/src/features/about/index.tsx:EmptyAboutState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/about/index.tsx",
+      "target": "function:web/default/src/features/about/index.tsx:About",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/about/index.tsx:About",
+      "target": "file:web/default/src/features/about/api.ts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/api.ts",
+      "target": "file:web/default/src/features/auth/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/api.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/api.ts",
+      "target": "function:web/default/src/features/auth/api.ts:login",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/api.ts",
+      "target": "function:web/default/src/features/auth/api.ts:login",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/auth-layout.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/auth-layout.tsx",
+      "target": "file:web/default/src/hooks/use-system-config.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/auth-layout.tsx",
+      "target": "function:web/default/src/features/auth/auth-layout.tsx:AuthLayout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/auth-layout.tsx",
+      "target": "function:web/default/src/features/auth/auth-layout.tsx:AuthLayout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/legal-consent.tsx",
+      "target": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/legal-consent.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/legal-consent.tsx",
+      "target": "file:web/default/src/features/auth/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/legal-consent.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/legal-consent.tsx",
+      "target": "function:web/default/src/features/auth/components/legal-consent.tsx:LegalConsent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/legal-consent.tsx",
+      "target": "function:web/default/src/features/auth/components/legal-consent.tsx:LegalConsent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-callback-screen.tsx",
+      "target": "file:web/default/src/features/auth/auth-layout.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-callback-screen.tsx",
+      "target": "function:web/default/src/features/auth/components/oauth-callback-screen.tsx:OAuthCallbackScreen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-callback-screen.tsx",
+      "target": "function:web/default/src/features/auth/components/oauth-callback-screen.tsx:OAuthCallbackScreen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "target": "file:web/default/src/assets/brand-icons/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "target": "file:web/default/src/features/auth/hooks/use-oauth-login.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "target": "file:web/default/src/features/auth/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "target": "function:web/default/src/features/auth/components/oauth-providers.tsx:OAuthProviders",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "target": "function:web/default/src/features/auth/components/oauth-providers.tsx:OAuthProviders",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/auth/components/oauth-providers.tsx:OAuthProviders",
+      "target": "function:web/default/src/features/auth/hooks/use-oauth-login.ts:useOAuthLogin",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/terms-footer.tsx",
+      "target": "file:web/default/src/features/auth/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/terms-footer.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/terms-footer.tsx",
+      "target": "function:web/default/src/features/auth/components/terms-footer.tsx:TermsFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/components/terms-footer.tsx",
+      "target": "function:web/default/src/features/auth/components/terms-footer.tsx:TermsFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

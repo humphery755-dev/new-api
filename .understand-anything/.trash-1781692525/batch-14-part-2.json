@@ -1,0 +1,1056 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "type": "file",
+      "name": "static-data-table.tsx",
+      "filePath": "web/default/src/components/data-table/static/static-data-table.tsx",
+      "summary": "静态数据表格组件，支持列配置、固定头和空状态，适用于不依赖tanstack table的数据展示。",
+      "tags": [
+        "data-table",
+        "static-table",
+        "table-component",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTable",
+      "type": "function",
+      "name": "StaticDataTable",
+      "filePath": "web/default/src/components/data-table/static/static-data-table.tsx",
+      "lineRange": [
+        71,
+        90
+      ],
+      "summary": "静态数据表格入口组件，将列和数据传递给StaticDataTableWithColumns渲染。",
+      "tags": [
+        "data-table",
+        "static-table",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTableWithColumns",
+      "type": "function",
+      "name": "StaticDataTableWithColumns",
+      "filePath": "web/default/src/components/data-table/static/static-data-table.tsx",
+      "lineRange": [
+        92,
+        140
+      ],
+      "summary": "带列定义的静态表格核心渲染组件，处理固定头和空行逻辑。",
+      "tags": [
+        "data-table",
+        "static-table",
+        "render",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTableRow",
+      "type": "function",
+      "name": "StaticDataTableRow",
+      "filePath": "web/default/src/components/data-table/static/static-data-table.tsx",
+      "lineRange": [
+        150,
+        173
+      ],
+      "summary": "静态表格的数据行渲染组件，逐列渲染单元格内容。",
+      "tags": [
+        "data-table",
+        "static-table",
+        "row",
+        "render",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTableEmptyRow",
+      "type": "function",
+      "name": "StaticDataTableEmptyRow",
+      "filePath": "web/default/src/components/data-table/static/static-data-table.tsx",
+      "lineRange": [
+        191,
+        206
+      ],
+      "summary": "静态表格的空行渲染，当无数据时显示横跨所有列的占位行。",
+      "tags": [
+        "data-table",
+        "static-table",
+        "empty-state",
+        "render"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "type": "file",
+      "name": "bulk-actions.tsx",
+      "filePath": "web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "summary": "数据表格的批量操作工具栏组件，支持多选后的批量删除、状态变更等操作。",
+      "tags": [
+        "data-table",
+        "toolbar",
+        "bulk-actions",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/toolbar/bulk-actions.tsx:DataTableBulkActions",
+      "type": "function",
+      "name": "DataTableBulkActions",
+      "filePath": "web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "lineRange": [
+        49,
+        237
+      ],
+      "summary": "数据表格批量操作组件，选中多行后显示批量操作按钮和选中计数徽章。",
+      "tags": [
+        "data-table",
+        "bulk-actions",
+        "toolbar",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "type": "file",
+      "name": "faceted-filter.tsx",
+      "filePath": "web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "summary": "数据表格的多选过滤器组件，基于命令面板实现 facet 过滤交互。",
+      "tags": [
+        "data-table",
+        "toolbar",
+        "filter",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/toolbar/faceted-filter.tsx:DataTableFacetedFilterInner",
+      "type": "function",
+      "name": "DataTableFacetedFilterInner",
+      "filePath": "web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "lineRange": [
+        56,
+        189
+      ],
+      "summary": "多选过滤器组件的内部实现，使用命令面板提供可搜索的多选过滤界面。",
+      "tags": [
+        "data-table",
+        "filter",
+        "faceted-filter",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/toolbar/faceted-filter.tsx:getNextSelectedValues",
+      "type": "function",
+      "name": "getNextSelectedValues",
+      "filePath": "web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "lineRange": [
+        195,
+        212
+      ],
+      "summary": "计算过滤器的下一个选中值集合，处理选项的选中/取消切换逻辑。",
+      "tags": [
+        "data-table",
+        "filter",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "type": "file",
+      "name": "toolbar.tsx",
+      "filePath": "web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "summary": "数据表格的工具栏组件，整合搜索输入、视图选项切换和自定义过滤控件。",
+      "tags": [
+        "data-table",
+        "toolbar",
+        "search",
+        "filter",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/toolbar/toolbar.tsx:DataTableToolbar",
+      "type": "function",
+      "name": "DataTableToolbar",
+      "filePath": "web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "lineRange": [
+        146,
+        381
+      ],
+      "summary": "数据表格工具栏主组件，整合搜索框、自定义过滤器和视图选项切换。",
+      "tags": [
+        "data-table",
+        "toolbar",
+        "search",
+        "filter",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/toolbar/view-options.tsx",
+      "type": "file",
+      "name": "view-options.tsx",
+      "filePath": "web/default/src/components/data-table/toolbar/view-options.tsx",
+      "summary": "数据表格的视图选项组件，通过下拉菜单控制列的显示/隐藏。",
+      "tags": [
+        "data-table",
+        "toolbar",
+        "view-options",
+        "column-toggle",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/toolbar/view-options.tsx:DataTableViewOptions",
+      "type": "function",
+      "name": "DataTableViewOptions",
+      "filePath": "web/default/src/components/data-table/toolbar/view-options.tsx",
+      "lineRange": [
+        36,
+        86
+      ],
+      "summary": "表格视图选项下拉菜单，控制列的显示/隐藏切换。",
+      "tags": [
+        "data-table",
+        "view-options",
+        "column-toggle",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/date-picker.tsx",
+      "type": "file",
+      "name": "date-picker.tsx",
+      "filePath": "web/default/src/components/date-picker.tsx",
+      "summary": "日期选择器组件，基于日历弹出层提供日期选择功能。",
+      "tags": [
+        "date-picker",
+        "form",
+        "calendar",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/date-picker.tsx:DatePicker",
+      "type": "function",
+      "name": "DatePicker",
+      "filePath": "web/default/src/components/date-picker.tsx",
+      "lineRange": [
+        46,
+        87
+      ],
+      "summary": "日期选择器组件，基于日历弹出层选择日期，显示格式化后的日期值。",
+      "tags": [
+        "date-picker",
+        "calendar",
+        "form",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/datetime-picker.tsx",
+      "type": "file",
+      "name": "datetime-picker.tsx",
+      "filePath": "web/default/src/components/datetime-picker.tsx",
+      "summary": "日期时间选择器组件，支持日期和时间结合选择，含有时间输入框。",
+      "tags": [
+        "datetime-picker",
+        "form",
+        "calendar",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/datetime-picker.tsx:DateTimePicker",
+      "type": "function",
+      "name": "DateTimePicker",
+      "filePath": "web/default/src/components/datetime-picker.tsx",
+      "lineRange": [
+        50,
+        161
+      ],
+      "summary": "日期时间选择器，结合日历日期选择和时间输入框，提供完整的日期时间录入功能。",
+      "tags": [
+        "datetime-picker",
+        "calendar",
+        "form",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/dialog.tsx",
+      "type": "file",
+      "name": "dialog.tsx",
+      "filePath": "web/default/src/components/dialog.tsx",
+      "summary": "通用对话框组件，封装打开/关闭状态管理和回调处理，统一项目中所有对话框的行为。",
+      "tags": [
+        "dialog",
+        "modal",
+        "utility",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/dialog.tsx:Dialog",
+      "type": "function",
+      "name": "Dialog",
+      "filePath": "web/default/src/components/dialog.tsx",
+      "lineRange": [
+        51,
+        127
+      ],
+      "summary": "通用对话框hook组件，管理对话框的打开/关闭状态，将状态控制权暴露给子组件。",
+      "tags": [
+        "dialog",
+        "modal",
+        "state-management",
+        "react-hook"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/drawer-layout.ts",
+      "type": "file",
+      "name": "drawer-layout.ts",
+      "filePath": "web/default/src/components/drawer-layout.ts",
+      "summary": "抽屉布局样式工具文件，提供侧边抽屉内容、头部、表单、页脚等区域的统一样式类名和Section组件。",
+      "tags": [
+        "drawer",
+        "layout",
+        "styling",
+        "utility",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/drawer-layout.ts:SideDrawerSection",
+      "type": "function",
+      "name": "SideDrawerSection",
+      "filePath": "web/default/src/components/drawer-layout.ts",
+      "lineRange": [
+        58,
+        67
+      ],
+      "summary": "侧边抽屉的区块容器组件，提供统一的标题、描述和内容布局。",
+      "tags": [
+        "drawer",
+        "layout",
+        "section",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/drawer-layout.ts:SideDrawerSectionHeader",
+      "type": "function",
+      "name": "SideDrawerSectionHeader",
+      "filePath": "web/default/src/components/drawer-layout.ts",
+      "lineRange": [
+        69,
+        105
+      ],
+      "summary": "侧边抽屉区块的头部组件，显示图标、标题和描述信息。",
+      "tags": [
+        "drawer",
+        "layout",
+        "section-header",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/empty-state.tsx",
+      "type": "file",
+      "name": "empty-state.tsx",
+      "filePath": "web/default/src/components/empty-state.tsx",
+      "summary": "通用空状态组件，封装Empty UI的动画过渡呈现，用于无数据场景。",
+      "tags": [
+        "empty-state",
+        "ui-component",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/empty-state.tsx:EmptyState",
+      "type": "function",
+      "name": "EmptyState",
+      "filePath": "web/default/src/components/empty-state.tsx",
+      "lineRange": [
+        42,
+        68
+      ],
+      "summary": "通用空状态组件，包装Empty UI的淡入动画效果。",
+      "tags": [
+        "empty-state",
+        "animation",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/error-state.tsx",
+      "type": "file",
+      "name": "error-state.tsx",
+      "filePath": "web/default/src/components/error-state.tsx",
+      "summary": "通用错误状态组件，显示错误图标、描述信息和重试按钮，用于请求失败场景。",
+      "tags": [
+        "error-state",
+        "ui-component",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/error-state.tsx:ErrorState",
+      "type": "function",
+      "name": "ErrorState",
+      "filePath": "web/default/src/components/error-state.tsx",
+      "lineRange": [
+        43,
+        72
+      ],
+      "summary": "通用错误状态组件，显示错误信息和重试按钮。",
+      "tags": [
+        "error-state",
+        "error-handling",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/group-badge.tsx",
+      "type": "file",
+      "name": "group-badge.tsx",
+      "filePath": "web/default/src/components/group-badge.tsx",
+      "summary": "用户分组徽章组件，根据分组比率级别渲染不同颜色的状态徽章。",
+      "tags": [
+        "group-badge",
+        "badge",
+        "status",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/group-badge.tsx:getGroupLabel",
+      "type": "function",
+      "name": "getGroupLabel",
+      "filePath": "web/default/src/components/group-badge.tsx",
+      "lineRange": [
+        42,
+        53
+      ],
+      "summary": "根据用户分组值获取对应的显示标签。",
+      "tags": [
+        "group-badge",
+        "label",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/group-badge.tsx:GroupBadge",
+      "type": "function",
+      "name": "GroupBadge",
+      "filePath": "web/default/src/components/group-badge.tsx",
+      "lineRange": [
+        55,
+        105
+      ],
+      "summary": "用户分组徽章组件，根据分组级别显示不同颜色的状态指示。",
+      "tags": [
+        "group-badge",
+        "badge",
+        "status",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "target": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "target": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTableWithColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "target": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTableRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "target": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTableEmptyRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "target": "function:web/default/src/components/data-table/toolbar/bulk-actions.tsx:DataTableBulkActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "target": "function:web/default/src/components/data-table/toolbar/faceted-filter.tsx:DataTableFacetedFilterInner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "target": "function:web/default/src/components/data-table/toolbar/faceted-filter.tsx:getNextSelectedValues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "target": "function:web/default/src/components/data-table/toolbar/toolbar.tsx:DataTableToolbar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/view-options.tsx",
+      "target": "function:web/default/src/components/data-table/toolbar/view-options.tsx:DataTableViewOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/date-picker.tsx",
+      "target": "function:web/default/src/components/date-picker.tsx:DatePicker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/datetime-picker.tsx",
+      "target": "function:web/default/src/components/datetime-picker.tsx:DateTimePicker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/dialog.tsx",
+      "target": "function:web/default/src/components/dialog.tsx:Dialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/drawer-layout.ts",
+      "target": "function:web/default/src/components/drawer-layout.ts:SideDrawerSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/drawer-layout.ts",
+      "target": "function:web/default/src/components/drawer-layout.ts:SideDrawerSectionHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/empty-state.tsx",
+      "target": "function:web/default/src/components/empty-state.tsx:EmptyState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/error-state.tsx",
+      "target": "function:web/default/src/components/error-state.tsx:ErrorState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/group-badge.tsx",
+      "target": "function:web/default/src/components/group-badge.tsx:getGroupLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/group-badge.tsx",
+      "target": "function:web/default/src/components/group-badge.tsx:GroupBadge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "target": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "target": "function:web/default/src/components/data-table/toolbar/bulk-actions.tsx:DataTableBulkActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "target": "function:web/default/src/components/data-table/toolbar/toolbar.tsx:DataTableToolbar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/view-options.tsx",
+      "target": "function:web/default/src/components/data-table/toolbar/view-options.tsx:DataTableViewOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/date-picker.tsx",
+      "target": "function:web/default/src/components/date-picker.tsx:DatePicker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/datetime-picker.tsx",
+      "target": "function:web/default/src/components/datetime-picker.tsx:DateTimePicker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/dialog.tsx",
+      "target": "function:web/default/src/components/dialog.tsx:Dialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/drawer-layout.ts",
+      "target": "function:web/default/src/components/drawer-layout.ts:SideDrawerSection",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/drawer-layout.ts",
+      "target": "function:web/default/src/components/drawer-layout.ts:SideDrawerSectionHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/empty-state.tsx",
+      "target": "function:web/default/src/components/empty-state.tsx:EmptyState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/error-state.tsx",
+      "target": "function:web/default/src/components/error-state.tsx:ErrorState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/group-badge.tsx",
+      "target": "function:web/default/src/components/group-badge.tsx:GroupBadge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "target": "file:web/default/src/components/data-table/static/static-data-table-classnames.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "target": "file:web/default/src/components/ui/table.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "target": "file:web/default/src/components/ui/badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "target": "file:web/default/src/components/ui/command.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "target": "file:web/default/src/components/ui/popover.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "target": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "target": "file:web/default/src/components/data-table/toolbar/view-options.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "target": "file:web/default/src/hooks/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/view-options.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/view-options.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/date-picker.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/date-picker.tsx",
+      "target": "file:web/default/src/components/ui/calendar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/date-picker.tsx",
+      "target": "file:web/default/src/components/ui/popover.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/date-picker.tsx",
+      "target": "file:web/default/src/lib/dayjs.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/datetime-picker.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/datetime-picker.tsx",
+      "target": "file:web/default/src/components/ui/calendar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/datetime-picker.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/datetime-picker.tsx",
+      "target": "file:web/default/src/components/ui/popover.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/datetime-picker.tsx",
+      "target": "file:web/default/src/lib/dayjs.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/datetime-picker.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/dialog.tsx",
+      "target": "file:web/default/src/components/ui/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/dialog.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/drawer-layout.ts",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/empty-state.tsx",
+      "target": "file:web/default/src/components/page-transition.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/empty-state.tsx",
+      "target": "file:web/default/src/components/ui/empty.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/empty-state.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/error-state.tsx",
+      "target": "file:web/default/src/components/page-transition.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/error-state.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/error-state.tsx",
+      "target": "file:web/default/src/components/ui/empty.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/error-state.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/group-badge.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/group-badge.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTable",
+      "target": "function:web/default/src/components/data-table/static/static-data-table.tsx:StaticDataTableWithColumns",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/toolbar/faceted-filter.tsx:DataTableFacetedFilterInner",
+      "target": "function:web/default/src/components/data-table/toolbar/faceted-filter.tsx:getNextSelectedValues",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/group-badge.tsx:GroupBadge",
+      "target": "function:web/default/src/components/group-badge.tsx:getGroupLabel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "target": "file:web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/static/static-data-table.tsx",
+      "target": "file:web/default/src/components/data-table/static/static-data-table-classnames.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/group-badge.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

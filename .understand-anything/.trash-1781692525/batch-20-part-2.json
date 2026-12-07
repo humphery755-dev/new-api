@@ -1,0 +1,1455 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/channels/lib/ollama-utils.ts",
+      "type": "file",
+      "name": "ollama-utils.ts",
+      "filePath": "web/default/src/features/channels/lib/ollama-utils.ts",
+      "summary": "Ollama 频道专用工具函数，包含 Base URL 解析、模型数据规范化（兼容多种 API 响应格式）和字节格式化。",
+      "tags": [
+        "ollama",
+        "utility",
+        "model-normalization",
+        "provider-specific"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "type": "file",
+      "name": "use-active-chat-key.ts",
+      "filePath": "web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "summary": "活动聊天 API Key 查询 hook，获取当前用户的活跃 API Key 用于聊天链接配置。",
+      "tags": [
+        "hook",
+        "api-key",
+        "chat",
+        "react-query"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/lib/channel-form-errors.ts",
+      "type": "file",
+      "name": "channel-form-errors.ts",
+      "filePath": "web/default/src/features/channels/lib/channel-form-errors.ts",
+      "summary": "频道表单错误处理工具，提供高级设置字段检测和高级设置错误判断函数。",
+      "tags": [
+        "form-validation",
+        "error-handling",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/lib/multi-key-utils.ts",
+      "type": "file",
+      "name": "multi-key-utils.ts",
+      "filePath": "web/default/src/features/channels/lib/multi-key-utils.ts",
+      "summary": "多密钥管理工具函数，提供多密钥状态配置、确认消息和破坏性操作判断。",
+      "tags": [
+        "multi-key",
+        "utility",
+        "channel-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/channels/lib/index.ts",
+      "summary": "频道 lib 模块的 barrel 导出文件，聚合 export 所有 lib 下的工具函数和类型。",
+      "tags": [
+        "barrel",
+        "exports",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/chat/hooks/use-chat-presets.ts",
+      "type": "file",
+      "name": "use-chat-presets.ts",
+      "filePath": "web/default/src/features/chat/hooks/use-chat-presets.ts",
+      "summary": "聊天预设 hook，从 status 接口提取服务器地址和聊天配置，生成聊天链接预设列表。",
+      "tags": [
+        "hook",
+        "chat-presets",
+        "status-integration",
+        "data-extraction"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "web/default/src/features/channels/types.ts",
+      "summary": "频道模块的 Zod 类型定义文件，定义 channelInfoSchema 和 channelSchema 等数据结构。",
+      "tags": [
+        "type-definition",
+        "zod-schema",
+        "data-model",
+        "channel-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "type": "file",
+      "name": "channel-utils.ts",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "summary": "频道工具函数集合，包含格式化（余额、响应时间、时间戳）、解析（模型列表、设置）、校验和按标签聚合等 35 个导出函数。",
+      "tags": [
+        "utility",
+        "formatting",
+        "parsing",
+        "validation",
+        "channel-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/lib/channel-type-config.ts",
+      "type": "file",
+      "name": "channel-type-config.ts",
+      "filePath": "web/default/src/features/channels/lib/channel-type-config.ts",
+      "summary": "频道类型配置映射，为每种 AI 提供商定义 Base URL、Key 格式校验、额外提示和组织/区域需求等元数据。",
+      "tags": [
+        "type-configuration",
+        "provider-config",
+        "channel-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "type": "file",
+      "name": "status-code-risk-guard.ts",
+      "filePath": "web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "summary": "状态码映射风险守卫，检测无效的状态码映射条目和不允许重定向的状态码配置。",
+      "tags": [
+        "validation",
+        "status-code",
+        "risk-detection",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "type": "file",
+      "name": "upstream-update-utils.ts",
+      "filePath": "web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "summary": "上游更新工具函数，提供模型列表规范化和上游更新元数据解析功能。",
+      "tags": [
+        "utility",
+        "upstream-update",
+        "model-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "type": "file",
+      "name": "channel-form.ts",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "summary": "频道表单核心逻辑，包含 Zod 校验 schema、数据转换（Channel <-> FormData）、设置序列化和模型/分组格式化。",
+      "tags": [
+        "form-validation",
+        "data-transformation",
+        "zod-schema",
+        "channel-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-form.ts:transformChannelToFormDefaults",
+      "type": "function",
+      "name": "transformChannelToFormDefaults",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "lineRange": [
+        328,
+        447
+      ],
+      "summary": "将后端 Channel 对象转换为前端表单默认值，处理各种 JSON 字段的解析和默认值填充。",
+      "tags": [
+        "data-transformation",
+        "form",
+        "deserialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-form.ts:buildSettingJSON",
+      "type": "function",
+      "name": "buildSettingJSON",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "lineRange": [
+        452,
+        462
+      ],
+      "summary": "从表单数据构建 channel setting JSON 字符串。",
+      "tags": [
+        "data-transformation",
+        "json",
+        "serialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-form.ts:buildSettingsJSON",
+      "type": "function",
+      "name": "buildSettingsJSON",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "lineRange": [
+        467,
+        571
+      ],
+      "summary": "从表单数据构建 channel other_settings JSON 字符串，处理多模型/忽略模型列表等复杂字段。",
+      "tags": [
+        "data-transformation",
+        "json",
+        "serialization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToCreatePayload",
+      "type": "function",
+      "name": "transformFormDataToCreatePayload",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "lineRange": [
+        582,
+        629
+      ],
+      "summary": "将创建表单数据转换为 API 创建请求体，处理 Base URL 规范化、分组格式化和设置序列化。",
+      "tags": [
+        "data-transformation",
+        "api-payload",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToUpdatePayload",
+      "type": "function",
+      "name": "transformFormDataToUpdatePayload",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "lineRange": [
+        634,
+        686
+      ],
+      "summary": "将更新表单数据转换为 API 更新请求体，仅在值变更时包含字段，处理 key 为空时跳过的情况。",
+      "tags": [
+        "data-transformation",
+        "api-payload",
+        "serialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-form.ts:validateJSON",
+      "type": "function",
+      "name": "validateJSON",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "lineRange": [
+        695,
+        703
+      ],
+      "summary": "JSON 字符串校验函数，验证输入是否为合法 JSON。",
+      "tags": [
+        "validation",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-form.ts:validateModelMapping",
+      "type": "function",
+      "name": "validateModelMapping",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "lineRange": [
+        708,
+        711
+      ],
+      "summary": "模型映射 JSON 校验函数，组合 validateJSON 进行映射格式验证。",
+      "tags": [
+        "validation",
+        "model-mapping"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-form.ts:parseModels",
+      "type": "function",
+      "name": "parseModels",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "lineRange": [
+        716,
+        722
+      ],
+      "summary": "将逗号分隔的模型字符串解析为去重数组。",
+      "tags": [
+        "parsing",
+        "models"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-form.ts:parseGroups",
+      "type": "function",
+      "name": "parseGroups",
+      "filePath": "web/default/src/features/channels/lib/channel-form.ts",
+      "lineRange": [
+        727,
+        733
+      ],
+      "summary": "将逗号分隔的分组字符串解析为排序数组。",
+      "tags": [
+        "parsing",
+        "groups"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-type-config.ts:getChannelTypeConfig",
+      "type": "function",
+      "name": "getChannelTypeConfig",
+      "filePath": "web/default/src/features/channels/lib/channel-type-config.ts",
+      "lineRange": [
+        142,
+        150
+      ],
+      "summary": "根据频道类型获取对应的配置对象（Base URL、Key 格式等）。",
+      "tags": [
+        "type-config",
+        "lookup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-type-config.ts:validateKeyFormat",
+      "type": "function",
+      "name": "validateKeyFormat",
+      "filePath": "web/default/src/features/channels/lib/channel-type-config.ts",
+      "lineRange": [
+        183,
+        198
+      ],
+      "summary": "验证 API Key 是否符合指定频道类型的格式要求（正则匹配）。",
+      "tags": [
+        "validation",
+        "api-key",
+        "format-check"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:getChannelTypeIcon",
+      "type": "function",
+      "name": "getChannelTypeIcon",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        47,
+        121
+      ],
+      "summary": "根据频道类型返回对应的图标组件，覆盖 40+ AI 提供商。",
+      "tags": [
+        "icon",
+        "provider-mapping",
+        "display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:formatChannelKey",
+      "type": "function",
+      "name": "formatChannelKey",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        169,
+        187
+      ],
+      "summary": "格式化频道 Key 显示，多密钥时显示首行预览和总数，单密钥时脱敏显示。",
+      "tags": [
+        "formatting",
+        "key-display",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:parseGroupsList",
+      "type": "function",
+      "name": "parseGroupsList",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        225,
+        236
+      ],
+      "summary": "将逗号分隔的分组字符串解析为排序后的去重数组。",
+      "tags": [
+        "parsing",
+        "groups"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:parseChannelSettings",
+      "type": "function",
+      "name": "parseChannelSettings",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        259,
+        268
+      ],
+      "summary": "解析频道的 setting JSON 字符串为对象，解析失败返回空对象。",
+      "tags": [
+        "parsing",
+        "json",
+        "settings"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:parseChannelOtherSettings",
+      "type": "function",
+      "name": "parseChannelOtherSettings",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        273,
+        282
+      ],
+      "summary": "解析频道的 other_settings JSON 字符串为对象。",
+      "tags": [
+        "parsing",
+        "json",
+        "settings"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:formatBalance",
+      "type": "function",
+      "name": "formatBalance",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        304,
+        311
+      ],
+      "summary": "格式化频道余额显示，支持货币显示模式切换。",
+      "tags": [
+        "formatting",
+        "balance",
+        "currency"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:formatResponseTime",
+      "type": "function",
+      "name": "formatResponseTime",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        336,
+        343
+      ],
+      "summary": "格式化响应时间为可读字符串（ms/s），支持 i18n。",
+      "tags": [
+        "formatting",
+        "response-time",
+        "i18n"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:channelNeedsAttention",
+      "type": "function",
+      "name": "channelNeedsAttention",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        459,
+        477
+      ],
+      "summary": "检测频道是否需要关注（响应时间异常、余额不足、测试失败等）。",
+      "tags": [
+        "monitoring",
+        "health-check",
+        "alert"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:getAttentionReason",
+      "type": "function",
+      "name": "getAttentionReason",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        482,
+        494
+      ],
+      "summary": "获取频道需要关注的具体原因列表。",
+      "tags": [
+        "monitoring",
+        "health-check",
+        "diagnostics"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:aggregateChannelsByTag",
+      "type": "function",
+      "name": "aggregateChannelsByTag",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        518,
+        603
+      ],
+      "summary": "按标签聚合频道列表，生成标签聚合行和子行结构，用于表格分组展示。",
+      "tags": [
+        "aggregation",
+        "tag",
+        "data-structure"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/channel-utils.ts:deduplicateKeys",
+      "type": "function",
+      "name": "deduplicateKeys",
+      "filePath": "web/default/src/features/channels/lib/channel-utils.ts",
+      "lineRange": [
+        614,
+        654
+      ],
+      "summary": "对多密钥字符串进行去重合并，保留原始顺序。",
+      "tags": [
+        "deduplication",
+        "keys",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/multi-key-utils.ts:getMultiKeyStatusConfig",
+      "type": "function",
+      "name": "getMultiKeyStatusConfig",
+      "filePath": "web/default/src/features/channels/lib/multi-key-utils.ts",
+      "lineRange": [
+        28,
+        35
+      ],
+      "summary": "获取多密钥状态的配置对象（标签、颜色等）。",
+      "tags": [
+        "multi-key",
+        "status",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/multi-key-utils.ts:getMultiKeyConfirmMessage",
+      "type": "function",
+      "name": "getMultiKeyConfirmMessage",
+      "filePath": "web/default/src/features/channels/lib/multi-key-utils.ts",
+      "lineRange": [
+        40,
+        61
+      ],
+      "summary": "根据操作类型生成多密钥操作的确认提示消息。",
+      "tags": [
+        "multi-key",
+        "confirmation",
+        "messaging"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/multi-key-utils.ts:isDestructiveAction",
+      "type": "function",
+      "name": "isDestructiveAction",
+      "filePath": "web/default/src/features/channels/lib/multi-key-utils.ts",
+      "lineRange": [
+        66,
+        75
+      ],
+      "summary": "判断多密钥操作是否为破坏性操作（删除等）。",
+      "tags": [
+        "multi-key",
+        "validation",
+        "guard"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/ollama-utils.ts:resolveOllamaBaseUrl",
+      "type": "function",
+      "name": "resolveOllamaBaseUrl",
+      "filePath": "web/default/src/features/channels/lib/ollama-utils.ts",
+      "lineRange": [
+        66,
+        93
+      ],
+      "summary": "解析 Ollama 频道的 Base URL，支持从 channel 对象和 settings JSON 中提取。",
+      "tags": [
+        "ollama",
+        "url-resolution",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/ollama-utils.ts:normalizeOllamaModels",
+      "type": "function",
+      "name": "normalizeOllamaModels",
+      "filePath": "web/default/src/features/channels/lib/ollama-utils.ts",
+      "lineRange": [
+        95,
+        150
+      ],
+      "summary": "规范化 Ollama API 返回的模型列表为统一格式，兼容字符串和对象等多种响应格式。",
+      "tags": [
+        "ollama",
+        "model-normalization",
+        "data-transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/ollama-utils.ts:formatBytes",
+      "type": "function",
+      "name": "formatBytes",
+      "filePath": "web/default/src/features/channels/lib/ollama-utils.ts",
+      "lineRange": [
+        152,
+        161
+      ],
+      "summary": "将字节数格式化为可读字符串（KB/MB/GB）。",
+      "tags": [
+        "formatting",
+        "bytes",
+        "display"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/status-code-risk-guard.ts:collectInvalidStatusCodeEntries",
+      "type": "function",
+      "name": "collectInvalidStatusCodeEntries",
+      "filePath": "web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "lineRange": [
+        40,
+        63
+      ],
+      "summary": "扫描状态码映射 JSON 字符串，收集格式无效的条目。",
+      "tags": [
+        "validation",
+        "status-code",
+        "risk-detection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/status-code-risk-guard.ts:collectDisallowedStatusCodeRedirects",
+      "type": "function",
+      "name": "collectDisallowedStatusCodeRedirects",
+      "filePath": "web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "lineRange": [
+        65,
+        90
+      ],
+      "summary": "扫描状态码映射 JSON 字符串，收集不允许重定向的状态码配置（如 200/201 等）。",
+      "tags": [
+        "validation",
+        "status-code",
+        "risk-detection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/status-code-risk-guard.ts:collectNewDisallowedStatusCodeRedirects",
+      "type": "function",
+      "name": "collectNewDisallowedStatusCodeRedirects",
+      "filePath": "web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "lineRange": [
+        92,
+        103
+      ],
+      "summary": "对比原始和当前状态码映射，检测新增的不允许重定向配置。",
+      "tags": [
+        "validation",
+        "status-code",
+        "diff-detection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:normalizeModelList",
+      "type": "function",
+      "name": "normalizeModelList",
+      "filePath": "web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "lineRange": [
+        19,
+        25
+      ],
+      "summary": "将模型列表规范化为去重的字符串数组。",
+      "tags": [
+        "model-parsing",
+        "normalization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:parseUpstreamUpdateMeta",
+      "type": "function",
+      "name": "parseUpstreamUpdateMeta",
+      "filePath": "web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "lineRange": [
+        27,
+        56
+      ],
+      "summary": "解析频道 settings 中的上游更新元数据（自动更新开关、忽略模型列表、渠道ID）。",
+      "tags": [
+        "parsing",
+        "upstream-update",
+        "metadata"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/chat/hooks/use-active-chat-key.ts:fetchActiveChatKey",
+      "type": "function",
+      "name": "fetchActiveChatKey",
+      "filePath": "web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "lineRange": [
+        24,
+        42
+      ],
+      "summary": "异步获取当前用户的活跃聊天 API Key，优先匹配指定 key 后查询 token。",
+      "tags": [
+        "api-key",
+        "chat",
+        "data-fetching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/chat/hooks/use-active-chat-key.ts:useActiveChatKey",
+      "type": "function",
+      "name": "useActiveChatKey",
+      "filePath": "web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "lineRange": [
+        47,
+        57
+      ],
+      "summary": "获取活跃聊天 Key 的 React Query hook，追踪匹配的 Key 和 token。",
+      "tags": [
+        "hook",
+        "api-key",
+        "chat",
+        "react-query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/chat/hooks/use-chat-presets.ts:useChatPresets",
+      "type": "function",
+      "name": "useChatPresets",
+      "filePath": "web/default/src/features/chat/hooks/use-chat-presets.ts",
+      "lineRange": [
+        65,
+        82
+      ],
+      "summary": "聊天预设 hook，从 status 接口提取服务器地址和聊天配置，计算预设链接列表。",
+      "tags": [
+        "hook",
+        "chat-presets",
+        "status-integration"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form-errors.ts",
+      "target": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-type-config.ts",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "file:web/default/src/lib/currency.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "file:web/default/src/lib/dayjs.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "file:web/default/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/multi-key-utils.ts",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/multi-key-utils.ts",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/ollama-utils.ts",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "target": "file:web/default/src/features/keys/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "target": "file:web/default/src/features/keys/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-chat-presets.ts",
+      "target": "file:web/default/src/features/auth/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-chat-presets.ts",
+      "target": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-chat-presets.ts",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformChannelToFormDefaults",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformChannelToFormDefaults",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:buildSettingJSON",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:buildSettingJSON",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:buildSettingsJSON",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:buildSettingsJSON",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToCreatePayload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToCreatePayload",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToUpdatePayload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToUpdatePayload",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:validateJSON",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:validateJSON",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:validateModelMapping",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:validateModelMapping",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:parseModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:parseModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:parseGroups",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:parseGroups",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-type-config.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-type-config.ts:getChannelTypeConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-type-config.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-type-config.ts:getChannelTypeConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-type-config.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-type-config.ts:validateKeyFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-type-config.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-type-config.ts:validateKeyFormat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:getChannelTypeIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:getChannelTypeIcon",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:formatChannelKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:formatChannelKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:parseGroupsList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:parseGroupsList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:parseChannelSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:parseChannelSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:parseChannelOtherSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:parseChannelOtherSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:formatBalance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:formatBalance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:formatResponseTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:formatResponseTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:channelNeedsAttention",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:channelNeedsAttention",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:getAttentionReason",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:getAttentionReason",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:aggregateChannelsByTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:aggregateChannelsByTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:deduplicateKeys",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/channel-utils.ts:deduplicateKeys",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/multi-key-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/multi-key-utils.ts:getMultiKeyStatusConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/multi-key-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/multi-key-utils.ts:getMultiKeyStatusConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/multi-key-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/multi-key-utils.ts:getMultiKeyConfirmMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/multi-key-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/multi-key-utils.ts:getMultiKeyConfirmMessage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/multi-key-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/multi-key-utils.ts:isDestructiveAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/multi-key-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/multi-key-utils.ts:isDestructiveAction",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/ollama-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/ollama-utils.ts:resolveOllamaBaseUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/ollama-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/ollama-utils.ts:resolveOllamaBaseUrl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/ollama-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/ollama-utils.ts:normalizeOllamaModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/ollama-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/ollama-utils.ts:normalizeOllamaModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/ollama-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/ollama-utils.ts:formatBytes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/ollama-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/ollama-utils.ts:formatBytes",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "target": "function:web/default/src/features/channels/lib/status-code-risk-guard.ts:collectInvalidStatusCodeEntries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "target": "function:web/default/src/features/channels/lib/status-code-risk-guard.ts:collectInvalidStatusCodeEntries",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "target": "function:web/default/src/features/channels/lib/status-code-risk-guard.ts:collectDisallowedStatusCodeRedirects",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "target": "function:web/default/src/features/channels/lib/status-code-risk-guard.ts:collectDisallowedStatusCodeRedirects",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "target": "function:web/default/src/features/channels/lib/status-code-risk-guard.ts:collectNewDisallowedStatusCodeRedirects",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/status-code-risk-guard.ts",
+      "target": "function:web/default/src/features/channels/lib/status-code-risk-guard.ts:collectNewDisallowedStatusCodeRedirects",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:normalizeModelList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:normalizeModelList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:parseUpstreamUpdateMeta",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "target": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:parseUpstreamUpdateMeta",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "target": "function:web/default/src/features/chat/hooks/use-active-chat-key.ts:fetchActiveChatKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "target": "function:web/default/src/features/chat/hooks/use-active-chat-key.ts:fetchActiveChatKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "target": "function:web/default/src/features/chat/hooks/use-active-chat-key.ts:useActiveChatKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-active-chat-key.ts",
+      "target": "function:web/default/src/features/chat/hooks/use-active-chat-key.ts:useActiveChatKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-chat-presets.ts",
+      "target": "function:web/default/src/features/chat/hooks/use-chat-presets.ts:useChatPresets",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/chat/hooks/use-chat-presets.ts",
+      "target": "function:web/default/src/features/chat/hooks/use-chat-presets.ts:useChatPresets",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToCreatePayload",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformChannelToFormDefaults",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/lib/channel-form.ts:transformFormDataToUpdatePayload",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:transformChannelToFormDefaults",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/lib/channel-form.ts:validateModelMapping",
+      "target": "function:web/default/src/features/channels/lib/channel-form.ts:validateJSON",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:parseUpstreamUpdateMeta",
+      "target": "function:web/default/src/features/channels/lib/upstream-update-utils.ts:normalizeModelList",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/chat/hooks/use-chat-presets.ts:useChatPresets",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:parseChatConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-form-errors.ts",
+      "target": "file:web/default/src/features/channels/lib/channel-form.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/lib/channel-type-config.ts",
+      "target": "file:web/default/src/features/channels/lib/channel-utils.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

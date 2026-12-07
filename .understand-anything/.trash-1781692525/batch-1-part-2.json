@@ -1,0 +1,785 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx",
+      "type": "file",
+      "name": "ChannelKeyDisplay.jsx",
+      "filePath": "web/classic/src/components/common/ui/ChannelKeyDisplay.jsx",
+      "summary": "渠道密钥展示组件，支持解析 JSON 和纯文本格式的密钥数据，提供单个密钥复制和全部复制功能，用于安全查看 API 渠道的凭证信息。",
+      "tags": [
+        "ui-component",
+        "channel-key",
+        "security",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "file",
+      "name": "CompactModeToggle.jsx",
+      "filePath": "web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "summary": "紧凑模式切换开关组件，允许用户在桌面端切换表格的紧凑/宽松显示模式，提升大数据量表格的浏览效率。",
+      "tags": [
+        "ui-component",
+        "toggle",
+        "table",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/common/ui/JSONEditor.jsx",
+      "type": "file",
+      "name": "JSONEditor.jsx",
+      "filePath": "web/classic/src/components/common/ui/JSONEditor.jsx",
+      "summary": "JSON 可视化编辑器组件，支持键值对模式和原始文本模式的双向切换，提供区域编辑、批量添加、重复键检测等功能，用于管理后台的 JSON 配置编辑。",
+      "tags": [
+        "ui-component",
+        "json-editor",
+        "key-value",
+        "react-component"
+      ],
+      "complexity": "complex",
+      "languageNotes": "大型编辑器组件（718行），内置 objectToKeyValueArray/keyValueArrayToObject 双向转换、重复键检测和可视化/文本双模式编辑。"
+    },
+    {
+      "id": "file:web/classic/src/components/common/ui/Loading.jsx",
+      "type": "file",
+      "name": "Loading.jsx",
+      "filePath": "web/classic/src/components/common/ui/Loading.jsx",
+      "summary": "加载中状态指示器组件，显示旋转动画的加载图标，用于页面和组件的异步加载占位。",
+      "tags": [
+        "ui-component",
+        "loading",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/common/ui/RenderUtils.jsx",
+      "type": "file",
+      "name": "RenderUtils.jsx",
+      "filePath": "web/classic/src/components/common/ui/RenderUtils.jsx",
+      "summary": "渲染工具函数模块，提供列表项数量限制展示（renderLimitedItems）和文本省略渲染（renderDescription）等通用渲染辅助函数。",
+      "tags": [
+        "utility",
+        "rendering",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/common/ui/ScrollableContainer.jsx",
+      "type": "file",
+      "name": "ScrollableContainer.jsx",
+      "filePath": "web/classic/src/components/common/ui/ScrollableContainer.jsx",
+      "summary": "可滚动容器组件，提供带最大高度限制的滚动区域，用于仪表盘面板和内容列表的布局。",
+      "tags": [
+        "ui-component",
+        "scrollable",
+        "layout",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "type": "file",
+      "name": "SelectableButtonGroup.jsx",
+      "filePath": "web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "summary": "可选按钮组组件，支持多选/单选模式、响应式网格布局、文本溢出 Tooltip 和加载状态骨架屏，用于管理后台的筛选器工具栏。",
+      "tags": [
+        "ui-component",
+        "button-group",
+        "filter",
+        "responsive",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/dashboard/AnnouncementsPanel.jsx",
+      "type": "file",
+      "name": "AnnouncementsPanel.jsx",
+      "filePath": "web/classic/src/components/dashboard/AnnouncementsPanel.jsx",
+      "summary": "仪表盘公告面板组件，展示系统公告列表并使用 Markdown 渲染公告内容，支持滚动查看。",
+      "tags": [
+        "dashboard",
+        "announcement",
+        "markdown",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/dashboard/ApiInfoPanel.jsx",
+      "type": "file",
+      "name": "ApiInfoPanel.jsx",
+      "filePath": "web/classic/src/components/dashboard/ApiInfoPanel.jsx",
+      "summary": "API 信息面板组件，展示 API 端点地址、文档链接，支持复制 API URL 和执行速度测试。",
+      "tags": [
+        "dashboard",
+        "api-info",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/dashboard/ChartsPanel.jsx",
+      "type": "file",
+      "name": "ChartsPanel.jsx",
+      "filePath": "web/classic/src/components/dashboard/ChartsPanel.jsx",
+      "summary": "仪表盘图表面板组件，渲染用量趋势图表，支持时间范围选择和图表类型切换。",
+      "tags": [
+        "dashboard",
+        "chart",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/dashboard/DashboardHeader.jsx",
+      "type": "file",
+      "name": "DashboardHeader.jsx",
+      "filePath": "web/classic/src/components/dashboard/DashboardHeader.jsx",
+      "summary": "仪表盘页头组件，显示仪表盘标题、刷新按钮和时间范围选择器。",
+      "tags": [
+        "dashboard",
+        "header",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/dashboard/FaqPanel.jsx",
+      "type": "file",
+      "name": "FaqPanel.jsx",
+      "filePath": "web/classic/src/components/dashboard/FaqPanel.jsx",
+      "summary": "仪表盘 FAQ 面板组件，以折叠面板形式展示常见问题及其 Markdown 渲染的答案。",
+      "tags": [
+        "dashboard",
+        "faq",
+        "markdown",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/dashboard/StatsCards.jsx",
+      "type": "file",
+      "name": "StatsCards.jsx",
+      "filePath": "web/classic/src/components/dashboard/StatsCards.jsx",
+      "summary": "仪表盘统计卡片组件，展示分组的使用量统计数据卡片，支持点击跳转到对应页面和趋势指示器显示。",
+      "tags": [
+        "dashboard",
+        "statistics",
+        "card",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/dashboard/UptimePanel.jsx",
+      "type": "file",
+      "name": "UptimePanel.jsx",
+      "filePath": "web/classic/src/components/dashboard/UptimePanel.jsx",
+      "summary": "仪表盘运行状态面板组件，展示服务可用性监控状态列表，支持图例和滚动查看。",
+      "tags": [
+        "dashboard",
+        "uptime",
+        "monitoring",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/dashboard/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/dashboard/index.jsx",
+      "summary": "仪表盘主页组件，组装全部仪表盘子面板（图表、统计、公告、API信息、FAQ、运行状态），编排数据加载和刷新流程，是管理员仪表盘的总控组件。",
+      "tags": [
+        "dashboard",
+        "entry-point",
+        "data-visualization",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/dashboard/modals/SearchModal.jsx",
+      "type": "file",
+      "name": "SearchModal.jsx",
+      "filePath": "web/classic/src/components/dashboard/modals/SearchModal.jsx",
+      "summary": "仪表盘搜索弹窗组件，提供用户/模型/IP 等多维度搜索表单，用于在仪表盘中快速查找特定数据。",
+      "tags": [
+        "dashboard",
+        "search",
+        "modal",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/Footer.jsx",
+      "type": "file",
+      "name": "Footer.jsx",
+      "filePath": "web/classic/src/components/layout/Footer.jsx",
+      "summary": "页脚布局组件，展示系统名称、图标、版权信息和自定义 HTML 内容，支持从 API 加载动态页脚数据。",
+      "tags": [
+        "layout",
+        "footer",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx:parseChannelKeys",
+      "type": "function",
+      "name": "parseChannelKeys",
+      "filePath": "web/classic/src/components/common/ui/ChannelKeyDisplay.jsx",
+      "lineRange": [
+        31,
+        75
+      ],
+      "summary": "渠道密钥解析函数，支持 JSON 数组、JSON 对象和纯文本（每行一个密钥）三种格式的密钥数据解析，返回结构化的密钥列表。",
+      "tags": [
+        "parsing",
+        "channel-key",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx:ChannelKeyDisplay",
+      "type": "function",
+      "name": "ChannelKeyDisplay",
+      "filePath": "web/classic/src/components/common/ui/ChannelKeyDisplay.jsx",
+      "lineRange": [
+        86,
+        278
+      ],
+      "summary": "渠道密钥展示组件主函数，调用 parseChannelKeys 解析密钥数据并以表格形式展示，支持单个密钥复制和全部复制。",
+      "tags": [
+        "ui-component",
+        "channel-key",
+        "security",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/common/ui/JSONEditor.jsx:JSONEditor",
+      "type": "function",
+      "name": "JSONEditor",
+      "filePath": "web/classic/src/components/common/ui/JSONEditor.jsx",
+      "lineRange": [
+        49,
+        716
+      ],
+      "summary": "JSON 编辑器主函数组件，管理可视化编辑和原始文本编辑两种模式，提供键值对的增删改查、重复键检测、区域编辑和实时同步功能。",
+      "tags": [
+        "json-editor",
+        "key-value",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/common/ui/RenderUtils.jsx:renderLimitedItems",
+      "type": "function",
+      "name": "renderLimitedItems",
+      "filePath": "web/classic/src/components/common/ui/RenderUtils.jsx",
+      "lineRange": [
+        26,
+        51
+      ],
+      "summary": "限制数量渲染函数，超过显示上限的列表项折叠到 Popover 中展示，用于处理长标签列表的紧凑显示。",
+      "tags": [
+        "utility",
+        "rendering",
+        "popover"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/common/ui/SelectableButtonGroup.jsx:SelectableButtonGroup",
+      "type": "function",
+      "name": "SelectableButtonGroup",
+      "filePath": "web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "lineRange": [
+        50,
+        293
+      ],
+      "summary": "可选按钮组组件主函数，支持多选/单选、响应式列数调整、文本溢出 Tooltip、折叠/展开和加载状态骨架屏。",
+      "tags": [
+        "ui-component",
+        "button-group",
+        "filter",
+        "responsive",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/dashboard/AnnouncementsPanel.jsx:AnnouncementsPanel",
+      "type": "function",
+      "name": "AnnouncementsPanel",
+      "filePath": "web/classic/src/components/dashboard/AnnouncementsPanel.jsx",
+      "lineRange": [
+        30,
+        124
+      ],
+      "summary": "公告面板组件主函数，渲染公告列表并使用 marked 库将 Markdown 内容转为 HTML 显示。",
+      "tags": [
+        "dashboard",
+        "announcement",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/dashboard/ApiInfoPanel.jsx:ApiInfoPanel",
+      "type": "function",
+      "name": "ApiInfoPanel",
+      "filePath": "web/classic/src/components/dashboard/ApiInfoPanel.jsx",
+      "lineRange": [
+        29,
+        124
+      ],
+      "summary": "API 信息面板组件主函数，展示 API 端点、提供复制和测速功能。",
+      "tags": [
+        "dashboard",
+        "api-info",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/dashboard/StatsCards.jsx:StatsCards",
+      "type": "function",
+      "name": "StatsCards",
+      "filePath": "web/classic/src/components/dashboard/StatsCards.jsx",
+      "lineRange": [
+        26,
+        114
+      ],
+      "summary": "统计卡片组件主函数，分组渲染用量统计数据卡片，支持点击导航和趋势箭头指示。",
+      "tags": [
+        "dashboard",
+        "statistics",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/dashboard/UptimePanel.jsx:UptimePanel",
+      "type": "function",
+      "name": "UptimePanel",
+      "filePath": "web/classic/src/components/dashboard/UptimePanel.jsx",
+      "lineRange": [
+        37,
+        150
+      ],
+      "summary": "运行状态面板组件主函数，渲染服务监控状态列表和图例，基于 uptime 数据展示各服务健康状态。",
+      "tags": [
+        "dashboard",
+        "uptime",
+        "monitoring",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/dashboard/index.jsx:Dashboard",
+      "type": "function",
+      "name": "Dashboard",
+      "filePath": "web/classic/src/components/dashboard/index.jsx",
+      "lineRange": [
+        55,
+        284
+      ],
+      "summary": "仪表盘总控组件，通过 useDashboardData、useDashboardCharts、useDashboardStats 三个自定义 hook 管理数据流，协调图表刷新、用户搜索和公告日期格式化。",
+      "tags": [
+        "dashboard",
+        "data-orchestration",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/dashboard/modals/SearchModal.jsx:SearchModal",
+      "type": "function",
+      "name": "SearchModal",
+      "filePath": "web/classic/src/components/dashboard/modals/SearchModal.jsx",
+      "lineRange": [
+        23,
+        101
+      ],
+      "summary": "搜索弹窗组件主函数，提供用户ID、模型名称、IP地址和关键词等多字段搜索表单，使用表单工厂函数 createFormField 动态生成输入项。",
+      "tags": [
+        "dashboard",
+        "search",
+        "modal",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/Footer.jsx:FooterBar",
+      "type": "function",
+      "name": "FooterBar",
+      "filePath": "web/classic/src/components/layout/Footer.jsx",
+      "lineRange": [
+        26,
+        250
+      ],
+      "summary": "页脚栏组件主函数，从 StatusContext 获取系统配置（名称、图标、自定义页脚 HTML），渲染多列链接和版权信息。",
+      "tags": [
+        "layout",
+        "footer",
+        "react-component"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "target": "file:web/classic/src/hooks/common/useContainerWidth.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/AnnouncementsPanel.jsx",
+      "target": "file:web/classic/src/components/common/ui/ScrollableContainer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/ApiInfoPanel.jsx",
+      "target": "file:web/classic/src/components/common/ui/ScrollableContainer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/FaqPanel.jsx",
+      "target": "file:web/classic/src/components/common/ui/ScrollableContainer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/UptimePanel.jsx",
+      "target": "file:web/classic/src/components/common/ui/ScrollableContainer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/components/dashboard/AnnouncementsPanel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/components/dashboard/ApiInfoPanel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/components/dashboard/ChartsPanel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/components/dashboard/DashboardHeader.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/components/dashboard/FaqPanel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/components/dashboard/modals/SearchModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/components/dashboard/StatsCards.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/components/dashboard/UptimePanel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/constants/dashboard.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/hooks/dashboard/useDashboardStats.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/Footer.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/Footer.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx",
+      "target": "function:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx:parseChannelKeys",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx",
+      "target": "function:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx:ChannelKeyDisplay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/JSONEditor.jsx",
+      "target": "function:web/classic/src/components/common/ui/JSONEditor.jsx:JSONEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/RenderUtils.jsx",
+      "target": "function:web/classic/src/components/common/ui/RenderUtils.jsx:renderLimitedItems",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/SelectableButtonGroup.jsx",
+      "target": "function:web/classic/src/components/common/ui/SelectableButtonGroup.jsx:SelectableButtonGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/AnnouncementsPanel.jsx",
+      "target": "function:web/classic/src/components/dashboard/AnnouncementsPanel.jsx:AnnouncementsPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/ApiInfoPanel.jsx",
+      "target": "function:web/classic/src/components/dashboard/ApiInfoPanel.jsx:ApiInfoPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/StatsCards.jsx",
+      "target": "function:web/classic/src/components/dashboard/StatsCards.jsx:StatsCards",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/UptimePanel.jsx",
+      "target": "function:web/classic/src/components/dashboard/UptimePanel.jsx:UptimePanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "function:web/classic/src/components/dashboard/index.jsx:Dashboard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/modals/SearchModal.jsx",
+      "target": "function:web/classic/src/components/dashboard/modals/SearchModal.jsx:SearchModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/layout/Footer.jsx",
+      "target": "function:web/classic/src/components/layout/Footer.jsx:FooterBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/RenderUtils.jsx",
+      "target": "function:web/classic/src/components/common/ui/RenderUtils.jsx:renderLimitedItems",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/hooks/dashboard/useDashboardData.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/hooks/dashboard/useDashboardCharts.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/hooks/dashboard/useDashboardStats.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/constants/dashboard.constants.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/helpers/dashboard.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/AnnouncementsPanel.jsx",
+      "target": "file:web/classic/src/components/common/ui/ScrollableContainer.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/layout/Footer.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/dashboard/index.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

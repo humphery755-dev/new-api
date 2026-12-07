@@ -1,0 +1,1333 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "type": "file",
+      "name": "billing-expr.ts",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "summary": "计费表达式解析与构建库，提供阶梯计费表达式的解析（parseTiersFromExpr）、请求规则拆分（splitBillingExprAndRequestRules）和表达式构建（buildRequestRuleExpr）功能，是动态定价系统的核心解析引擎。",
+      "tags": ["utility", "billing", "expression-parser", "tiered-pricing", "pricing"],
+      "complexity": "complex",
+      "languageNotes": "实现完整的表达式语法解析（乘法拆分、条件匹配、括号处理），支持时间条件和请求条件的结构化解析与序列化。"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "type": "file",
+      "name": "dynamic-price.ts",
+      "filePath": "web/default/src/features/pricing/lib/dynamic-price.ts",
+      "summary": "动态定价工具库，提供动态定价模型检测、阶梯提取、价格条目计算和摘要生成等功能，桥接计费表达式与 UI 展示。",
+      "tags": ["utility", "dynamic-pricing", "price-calculation", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/lib/filters.ts",
+      "type": "file",
+      "name": "filters.ts",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "summary": "模型过滤与排序工具库，实现按搜索关键词、供应商、分组、配额类型、标签和端点类型的多维过滤，以及按名称和价格的排序逻辑。",
+      "tags": ["utility", "filters", "sorting", "search", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "type": "file",
+      "name": "mock-stats.ts",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "summary": "模拟性能统计生成库，基于确定性种子随机算法为模型生成吞吐量、延迟、可用率等性能指标数据，支持分组和时序生成。",
+      "tags": ["utility", "mock-data", "performance", "statistics", "simulation"],
+      "complexity": "complex",
+      "languageNotes": "使用确定性种子随机（seededRandom）确保相同输入产生相同输出，支持按模型名称模式调整性能特征。"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "type": "file",
+      "name": "model-helpers.ts",
+      "filePath": "web/default/src/features/pricing/lib/model-helpers.ts",
+      "summary": "模型辅助工具函数，提供获取可用分组（getAvailableGroups）、路径中模型名替换和 Token 计费模型判断功能。",
+      "tags": ["utility", "models", "groups", "helpers", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "type": "file",
+      "name": "model-metadata.ts",
+      "filePath": "web/default/src/features/pricing/lib/model-metadata.ts",
+      "summary": "模型元数据推断引擎，根据模型名称和端点类型推断输入/输出模态、能力列表、上下文窗口大小、发布日期和知识截止日期等元数据。",
+      "tags": ["utility", "metadata", "inference", "models", "modalities"],
+      "complexity": "complex",
+      "languageNotes": "使用基于规则匹配的推断引擎，结合供应商检测、端点分析和名称模式匹配来生成元数据。"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/lib/price.ts",
+      "type": "file",
+      "name": "price.ts",
+      "filePath": "web/default/src/features/pricing/lib/price.ts",
+      "summary": "价格计算与格式化核心库，提供 Token 价格计算、分组价格计算、固定价格格式化和充值费率应用等功能，支持多币种显示。",
+      "tags": ["utility", "price-calculation", "formatting", "currency", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/billing-expr.ts:parseTiersFromExpr",
+      "type": "function",
+      "name": "parseTiersFromExpr",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "lineRange": [268, 305],
+      "summary": "解析计费表达式字符串，提取所有阶梯（Tier）的条件和价格信息，返回结构化 Tier 数组。",
+      "tags": ["parser", "billing", "expression", "tiered-pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/billing-expr.ts:normalizeTierLabel",
+      "type": "function",
+      "name": "normalizeTierLabel",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "lineRange": [307, 314],
+      "summary": "规范化阶梯标签文本，统一全角/半角比较符号并去除空格。",
+      "tags": ["utility", "normalization", "billing", "tiers"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitTopLevelMultiply",
+      "type": "function",
+      "name": "splitTopLevelMultiply",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "lineRange": [320, 336],
+      "summary": "按顶层乘法符号拆分表达式，正确处理括号嵌套避免误拆分。",
+      "tags": ["parser", "expression", "utility"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitTopLevelAnd",
+      "type": "function",
+      "name": "splitTopLevelAnd",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "lineRange": [338, 354],
+      "summary": "按顶层 AND 连接符拆分表达式，正确处理括号嵌套。",
+      "tags": ["parser", "expression", "utility"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/billing-expr.ts:tryParseTimeCondition",
+      "type": "function",
+      "name": "tryParseTimeCondition",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "lineRange": [367, 416],
+      "summary": "尝试将表达式片段解析为时间条件（如 time>=HH:MM 或 time in range），支持多种时间函数。",
+      "tags": ["parser", "time-condition", "billing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/billing-expr.ts:tryParseRequestCondition",
+      "type": "function",
+      "name": "tryParseRequestCondition",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "lineRange": [418, 474],
+      "summary": "尝试将表达式片段解析为请求条件（如 param.model==gpt-4 或 header.x-custom contains value），支持多种匹配模式。",
+      "tags": ["parser", "request-condition", "billing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitBillingExprAndRequestRules",
+      "type": "function",
+      "name": "splitBillingExprAndRequestRules",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "lineRange": [533, 563],
+      "summary": "将完整计费表达式拆分为基础计费部分和请求规则部分，支持混合表达式的分离。",
+      "tags": ["parser", "billing", "expression-splitting"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/billing-expr.ts:normalizeCondition",
+      "type": "function",
+      "name": "normalizeCondition",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "lineRange": [642, 684],
+      "summary": "规范化条件对象，将各种格式的条件值统一为标准结构，并验证匹配操作符。",
+      "tags": ["normalization", "condition", "billing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/billing-expr.ts:buildRequestRuleExpr",
+      "type": "function",
+      "name": "buildRequestRuleExpr",
+      "filePath": "web/default/src/features/pricing/lib/billing-expr.ts",
+      "lineRange": [777, 779],
+      "summary": "将请求规则组数组序列化为计费表达式字符串，反转解析过程。",
+      "tags": ["builder", "expression", "billing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/dynamic-price.ts:isDynamicPricingModel",
+      "type": "function",
+      "name": "isDynamicPricingModel",
+      "filePath": "web/default/src/features/pricing/lib/dynamic-price.ts",
+      "lineRange": [63, 65],
+      "summary": "判断模型是否使用动态计费模式（模型配置了 billing_expression）。",
+      "tags": ["utility", "detection", "dynamic-pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicDisplayGroupRatio",
+      "type": "function",
+      "name": "getDynamicDisplayGroupRatio",
+      "filePath": "web/default/src/features/pricing/lib/dynamic-price.ts",
+      "lineRange": [67, 81],
+      "summary": "获取动态计费模型在指定分组下的价格倍率，用于前端价格展示计算。",
+      "tags": ["utility", "ratio", "dynamic-pricing", "groups"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/dynamic-price.ts:formatDynamicUnitPrice",
+      "type": "function",
+      "name": "formatDynamicUnitPrice",
+      "filePath": "web/default/src/features/pricing/lib/dynamic-price.ts",
+      "lineRange": [93, 115],
+      "summary": "格式化动态计费的单位价格，支持充值费率和多币种转换。",
+      "tags": ["utility", "formatting", "dynamic-pricing", "currency"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingTiers",
+      "type": "function",
+      "name": "getDynamicPricingTiers",
+      "filePath": "web/default/src/features/pricing/lib/dynamic-price.ts",
+      "lineRange": [117, 123],
+      "summary": "从模型中提取并解析动态计费阶梯列表。",
+      "tags": ["utility", "tiers", "dynamic-pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPriceEntries",
+      "type": "function",
+      "name": "getDynamicPriceEntries",
+      "filePath": "web/default/src/features/pricing/lib/dynamic-price.ts",
+      "lineRange": [133, 161],
+      "summary": "将单个阶梯的所有定价字段转换为格式化价格条目数组，区分主要和次要价格字段。",
+      "tags": ["utility", "price-entries", "dynamic-pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingSummary",
+      "type": "function",
+      "name": "getDynamicPricingSummary",
+      "filePath": "web/default/src/features/pricing/lib/dynamic-price.ts",
+      "lineRange": [163, 189],
+      "summary": "生成动态计费模型的定价摘要，包含主要/次要价格条目、请求规则和原始表达式信息。",
+      "tags": ["utility", "summary", "dynamic-pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:filterBySearch",
+      "type": "function",
+      "name": "filterBySearch",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [35, 49],
+      "summary": "按搜索关键词过滤模型列表，匹配模型名、描述、标签和供应商名称。",
+      "tags": ["utility", "filter", "search", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:filterByVendor",
+      "type": "function",
+      "name": "filterByVendor",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [54, 60],
+      "summary": "按供应商名称过滤模型列表。",
+      "tags": ["utility", "filter", "vendor", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:filterByGroup",
+      "type": "function",
+      "name": "filterByGroup",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [65, 71],
+      "summary": "按用户分组过滤模型列表，仅保留启用该分组的模型。",
+      "tags": ["utility", "filter", "groups", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:filterByQuotaType",
+      "type": "function",
+      "name": "filterByQuotaType",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [76, 86],
+      "summary": "按配额类型（Token 计费/按次计费）过滤模型列表。",
+      "tags": ["utility", "filter", "quota", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:filterByEndpointType",
+      "type": "function",
+      "name": "filterByEndpointType",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [91, 99],
+      "summary": "按端点类型（Chat/Embeddings/Images 等）过滤模型列表。",
+      "tags": ["utility", "filter", "endpoints", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:sortModels",
+      "type": "function",
+      "name": "sortModels",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [111, 132],
+      "summary": "按指定规则排序模型列表，支持按名称、价格升序/降序排序。",
+      "tags": ["utility", "sorting", "models", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:filterAndSortModels",
+      "type": "function",
+      "name": "filterAndSortModels",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [137, 158],
+      "summary": "综合过滤和排序入口，管道式应用搜索、供应商、分组、配额类型、端点类型和标签过滤后排序。",
+      "tags": ["utility", "filter", "sort", "models", "pipeline"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:parseTags",
+      "type": "function",
+      "name": "parseTags",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [163, 169],
+      "summary": "解析标签字符串，按逗号、分号、竖线或空白分割并去重清洗。",
+      "tags": ["utility", "parsing", "tags"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:extractAllTags",
+      "type": "function",
+      "name": "extractAllTags",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [174, 187],
+      "summary": "从模型列表中提取所有唯一标签并排序，用于过滤器选项生成。",
+      "tags": ["utility", "tags", "extraction", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/filters.ts:filterByTag",
+      "type": "function",
+      "name": "filterByTag",
+      "filePath": "web/default/src/features/pricing/lib/filters.ts",
+      "lineRange": [192, 204],
+      "summary": "按标签过滤模型列表，大小写不敏感匹配。",
+      "tags": ["utility", "filter", "tags", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildGroupPerformance",
+      "type": "function",
+      "name": "buildGroupPerformance",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "lineRange": [311, 347],
+      "summary": "为模型构建分组的模拟性能指标数据，包括吞吐量、延迟和可用率。",
+      "tags": ["utility", "mock-data", "performance", "groups"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildLatencyTimeSeries",
+      "type": "function",
+      "name": "buildLatencyTimeSeries",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "lineRange": [353, 379],
+      "summary": "生成模型的延迟时序模拟数据，用于趋势图表展示。",
+      "tags": ["utility", "mock-data", "latency", "time-series"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildUptimeSeries",
+      "type": "function",
+      "name": "buildUptimeSeries",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "lineRange": [388, 424],
+      "summary": "生成模型的可用率时序模拟数据，支持按分组过滤和日期聚合。",
+      "tags": ["utility", "mock-data", "uptime", "time-series"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildAppRankings",
+      "type": "function",
+      "name": "buildAppRankings",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "lineRange": [431, 463],
+      "summary": "生成模型的应用排名模拟数据，模拟不同应用的使用量和得分。",
+      "tags": ["utility", "mock-data", "rankings", "apps"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/mock-stats.ts:aggregateUptime",
+      "type": "function",
+      "name": "aggregateUptime",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "lineRange": [466, 483],
+      "summary": "聚合多个可用率数据点，计算加权平均可用率。",
+      "tags": ["utility", "aggregation", "uptime", "statistics"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/mock-stats.ts:formatTokenVolume",
+      "type": "function",
+      "name": "formatTokenVolume",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "lineRange": [486, 492],
+      "summary": "将 Token 数量格式化为人类可读的容量字符串（B/M/K tokens）。",
+      "tags": ["utility", "formatting", "tokens"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildSupportedParameters",
+      "type": "function",
+      "name": "buildSupportedParameters",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "lineRange": [790, 799],
+      "summary": "构建模型支持的参数列表，根据 API 类型生成对应的参数集合。",
+      "tags": ["utility", "mock-data", "parameters", "api"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildRateLimits",
+      "type": "function",
+      "name": "buildRateLimits",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "lineRange": [809, 833],
+      "summary": "构建模型的模拟速率限制数据，按分组生成 RPM/TPM 限制。",
+      "tags": ["utility", "mock-data", "rate-limits"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/mock-stats.ts:formatRateLimit",
+      "type": "function",
+      "name": "formatRateLimit",
+      "filePath": "web/default/src/features/pricing/lib/mock-stats.ts",
+      "lineRange": [836, 842],
+      "summary": "格式化速率限制数值为人类可读的字符串（M/K 格式）。",
+      "tags": ["utility", "formatting", "rate-limits"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/model-helpers.ts:getAvailableGroups",
+      "type": "function",
+      "name": "getAvailableGroups",
+      "filePath": "web/default/src/features/pricing/lib/model-helpers.ts",
+      "lineRange": [29, 40],
+      "summary": "获取模型的可用分组列表，排除特定分组后返回启用的分组。",
+      "tags": ["utility", "groups", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/model-helpers.ts:replaceModelInPath",
+      "type": "function",
+      "name": "replaceModelInPath",
+      "filePath": "web/default/src/features/pricing/lib/model-helpers.ts",
+      "lineRange": [45, 47],
+      "summary": "替换路径中的 :modelName 占位符为实际模型名称。",
+      "tags": ["utility", "path", "routing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/model-helpers.ts:isTokenBasedModel",
+      "type": "function",
+      "name": "isTokenBasedModel",
+      "filePath": "web/default/src/features/pricing/lib/model-helpers.ts",
+      "lineRange": [52, 54],
+      "summary": "判断模型是否按 Token 计费（而非按次计费）。",
+      "tags": ["utility", "models", "quota", "detection"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/model-metadata.ts:inferModelMetadata",
+      "type": "function",
+      "name": "inferModelMetadata",
+      "filePath": "web/default/src/features/pricing/lib/model-metadata.ts",
+      "lineRange": [325, 353],
+      "summary": "推断模型的完整元数据，综合调用模态、能力、上下文窗口等子推断函数。",
+      "tags": ["utility", "metadata", "inference", "models"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/model-metadata.ts:formatTokenCount",
+      "type": "function",
+      "name": "formatTokenCount",
+      "filePath": "web/default/src/features/pricing/lib/model-metadata.ts",
+      "lineRange": [360, 371],
+      "summary": "将 Token 数量格式化为人类可读的字符串（B/M/K tokens）。",
+      "tags": ["utility", "formatting", "tokens"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/model-metadata.ts:formatYearMonth",
+      "type": "function",
+      "name": "formatYearMonth",
+      "filePath": "web/default/src/features/pricing/lib/model-metadata.ts",
+      "lineRange": [374, 382],
+      "summary": "将年月字符串格式化为本地化的日期显示（如 2024年9月）。",
+      "tags": ["utility", "formatting", "date", "i18n"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/model-metadata.ts:inferApiInfo",
+      "type": "function",
+      "name": "inferApiInfo",
+      "filePath": "web/default/src/features/pricing/lib/model-metadata.ts",
+      "lineRange": [552, 569],
+      "summary": "推断模型的 API 信息，包括供应商检测、分词器类型和每秒请求数限制。",
+      "tags": ["utility", "api", "inference", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/price.ts:stripTrailingZeros",
+      "type": "function",
+      "name": "stripTrailingZeros",
+      "filePath": "web/default/src/features/pricing/lib/price.ts",
+      "lineRange": [30, 53],
+      "summary": "去除格式化价格字符串中的尾随零和多余的货币前缀，保持数值精度。",
+      "tags": ["utility", "formatting", "price"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/price.ts:calculateTokenPrice",
+      "type": "function",
+      "name": "calculateTokenPrice",
+      "filePath": "web/default/src/features/pricing/lib/price.ts",
+      "lineRange": [82, 118],
+      "summary": "计算 Token 计费模型的价格，根据模型配置和倍率计算每百万 Token 的美元价格。",
+      "tags": ["utility", "price-calculation", "tokens", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/price.ts:formatPrice",
+      "type": "function",
+      "name": "formatPrice",
+      "filePath": "web/default/src/features/pricing/lib/price.ts",
+      "lineRange": [163, 195],
+      "summary": "格式化单个模型的价格为显示字符串，支持 Token 单位切换和充值费率。",
+      "tags": ["utility", "formatting", "price", "currency"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/price.ts:formatGroupPrice",
+      "type": "function",
+      "name": "formatGroupPrice",
+      "filePath": "web/default/src/features/pricing/lib/price.ts",
+      "lineRange": [200, 230],
+      "summary": "格式化分组价格，应用分组倍率后计算并显示价格。",
+      "tags": ["utility", "formatting", "price", "groups"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/price.ts:formatFixedPrice",
+      "type": "function",
+      "name": "formatFixedPrice",
+      "filePath": "web/default/src/features/pricing/lib/price.ts",
+      "lineRange": [235, 262],
+      "summary": "格式化固定价格（按次计费）模型的显示价格。",
+      "tags": ["utility", "formatting", "price", "fixed"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/price.ts:formatRequestPrice",
+      "type": "function",
+      "name": "formatRequestPrice",
+      "filePath": "web/default/src/features/pricing/lib/price.ts",
+      "lineRange": [267, 297],
+      "summary": "格式化按请求次数计费的价格显示。",
+      "tags": ["utility", "formatting", "price", "requests"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:parseTiersFromExpr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:parseTiersFromExpr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:normalizeTierLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:normalizeTierLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitTopLevelMultiply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitTopLevelAnd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:tryParseTimeCondition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:tryParseRequestCondition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitBillingExprAndRequestRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitBillingExprAndRequestRules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:normalizeCondition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:normalizeCondition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:buildRequestRuleExpr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:buildRequestRuleExpr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitBillingExprAndRequestRules",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitTopLevelMultiply",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitBillingExprAndRequestRules",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:tryParseRequestRuleExpr",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:isDynamicPricingModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:isDynamicPricingModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicDisplayGroupRatio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicDisplayGroupRatio",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:formatDynamicUnitPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:formatDynamicUnitPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingTiers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingTiers",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPriceEntries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPriceEntries",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingSummary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "target": "file:web/default/src/lib/currency.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingTiers",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:splitBillingExprAndRequestRules",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingTiers",
+      "target": "function:web/default/src/features/pricing/lib/billing-expr.ts:parseTiersFromExpr",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterBySearch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterBySearch",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByVendor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByVendor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByQuotaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByQuotaType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByEndpointType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByEndpointType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:sortModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:sortModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterAndSortModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterAndSortModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:parseTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:parseTags",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:extractAllTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:extractAllTags",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/filters.ts",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/filters.ts:filterAndSortModels",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterBySearch",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/filters.ts:filterAndSortModels",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterByVendor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/filters.ts:filterAndSortModels",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:sortModels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildGroupPerformance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildGroupPerformance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildLatencyTimeSeries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildLatencyTimeSeries",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildUptimeSeries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildUptimeSeries",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildAppRankings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildAppRankings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:aggregateUptime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:aggregateUptime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:formatTokenVolume",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:formatTokenVolume",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildSupportedParameters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildSupportedParameters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildRateLimits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildRateLimits",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:formatRateLimit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:formatRateLimit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "file:web/default/src/features/pricing/lib/seed.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildLatencyTimeSeries",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildGroupPerformance",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildUptimeSeries",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:buildGroupPerformance",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-helpers.ts:getAvailableGroups",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-helpers.ts:getAvailableGroups",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-helpers.ts:replaceModelInPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-helpers.ts:replaceModelInPath",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-helpers.ts:isTokenBasedModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-helpers.ts:isTokenBasedModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:inferModelMetadata",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:inferModelMetadata",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:formatTokenCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:formatTokenCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:formatYearMonth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:formatYearMonth",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:inferApiInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:inferApiInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "file:web/default/src/features/pricing/lib/seed.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:stripTrailingZeros",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:stripTrailingZeros",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:calculateTokenPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatGroupPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatGroupPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatFixedPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatFixedPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatRequestPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatRequestPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/price.ts",
+      "target": "file:web/default/src/lib/currency.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

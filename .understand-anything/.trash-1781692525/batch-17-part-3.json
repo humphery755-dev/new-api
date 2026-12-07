@@ -1,0 +1,1675 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/ui/resizable.tsx",
+      "type": "file",
+      "name": "resizable.tsx",
+      "filePath": "web/default/src/components/ui/resizable.tsx",
+      "summary": "可调整大小的面板布局组件，提供 ResizablePanelGroup、ResizablePanel、ResizableHandle 子组件，基于 react-resizable-panels 封装。",
+      "tags": [
+        "ui-component",
+        "resizable",
+        "layout",
+        "panel"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/resizable.tsx:ResizablePanelGroup",
+      "type": "function",
+      "name": "ResizablePanelGroup",
+      "filePath": "web/default/src/components/ui/resizable.tsx",
+      "lineRange": [
+        24,
+        38
+      ],
+      "summary": "可调整大小的面板组容器，封装 react-resizable-panels 的 PanelGroup，添加边框和圆角样式。",
+      "tags": [
+        "resizable",
+        "layout",
+        "panel-group"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/resizable.tsx:ResizableHandle",
+      "type": "function",
+      "name": "ResizableHandle",
+      "filePath": "web/default/src/components/ui/resizable.tsx",
+      "lineRange": [
+        44,
+        65
+      ],
+      "summary": "ResizableHandle UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "file",
+      "name": "scroll-area.tsx",
+      "filePath": "web/default/src/components/ui/scroll-area.tsx",
+      "summary": "滚动区域组件，提供 ScrollArea 和 ScrollBar 子组件，基于 Base UI ScrollArea 封装，用于自定义滚动条样式。",
+      "tags": [
+        "ui-component",
+        "scroll-area",
+        "scrollbar",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/scroll-area.tsx:ScrollArea",
+      "type": "function",
+      "name": "ScrollArea",
+      "filePath": "web/default/src/components/ui/scroll-area.tsx",
+      "lineRange": [
+        22,
+        43
+      ],
+      "summary": "ScrollArea UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/scroll-area.tsx:ScrollBar",
+      "type": "function",
+      "name": "ScrollBar",
+      "filePath": "web/default/src/components/ui/scroll-area.tsx",
+      "lineRange": [
+        45,
+        67
+      ],
+      "summary": "ScrollBar UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/select.tsx",
+      "type": "file",
+      "name": "select.tsx",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "summary": "下拉选择组件，提供 Select、SelectTrigger、SelectContent、SelectItem、SelectGroup、SelectLabel、SelectSeparator 等子组件，基于 Base UI Select 封装，支持响应式原生选择回退。",
+      "tags": [
+        "ui-component",
+        "select",
+        "dropdown",
+        "form-control",
+        "compound-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/select.tsx:SelectGroup",
+      "type": "function",
+      "name": "SelectGroup",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "lineRange": [
+        35,
+        43
+      ],
+      "summary": "SelectGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/select.tsx:SelectValue",
+      "type": "function",
+      "name": "SelectValue",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "lineRange": [
+        45,
+        53
+      ],
+      "summary": "SelectValue UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/select.tsx:SelectTrigger",
+      "type": "function",
+      "name": "SelectTrigger",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "lineRange": [
+        55,
+        85
+      ],
+      "summary": "下拉选择触发器，展示当前选中值并响应点击/键盘打开下拉面板，支持多种尺寸变体。",
+      "tags": [
+        "select-trigger",
+        "form-control",
+        "dropdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/select.tsx:SelectContent",
+      "type": "function",
+      "name": "SelectContent",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "lineRange": [
+        87,
+        133
+      ],
+      "summary": "下拉选择内容面板，通过 useMediaQuery 检测移动端，在小屏幕上回退到原生 select 以避免弹出层体验问题。",
+      "tags": [
+        "select-content",
+        "responsive",
+        "mobile-fallback"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/select.tsx:SelectLabel",
+      "type": "function",
+      "name": "SelectLabel",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "lineRange": [
+        135,
+        146
+      ],
+      "summary": "SelectLabel UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/select.tsx:SelectItem",
+      "type": "function",
+      "name": "SelectItem",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "lineRange": [
+        148,
+        178
+      ],
+      "summary": "SelectItem UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/select.tsx:SelectSeparator",
+      "type": "function",
+      "name": "SelectSeparator",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "lineRange": [
+        180,
+        191
+      ],
+      "summary": "SelectSeparator UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "separator",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/select.tsx:SelectScrollUpButton",
+      "type": "function",
+      "name": "SelectScrollUpButton",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "lineRange": [
+        193,
+        209
+      ],
+      "summary": "SelectScrollUpButton UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/select.tsx:SelectScrollDownButton",
+      "type": "function",
+      "name": "SelectScrollDownButton",
+      "filePath": "web/default/src/components/ui/select.tsx",
+      "lineRange": [
+        211,
+        227
+      ],
+      "summary": "SelectScrollDownButton UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/separator.tsx",
+      "type": "file",
+      "name": "separator.tsx",
+      "filePath": "web/default/src/components/ui/separator.tsx",
+      "summary": "分隔线组件 Separator，支持水平和垂直方向，基于 Base UI Separator 封装。",
+      "tags": [
+        "ui-component",
+        "separator",
+        "divider",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/separator.tsx:Separator",
+      "type": "function",
+      "name": "Separator",
+      "filePath": "web/default/src/components/ui/separator.tsx",
+      "lineRange": [
+        22,
+        38
+      ],
+      "summary": "Separator UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "separator",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/sheet.tsx",
+      "type": "file",
+      "name": "sheet.tsx",
+      "filePath": "web/default/src/components/ui/sheet.tsx",
+      "summary": "侧边滑出面板组件，提供 Sheet、SheetTrigger、SheetClose、SheetContent、SheetHeader、SheetFooter、SheetTitle、SheetDescription 等子组件，基于 Base UI Dialog 封装。",
+      "tags": [
+        "ui-component",
+        "sheet",
+        "drawer",
+        "slide-panel",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sheet.tsx:SheetContent",
+      "type": "function",
+      "name": "SheetContent",
+      "filePath": "web/default/src/components/ui/sheet.tsx",
+      "lineRange": [
+        57,
+        111
+      ],
+      "summary": "侧边面板内容容器，支持四种滑出方向（top/bottom/left/right）和可选的关闭按钮。",
+      "tags": [
+        "sheet-content",
+        "drawer",
+        "slide-panel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sheet.tsx:SheetHeader",
+      "type": "function",
+      "name": "SheetHeader",
+      "filePath": "web/default/src/components/ui/sheet.tsx",
+      "lineRange": [
+        113,
+        121
+      ],
+      "summary": "SheetHeader UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sheet.tsx:SheetFooter",
+      "type": "function",
+      "name": "SheetFooter",
+      "filePath": "web/default/src/components/ui/sheet.tsx",
+      "lineRange": [
+        123,
+        131
+      ],
+      "summary": "SheetFooter UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sheet.tsx:SheetTitle",
+      "type": "function",
+      "name": "SheetTitle",
+      "filePath": "web/default/src/components/ui/sheet.tsx",
+      "lineRange": [
+        133,
+        141
+      ],
+      "summary": "SheetTitle UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sheet.tsx:SheetDescription",
+      "type": "function",
+      "name": "SheetDescription",
+      "filePath": "web/default/src/components/ui/sheet.tsx",
+      "lineRange": [
+        143,
+        154
+      ],
+      "summary": "SheetDescription UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/sidebar.tsx",
+      "type": "file",
+      "name": "sidebar.tsx",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "summary": "侧边栏组件系统，提供 24 个子组件（SidebarProvider、Sidebar、SidebarTrigger、SidebarMenu、SidebarMenuButton 等），包含完整的 Context 状态管理、响应式折叠、键盘快捷键支持和 Skeleton 加载态。是整个应用侧边栏的基础设施。",
+      "tags": [
+        "ui-component",
+        "sidebar",
+        "navigation",
+        "layout",
+        "compound-component",
+        "context-provider"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:useSidebar",
+      "type": "function",
+      "name": "useSidebar",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        66,
+        73
+      ],
+      "summary": "useSidebar UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarProvider",
+      "type": "function",
+      "name": "SidebarProvider",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        75,
+        169
+      ],
+      "summary": "侧边栏 Context Provider，管理侧边栏的打开/关闭状态、移动端响应式切换、键盘快捷键（Ctrl+B）绑定，并通过 React Context 向下传递状态。",
+      "tags": [
+        "context-provider",
+        "state-management",
+        "responsive",
+        "keyboard-shortcut"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:Sidebar",
+      "type": "function",
+      "name": "Sidebar",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        171,
+        271
+      ],
+      "summary": "侧边栏容器组件，根据 collapsible 模式（offcanvas/icon/none）和 variant 样式渲染不同布局的侧边栏。",
+      "tags": [
+        "container",
+        "layout",
+        "collapsible"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarTrigger",
+      "type": "function",
+      "name": "SidebarTrigger",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        273,
+        297
+      ],
+      "summary": "SidebarTrigger UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarRail",
+      "type": "function",
+      "name": "SidebarRail",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        299,
+        322
+      ],
+      "summary": "SidebarRail UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarInset",
+      "type": "function",
+      "name": "SidebarInset",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        324,
+        335
+      ],
+      "summary": "SidebarInset UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarInput",
+      "type": "function",
+      "name": "SidebarInput",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        337,
+        349
+      ],
+      "summary": "SidebarInput UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarHeader",
+      "type": "function",
+      "name": "SidebarHeader",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        351,
+        360
+      ],
+      "summary": "SidebarHeader UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarFooter",
+      "type": "function",
+      "name": "SidebarFooter",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        362,
+        371
+      ],
+      "summary": "SidebarFooter UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarSeparator",
+      "type": "function",
+      "name": "SidebarSeparator",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        373,
+        385
+      ],
+      "summary": "SidebarSeparator UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "separator",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarContent",
+      "type": "function",
+      "name": "SidebarContent",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        387,
+        399
+      ],
+      "summary": "SidebarContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroup",
+      "type": "function",
+      "name": "SidebarGroup",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        401,
+        410
+      ],
+      "summary": "SidebarGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroupLabel",
+      "type": "function",
+      "name": "SidebarGroupLabel",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        412,
+        434
+      ],
+      "summary": "SidebarGroupLabel UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroupAction",
+      "type": "function",
+      "name": "SidebarGroupAction",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        436,
+        458
+      ],
+      "summary": "SidebarGroupAction UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroupContent",
+      "type": "function",
+      "name": "SidebarGroupContent",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        460,
+        472
+      ],
+      "summary": "SidebarGroupContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenu",
+      "type": "function",
+      "name": "SidebarMenu",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        474,
+        483
+      ],
+      "summary": "SidebarMenu UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuItem",
+      "type": "function",
+      "name": "SidebarMenuItem",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        485,
+        494
+      ],
+      "summary": "SidebarMenuItem UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuButton",
+      "type": "function",
+      "name": "SidebarMenuButton",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        518,
+        572
+      ],
+      "summary": "侧边栏菜单按钮，支持 Tooltip 提示、活跃状态高亮、自定义 render 函数和变体样式。",
+      "tags": [
+        "menu-button",
+        "tooltip",
+        "navigation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuAction",
+      "type": "function",
+      "name": "SidebarMenuAction",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        574,
+        602
+      ],
+      "summary": "SidebarMenuAction UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuBadge",
+      "type": "function",
+      "name": "SidebarMenuBadge",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        604,
+        619
+      ],
+      "summary": "SidebarMenuBadge UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSkeleton",
+      "type": "function",
+      "name": "SidebarMenuSkeleton",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        621,
+        657
+      ],
+      "summary": "侧边栏菜单骨架屏，展示菜单项的加载占位效果，支持可选图标占位。",
+      "tags": [
+        "skeleton",
+        "sidebar",
+        "loading-state"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSub",
+      "type": "function",
+      "name": "SidebarMenuSub",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        659,
+        671
+      ],
+      "summary": "SidebarMenuSub UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSubItem",
+      "type": "function",
+      "name": "SidebarMenuSubItem",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        673,
+        685
+      ],
+      "summary": "SidebarMenuSubItem UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSubButton",
+      "type": "function",
+      "name": "SidebarMenuSubButton",
+      "filePath": "web/default/src/components/ui/sidebar.tsx",
+      "lineRange": [
+        687,
+        717
+      ],
+      "summary": "SidebarMenuSubButton UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "file",
+      "name": "skeleton.tsx",
+      "filePath": "web/default/src/components/ui/skeleton.tsx",
+      "summary": "骨架屏组件 Skeleton，用于内容加载时的占位动画效果。",
+      "tags": [
+        "ui-component",
+        "skeleton",
+        "loading",
+        "placeholder"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/skeleton.tsx:Skeleton",
+      "type": "function",
+      "name": "Skeleton",
+      "filePath": "web/default/src/components/ui/skeleton.tsx",
+      "lineRange": [
+        21,
+        29
+      ],
+      "summary": "Skeleton UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/slider.tsx",
+      "type": "file",
+      "name": "slider.tsx",
+      "filePath": "web/default/src/components/ui/slider.tsx",
+      "summary": "滑块选择器组件 Slider，基于 Base UI Slider 封装，支持范围选择和自定义刻度渲染。",
+      "tags": [
+        "ui-component",
+        "slider",
+        "range-input",
+        "form-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/slider.tsx:Slider",
+      "type": "function",
+      "name": "Slider",
+      "filePath": "web/default/src/components/ui/slider.tsx",
+      "lineRange": [
+        22,
+        67
+      ],
+      "summary": "滑块选择器组件，支持受控/非受控模式和自定义刻度标记渲染，基于 Base UI Slider 构建。",
+      "tags": [
+        "slider",
+        "range-input",
+        "controlled-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/sonner.tsx",
+      "type": "file",
+      "name": "sonner.tsx",
+      "filePath": "web/default/src/components/ui/sonner.tsx",
+      "summary": "Toast 通知容器 Toaster，集成 sonner 库并适配应用主题（亮色/暗色模式），统一管理全局通知消息。",
+      "tags": [
+        "ui-component",
+        "toast",
+        "notification",
+        "sonner",
+        "theme-aware"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/sonner.tsx:Toaster",
+      "type": "function",
+      "name": "Toaster",
+      "filePath": "web/default/src/components/ui/sonner.tsx",
+      "lineRange": [
+        32,
+        106
+      ],
+      "summary": "全局 Toast 通知容器，根据应用当前主题（亮色/暗色）动态设置 sonner Toast 的样式主题，确保通知与 UI 风格一致。",
+      "tags": [
+        "toast",
+        "notification",
+        "theme-aware",
+        "sonner"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/ui/resizable.tsx",
+      "target": "function:web/default/src/components/ui/resizable.tsx:ResizablePanelGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/resizable.tsx",
+      "target": "function:web/default/src/components/ui/resizable.tsx:ResizableHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/resizable.tsx",
+      "target": "function:web/default/src/components/ui/resizable.tsx:ResizableHandle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/resizable.tsx",
+      "target": "function:web/default/src/components/ui/resizable.tsx:ResizablePanelGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/resizable.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/scroll-area.tsx",
+      "target": "function:web/default/src/components/ui/scroll-area.tsx:ScrollArea",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/scroll-area.tsx",
+      "target": "function:web/default/src/components/ui/scroll-area.tsx:ScrollBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/scroll-area.tsx",
+      "target": "function:web/default/src/components/ui/scroll-area.tsx:ScrollArea",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/scroll-area.tsx",
+      "target": "function:web/default/src/components/ui/scroll-area.tsx:ScrollBar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/scroll-area.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectScrollUpButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectScrollDownButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectScrollDownButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectScrollUpButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "function:web/default/src/components/ui/select.tsx:SelectValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "file:web/default/src/hooks/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/select.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/separator.tsx",
+      "target": "function:web/default/src/components/ui/separator.tsx:Separator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/separator.tsx",
+      "target": "function:web/default/src/components/ui/separator.tsx:Separator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/separator.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "function:web/default/src/components/ui/sheet.tsx:SheetDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sheet.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:useSidebar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:Sidebar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarRail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarInset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroupLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroupAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroupContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenu",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuBadge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSubItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSubButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:Sidebar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroupAction",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroupContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarGroupLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarInset",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenu",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuAction",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuBadge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSkeleton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSub",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSubButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarMenuSubItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarRail",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:SidebarTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "function:web/default/src/components/ui/sidebar.tsx:useSidebar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "file:web/default/src/components/ui/sheet.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "file:web/default/src/hooks/use-mobile.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sidebar.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/skeleton.tsx",
+      "target": "function:web/default/src/components/ui/skeleton.tsx:Skeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/skeleton.tsx",
+      "target": "function:web/default/src/components/ui/skeleton.tsx:Skeleton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/skeleton.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/slider.tsx",
+      "target": "function:web/default/src/components/ui/slider.tsx:Slider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/slider.tsx",
+      "target": "function:web/default/src/components/ui/slider.tsx:Slider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/slider.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/sonner.tsx",
+      "target": "function:web/default/src/components/ui/sonner.tsx:Toaster",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/sonner.tsx",
+      "target": "function:web/default/src/components/ui/sonner.tsx:Toaster",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/sonner.tsx",
+      "target": "file:web/default/src/context/theme-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

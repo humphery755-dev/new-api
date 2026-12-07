@@ -1,0 +1,78 @@
+[
+  {
+    "order": 1,
+    "title": "项目概览",
+    "description": "从 README.md 开始，了解项目的核心定位：这是一个聚合 40+ 上游 AI 提供商（OpenAI、Claude、Gemini、Azure、AWS Bedrock 等）的统一 API 网关。README 概述了主要功能模块——多模型管理、用户体系、计费结算、速率限制和管理仪表盘——并给出了项目架构总览图，为后续深入各层奠定认知基础。",
+    "nodeIds": ["document:README.md"]
+  },
+  {
+    "order": 2,
+    "title": "应用入口与启动引导",
+    "description": "main.go 是整个 Go 服务的启动入口。它负责初始化数据库连接、Redis 缓存、配置加载，并调用 router/main.go 注册所有 HTTP 路由。router/main.go 作为路由组装器，将 API 路由、中继路由、Web 路由和仪表盘路由统一挂载到 Gin 引擎上，构建出完整的 HTTP 服务骨架。从这一步可以看清项目「启动即装配」的初始化模式。",
+    "nodeIds": ["file:main.go", "file:router/main.go"],
+    "languageLesson": "Go 语言中，main.go 通过 import 的副作用触发各包的 init() 函数完成自注册（如中间件、渠道适配器），这是 Go 项目常见的「隐式初始化」模式，无需显式调用即可完成全局组件装配。"
+  },
+  {
+    "order": 3,
+    "title": "路由注册与 API 请求处理",
+    "description": "router/api-router.go 定义了面向客户端的管理 API 路由（用户、渠道、计费、Token 等），而 router/relay-router.go 则负责 AI 代理请求的路由——将客户端发来的 LLM 调用转发到上游提供商。controller/relay.go 是中继请求的核心控制器（fan-out 高达 278），负责解析请求参数、校验权限、选择渠道并将响应流式返回给客户端。这一步揭示了「请求如何从 HTTP 端点流入业务逻辑」的完整路径。",
+    "nodeIds": ["file:router/api-router.go", "file:router/relay-router.go", "file:controller/relay.go"],
+    "languageLesson": "Go 的 Gin 框架使用路由组（RouterGroup）来组织中间件和处理器，通过 r.Group() 创建带公共前缀和中间件的子路由树，实现关注点分离和中间件链的声明式组合。"
+  },
+  {
+    "order": 4,
+    "title": "中间件拦截链",
+    "description": "HTTP 请求在到达 controller 之前，需要经过一系列中间件的拦截与预处理。middleware/auth.go 负责 JWT Token 校验和用户身份鉴权，middleware/distributor.go 实现请求分发逻辑（根据用户、模型、渠道等维度将请求路由到合适的处理链）。这两个中间件构成了系统的「安全门禁」和「流量调度」——所有 API 请求都必须先通过认证鉴权，再被分发到正确的业务处理器。",
+    "nodeIds": ["file:middleware/auth.go", "file:middleware/distributor.go"],
+    "languageLesson": "Gin 中间件通过 c.Next() 控制执行流：前置处理在 c.Next() 之前执行，后置处理在其之后执行。这种洋葱模型使得认证（前置）、日志记录（后置）等横切关注点可以优雅地织入请求处理管线。"
+  },
+  {
+    "order": 5,
+    "title": "类型体系与数据契约",
+    "description": "dto/ 目录定义了 API 请求与响应的数据结构，是系统内外部通信的「数据契约」。dto/openai_request.go（1069 行）定义了与 OpenAI 兼容的请求格式——ChatCompletion、Embedding、Image 等；dto/openai_response.go 定义了对应的响应结构体。types/relay_format.go 则定义了上游渠道返回的中继格式类型。这一步建立的对数据形态的理解，是后续理解业务逻辑和渠道适配的基础。",
+    "nodeIds": ["file:dto/request_common.go", "file:dto/openai_request.go", "file:dto/openai_response.go", "file:types/relay_format.go"],
+    "languageLesson": "Go 结构体标签（struct tag）如 `json:\"model,omitempty\"` 控制 JSON 序列化行为。omitempty 在字段为零值时省略输出，但需注意指针类型与非指针类型的语义差异：非指针 int 的 0 和指针 *int 的 nil 在 omitempty 下表现不同，这正是项目规范 Rule 6 强调使用指针类型保护显式零值的原因。"
+  },
+  {
+    "order": 6,
+    "title": "数据模型与持久化层",
+    "description": "model/ 目录是 GORM 数据访问层的核心。model/main.go（710 行）封装了数据库初始化逻辑，处理 SQLite/MySQL/PostgreSQL 三库兼容的关键细节（如列名引号、布尔值差异）。model/user.go（1075 行）定义了用户模型及其 CRUD 操作，model/channel.go（1108 行）管理 AI 渠道的密钥与配置，model/token.go（511 行）管理 API 密钥的生成与消耗统计。这三张核心表支撑了用户认证、渠道管理和用量计费三大业务域。",
+    "nodeIds": ["file:model/main.go", "file:model/user.go", "file:model/channel.go", "file:model/token.go"],
+    "languageLesson": "GORM v2 通过 Dialector 接口抽象不同数据库的差异。项目通过 common.UsingPostgreSQL / common.UsingSQLite / common.UsingMySQL 标志位和 commonGroupCol / commonKeyCol 变量来处理保留字列名的跨库引号问题，避免硬编码数据库方言。"
+  },
+  {
+    "order": 7,
+    "title": "业务逻辑与计费结算",
+    "description": "service/ 层封装了核心业务规则。service/billing.go 处理消费结算，service/quota.go（546 行）管理用户配额与限流，service/channel_select.go（162 行）实现渠道选择策略（优先级、负载均衡、亲和性），而 service/tiered_settle.go 则实现了阶梯计费——根据用量区间应用不同的倍率系数。从「用户发起请求 -> 配额预扣 -> 渠道选择 -> 消费结算」这条链路，可以完整理解系统的商业逻辑骨架。",
+    "nodeIds": ["file:service/billing.go", "file:service/quota.go", "file:service/channel_select.go", "file:service/pre_consume_quota.go", "file:service/tiered_settle.go"],
+    "languageLesson": "阶梯计费（tiered pricing）是一种常见 SaaS 定价模式：用量越高，超出部分的单价越高（或越低）。项目的 tiered_settle.go 通过 pkg/billingexpr 表达式引擎动态计算各阶梯的结算金额，实现灵活的定价策略配置。"
+  },
+  {
+    "order": 8,
+    "title": "AI 提供商适配器体系",
+    "description": "relay/ 目录是项目最核心的差异化能力——40+ AI 提供商的协议适配层。relay/relay_adaptor.go 定义了统一的 Adaptor 接口（包含 GetChannelName、Init、DoRequest 等方法），relay/channel/adapter.go 提供了默认实现骨架，而 relay/channel/openai/adaptor.go（689 行）作为最重要的适配器，展示了如何将 OpenAI 协议的请求转换为特定提供商的 API 调用。relay/channel/api_request.go 封装了通用的 HTTP 请求逻辑（重试、超时、错误处理）。这种「接口 + 默认实现 + 按需覆写」的适配器模式，使新增一个 AI 提供商只需实现少数差异化方法即可接入。",
+    "nodeIds": ["file:relay/relay_adaptor.go", "file:relay/channel/adapter.go", "file:relay/channel/openai/adaptor.go", "file:relay/channel/api_request.go"],
+    "languageLesson": "Go 的接口隐式实现（structural typing）使得适配器模式极为简洁：任何实现了 Adaptor 接口方法集的结构体即可作为渠道适配器，无需显式声明 implements。通过全局 map 注册（init() 自注册），新增渠道只需在 relay/channel/ 下新建包并导入即可自动生效。"
+  },
+  {
+    "order": 9,
+    "title": "配置管理与模型倍率",
+    "description": "setting/config/config.go（305 行）是系统运行时的配置中枢，管理数据库连接、Redis 地址、邮件服务等全局参数。constant/channel.go（209 行）定义了所有支持的 AI 渠道类型常量（OpenAI、Claude、Gemini 等 40+ 种），是渠道适配器的注册表。配置层采用「环境变量 + YAML + 数据库存储」三级配置源：环境变量覆盖敏感信息，YAML 文件管理默认值，数据库存储运营时可动态调整的参数（如模型倍率、价格策略），实现了配置的灵活性与安全性平衡。",
+    "nodeIds": ["file:setting/config/config.go", "file:constant/channel.go"],
+    "languageLesson": "Go 项目中常使用 Viper 或 envconfig 等库实现多源配置聚合。本项目通过 setting/ 包自行管理配置层级：先加载默认值，再由环境变量覆盖，最后从数据库读取动态配置，形成「默认 -> 环境 -> 数据库」的优先级链。"
+  },
+  {
+    "order": 10,
+    "title": "共享工具库与表达式引擎",
+    "description": "common/ 目录是跨模块共享的底层工具集。common/json.go 封装了所有 JSON 序列化操作（项目规范 Rule 1 强制要求使用该封装而非直接调用 encoding/json），common/redis.go（327 行）管理 Redis 缓存连接池，common/database.go 提供数据库相关的辅助函数。pkg/billingexpr/ 实现了一个轻量级计费表达式引擎，支持变量替换和函数调用，驱动阶梯计费和动态定价——这是项目商业逻辑的核心计算能力。",
+    "nodeIds": ["file:common/json.go", "file:common/redis.go", "file:common/database.go", "file:pkg/billingexpr/compile.go"],
+    "languageLesson": "通过 common/json.go 统一封装 JSON 操作是一种「架构约束」模式：未来如需替换底层 JSON 库（如切换到 sonic 或 jsoniter），只需修改这一个文件，无需触及业务代码。这种「间接层」是 Go 项目中控制技术债的常用手法。"
+  },
+  {
+    "order": 11,
+    "title": "容器化部署与 CI/CD",
+    "description": "Dockerfile 定义了应用的多阶段构建流程：第一阶段编译 Go 二进制文件，第二阶段使用最小化基础镜像（Alpine）仅包含运行时依赖，减少镜像体积。docker-compose.yml 编排了应用服务、数据库和 Redis 的一体化部署。.github/workflows/docker-build.yml 实现了自动化的 CI/CD 流水线：代码推送触发 Docker 镜像构建和推送，确保每次变更都可快速部署到生产环境。这一步展示了从代码到容器化交付的完整路径。",
+    "nodeIds": ["service:Dockerfile", "service:docker-compose.yml", "service:.github/workflows/docker-build.yml"],
+    "languageLesson": "多阶段 Docker 构建（multi-stage build）通过多个 FROM 语句分离编译环境和运行环境。builder 阶段包含 Go 编译工具链（镜像较大），最终阶段仅复制编译产物到 Alpine 镜像（通常可缩减 70-90% 体积）。层缓存优化：先复制 go.mod/go.sum 并下载依赖，再复制源码，这样依赖未变时可直接复用缓存层。"
+  }
+]

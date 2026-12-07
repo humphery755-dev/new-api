@@ -1,0 +1,19 @@
+{
+  "fixedSectionOk": true,
+  "nodesRecovered": 0,
+  "edgesRestored": 0,
+  "crossBatchEdgesAdded": 0,
+  "typesRemapped": 0,
+  "complexityRemapped": 0,
+  "notes": [
+    "图结构整体健康：3841个节点、41680条边，所有节点和边必填字段完整，无重复ID，无悬空边",
+    "76条悬空边已由merge脚本自动丢弃，均为跨批次对确定性批次（26-72）中function/class节点的calls/depends_on/exports引用。确定性批次仅生成file级节点，无法恢复，属于大型项目的预期行为",
+    "Fixed区段合理：5个重复节点（0.13%）和2条orphan tested_by边被清理，无系统性问题",
+    "config类型（40个）和table类型（2个）虽不在标准类型列表中，但语义清晰、结构完整、边连接合理（6条imports边），保留原样",
+    "所有1816个函数节点和2个类节点均通过contains边正确关联到父文件，无孤立函数",
+    "25条tested_by边正确链接生产代码到测试文件，生产节点标记'tested'标签",
+    "33729条Go文件间import边存在，跨文件导入连接充分",
+    "1148个文件节点使用自动生成摘要（'项目文件:...'），主要为确定性批次的file级节点，摘要质量较低但结构完整不影响图可用性",
+    "import-map.json不可用，merge脚本报告导入边恢复数为0（全部正确），无法验证跨批次导入边完整性"
+  ]
+}

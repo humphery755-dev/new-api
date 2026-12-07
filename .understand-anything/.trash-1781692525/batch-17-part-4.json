@@ -1,0 +1,766 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/ui/spinner.tsx",
+      "type": "file",
+      "name": "spinner.tsx",
+      "filePath": "web/default/src/components/ui/spinner.tsx",
+      "summary": "加载旋转动画组件 Spinner，使用 SVG 实现圆形旋转指示器，支持自定义描边宽度。",
+      "tags": [
+        "ui-component",
+        "spinner",
+        "loading",
+        "indicator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/spinner.tsx:Spinner",
+      "type": "function",
+      "name": "Spinner",
+      "filePath": "web/default/src/components/ui/spinner.tsx",
+      "lineRange": [
+        30,
+        41
+      ],
+      "summary": "Spinner UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/switch.tsx",
+      "type": "file",
+      "name": "switch.tsx",
+      "filePath": "web/default/src/components/ui/switch.tsx",
+      "summary": "开关切换组件 Switch，基于 Base UI Switch 封装，支持两种尺寸变体。",
+      "tags": [
+        "ui-component",
+        "switch",
+        "toggle",
+        "form-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/switch.tsx:Switch",
+      "type": "function",
+      "name": "Switch",
+      "filePath": "web/default/src/components/ui/switch.tsx",
+      "lineRange": [
+        22,
+        45
+      ],
+      "summary": "Switch UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/table.tsx",
+      "type": "file",
+      "name": "table.tsx",
+      "filePath": "web/default/src/components/ui/table.tsx",
+      "summary": "表格组件，提供 Table、TableHeader、TableBody、TableFooter、TableRow、TableHead、TableCell、TableCaption 子组件，基于 HTML table 元素添加统一样式。",
+      "tags": [
+        "ui-component",
+        "table",
+        "data-display",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/table.tsx:Table",
+      "type": "function",
+      "name": "Table",
+      "filePath": "web/default/src/components/ui/table.tsx",
+      "lineRange": [
+        24,
+        40
+      ],
+      "summary": "Table UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/table.tsx:TableHeader",
+      "type": "function",
+      "name": "TableHeader",
+      "filePath": "web/default/src/components/ui/table.tsx",
+      "lineRange": [
+        42,
+        50
+      ],
+      "summary": "TableHeader UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/table.tsx:TableBody",
+      "type": "function",
+      "name": "TableBody",
+      "filePath": "web/default/src/components/ui/table.tsx",
+      "lineRange": [
+        52,
+        60
+      ],
+      "summary": "TableBody UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/table.tsx:TableFooter",
+      "type": "function",
+      "name": "TableFooter",
+      "filePath": "web/default/src/components/ui/table.tsx",
+      "lineRange": [
+        62,
+        73
+      ],
+      "summary": "TableFooter UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/table.tsx:TableRow",
+      "type": "function",
+      "name": "TableRow",
+      "filePath": "web/default/src/components/ui/table.tsx",
+      "lineRange": [
+        75,
+        86
+      ],
+      "summary": "TableRow UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/table.tsx:TableHead",
+      "type": "function",
+      "name": "TableHead",
+      "filePath": "web/default/src/components/ui/table.tsx",
+      "lineRange": [
+        88,
+        99
+      ],
+      "summary": "TableHead UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/table.tsx:TableCell",
+      "type": "function",
+      "name": "TableCell",
+      "filePath": "web/default/src/components/ui/table.tsx",
+      "lineRange": [
+        101,
+        112
+      ],
+      "summary": "TableCell UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/table.tsx:TableCaption",
+      "type": "function",
+      "name": "TableCaption",
+      "filePath": "web/default/src/components/ui/table.tsx",
+      "lineRange": [
+        114,
+        125
+      ],
+      "summary": "TableCaption UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/tabs.tsx",
+      "type": "file",
+      "name": "tabs.tsx",
+      "filePath": "web/default/src/components/ui/tabs.tsx",
+      "summary": "标签页组件，提供 Tabs、TabsList、TabsTrigger、TabsContent 子组件，基于 Base UI Tabs 封装，支持水平/垂直方向和变体样式。",
+      "tags": [
+        "ui-component",
+        "tabs",
+        "navigation",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/tabs.tsx:Tabs",
+      "type": "function",
+      "name": "Tabs",
+      "filePath": "web/default/src/components/ui/tabs.tsx",
+      "lineRange": [
+        23,
+        39
+      ],
+      "summary": "Tabs UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/tabs.tsx:TabsList",
+      "type": "function",
+      "name": "TabsList",
+      "filePath": "web/default/src/components/ui/tabs.tsx",
+      "lineRange": [
+        56,
+        69
+      ],
+      "summary": "TabsList UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/tabs.tsx:TabsTrigger",
+      "type": "function",
+      "name": "TabsTrigger",
+      "filePath": "web/default/src/components/ui/tabs.tsx",
+      "lineRange": [
+        71,
+        85
+      ],
+      "summary": "TabsTrigger UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/tabs.tsx:TabsContent",
+      "type": "function",
+      "name": "TabsContent",
+      "filePath": "web/default/src/components/ui/tabs.tsx",
+      "lineRange": [
+        87,
+        95
+      ],
+      "summary": "TabsContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "file",
+      "name": "textarea.tsx",
+      "filePath": "web/default/src/components/ui/textarea.tsx",
+      "summary": "多行文本输入框组件 Textarea，在原生 textarea 元素上添加统一的样式类。",
+      "tags": [
+        "ui-component",
+        "textarea",
+        "form-control",
+        "atomic-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/textarea.tsx:Textarea",
+      "type": "function",
+      "name": "Textarea",
+      "filePath": "web/default/src/components/ui/textarea.tsx",
+      "lineRange": [
+        22,
+        33
+      ],
+      "summary": "Textarea UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/titled-card.tsx",
+      "type": "file",
+      "name": "titled-card.tsx",
+      "filePath": "web/default/src/components/ui/titled-card.tsx",
+      "summary": "带标题的卡片组件 TitledCard，组合 Card 组件实现带图标、标题、描述和操作按钮的卡片布局，用于系统设置页面的分区展示。",
+      "tags": [
+        "ui-component",
+        "card",
+        "settings-layout",
+        "titled-section"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/titled-card.tsx:TitledCard",
+      "type": "function",
+      "name": "TitledCard",
+      "filePath": "web/default/src/components/ui/titled-card.tsx",
+      "lineRange": [
+        43,
+        101
+      ],
+      "summary": "带标题卡片组件，渲染带图标、标题、描述和操作区域的 Card 布局，用于系统设置页面的分组展示。",
+      "tags": [
+        "card",
+        "settings-layout",
+        "titled-card"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/toggle-group.tsx",
+      "type": "file",
+      "name": "toggle-group.tsx",
+      "filePath": "web/default/src/components/ui/toggle-group.tsx",
+      "summary": "切换按钮组组件，提供 ToggleGroup 和 ToggleGroupItem 子组件，基于 Base UI ToggleGroup 封装，支持单选/多选模式。",
+      "tags": [
+        "ui-component",
+        "toggle-group",
+        "selection",
+        "toolbar"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/toggle-group.tsx:ToggleGroup",
+      "type": "function",
+      "name": "ToggleGroup",
+      "filePath": "web/default/src/components/ui/toggle-group.tsx",
+      "lineRange": [
+        38,
+        72
+      ],
+      "summary": "ToggleGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/toggle-group.tsx:ToggleGroupItem",
+      "type": "function",
+      "name": "ToggleGroupItem",
+      "filePath": "web/default/src/components/ui/toggle-group.tsx",
+      "lineRange": [
+        74,
+        102
+      ],
+      "summary": "切换按钮组中的单个按钮项，通过 Context 获取组配置并应用到 Toggle 组件上。",
+      "tags": [
+        "toggle-group",
+        "button",
+        "context-aware"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/toggle.tsx",
+      "type": "file",
+      "name": "toggle.tsx",
+      "filePath": "web/default/src/components/ui/toggle.tsx",
+      "summary": "切换按钮组件 Toggle，基于 Base UI Toggle 封装，使用 cva 变体支持多种样式变体（default、outline）和尺寸。",
+      "tags": [
+        "ui-component",
+        "toggle",
+        "button",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/toggle.tsx:Toggle",
+      "type": "function",
+      "name": "Toggle",
+      "filePath": "web/default/src/components/ui/toggle.tsx",
+      "lineRange": [
+        47,
+        60
+      ],
+      "summary": "Toggle UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/ui/spinner.tsx",
+      "target": "function:web/default/src/components/ui/spinner.tsx:Spinner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/spinner.tsx",
+      "target": "function:web/default/src/components/ui/spinner.tsx:Spinner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/spinner.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/switch.tsx",
+      "target": "function:web/default/src/components/ui/switch.tsx:Switch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/switch.tsx",
+      "target": "function:web/default/src/components/ui/switch.tsx:Switch",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/switch.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:Table",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableHead",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableCaption",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:Table",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableBody",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableHead",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableRow",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableCell",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "function:web/default/src/components/ui/table.tsx:TableCaption",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/table.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/tabs.tsx",
+      "target": "function:web/default/src/components/ui/tabs.tsx:Tabs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/tabs.tsx",
+      "target": "function:web/default/src/components/ui/tabs.tsx:TabsList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/tabs.tsx",
+      "target": "function:web/default/src/components/ui/tabs.tsx:TabsTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/tabs.tsx",
+      "target": "function:web/default/src/components/ui/tabs.tsx:TabsContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/tabs.tsx",
+      "target": "function:web/default/src/components/ui/tabs.tsx:Tabs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/tabs.tsx",
+      "target": "function:web/default/src/components/ui/tabs.tsx:TabsList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/tabs.tsx",
+      "target": "function:web/default/src/components/ui/tabs.tsx:TabsTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/tabs.tsx",
+      "target": "function:web/default/src/components/ui/tabs.tsx:TabsContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/tabs.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/textarea.tsx",
+      "target": "function:web/default/src/components/ui/textarea.tsx:Textarea",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/textarea.tsx",
+      "target": "function:web/default/src/components/ui/textarea.tsx:Textarea",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/textarea.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/titled-card.tsx",
+      "target": "function:web/default/src/components/ui/titled-card.tsx:TitledCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/titled-card.tsx",
+      "target": "function:web/default/src/components/ui/titled-card.tsx:TitledCard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/titled-card.tsx",
+      "target": "file:web/default/src/components/ui/card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/titled-card.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/toggle-group.tsx",
+      "target": "function:web/default/src/components/ui/toggle-group.tsx:ToggleGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/toggle-group.tsx",
+      "target": "function:web/default/src/components/ui/toggle-group.tsx:ToggleGroupItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/toggle-group.tsx",
+      "target": "function:web/default/src/components/ui/toggle-group.tsx:ToggleGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/toggle-group.tsx",
+      "target": "function:web/default/src/components/ui/toggle-group.tsx:ToggleGroupItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/toggle-group.tsx",
+      "target": "file:web/default/src/components/ui/toggle.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/toggle-group.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/toggle.tsx",
+      "target": "function:web/default/src/components/ui/toggle.tsx:Toggle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/toggle.tsx",
+      "target": "function:web/default/src/components/ui/toggle.tsx:Toggle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/toggle.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

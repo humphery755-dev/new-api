@@ -1,0 +1,1189 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "type": "file",
+      "name": "channels-table.tsx",
+      "filePath": "web/default/src/features/channels/components/channels-table.tsx",
+      "summary": "渠道管理主表格组件，集成搜索过滤、列定义、分页排序、批量操作和URL状态同步等完整表格功能。",
+      "tags": [
+        "component",
+        "data-table",
+        "pagination",
+        "search",
+        "filtering"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "type": "file",
+      "name": "data-table-bulk-actions.tsx",
+      "filePath": "web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "summary": "渠道表格批量操作组件，提供多选后的批量删除、批量启用、批量禁用、批量设置标签等操作。",
+      "tags": [
+        "component",
+        "bulk-actions",
+        "batch-operations",
+        "selection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "type": "file",
+      "name": "data-table-row-actions.tsx",
+      "filePath": "web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "summary": "渠道表格行操作下拉菜单，提供编辑、复制、测试、删除、启用/禁用、余额更新、模型获取、多密钥管理等单行操作。",
+      "tags": [
+        "component",
+        "row-actions",
+        "dropdown-menu",
+        "crud"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "type": "file",
+      "name": "data-table-tag-row-actions.tsx",
+      "filePath": "web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "summary": "渠道标签模式下表格行操作下拉菜单，提供启用/禁用标签内渠道等标签模式专属操作。",
+      "tags": [
+        "component",
+        "row-actions",
+        "dropdown-menu",
+        "tag-mode"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "type": "file",
+      "name": "balance-query-dialog.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "summary": "渠道余额查询弹窗，展示选中渠道的余额信息(USD和本地货币)，支持Codex渠道显示详细用量统计。",
+      "tags": [
+        "dialog",
+        "balance",
+        "currency",
+        "codex"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "type": "file",
+      "name": "channel-test-dialog.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "summary": "渠道测试弹窗，支持选择模型进行连通性测试，展示测试结果表格(延迟/状态/错误详情)，支持批量选中重测。",
+      "tags": [
+        "dialog",
+        "testing",
+        "connectivity",
+        "model-test",
+        "diagnostics"
+      ],
+      "complexity": "complex",
+      "languageNotes": "大型测试弹窗组件，包含测试结果表格、状态徽标、失败详情抽屉、批量重测等多个子组件。"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "type": "file",
+      "name": "codex-usage-dialog.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "summary": "Codex渠道用量详情弹窗，展示账户类型、速率限制窗口、用量配额等Codex专有信息，支持刷新凭证。",
+      "tags": [
+        "dialog",
+        "codex",
+        "usage",
+        "rate-limit",
+        "credential"
+      ],
+      "complexity": "complex",
+      "languageNotes": "专为Codex渠道设计，解析速率限制窗口数据并分类展示，包含凭证刷新功能。"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-table.tsx:ChannelsTable",
+      "type": "function",
+      "name": "ChannelsTable",
+      "filePath": "web/default/src/features/channels/components/channels-table.tsx",
+      "lineRange": [
+        74,
+        403
+      ],
+      "summary": "渠道管理主表格，集成URL状态同步、搜索过滤、列配置、分页、批量操作和移动端适配。",
+      "tags": [
+        "component",
+        "data-table",
+        "pagination",
+        "search",
+        "url-state"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/data-table-bulk-actions.tsx:DataTableBulkActions",
+      "type": "function",
+      "name": "DataTableBulkActions",
+      "filePath": "web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "lineRange": [
+        46,
+        256
+      ],
+      "summary": "批量操作工具栏，提供多选后的批量删除、批量启用/禁用、批量设置标签功能。",
+      "tags": [
+        "component",
+        "bulk-actions",
+        "batch-operations",
+        "toolbar"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/data-table-row-actions.tsx:DataTableRowActions",
+      "type": "function",
+      "name": "DataTableRowActions",
+      "filePath": "web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "lineRange": [
+        71,
+        329
+      ],
+      "summary": "单行操作下拉菜单，包含编辑、复制、测试、删除、启用/禁用、余额更新、模型获取等全部单行操作。",
+      "tags": [
+        "component",
+        "row-actions",
+        "dropdown",
+        "crud-operations"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/data-table-tag-row-actions.tsx:DataTableTagRowActions",
+      "type": "function",
+      "name": "DataTableTagRowActions",
+      "filePath": "web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "lineRange": [
+        40,
+        116
+      ],
+      "summary": "标签模式下的行操作菜单，提供针对标签维度渠道的启用和禁用操作。",
+      "tags": [
+        "component",
+        "row-actions",
+        "tag-mode",
+        "toggle"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx:BalanceQueryDialog",
+      "type": "function",
+      "name": "BalanceQueryDialog",
+      "filePath": "web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "lineRange": [
+        41,
+        208
+      ],
+      "summary": "余额查询弹窗，展示渠道余额(USD/本地货币)，支持Codex渠道显示详细用量和凭证刷新。",
+      "tags": [
+        "dialog",
+        "balance",
+        "currency",
+        "codex"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:getFailureStatusDisplay",
+      "type": "function",
+      "name": "getFailureStatusDisplay",
+      "filePath": "web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "lineRange": [
+        152,
+        184
+      ],
+      "summary": "根据测试失败类型（价格错误/模型不支持等）生成对应的状态显示文本和颜色。",
+      "tags": [
+        "utility",
+        "error-display",
+        "status",
+        "classification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:getTestTableColumnClass",
+      "type": "function",
+      "name": "getTestTableColumnClass",
+      "filePath": "web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "lineRange": [
+        186,
+        199
+      ],
+      "summary": "返回测试结果表格指定列的CSS类名，用于响应式列宽控制。",
+      "tags": [
+        "utility",
+        "css-class",
+        "responsive",
+        "table"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:ChannelTestDialog",
+      "type": "function",
+      "name": "ChannelTestDialog",
+      "filePath": "web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "lineRange": [
+        201,
+        666
+      ],
+      "summary": "渠道测试弹窗主组件，支持模型选择、连通性测试、结果表格展示和失败详情查看。",
+      "tags": [
+        "dialog",
+        "testing",
+        "model-test",
+        "diagnostics",
+        "results-table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:TestStatusCell",
+      "type": "function",
+      "name": "TestStatusCell",
+      "filePath": "web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "lineRange": [
+        668,
+        714
+      ],
+      "summary": "测试状态单元格，展示单个模型测试的成功/失败状态，失败时提供详情入口。",
+      "tags": [
+        "component",
+        "status-cell",
+        "test-result",
+        "table-cell"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:FailureStatusContent",
+      "type": "function",
+      "name": "FailureStatusContent",
+      "filePath": "web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "lineRange": [
+        716,
+        773
+      ],
+      "summary": "测试失败状态内容组件，展示失败的详细信息（错误文本、价格信息、建议操作）。",
+      "tags": [
+        "component",
+        "error-display",
+        "failure-details",
+        "diagnostic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:FailureDetailsSheet",
+      "type": "function",
+      "name": "FailureDetailsSheet",
+      "filePath": "web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "lineRange": [
+        775,
+        847
+      ],
+      "summary": "测试失败详情侧边抽屉，展示完整的错误响应和元数据。",
+      "tags": [
+        "component",
+        "drawer",
+        "error-details",
+        "sheet"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:TestModelsBulkActions",
+      "type": "function",
+      "name": "TestModelsBulkActions",
+      "filePath": "web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "lineRange": [
+        849,
+        894
+      ],
+      "summary": "测试模型批量操作组件，支持批量选中模型并重新测试。",
+      "tags": [
+        "component",
+        "bulk-actions",
+        "retest",
+        "batch"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:formatDurationSeconds",
+      "type": "function",
+      "name": "formatDurationSeconds",
+      "filePath": "web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "lineRange": [
+        104,
+        119
+      ],
+      "summary": "将秒数格式化为人类可读的时长字符串（天/时/分/秒）。",
+      "tags": [
+        "utility",
+        "duration",
+        "formatting",
+        "time"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:resolveRateLimitWindows",
+      "type": "function",
+      "name": "resolveRateLimitWindows",
+      "filePath": "web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "lineRange": [
+        139,
+        180
+      ],
+      "summary": "解析和分类Codex速率限制窗口数据，按窗口大小分组。",
+      "tags": [
+        "utility",
+        "rate-limit",
+        "parsing",
+        "classification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:getAccountTypeBadge",
+      "type": "function",
+      "name": "getAccountTypeBadge",
+      "filePath": "web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "lineRange": [
+        193,
+        204
+      ],
+      "summary": "根据账户类型返回对应的状态徽章（免费/付费/企业等）。",
+      "tags": [
+        "utility",
+        "badge",
+        "account-type",
+        "classification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:RateLimitWindow",
+      "type": "function",
+      "name": "RateLimitWindow",
+      "filePath": "web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "lineRange": [
+        218,
+        257
+      ],
+      "summary": "单个速率限制窗口展示组件，显示时间窗口内的请求/令牌使用量。",
+      "tags": [
+        "component",
+        "rate-limit",
+        "progress",
+        "usage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:RateLimitGroupSection",
+      "type": "function",
+      "name": "RateLimitGroupSection",
+      "filePath": "web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "lineRange": [
+        266,
+        294
+      ],
+      "summary": "速率限制分组区域，按窗口类型分组展示多个速率限制窗口。",
+      "tags": [
+        "component",
+        "rate-limit",
+        "grouping",
+        "section"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:CopyableField",
+      "type": "function",
+      "name": "CopyableField",
+      "filePath": "web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "lineRange": [
+        296,
+        338
+      ],
+      "summary": "可复制字段组件，展示文本并提供一键复制功能。",
+      "tags": [
+        "component",
+        "copy",
+        "clipboard",
+        "field"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:CodexUsageDialog",
+      "type": "function",
+      "name": "CodexUsageDialog",
+      "filePath": "web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "lineRange": [
+        340,
+        596
+      ],
+      "summary": "Codex用量弹窗主组件，聚合展示账户信息、速率限制窗口和用量统计，支持凭证刷新。",
+      "tags": [
+        "dialog",
+        "codex",
+        "usage",
+        "rate-limit",
+        "credential"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/features/channels/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/hooks/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/hooks/use-table-url-state.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/lib/lobe-icon.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/components/confirm-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "file:web/default/src/features/channels/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "file:web/default/src/lib/currency.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "file:web/default/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/ui/sheet.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/ui/switch.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/hooks/use-copy-to-clipboard.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/hooks/use-mobile.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "file:web/default/src/components/ui/progress.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "file:web/default/src/hooks/use-copy-to-clipboard.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "file:web/default/src/lib/dayjs.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-table.tsx:ChannelsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "function:web/default/src/features/channels/components/data-table-bulk-actions.tsx:DataTableBulkActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "function:web/default/src/features/channels/components/data-table-row-actions.tsx:DataTableRowActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "target": "function:web/default/src/features/channels/components/data-table-tag-row-actions.tsx:DataTableTagRowActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx:BalanceQueryDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:getFailureStatusDisplay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:getTestTableColumnClass",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:ChannelTestDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:TestStatusCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:FailureStatusContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:FailureDetailsSheet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:TestModelsBulkActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:formatDurationSeconds",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:resolveRateLimitWindows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:getAccountTypeBadge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:RateLimitWindow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:RateLimitGroupSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:CopyableField",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:CodexUsageDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-table.tsx:ChannelsTable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "function:web/default/src/features/channels/components/data-table-bulk-actions.tsx:DataTableBulkActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "function:web/default/src/features/channels/components/data-table-row-actions.tsx:DataTableRowActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "target": "function:web/default/src/features/channels/components/data-table-tag-row-actions.tsx:DataTableTagRowActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx:BalanceQueryDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:ChannelTestDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx:CodexUsageDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/channels-table.tsx:ChannelsTable",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/channels-table.tsx:ChannelsTable",
+      "target": "function:web/default/src/features/channels/api.ts:searchChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/channels-table.tsx:ChannelsTable",
+      "target": "function:web/default/src/features/channels/api.ts:getChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/channels-table.tsx:ChannelsTable",
+      "target": "function:web/default/src/features/channels/components/channels-columns.tsx:useChannelsColumns",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/data-table-row-actions.tsx:DataTableRowActions",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/data-table-tag-row-actions.tsx:DataTableTagRowActions",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx:BalanceQueryDialog",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx:ChannelTestDialog",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-table.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-bulk-actions.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

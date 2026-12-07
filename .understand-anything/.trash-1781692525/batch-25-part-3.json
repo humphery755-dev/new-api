@@ -1,0 +1,956 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "type": "file",
+      "name": "model-details.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "summary": "AI 模型详情页的核心组件，整合价格信息、性能指标、模态支持、能力列表和快速统计等所有子模块，支持抽屉式和全页面两种展示模式。",
+      "tags": ["component", "entry-point", "model-details", "pricing", "api-handler"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-perf-badge.tsx",
+      "type": "file",
+      "name": "model-perf-badge.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-perf-badge.tsx",
+      "summary": "渲染 AI 模型性能徽章组件，以紧凑格式展示吞吐量指标，用于模型卡片和列表中的快速对比。",
+      "tags": ["component", "performance", "badge", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/pricing-table.tsx",
+      "type": "file",
+      "name": "pricing-table.tsx",
+      "filePath": "web/default/src/features/pricing/components/pricing-table.tsx",
+      "summary": "定价页面的主数据表格组件，使用通用 DataTable 封装，支持列排序、搜索过滤和行点击导航到模型详情。",
+      "tags": ["component", "data-table", "pricing", "table"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "type": "file",
+      "name": "pricing-toolbar.tsx",
+      "filePath": "web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "summary": "定价页面的工具栏组件，提供视图切换（表格/卡片）、排序选项、Token 单位切换和移动端过滤器抽屉。",
+      "tags": ["component", "toolbar", "pricing", "controls"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/search-bar.tsx",
+      "type": "file",
+      "name": "search-bar.tsx",
+      "filePath": "web/default/src/features/pricing/components/search-bar.tsx",
+      "summary": "搜索栏组件，支持快捷键（Ctrl+K / Cmd+K）聚焦和清除，用于模型名称、描述和标签的全文搜索。",
+      "tags": ["component", "search", "input", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/constants.ts",
+      "type": "file",
+      "name": "constants.ts",
+      "filePath": "web/default/src/features/pricing/constants.ts",
+      "summary": "定价模块的常量和标签配置，定义排序选项、配额类型、端点类型、过滤器分组、Token 除数等核心配置。",
+      "tags": ["constants", "configuration", "pricing", "labels"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/hooks/use-filters.ts",
+      "type": "file",
+      "name": "use-filters.ts",
+      "filePath": "web/default/src/features/pricing/hooks/use-filters.ts",
+      "summary": "定价页面的核心过滤 Hook，管理搜索、供应商、分组、配额类型、标签等多维度的过滤状态和过滤逻辑。",
+      "tags": ["hook", "react", "filters", "state-management", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/hooks/use-pricing-data.ts",
+      "type": "file",
+      "name": "use-pricing-data.ts",
+      "filePath": "web/default/src/features/pricing/hooks/use-pricing-data.ts",
+      "summary": "定价数据获取 Hook，通过 API 查询定价数据，并将原始数据转换为模型列表和供应商映射。",
+      "tags": ["hook", "react", "data-fetching", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/pricing/index.tsx",
+      "summary": "定价模块的顶层页面入口，编排数据加载、过滤逻辑、视图切换和模型详情导航，集成工具栏、侧边栏和数据表格/卡片视图。",
+      "tags": ["entry-point", "page", "pricing", "routing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetails",
+      "type": "function",
+      "name": "ModelDetails",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [1017, 1121],
+      "summary": "React 组件，模型详情页面的顶层入口，管理路由参数、数据加载和加载状态。",
+      "tags": ["component", "react", "entry-point", "model-details", "routing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/pricing-table.tsx:PricingTable",
+      "type": "function",
+      "name": "PricingTable",
+      "filePath": "web/default/src/features/pricing/components/pricing-table.tsx",
+      "lineRange": [42, 110],
+      "summary": "React 组件，定价数据表格的主渲染组件，集成列定义、数据表格和分页功能。",
+      "tags": ["component", "react", "data-table", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/pricing-toolbar.tsx:SegmentedControl",
+      "type": "function",
+      "name": "SegmentedControl",
+      "filePath": "web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "lineRange": [95, 144],
+      "summary": "React 组件，渲染分段选择控件，用于视图模式、Token 单位等选项切换。",
+      "tags": ["component", "react", "segmented-control", "ui"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/pricing-toolbar.tsx:PricingToolbar",
+      "type": "function",
+      "name": "PricingToolbar",
+      "filePath": "web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "lineRange": [146, 311],
+      "summary": "React 组件，定价工具栏的主入口，管理视图切换、排序、充值价格和 Token 单位等控制项。",
+      "tags": ["component", "react", "toolbar", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/search-bar.tsx:SearchBar",
+      "type": "function",
+      "name": "SearchBar",
+      "filePath": "web/default/src/features/pricing/components/search-bar.tsx",
+      "lineRange": [33, 87],
+      "summary": "React 组件，搜索输入框，支持全局键盘快捷键（Ctrl+K / Cmd+K）和实时搜索过滤。",
+      "tags": ["component", "react", "search", "input"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/constants.ts:getSortLabels",
+      "type": "function",
+      "name": "getSortLabels",
+      "filePath": "web/default/src/features/pricing/constants.ts",
+      "lineRange": [35, 41],
+      "summary": "返回排序选项的国际化标签映射，支持按名称、价格升序/降序排序。",
+      "tags": ["utility", "i18n", "labels", "sorting"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/constants.ts:getQuotaTypeLabels",
+      "type": "function",
+      "name": "getQuotaTypeLabels",
+      "filePath": "web/default/src/features/pricing/constants.ts",
+      "lineRange": [56, 64],
+      "summary": "返回配额类型（Token 计费/按次计费）的国际化标签映射。",
+      "tags": ["utility", "i18n", "labels", "quota"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/constants.ts:getEndpointTypeLabels",
+      "type": "function",
+      "name": "getEndpointTypeLabels",
+      "filePath": "web/default/src/features/pricing/constants.ts",
+      "lineRange": [83, 97],
+      "summary": "返回端点类型（Chat/Embeddings/Images/Audio 等）的国际化标签映射。",
+      "tags": ["utility", "i18n", "labels", "endpoints"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/hooks/use-filters.ts:normalizeViewMode",
+      "type": "function",
+      "name": "normalizeViewMode",
+      "filePath": "web/default/src/features/pricing/hooks/use-filters.ts",
+      "lineRange": [46, 51],
+      "summary": "规范化视图模式参数，确保只接受有效的视图模式值。",
+      "tags": ["utility", "validation", "view-mode"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/hooks/use-filters.ts:useFilters",
+      "type": "function",
+      "name": "useFilters",
+      "filePath": "web/default/src/features/pricing/hooks/use-filters.ts",
+      "lineRange": [53, 230],
+      "summary": "React Hook，管理定价页面的所有过滤状态，包括搜索关键词、供应商、分组、配额类型、标签、端点类型等维度的过滤回调。",
+      "tags": ["hook", "react", "filters", "state-management", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/hooks/use-pricing-data.ts:usePricingData",
+      "type": "function",
+      "name": "usePricingData",
+      "filePath": "web/default/src/features/pricing/hooks/use-pricing-data.ts",
+      "lineRange": [24, 76],
+      "summary": "React Hook，获取定价数据并转换为前端可用格式，同时构建模型列表和供应商名称映射。",
+      "tags": ["hook", "react", "data-fetching", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/index.tsx:Pricing",
+      "type": "function",
+      "name": "Pricing",
+      "filePath": "web/default/src/features/pricing/index.tsx",
+      "lineRange": [37, 285],
+      "summary": "React 组件，定价模块页面顶层入口，协调数据加载、过滤、视图切换和模型详情弹窗的完整交互流程。",
+      "tags": ["component", "react", "entry-point", "page", "pricing"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetails",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetails",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetailsContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetailsContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetailsDrawer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetailsDrawer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:SectionTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:CompactCapabilityList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:CompactModalities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:ModelSignalsSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:OverviewMetric",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:OverviewSummaryGrid",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:ModelHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:PriceSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:AutoGroupChain",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:getDynamicPriceFields",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:getDynamicFormattedPricesByTier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:GroupPricingSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/components/copy-button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/components/group-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/components/layout/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/components/ui/sheet.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/components/ui/tabs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/performance-metrics/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/performance-metrics/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/hooks/use-pricing-data.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/lib/filters.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/lib/price.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/lib/lobe-icon.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetails",
+      "target": "function:web/default/src/features/pricing/hooks/use-pricing-data.ts:usePricingData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetailsContent",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:inferModelMetadata",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details.tsx:ModelHeader",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingTiers",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details.tsx:GroupPricingSection",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingTiers",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details.tsx:GroupPricingSection",
+      "target": "function:web/default/src/features/pricing/components/model-details.tsx:getDynamicPriceFields",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details.tsx:GroupPricingSection",
+      "target": "function:web/default/src/features/pricing/lib/model-helpers.ts:getAvailableGroups",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details.tsx:getDynamicPriceFields",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPriceEntries",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-perf-badge.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-perf-badge.tsx:formatCompactThroughput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-perf-badge.tsx",
+      "target": "file:web/default/src/features/performance-metrics/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-perf-badge.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-table.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-table.tsx:PricingTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-table.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-table.tsx:PricingTable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-table.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-table.tsx",
+      "target": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-table.tsx",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-table.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-table.tsx:PricingTable",
+      "target": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-toolbar.tsx:SegmentedControl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-toolbar.tsx:PricingToolbar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-toolbar.tsx:PricingToolbar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/components/ui/badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/components/ui/sheet.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-toolbar.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/search-bar.tsx",
+      "target": "function:web/default/src/features/pricing/components/search-bar.tsx:SearchBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/search-bar.tsx",
+      "target": "function:web/default/src/features/pricing/components/search-bar.tsx:SearchBar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/search-bar.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/search-bar.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/constants.ts",
+      "target": "function:web/default/src/features/pricing/constants.ts:getSortLabels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/constants.ts",
+      "target": "function:web/default/src/features/pricing/constants.ts:getSortLabels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/constants.ts",
+      "target": "function:web/default/src/features/pricing/constants.ts:getQuotaTypeLabels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/constants.ts",
+      "target": "function:web/default/src/features/pricing/constants.ts:getQuotaTypeLabels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/constants.ts",
+      "target": "function:web/default/src/features/pricing/constants.ts:getEndpointTypeLabels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/constants.ts",
+      "target": "function:web/default/src/features/pricing/constants.ts:getEndpointTypeLabels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/constants.ts",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-filters.ts",
+      "target": "function:web/default/src/features/pricing/hooks/use-filters.ts:normalizeViewMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-filters.ts",
+      "target": "function:web/default/src/features/pricing/hooks/use-filters.ts:useFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-filters.ts",
+      "target": "function:web/default/src/features/pricing/hooks/use-filters.ts:useFilters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-filters.ts",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-filters.ts",
+      "target": "file:web/default/src/features/pricing/lib/filters.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-filters.ts",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/hooks/use-filters.ts:useFilters",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:extractAllTags",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/hooks/use-filters.ts:useFilters",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:filterAndSortModels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-pricing-data.ts",
+      "target": "function:web/default/src/features/pricing/hooks/use-pricing-data.ts:usePricingData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-pricing-data.ts",
+      "target": "function:web/default/src/features/pricing/hooks/use-pricing-data.ts:usePricingData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-pricing-data.ts",
+      "target": "file:web/default/src/features/pricing/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/hooks/use-pricing-data.ts",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/index.tsx",
+      "target": "function:web/default/src/features/pricing/index.tsx:Pricing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/index.tsx",
+      "target": "function:web/default/src/features/pricing/index.tsx:Pricing",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/index.tsx",
+      "target": "file:web/default/src/components/layout/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/index.tsx",
+      "target": "file:web/default/src/components/page-transition.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/index.tsx",
+      "target": "file:web/default/src/features/pricing/components/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/index.tsx",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/index.tsx",
+      "target": "file:web/default/src/features/pricing/hooks/use-filters.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/index.tsx",
+      "target": "file:web/default/src/features/pricing/hooks/use-pricing-data.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/index.tsx:Pricing",
+      "target": "function:web/default/src/features/pricing/hooks/use-pricing-data.ts:usePricingData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/index.tsx:Pricing",
+      "target": "function:web/default/src/features/pricing/hooks/use-filters.ts:useFilters",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

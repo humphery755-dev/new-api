@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2026-06-24T07:10:07.091Z",
+  "reason": "updated",
+  "tabs": [
+    {
+      "tabId": 1137977332,
+      "url": "http://localhost:3000/console",
+      "title": "New API",
+      "active": true,
+      "windowId": 1137977331,
+      "pinned": false,
+      "audible": false
+    }
+  ]
+}

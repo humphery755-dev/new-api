@@ -1,0 +1,198 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/constants/index.js",
+      "type": "file",
+      "name": "index.js",
+      "filePath": "web/classic/src/constants/index.js",
+      "summary": "常量聚合 barrel 文件，集中重导出 channel、common、redemption、playground、channel-affinity 和 billing 相关常量。",
+      "tags": [
+        "barrel",
+        "constants",
+        "entry-point",
+        "re-exports"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/constants/playground.constants.js",
+      "type": "file",
+      "name": "playground.constants.js",
+      "filePath": "web/classic/src/constants/playground.constants.js",
+      "summary": "Playground 功能常量，定义消息状态、角色、默认消息模板、调试标签、API 端点、默认配置及 Think Tag 正则等。",
+      "tags": [
+        "constants",
+        "playground",
+        "message",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/constants/redemption.constants.js",
+      "type": "file",
+      "name": "redemption.constants.js",
+      "filePath": "web/classic/src/constants/redemption.constants.js",
+      "summary": "兑换码相关常量，定义兑换码状态枚举（未使用/已使用/已过期）、状态文本映射及操作类型。",
+      "tags": [
+        "constants",
+        "redemption",
+        "status"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/context/Status/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/context/Status/index.jsx",
+      "summary": "全局状态 Context Provider，通过 useReducer 管理应用级状态（站点信息、通知、侧边栏配置等），供全局组件消费。",
+      "tags": [
+        "context",
+        "state-management",
+        "provider",
+        "global-state"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/context/Status/reducer.js",
+      "type": "file",
+      "name": "reducer.js",
+      "filePath": "web/classic/src/context/Status/reducer.js",
+      "summary": "全局状态 Reducer，处理 SHOW_LOADING、SET_SITE_INFO、SET_NOTICE 等 action，管理加载态、站点配置和通知数据。",
+      "tags": [
+        "reducer",
+        "state-management",
+        "action-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/constants/playground.constants.js:getDefaultMessages",
+      "type": "function",
+      "name": "getDefaultMessages",
+      "filePath": "web/classic/src/constants/playground.constants.js",
+      "lineRange": [
+        34,
+        49
+      ],
+      "summary": "根据翻译函数生成 Playground 默认消息模板（含系统提示和用户/助手示例对话）。",
+      "tags": [
+        "constants",
+        "playground",
+        "message-template"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/context/Status/reducer.js:reducer",
+      "type": "function",
+      "name": "reducer",
+      "filePath": "web/classic/src/context/Status/reducer.js",
+      "lineRange": [
+        20,
+        35
+      ],
+      "summary": "状态 Reducer 函数，根据 action type 处理状态变更并返回新状态对象。",
+      "tags": [
+        "reducer",
+        "state-management"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/context/Status/index.jsx",
+      "target": "file:web/classic/src/context/Status/reducer.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/constants/playground.constants.js",
+      "target": "function:web/classic/src/constants/playground.constants.js:getDefaultMessages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/context/Status/reducer.js",
+      "target": "function:web/classic/src/context/Status/reducer.js:reducer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/constants/playground.constants.js",
+      "target": "function:web/classic/src/constants/playground.constants.js:getDefaultMessages",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/context/Status/reducer.js",
+      "target": "function:web/classic/src/context/Status/reducer.js:reducer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/constants/index.js",
+      "target": "file:web/classic/src/constants/channel.constants.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/constants/index.js",
+      "target": "file:web/classic/src/constants/common.constant.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/constants/index.js",
+      "target": "file:web/classic/src/constants/redemption.constants.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/constants/index.js",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/constants/index.js",
+      "target": "file:web/classic/src/constants/channel-affinity-template.constants.js",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/context/Status/index.jsx",
+      "target": "file:web/classic/src/context/Status/reducer.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/context/Status/index.jsx",
+      "target": "file:web/classic/src/context/Theme/index.jsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/classic/src/context/Status/index.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

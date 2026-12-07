@@ -1,0 +1,1200 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js",
+      "type": "file",
+      "name": "usePricingFilterCounts.js",
+      "filePath": "web/classic/src/hooks/model-pricing/usePricingFilterCounts.js",
+      "summary": "定价筛选计数 Hook，从模型数据中提取并统计各筛选维度（厂商、类型、标签）下的模型数量，用于渲染筛选侧边栏的计数徽标。",
+      "tags": [
+        "hook",
+        "pricing",
+        "filtering",
+        "data-analysis"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/models/useModelsData.jsx",
+      "type": "file",
+      "name": "useModelsData.jsx",
+      "filePath": "web/classic/src/hooks/models/useModelsData.jsx",
+      "summary": "模型管理数据 Hook，管理模型列表的完整 CRUD 操作——获取模型、编辑模型信息、管理渠道关联、批量同步上游模型及表格紧凑模式。",
+      "tags": [
+        "hook",
+        "models",
+        "data-fetching",
+        "crud",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/playground/useApiRequest.jsx",
+      "type": "file",
+      "name": "useApiRequest.jsx",
+      "filePath": "web/classic/src/hooks/playground/useApiRequest.jsx",
+      "summary": "Playground API 请求 Hook，核心调试功能——发送 Chat Completion 请求，处理 SSE 流式响应、停止生成、Token 计数、错误重试，并将对话历史存储到 localStorage。",
+      "tags": [
+        "hook",
+        "playground",
+        "api-request",
+        "streaming",
+        "chat"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/playground/useDataLoader.js",
+      "type": "file",
+      "name": "useDataLoader.js",
+      "filePath": "web/classic/src/hooks/playground/useDataLoader.js",
+      "summary": "Playground 数据加载 Hook，负责从 URL 参数或 localStorage 恢复 Playground 的配置、消息和对话设置。",
+      "tags": [
+        "hook",
+        "playground",
+        "data-loading",
+        "state-restoration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/playground/useMessageActions.jsx",
+      "type": "file",
+      "name": "useMessageActions.jsx",
+      "filePath": "web/classic/src/hooks/playground/useMessageActions.jsx",
+      "summary": "Playground 消息操作 Hook，封装对话消息的编辑、删除、重新生成、角色切换、内容复制等交互动作。",
+      "tags": [
+        "hook",
+        "playground",
+        "messages",
+        "interactions"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/playground/useMessageEdit.jsx",
+      "type": "file",
+      "name": "useMessageEdit.jsx",
+      "filePath": "web/classic/src/hooks/playground/useMessageEdit.jsx",
+      "summary": "Playground 消息编辑 Hook，管理消息的内联编辑状态——包括编辑模式切换、内容变更追踪和取消/保存操作。",
+      "tags": [
+        "hook",
+        "playground",
+        "messages",
+        "editing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/playground/usePlaygroundState.js",
+      "type": "file",
+      "name": "usePlaygroundState.js",
+      "filePath": "web/classic/src/hooks/playground/usePlaygroundState.js",
+      "summary": "Playground 全局状态 Hook，管理 Playground 的核心状态——模型选择、参数配置、消息列表、自定义 Body 同步，以及配置的导入/导出/持久化。",
+      "tags": [
+        "hook",
+        "playground",
+        "state-management",
+        "configuration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js",
+      "type": "file",
+      "name": "useSyncMessageAndCustomBody.js",
+      "filePath": "web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js",
+      "summary": "Playground 消息与自定义 Body 同步 Hook，在用户编辑消息或手动修改请求体时保持二者一致，防止数据不同步。",
+      "tags": [
+        "hook",
+        "playground",
+        "sync",
+        "state-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "type": "file",
+      "name": "useRedemptionsData.jsx",
+      "filePath": "web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "summary": "兑换码数据管理 Hook，管理兑换码的增删改查、分页、筛选、状态管理和表格紧凑模式。",
+      "tags": [
+        "hook",
+        "redemptions",
+        "data-fetching",
+        "crud",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx",
+      "type": "file",
+      "name": "useSubscriptionsData.jsx",
+      "filePath": "web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx",
+      "summary": "订阅管理数据 Hook，管理用户订阅的查询、新增、编辑和删除操作，集成表格紧凑模式。",
+      "tags": [
+        "hook",
+        "subscriptions",
+        "data-fetching",
+        "crud",
+        "table"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/hooks/task-logs/useTaskLogsData.js",
+      "type": "file",
+      "name": "useTaskLogsData.js",
+      "filePath": "web/classic/src/hooks/task-logs/useTaskLogsData.js",
+      "summary": "任务日志数据 Hook，管理 Midjourney 等异步任务的日志查询、分页、筛选、状态追踪和重试操作。",
+      "tags": [
+        "hook",
+        "task-logs",
+        "data-fetching",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/tokens/useTokensData.jsx",
+      "type": "file",
+      "name": "useTokensData.jsx",
+      "filePath": "web/classic/src/hooks/tokens/useTokensData.jsx",
+      "summary": "令牌/密钥管理 Hook，管理 API Key 的完整生命周期——创建、编辑、复制、状态切换、查询及渠道连接串生成，集成表格紧凑模式。",
+      "tags": [
+        "hook",
+        "tokens",
+        "api-keys",
+        "crud",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "type": "file",
+      "name": "useUsageLogsData.jsx",
+      "filePath": "web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "summary": "用量日志数据 Hook，管理 API 调用日志的复杂查询——多维度筛选（用户、渠道、模型、Token 类型）、分页、日志详情展示、参数覆盖和统计数据汇总。",
+      "tags": [
+        "hook",
+        "usage-logs",
+        "data-fetching",
+        "table",
+        "filtering"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/users/useUsersData.jsx",
+      "type": "file",
+      "name": "useUsersData.jsx",
+      "filePath": "web/classic/src/hooks/users/useUsersData.jsx",
+      "summary": "用户管理数据 Hook，管理用户列表的查询、新增、编辑、删除、分组管理和批量操作，集成表格紧凑模式。",
+      "tags": [
+        "hook",
+        "users",
+        "data-fetching",
+        "crud",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/i18n/i18n.js",
+      "type": "file",
+      "name": "i18n.js",
+      "filePath": "web/classic/src/i18n/i18n.js",
+      "summary": "国际化初始化模块，配置 i18next 框架——加载多语言资源文件（en/zh-CN/zh-TW/fr/ja/ru/vi），设置语言检测和回退策略。",
+      "tags": [
+        "i18n",
+        "internationalization",
+        "configuration",
+        "initialization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/i18n/language.js",
+      "type": "file",
+      "name": "language.js",
+      "filePath": "web/classic/src/i18n/language.js",
+      "summary": "语言工具模块，定义支持的语言列表并导出 normalizeLanguage 函数，用于将各种语言代码变体标准化为统一格式。",
+      "tags": [
+        "i18n",
+        "language",
+        "utility",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/index.jsx",
+      "summary": "Classic 前端应用入口文件，挂载 React 应用——组合 ThemeProvider、StatusProvider、UserProvider 和 i18n 初始化，渲染 PageLayout 根布局到 DOM。",
+      "tags": [
+        "entry-point",
+        "react",
+        "bootstrap",
+        "root"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js:usePricingFilterCounts",
+      "type": "function",
+      "name": "usePricingFilterCounts",
+      "filePath": "web/classic/src/hooks/model-pricing/usePricingFilterCounts.js",
+      "lineRange": [
+        33,
+        174
+      ],
+      "summary": "定价筛选维度计数——从模型数据中提取厂商、类型、标签的统计分布，驱动筛选侧边栏的计数徽标渲染。",
+      "tags": [
+        "hook",
+        "pricing",
+        "filtering",
+        "counts"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/hooks/models/useModelsData.jsx:useModelsData",
+      "type": "function",
+      "name": "useModelsData",
+      "filePath": "web/classic/src/hooks/models/useModelsData.jsx",
+      "lineRange": [
+        26,
+        497
+      ],
+      "summary": "模型管理完整 CRUD——模型列表查询、编辑、渠道关联、批量同步上游、表格紧凑模式和分页。",
+      "tags": [
+        "hook",
+        "models",
+        "crud",
+        "sync",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/playground/useApiRequest.jsx:useApiRequest",
+      "type": "function",
+      "name": "useApiRequest",
+      "filePath": "web/classic/src/hooks/playground/useApiRequest.jsx",
+      "lineRange": [
+        35,
+        555
+      ],
+      "summary": "Playground API 请求引擎——发送 Chat Completion 请求、处理 SSE 流式响应、停止生成、Token 计数和对话持久化。",
+      "tags": [
+        "hook",
+        "playground",
+        "api-request",
+        "sse",
+        "streaming"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/playground/useDataLoader.js:useDataLoader",
+      "type": "function",
+      "name": "useDataLoader",
+      "filePath": "web/classic/src/hooks/playground/useDataLoader.js",
+      "lineRange": [
+        25,
+        95
+      ],
+      "summary": "Playground 配置恢复——从 URL 查询参数或 localStorage 读取并还原 Playground 的配置、消息和模型选择。",
+      "tags": [
+        "hook",
+        "playground",
+        "data-loading",
+        "state-restoration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/playground/useMessageActions.jsx:useMessageActions",
+      "type": "function",
+      "name": "useMessageActions",
+      "filePath": "web/classic/src/hooks/playground/useMessageActions.jsx",
+      "lineRange": [
+        26,
+        291
+      ],
+      "summary": "对话消息交互操作——编辑、删除、重新生成、角色切换、内容复制等消息级别的用户动作处理。",
+      "tags": [
+        "hook",
+        "playground",
+        "messages",
+        "interactions"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/playground/useMessageEdit.jsx:useMessageEdit",
+      "type": "function",
+      "name": "useMessageEdit",
+      "filePath": "web/classic/src/hooks/playground/useMessageEdit.jsx",
+      "lineRange": [
+        30,
+        157
+      ],
+      "summary": "消息内联编辑状态管理——追踪编辑中的消息内容、处理保存和取消操作。",
+      "tags": [
+        "hook",
+        "playground",
+        "messages",
+        "editing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/hooks/playground/usePlaygroundState.js:usePlaygroundState",
+      "type": "function",
+      "name": "usePlaygroundState",
+      "filePath": "web/classic/src/hooks/playground/usePlaygroundState.js",
+      "lineRange": [
+        37,
+        313
+      ],
+      "summary": "Playground 全局状态中心——管理模型、参数、消息列表、自定义 Body，支持配置导入/导出和 localStorage 持久化。",
+      "tags": [
+        "hook",
+        "playground",
+        "state-management",
+        "configuration",
+        "persistence"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js:useSyncMessageAndCustomBody",
+      "type": "function",
+      "name": "useSyncMessageAndCustomBody",
+      "filePath": "web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js",
+      "lineRange": [
+        23,
+        149
+      ],
+      "summary": "消息与自定义 Body 双向同步——确保用户编辑消息或手动修改请求体时两端数据保持一致。",
+      "tags": [
+        "hook",
+        "playground",
+        "sync",
+        "two-way-binding"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/hooks/redemptions/useRedemptionsData.jsx:useRedemptionsData",
+      "type": "function",
+      "name": "useRedemptionsData",
+      "filePath": "web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "lineRange": [
+        31,
+        360
+      ],
+      "summary": "兑换码管理——增删改查、分页、筛选、状态管理和表格紧凑模式，支持批量导入导出。",
+      "tags": [
+        "hook",
+        "redemptions",
+        "crud",
+        "batch-operations",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx:useSubscriptionsData",
+      "type": "function",
+      "name": "useSubscriptionsData",
+      "filePath": "web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx",
+      "lineRange": [
+        25,
+        166
+      ],
+      "summary": "用户订阅管理——订阅列表查询、新增、编辑、删除和分页，集成表格紧凑模式。",
+      "tags": [
+        "hook",
+        "subscriptions",
+        "crud",
+        "table"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/hooks/task-logs/useTaskLogsData.js:useTaskLogsData",
+      "type": "function",
+      "name": "useTaskLogsData",
+      "filePath": "web/classic/src/hooks/task-logs/useTaskLogsData.js",
+      "lineRange": [
+        34,
+        376
+      ],
+      "summary": "异步任务日志管理——任务查询、分页、状态筛选、重试操作和批量处理。",
+      "tags": [
+        "hook",
+        "task-logs",
+        "data-fetching",
+        "batch-operations"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/tokens/useTokensData.jsx:useTokensData",
+      "type": "function",
+      "name": "useTokensData",
+      "filePath": "web/classic/src/hooks/tokens/useTokensData.jsx",
+      "lineRange": [
+        39,
+        522
+      ],
+      "summary": "API Key 全生命周期管理——创建、编辑、删除、复制、状态切换、查询、渠道连接串生成和表格紧凑模式。",
+      "tags": [
+        "hook",
+        "tokens",
+        "api-keys",
+        "crud",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx:useLogsData",
+      "type": "function",
+      "name": "useLogsData",
+      "filePath": "web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "lineRange": [
+        46,
+        900
+      ],
+      "summary": "用量日志查询核心——多维度筛选（用户、渠道、模型、Token 类型、时间范围）、分页、日志详情、参数覆盖展示和统计数据。",
+      "tags": [
+        "hook",
+        "usage-logs",
+        "data-fetching",
+        "filtering",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/hooks/users/useUsersData.jsx:useUsersData",
+      "type": "function",
+      "name": "useUsersData",
+      "filePath": "web/classic/src/hooks/users/useUsersData.jsx",
+      "lineRange": [
+        26,
+        321
+      ],
+      "summary": "用户管理完整 CRUD——用户列表查询、新增、编辑、删除、分组管理、批量操作和表格紧凑模式。",
+      "tags": [
+        "hook",
+        "users",
+        "crud",
+        "batch-operations",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/i18n/language.js:normalizeLanguage",
+      "type": "function",
+      "name": "normalizeLanguage",
+      "filePath": "web/classic/src/i18n/language.js",
+      "lineRange": [
+        30,
+        61
+      ],
+      "summary": "将各种格式的语言代码（如 'zh'、'zh-CN'、'zh_Hans_CN'）标准化为应用支持的统一格式，处理特殊映射（中文繁体/简体）。",
+      "tags": [
+        "utility",
+        "i18n",
+        "language",
+        "normalization"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js",
+      "target": "function:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js:usePricingFilterCounts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/models/useModelsData.jsx",
+      "target": "function:web/classic/src/hooks/models/useModelsData.jsx:useModelsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useApiRequest.jsx",
+      "target": "function:web/classic/src/hooks/playground/useApiRequest.jsx:useApiRequest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useDataLoader.js",
+      "target": "function:web/classic/src/hooks/playground/useDataLoader.js:useDataLoader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageActions.jsx",
+      "target": "function:web/classic/src/hooks/playground/useMessageActions.jsx:useMessageActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageEdit.jsx",
+      "target": "function:web/classic/src/hooks/playground/useMessageEdit.jsx:useMessageEdit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/usePlaygroundState.js",
+      "target": "function:web/classic/src/hooks/playground/usePlaygroundState.js:usePlaygroundState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js",
+      "target": "function:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js:useSyncMessageAndCustomBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "target": "function:web/classic/src/hooks/redemptions/useRedemptionsData.jsx:useRedemptionsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx",
+      "target": "function:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx:useSubscriptionsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/task-logs/useTaskLogsData.js",
+      "target": "function:web/classic/src/hooks/task-logs/useTaskLogsData.js:useTaskLogsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/tokens/useTokensData.jsx",
+      "target": "function:web/classic/src/hooks/tokens/useTokensData.jsx:useTokensData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "target": "function:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx:useLogsData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/users/useUsersData.jsx",
+      "target": "function:web/classic/src/hooks/users/useUsersData.jsx:useUsersData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/i18n/language.js",
+      "target": "function:web/classic/src/i18n/language.js:normalizeLanguage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/models/useModelsData.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/models/useModelsData.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/models/useModelsData.jsx",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useApiRequest.jsx",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useApiRequest.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useDataLoader.js",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useDataLoader.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageActions.jsx",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageActions.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageEdit.jsx",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageEdit.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/usePlaygroundState.js",
+      "target": "file:web/classic/src/components/playground/configStorage.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/usePlaygroundState.js",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/usePlaygroundState.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "target": "file:web/classic/src/constants/redemption.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/task-logs/useTaskLogsData.js",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/task-logs/useTaskLogsData.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/task-logs/useTaskLogsData.js",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/tokens/useTokensData.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/tokens/useTokensData.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/tokens/useTokensData.jsx",
+      "target": "file:web/classic/src/helpers/token.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/tokens/useTokensData.jsx",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/components/ParamOverrideEntry.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/users/useUsersData.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/users/useUsersData.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/users/useUsersData.jsx",
+      "target": "file:web/classic/src/hooks/common/useTableCompactMode.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/i18n/i18n.js",
+      "target": "file:web/classic/src/i18n/language.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/i18n/i18n.js",
+      "target": "file:web/classic/src/i18n/locales/en.json",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/i18n/i18n.js",
+      "target": "file:web/classic/src/i18n/locales/fr.json",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/i18n/i18n.js",
+      "target": "file:web/classic/src/i18n/locales/ja.json",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/i18n/i18n.js",
+      "target": "file:web/classic/src/i18n/locales/ru.json",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/i18n/i18n.js",
+      "target": "file:web/classic/src/i18n/locales/vi.json",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/i18n/i18n.js",
+      "target": "file:web/classic/src/i18n/locales/zh-CN.json",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/i18n/i18n.js",
+      "target": "file:web/classic/src/i18n/locales/zh-TW.json",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/index.jsx",
+      "target": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/index.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/index.jsx",
+      "target": "file:web/classic/src/context/Theme/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/index.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/index.jsx",
+      "target": "file:web/classic/src/i18n/i18n.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/index.jsx",
+      "target": "file:web/classic/src/index.css",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js",
+      "target": "function:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js:usePricingFilterCounts",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/models/useModelsData.jsx",
+      "target": "function:web/classic/src/hooks/models/useModelsData.jsx:useModelsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useApiRequest.jsx",
+      "target": "function:web/classic/src/hooks/playground/useApiRequest.jsx:useApiRequest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useDataLoader.js",
+      "target": "function:web/classic/src/hooks/playground/useDataLoader.js:useDataLoader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageActions.jsx",
+      "target": "function:web/classic/src/hooks/playground/useMessageActions.jsx:useMessageActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageEdit.jsx",
+      "target": "function:web/classic/src/hooks/playground/useMessageEdit.jsx:useMessageEdit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/usePlaygroundState.js",
+      "target": "function:web/classic/src/hooks/playground/usePlaygroundState.js:usePlaygroundState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js",
+      "target": "function:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js:useSyncMessageAndCustomBody",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "target": "function:web/classic/src/hooks/redemptions/useRedemptionsData.jsx:useRedemptionsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx",
+      "target": "function:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx:useSubscriptionsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/task-logs/useTaskLogsData.js",
+      "target": "function:web/classic/src/hooks/task-logs/useTaskLogsData.js:useTaskLogsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/tokens/useTokensData.jsx",
+      "target": "function:web/classic/src/hooks/tokens/useTokensData.jsx:useTokensData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "target": "function:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx:useLogsData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/users/useUsersData.jsx",
+      "target": "function:web/classic/src/hooks/users/useUsersData.jsx:useUsersData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/i18n/language.js",
+      "target": "function:web/classic/src/i18n/language.js:normalizeLanguage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/models/useModelsData.jsx:useModelsData",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/redemptions/useRedemptionsData.jsx:useRedemptionsData",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/subscriptions/useSubscriptionsData.jsx:useSubscriptionsData",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/task-logs/useTaskLogsData.js:useTaskLogsData",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/tokens/useTokensData.jsx:useTokensData",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx:useLogsData",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/users/useUsersData.jsx:useUsersData",
+      "target": "function:web/classic/src/hooks/common/useTableCompactMode.js:useTableCompactMode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/index.jsx",
+      "target": "file:web/classic/src/i18n/i18n.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:web/classic/src/hooks/playground/usePlaygroundState.js:usePlaygroundState",
+      "target": "file:web/classic/src/components/playground/configStorage.js",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/hooks/tokens/useTokensData.jsx:useTokensData",
+      "target": "file:web/classic/src/helpers/token.js",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useApiRequest.jsx",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useDataLoader.js",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageActions.jsx",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useMessageEdit.jsx",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/usePlaygroundState.js",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/hooks/playground/useSyncMessageAndCustomBody.js",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/i18n/i18n.js",
+      "target": "file:web/classic/src/i18n/language.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

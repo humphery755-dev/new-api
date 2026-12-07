@@ -1,0 +1,1372 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "type": "file",
+      "name": "data-table-header.tsx",
+      "filePath": "web/default/src/components/data-table/core/data-table-header.tsx",
+      "summary": "数据表格的列头渲染组件，负责渲染表头行并支持列级尺寸样式自定义。",
+      "tags": [
+        "data-table",
+        "header",
+        "table-component",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-header.tsx:DataTableHeader",
+      "type": "function",
+      "name": "DataTableHeader",
+      "filePath": "web/default/src/components/data-table/core/data-table-header.tsx",
+      "lineRange": [
+        32,
+        57
+      ],
+      "summary": "渲染数据表格的thead部分，包含表头行和列头单元格，支持自定义列宽样式和固定列。",
+      "tags": [
+        "data-table",
+        "header",
+        "render",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-header.tsx:renderHeaderContent",
+      "type": "function",
+      "name": "renderHeaderContent",
+      "filePath": "web/default/src/components/data-table/core/data-table-header.tsx",
+      "lineRange": [
+        59,
+        73
+      ],
+      "summary": "渲染单个列头的内容，使用flexRender将列定义转换为React元素。",
+      "tags": [
+        "data-table",
+        "header",
+        "render",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/data-table-row.tsx",
+      "type": "file",
+      "name": "data-table-row.tsx",
+      "filePath": "web/default/src/components/data-table/core/data-table-row.tsx",
+      "summary": "数据表格的行渲染组件，封装行选择状态和可见单元格的渲染逻辑，通过memo优化性能。",
+      "tags": [
+        "data-table",
+        "row",
+        "table-component",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-row.tsx:DataTableRowInner",
+      "type": "function",
+      "name": "DataTableRowInner",
+      "filePath": "web/default/src/components/data-table/core/data-table-row.tsx",
+      "lineRange": [
+        30,
+        52
+      ],
+      "summary": "数据表格行的内部渲染函数，处理行选择状态和可见单元格的迭代渲染。",
+      "tags": [
+        "data-table",
+        "row",
+        "render",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "type": "file",
+      "name": "data-table-view.tsx",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "summary": "数据表格的核心视图组件，整合列固定、表头分割、空状态、骨架屏等渲染模式，提供完整的表格视图抽象。",
+      "tags": [
+        "data-table",
+        "view",
+        "table-component",
+        "complex-component",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:DataTableView",
+      "type": "function",
+      "name": "DataTableView",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        47,
+        84
+      ],
+      "summary": "数据表格视图的主入口，协调列固定配置并调度到统一表头或分离表头的渲染模式。",
+      "tags": [
+        "data-table",
+        "view",
+        "render",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:UnifiedTableView",
+      "type": "function",
+      "name": "UnifiedTableView",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        86,
+        114
+      ],
+      "summary": "统一表头表格渲染模式，使用单一表头组包裹所有列。",
+      "tags": [
+        "data-table",
+        "view",
+        "render",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:SplitHeaderTableView",
+      "type": "function",
+      "name": "SplitHeaderTableView",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        116,
+        166
+      ],
+      "summary": "分离表头表格渲染模式，将固定列和滚动列分别放置在不同的表头组中实现列固定效果。",
+      "tags": [
+        "data-table",
+        "view",
+        "pinned-columns",
+        "render",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:useResolvedColumnClassName",
+      "type": "function",
+      "name": "useResolvedColumnClassName",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        168,
+        188
+      ],
+      "summary": "计算并缓存列的最终CSS类名，合并显式固定列和meta中的固定列配置。",
+      "tags": [
+        "data-table",
+        "hook",
+        "column-styling",
+        "react-hook"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:getMetaPinnedColumns",
+      "type": "function",
+      "name": "getMetaPinnedColumns",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        190,
+        199
+      ],
+      "summary": "从表格列的meta数据中提取固定列配置。",
+      "tags": [
+        "data-table",
+        "utility",
+        "pinned-columns"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:mergePinnedColumns",
+      "type": "function",
+      "name": "mergePinnedColumns",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        201,
+        223
+      ],
+      "summary": "合并显式指定的固定列与meta中的固定列配置，显式配置优先。",
+      "tags": [
+        "data-table",
+        "utility",
+        "pinned-columns",
+        "merge"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:getTableSizing",
+      "type": "function",
+      "name": "getTableSizing",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        225,
+        241
+      ],
+      "summary": "获取表格尺寸样式配置，返回表格总宽度和列宽CSS变量映射。",
+      "tags": [
+        "data-table",
+        "utility",
+        "sizing",
+        "css-variables"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBody",
+      "type": "function",
+      "name": "renderTableBody",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        243,
+        254
+      ],
+      "summary": "渲染表格tbody区域，包裹renderTableBodyContent并提供colgroup。",
+      "tags": [
+        "data-table",
+        "body",
+        "render",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBodyContent",
+      "type": "function",
+      "name": "renderTableBodyContent",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        256,
+        284
+      ],
+      "summary": "渲染表格主体的实际内容：空状态、骨架屏或数据行。",
+      "tags": [
+        "data-table",
+        "body",
+        "render",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderEmptyState",
+      "type": "function",
+      "name": "renderEmptyState",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        286,
+        310
+      ],
+      "summary": "渲染数据表格的空状态/错误状态/加载状态，根据不同的props组合显示不同内容。",
+      "tags": [
+        "data-table",
+        "empty-state",
+        "render",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderDefaultRow",
+      "type": "function",
+      "name": "renderDefaultRow",
+      "filePath": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "lineRange": [
+        312,
+        325
+      ],
+      "summary": "渲染默认的数据表格行，对行应用自定义CSS类名和样式。",
+      "tags": [
+        "data-table",
+        "row",
+        "render",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/pagination.tsx",
+      "type": "file",
+      "name": "pagination.tsx",
+      "filePath": "web/default/src/components/data-table/core/pagination.tsx",
+      "summary": "数据表格的分页组件，提供页码导航、页大小选择和首末页跳转功能。",
+      "tags": [
+        "data-table",
+        "pagination",
+        "table-component",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/pagination.tsx:DataTablePagination",
+      "type": "function",
+      "name": "DataTablePagination",
+      "filePath": "web/default/src/components/data-table/core/pagination.tsx",
+      "lineRange": [
+        48,
+        168
+      ],
+      "summary": "数据表格分页控件，提供页大小选择器、页码按钮和首末页跳转功能，支持国际化。",
+      "tags": [
+        "data-table",
+        "pagination",
+        "react-component",
+        "i18n"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/table-empty.tsx",
+      "type": "file",
+      "name": "table-empty.tsx",
+      "filePath": "web/default/src/components/data-table/core/table-empty.tsx",
+      "summary": "数据表格的空状态展示组件，显示自定义图标、标题和描述信息。",
+      "tags": [
+        "data-table",
+        "empty-state",
+        "table-component",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/table-empty.tsx:TableEmpty",
+      "type": "function",
+      "name": "TableEmpty",
+      "filePath": "web/default/src/components/data-table/core/table-empty.tsx",
+      "lineRange": [
+        60,
+        87
+      ],
+      "summary": "数据表格空状态组件，在表格中显示自定义空状态图标、标题和描述。",
+      "tags": [
+        "data-table",
+        "empty-state",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/table-sizing.ts",
+      "type": "file",
+      "name": "table-sizing.ts",
+      "filePath": "web/default/src/components/data-table/core/table-sizing.ts",
+      "summary": "表格尺寸计算工具，根据可见列宽度计算表格总宽度样式。",
+      "tags": [
+        "data-table",
+        "utility",
+        "table-sizing",
+        "react"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/table-sizing.ts:getTableSizeStyle",
+      "type": "function",
+      "name": "getTableSizeStyle",
+      "filePath": "web/default/src/components/data-table/core/table-sizing.ts",
+      "lineRange": [
+        22,
+        30
+      ],
+      "summary": "计算表格总宽度样式，累加所有可见列的宽度并返回CSS样式对象。",
+      "tags": [
+        "data-table",
+        "utility",
+        "sizing",
+        "css"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/table-skeleton.tsx",
+      "type": "file",
+      "name": "table-skeleton.tsx",
+      "filePath": "web/default/src/components/data-table/core/table-skeleton.tsx",
+      "summary": "数据表格的骨架屏加载组件，在数据加载时显示占位动画。",
+      "tags": [
+        "data-table",
+        "skeleton",
+        "loading",
+        "table-component",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/table-skeleton.tsx:TableSkeleton",
+      "type": "function",
+      "name": "TableSkeleton",
+      "filePath": "web/default/src/components/data-table/core/table-skeleton.tsx",
+      "lineRange": [
+        44,
+        88
+      ],
+      "summary": "数据表格骨架屏组件，根据表格列数和可见列生成占位动画行。",
+      "tags": [
+        "data-table",
+        "skeleton",
+        "loading",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "web/default/src/components/data-table/core/types.ts",
+      "summary": "数据表格的类型定义文件，定义表格列、行、过滤器、排序等核心TypeScript接口。",
+      "tags": [
+        "data-table",
+        "type-definition",
+        "typescript",
+        "interface"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/components/data-table/index.ts",
+      "summary": "数据表格模块的统一导出入口，聚合所有子组件和hooks的公共API。",
+      "tags": [
+        "data-table",
+        "entry-point",
+        "barrel",
+        "exports"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "type": "file",
+      "name": "data-table-page.tsx",
+      "filePath": "web/default/src/components/data-table/layout/data-table-page.tsx",
+      "summary": "数据表格的页面级布局组件，整合工具栏、表格视图、分页和响应式移动端卡片列表。",
+      "tags": [
+        "data-table",
+        "layout",
+        "page-component",
+        "responsive",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/data-table-page.tsx:DataTablePage",
+      "type": "function",
+      "name": "DataTablePage",
+      "filePath": "web/default/src/components/data-table/layout/data-table-page.tsx",
+      "lineRange": [
+        235,
+        267
+      ],
+      "summary": "数据表格页面组件，组合工具栏、表格视图、分页和移动端响应式渲染。",
+      "tags": [
+        "data-table",
+        "page",
+        "layout",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderToolbar",
+      "type": "function",
+      "name": "renderToolbar",
+      "filePath": "web/default/src/components/data-table/layout/data-table-page.tsx",
+      "lineRange": [
+        269,
+        282
+      ],
+      "summary": "渲染数据表格页面的工具栏区域。",
+      "tags": [
+        "data-table",
+        "toolbar",
+        "render"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderPagination",
+      "type": "function",
+      "name": "renderPagination",
+      "filePath": "web/default/src/components/data-table/layout/data-table-page.tsx",
+      "lineRange": [
+        284,
+        296
+      ],
+      "summary": "渲染数据表格页面的分页区域。",
+      "tags": [
+        "data-table",
+        "pagination",
+        "render"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderMobile",
+      "type": "function",
+      "name": "renderMobile",
+      "filePath": "web/default/src/components/data-table/layout/data-table-page.tsx",
+      "lineRange": [
+        298,
+        322
+      ],
+      "summary": "移动端渲染模式，使用MobileCardList替代传统表格。",
+      "tags": [
+        "data-table",
+        "mobile",
+        "render",
+        "responsive"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderDesktop",
+      "type": "function",
+      "name": "renderDesktop",
+      "filePath": "web/default/src/components/data-table/layout/data-table-page.tsx",
+      "lineRange": [
+        324,
+        363
+      ],
+      "summary": "桌面端渲染模式，使用DataTableView渲染标准表格。",
+      "tags": [
+        "data-table",
+        "desktop",
+        "render"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "type": "file",
+      "name": "mobile-card-list.tsx",
+      "filePath": "web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "summary": "移动端数据卡片列表组件，为移动端提供卡片式数据展示替代传统表格视图。",
+      "tags": [
+        "data-table",
+        "mobile",
+        "card-list",
+        "responsive",
+        "react"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:ListSkeleton",
+      "type": "function",
+      "name": "ListSkeleton",
+      "filePath": "web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "lineRange": [
+        63,
+        86
+      ],
+      "summary": "移动端卡片列表的骨架屏加载组件。",
+      "tags": [
+        "data-table",
+        "mobile",
+        "skeleton",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:FallbackListSkeleton",
+      "type": "function",
+      "name": "FallbackListSkeleton",
+      "filePath": "web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "lineRange": [
+        88,
+        103
+      ],
+      "summary": "移动端卡片列表的简单骨架屏回退组件。",
+      "tags": [
+        "data-table",
+        "mobile",
+        "skeleton",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:CompactRow",
+      "type": "function",
+      "name": "CompactRow",
+      "filePath": "web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "lineRange": [
+        115,
+        185
+      ],
+      "summary": "移动端紧凑行卡片组件，将表格行数据渲染为结构化卡片布局。",
+      "tags": [
+        "data-table",
+        "mobile",
+        "card",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:FallbackRow",
+      "type": "function",
+      "name": "FallbackRow",
+      "filePath": "web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "lineRange": [
+        191,
+        245
+      ],
+      "summary": "移动端回退行卡片组件，提供基础的键值对展示。",
+      "tags": [
+        "data-table",
+        "mobile",
+        "card",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:MobileCardList",
+      "type": "function",
+      "name": "MobileCardList",
+      "filePath": "web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "lineRange": [
+        262,
+        325
+      ],
+      "summary": "移动端卡片列表主组件，提供搜索、排序、分页和卡片渲染的完整移动端数据展示方案。",
+      "tags": [
+        "data-table",
+        "mobile",
+        "card-list",
+        "react-component",
+        "responsive"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/static/static-data-table-classnames.ts",
+      "type": "file",
+      "name": "static-data-table-classnames.ts",
+      "filePath": "web/default/src/components/data-table/static/static-data-table-classnames.ts",
+      "summary": "静态数据表格的CSS类名常量定义，统一管理静态表格的样式。",
+      "tags": [
+        "data-table",
+        "static",
+        "css-classnames",
+        "styling"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-header.tsx:DataTableHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-header.tsx:renderHeaderContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-row.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-row.tsx:DataTableRowInner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:DataTableView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:UnifiedTableView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:SplitHeaderTableView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:useResolvedColumnClassName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:getMetaPinnedColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:mergePinnedColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:getTableSizing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBodyContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderEmptyState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderDefaultRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/pagination.tsx",
+      "target": "function:web/default/src/components/data-table/core/pagination.tsx:DataTablePagination",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-empty.tsx",
+      "target": "function:web/default/src/components/data-table/core/table-empty.tsx:TableEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-sizing.ts",
+      "target": "function:web/default/src/components/data-table/core/table-sizing.ts:getTableSizeStyle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-skeleton.tsx",
+      "target": "function:web/default/src/components/data-table/core/table-skeleton.tsx:TableSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:DataTablePage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderToolbar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderPagination",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderMobile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderDesktop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:ListSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:FallbackListSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:CompactRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:FallbackRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:MobileCardList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-header.tsx:DataTableHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:DataTableView",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/pagination.tsx",
+      "target": "function:web/default/src/components/data-table/core/pagination.tsx:DataTablePagination",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-empty.tsx",
+      "target": "function:web/default/src/components/data-table/core/table-empty.tsx:TableEmpty",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-sizing.ts",
+      "target": "function:web/default/src/components/data-table/core/table-sizing.ts:getTableSizeStyle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-skeleton.tsx",
+      "target": "function:web/default/src/components/data-table/core/table-skeleton.tsx:TableSkeleton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:DataTablePage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:MobileCardList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "target": "file:web/default/src/components/data-table/core/column-header.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "target": "file:web/default/src/components/data-table/core/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "target": "file:web/default/src/components/ui/table.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-row.tsx",
+      "target": "file:web/default/src/components/data-table/core/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-row.tsx",
+      "target": "file:web/default/src/components/ui/table.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/column-pinning.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/data-table-colgroup.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/data-table-row.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/table-empty.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/table-sizing.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/table-skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/ui/table.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/pagination.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/pagination.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/pagination.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-empty.tsx",
+      "target": "file:web/default/src/components/ui/empty.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-empty.tsx",
+      "target": "file:web/default/src/components/ui/table.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-skeleton.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-skeleton.tsx",
+      "target": "file:web/default/src/components/ui/table.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/table-skeleton.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/components/data-table/core/pagination.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/components/layout/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/hooks/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "file:web/default/src/components/ui/empty.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-header.tsx:DataTableHeader",
+      "target": "function:web/default/src/components/data-table/core/data-table-header.tsx:renderHeaderContent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:DataTableView",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:useResolvedColumnClassName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:useResolvedColumnClassName",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:getMetaPinnedColumns",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:useResolvedColumnClassName",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:mergePinnedColumns",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:UnifiedTableView",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:getTableSizing",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:UnifiedTableView",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBody",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:SplitHeaderTableView",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:getTableSizing",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:SplitHeaderTableView",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBody",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBody",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBodyContent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBodyContent",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderEmptyState",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderTableBodyContent",
+      "target": "function:web/default/src/components/data-table/core/data-table-view.tsx:renderDefaultRow",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/layout/data-table-page.tsx:DataTablePage",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderToolbar",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/layout/data-table-page.tsx:DataTablePage",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderPagination",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/layout/data-table-page.tsx:DataTablePage",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/layout/data-table-page.tsx:DataTablePage",
+      "target": "function:web/default/src/components/data-table/layout/data-table-page.tsx:renderDesktop",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:MobileCardList",
+      "target": "function:web/default/src/components/data-table/layout/mobile-card-list.tsx:CompactRow",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/table-sizing.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/data-table-row.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/table-empty.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/table-skeleton.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/components/data-table/core/pagination.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/layout/data-table-page.tsx",
+      "target": "file:web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "target": "file:web/default/src/components/data-table/core/types.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-header.tsx",
+      "target": "file:web/default/src/components/data-table/core/types.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-row.tsx",
+      "target": "file:web/default/src/components/data-table/core/types.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/components/data-table/index.ts",
+      "target": "file:web/default/src/components/data-table/core/data-table-view.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/components/data-table/index.ts",
+      "target": "file:web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

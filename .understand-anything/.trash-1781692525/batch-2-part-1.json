@@ -1,0 +1,805 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/layout/NoticeModal.jsx",
+      "type": "file",
+      "name": "NoticeModal.jsx",
+      "filePath": "web/classic/src/components/layout/NoticeModal.jsx",
+      "summary": "公告弹窗组件，展示系统通知和公告时间线，支持 Markdown 渲染、今日关闭、未读标记和标签页切换。",
+      "tags": ["component", "notification", "modal", "markdown"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/NoticeModal.jsx:NoticeModal",
+      "type": "function",
+      "name": "NoticeModal",
+      "filePath": "web/classic/src/components/layout/NoticeModal.jsx",
+      "lineRange": [39, 253],
+      "summary": "公告弹窗主组件，管理 loading 状态、公告内容获取、Markdown 渲染、公告时间线展示和未读状态追踪。",
+      "tags": ["component", "notification", "modal"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "type": "file",
+      "name": "PageLayout.jsx",
+      "filePath": "web/classic/src/components/layout/PageLayout.jsx",
+      "summary": "页面主布局组件，管理用户加载、系统状态获取、侧边栏折叠、移动端抽屉、语言初始化和页面标题设置。",
+      "tags": ["component", "layout", "entry-point", "i18n"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/PageLayout.jsx:PageLayout",
+      "type": "function",
+      "name": "PageLayout",
+      "filePath": "web/classic/src/components/layout/PageLayout.jsx",
+      "lineRange": [44, 244],
+      "summary": "应用主布局组件，组合 HeaderBar、SiderBar、Footer 和错误边界，处理用户状态加载、语言检测和移动端适配。",
+      "tags": ["component", "layout", "entry-point"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/SetupCheck.js",
+      "type": "file",
+      "name": "SetupCheck.js",
+      "filePath": "web/classic/src/components/layout/SetupCheck.js",
+      "summary": "初始化检查组件，根据系统状态判断是否需要引导用户进行初始设置，未设置时自动跳转到设置页面。",
+      "tags": ["component", "setup", "routing", "guard"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/SetupCheck.js:SetupCheck",
+      "type": "function",
+      "name": "SetupCheck",
+      "filePath": "web/classic/src/components/layout/SetupCheck.js",
+      "lineRange": [24, 38],
+      "summary": "检查系统初始化状态，未设置时自动重定向到 /setup 页面，确保应用首次使用时完成配置。",
+      "tags": ["component", "guard", "setup"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/SiderBar.jsx",
+      "type": "file",
+      "name": "SiderBar.jsx",
+      "filePath": "web/classic/src/components/layout/SiderBar.jsx",
+      "summary": "侧边栏导航组件，根据用户角色动态生成菜单（工作区、财务、管理），支持模块可见性过滤、聊天链接注入、折叠动画和路由高亮。",
+      "tags": ["component", "navigation", "sidebar", "role-based"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/SiderBar.jsx:SiderBar",
+      "type": "function",
+      "name": "SiderBar",
+      "filePath": "web/classic/src/components/layout/SiderBar.jsx",
+      "lineRange": [54, 534],
+      "summary": "侧边栏主导航组件，构建多层级菜单结构（聊天、工作区、财务、管理），集成模块可见性检查、路由匹配高亮和骨架屏加载状态。",
+      "tags": ["component", "navigation", "sidebar"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/components/SkeletonWrapper.jsx",
+      "type": "file",
+      "name": "SkeletonWrapper.jsx",
+      "filePath": "web/classic/src/components/layout/components/SkeletonWrapper.jsx",
+      "summary": "通用骨架屏组件，提供多种加载占位符（导航骨架、侧边栏骨架、用户区骨架、图片骨架、标题骨架、按钮骨架、文本骨架），按 variant 属性渲染对应类型。",
+      "tags": ["component", "skeleton", "loading", "placeholder"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/components/SkeletonWrapper.jsx:SkeletonWrapper",
+      "type": "function",
+      "name": "SkeletonWrapper",
+      "filePath": "web/classic/src/components/layout/components/SkeletonWrapper.jsx",
+      "lineRange": [23, 377],
+      "summary": "骨架屏容器组件，根据 variant 属性分发渲染不同类型的加载占位符，包括导航、侧边栏、用户区、图片、标题、按钮和文本骨架。",
+      "tags": ["component", "skeleton", "loading"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "type": "file",
+      "name": "ActionButtons.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "summary": "顶部操作按钮组，聚合 LanguageSelector、NewYearButton、NotificationButton、ThemeToggle 和 UserArea 组件。",
+      "tags": ["component", "header", "toolbar", "actions"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/ActionButtons.jsx:ActionButtons",
+      "type": "function",
+      "name": "ActionButtons",
+      "filePath": "web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "lineRange": [27, 72],
+      "summary": "聚合顶部栏右侧操作按钮，组合语言选择器、新年特效按钮、通知按钮、主题切换和用户区域。",
+      "tags": ["component", "header", "toolbar"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/HeaderLogo.jsx",
+      "type": "file",
+      "name": "HeaderLogo.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/HeaderLogo.jsx",
+      "summary": "顶部栏 Logo 组件，使用 SkeletonWrapper 包裹展示系统 Logo 图片，包含加载状态和骨架屏占位。",
+      "tags": ["component", "header", "logo", "branding"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/HeaderLogo.jsx:HeaderLogo",
+      "type": "function",
+      "name": "HeaderLogo",
+      "filePath": "web/classic/src/components/layout/headerbar/HeaderLogo.jsx",
+      "lineRange": [25, 79],
+      "summary": "渲染系统 Logo 图片，通过 SkeletonWrapper 提供加载骨架屏，Logo 图片加载成功后切换显示。",
+      "tags": ["component", "header", "logo"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/LanguageSelector.jsx",
+      "type": "file",
+      "name": "LanguageSelector.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/LanguageSelector.jsx",
+      "summary": "语言选择器下拉菜单，支持中英法俄日越多语言切换，语言列表可通过 children 自定义传入。",
+      "tags": ["component", "header", "i18n", "language"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/LanguageSelector.jsx:LanguageSelector",
+      "type": "function",
+      "name": "LanguageSelector",
+      "filePath": "web/classic/src/components/layout/headerbar/LanguageSelector.jsx",
+      "lineRange": [24, 84],
+      "summary": "语言切换下拉菜单，触发 onLanguageChange 回调切换语言，支持动态语言选项列表和当前语言高亮。",
+      "tags": ["component", "i18n", "language"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/MobileMenuButton.jsx",
+      "type": "file",
+      "name": "MobileMenuButton.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/MobileMenuButton.jsx",
+      "summary": "移动端菜单按钮，点击触发 onToggle 回调切换侧边栏抽屉，仅在移动端显示。",
+      "tags": ["component", "header", "mobile", "menu"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/MobileMenuButton.jsx:MobileMenuButton",
+      "type": "function",
+      "name": "MobileMenuButton",
+      "filePath": "web/classic/src/components/layout/headerbar/MobileMenuButton.jsx",
+      "lineRange": [24, 54],
+      "summary": "移动端汉堡菜单按钮，点击触发侧边栏抽屉切换，使用 Menu 图标并在移动端显示。",
+      "tags": ["component", "mobile", "menu"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/Navigation.jsx",
+      "type": "file",
+      "name": "Navigation.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/Navigation.jsx",
+      "summary": "顶部导航链接组件，使用 SkeletonWrapper 包裹并通过 mainNavLinks 配置渲染导航项列表，带加载骨架屏。",
+      "tags": ["component", "header", "navigation", "links"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/Navigation.jsx:Navigation",
+      "type": "function",
+      "name": "Navigation",
+      "filePath": "web/classic/src/components/layout/headerbar/Navigation.jsx",
+      "lineRange": [24, 86],
+      "summary": "渲染顶部导航链接，通过 SkeletonWrapper 包裹，从 mainNavLinks 配置动态生成导航项，支持外部链接和内部路由。",
+      "tags": ["component", "navigation", "header"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/NewYearButton.jsx",
+      "type": "file",
+      "name": "NewYearButton.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/NewYearButton.jsx",
+      "summary": "新年特效按钮，点击触发 fireworks 烟花动画效果，持续数秒后自动停止，用于节庆氛围营造。",
+      "tags": ["component", "header", "animation", "fireworks"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/NewYearButton.jsx:NewYearButton",
+      "type": "function",
+      "name": "NewYearButton",
+      "filePath": "web/classic/src/components/layout/headerbar/NewYearButton.jsx",
+      "lineRange": [24, 60],
+      "summary": "节日氛围按钮，点击触发全屏烟花动画（fireworks），持续约 5 秒后自动停止。",
+      "tags": ["component", "animation", "fireworks"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/NotificationButton.jsx",
+      "type": "file",
+      "name": "NotificationButton.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/NotificationButton.jsx",
+      "summary": "通知铃铛按钮，显示未读通知数量气泡，点击触发 onNotificationClick 回调打开通知面板。",
+      "tags": ["component", "header", "notification", "badge"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/NotificationButton.jsx:NotificationButton",
+      "type": "function",
+      "name": "NotificationButton",
+      "filePath": "web/classic/src/components/layout/headerbar/NotificationButton.jsx",
+      "lineRange": [24, 44],
+      "summary": "通知图标按钮，展示未读通知数量 Badge，点击触发 onNotificationClick 回调。",
+      "tags": ["component", "notification", "badge"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/ThemeToggle.jsx",
+      "type": "file",
+      "name": "ThemeToggle.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/ThemeToggle.jsx",
+      "summary": "主题切换组件，提供亮色/暗色/跟随系统三种主题模式，使用下拉菜单选择，图标随当前主题动态变化。",
+      "tags": ["component", "header", "theme", "dark-mode"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/ThemeToggle.jsx:ThemeToggle",
+      "type": "function",
+      "name": "ThemeToggle",
+      "filePath": "web/classic/src/components/layout/headerbar/ThemeToggle.jsx",
+      "lineRange": [25, 109],
+      "summary": "主题切换下拉菜单，支持 light/dark/system 三种模式，通过 useActualTheme 获取当前主题，切换时调用 onThemeToggle 回调。",
+      "tags": ["component", "theme", "dark-mode"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/UserArea.jsx",
+      "type": "file",
+      "name": "UserArea.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/UserArea.jsx",
+      "summary": "用户区域组件，展示用户头像（首字母彩色圆形）、用户名下拉菜单（个人信息、设置、退出登录），使用 SkeletonWrapper 包裹。",
+      "tags": ["component", "header", "user", "avatar", "dropdown"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/UserArea.jsx:UserArea",
+      "type": "function",
+      "name": "UserArea",
+      "filePath": "web/classic/src/components/layout/headerbar/UserArea.jsx",
+      "lineRange": [33, 198],
+      "summary": "用户头像与下拉菜单组件，展示用户名首字母彩色圆形头像，下拉菜单包含个人信息、设置和退出登录选项。",
+      "tags": ["component", "user", "avatar", "dropdown"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/layout/headerbar/index.jsx",
+      "summary": "顶部栏 barrel 组件，组合 HeaderLogo、Navigation、ActionButtons 和 MobileMenuButton，集成 useHeaderBar、useNavigation、useNotifications 钩子管理状态。",
+      "tags": ["component", "header", "entry-point", "barrel"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/layout/headerbar/index.jsx:HeaderBar",
+      "type": "function",
+      "name": "HeaderBar",
+      "filePath": "web/classic/src/components/layout/headerbar/index.jsx",
+      "lineRange": [30, 130],
+      "summary": "顶部栏主组件，组合 Logo、主导航、操作按钮和移动端菜单按钮，通过 useHeaderBar 获取配置，useNavigation 获取导航数据，useNotifications 获取通知。",
+      "tags": ["component", "header", "navigation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/model-deployments/DeploymentAccessGuard.jsx",
+      "type": "file",
+      "name": "DeploymentAccessGuard.jsx",
+      "filePath": "web/classic/src/components/model-deployments/DeploymentAccessGuard.jsx",
+      "summary": "模型部署访问守卫组件，检查用户是否有模型部署权限，无权限时展示升级/订阅引导页面，支持按量付费和订阅模式的状态展示。",
+      "tags": ["component", "guard", "deployment", "billing", "access-control"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/model-deployments/DeploymentAccessGuard.jsx:DeploymentAccessGuard",
+      "type": "function",
+      "name": "DeploymentAccessGuard",
+      "filePath": "web/classic/src/components/model-deployments/DeploymentAccessGuard.jsx",
+      "lineRange": [28, 410],
+      "summary": "模型部署权限守卫，根据部署设置和用户配额状态决定是否允许访问模型部署功能，无权限时渲染引导页面引导用户升级。",
+      "tags": ["component", "guard", "deployment", "access-control"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/ChatArea.jsx",
+      "type": "file",
+      "name": "ChatArea.jsx",
+      "filePath": "web/classic/src/components/playground/ChatArea.jsx",
+      "summary": "Playground 聊天区域组件，渲染消息列表和 CustomInputRender 输入框，支持粘贴图片、编辑消息和滚动到底部。",
+      "tags": ["component", "playground", "chat", "messages"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/ChatArea.jsx:ChatArea",
+      "type": "function",
+      "name": "ChatArea",
+      "filePath": "web/classic/src/components/playground/ChatArea.jsx",
+      "lineRange": [26, 127],
+      "summary": "Playground 聊天主区域，渲染消息列表、内联编辑输入框和 CustomInputRender，处理粘贴图片和自动滚动。",
+      "tags": ["component", "playground", "chat"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/CodeViewer.jsx",
+      "type": "file",
+      "name": "CodeViewer.jsx",
+      "filePath": "web/classic/src/components/playground/CodeViewer.jsx",
+      "summary": "代码查看器组件，支持 JSON 语法高亮、HTML 转义、URL 自动链接、内容格式化、行号显示、复制功能和展开/折叠切换。",
+      "tags": ["component", "playground", "code-viewer", "json", "syntax-highlight"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/CodeViewer.jsx:highlightJson",
+      "type": "function",
+      "name": "highlightJson",
+      "filePath": "web/classic/src/components/playground/CodeViewer.jsx",
+      "lineRange": [103, 130],
+      "summary": "对 JSON 字符串进行语法高亮处理，将字符串键、字符串值、数字、布尔值和 null 分别包装为不同 CSS 类名的 span。",
+      "tags": ["utility", "json", "syntax-highlight"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/CodeViewer.jsx:linkifyHtml",
+      "type": "function",
+      "name": "linkifyHtml",
+      "filePath": "web/classic/src/components/playground/CodeViewer.jsx",
+      "lineRange": [134, 145],
+      "summary": "将 HTML 中的纯文本 URL 转换为可点击的 <a> 链接标签，跳过已在 HTML 标签内的内容。",
+      "tags": ["utility", "url", "linkify"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/CodeViewer.jsx:formatContent",
+      "type": "function",
+      "name": "formatContent",
+      "filePath": "web/classic/src/components/playground/CodeViewer.jsx",
+      "lineRange": [156, 177],
+      "summary": "格式化显示内容，尝试 JSON.parse 后美化输出，失败时返回原始字符串。",
+      "tags": ["utility", "formatting", "json"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/CodeViewer.jsx:CodeViewer",
+      "type": "function",
+      "name": "CodeViewer",
+      "filePath": "web/classic/src/components/playground/CodeViewer.jsx",
+      "lineRange": [179, 399],
+      "summary": "代码查看器主组件，支持语法高亮、行号、复制、展开/折叠、URL 自动链接和内容格式化，提供 language 和 maxHeight 等配置。",
+      "tags": ["component", "code-viewer", "json", "syntax-highlight"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/layout/NoticeModal.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/NoticeModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/App.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/components/common/ErrorBoundary.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/components/layout/Footer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/components/layout/SiderBar.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/hooks/common/useSidebarCollapsed.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "file:web/classic/src/i18n/language.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/SetupCheck.js",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/SiderBar.jsx",
+      "target": "file:web/classic/src/components/layout/components/SkeletonWrapper.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/SiderBar.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/SiderBar.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/SiderBar.jsx",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/SiderBar.jsx",
+      "target": "file:web/classic/src/hooks/common/useSidebar.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/SiderBar.jsx",
+      "target": "file:web/classic/src/hooks/common/useSidebarCollapsed.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/LanguageSelector.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/NewYearButton.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/NotificationButton.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/ThemeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/UserArea.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/HeaderLogo.jsx",
+      "target": "file:web/classic/src/components/layout/components/SkeletonWrapper.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/Navigation.jsx",
+      "target": "file:web/classic/src/components/layout/components/SkeletonWrapper.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/ThemeToggle.jsx",
+      "target": "file:web/classic/src/context/Theme/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/UserArea.jsx",
+      "target": "file:web/classic/src/components/layout/components/SkeletonWrapper.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/UserArea.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/HeaderLogo.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/MobileMenuButton.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "target": "file:web/classic/src/components/layout/headerbar/Navigation.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "target": "file:web/classic/src/components/layout/NoticeModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useHeaderBar.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useNavigation.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useNotifications.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/ChatArea.jsx",
+      "target": "file:web/classic/src/components/playground/CustomInputRender.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/CodeViewer.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/layout/NoticeModal.jsx",
+      "target": "function:web/classic/src/components/layout/NoticeModal.jsx:NoticeModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "target": "function:web/classic/src/components/layout/PageLayout.jsx:PageLayout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/SetupCheck.js",
+      "target": "function:web/classic/src/components/layout/SetupCheck.js:SetupCheck",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/SiderBar.jsx",
+      "target": "function:web/classic/src/components/layout/SiderBar.jsx:SiderBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/components/SkeletonWrapper.jsx",
+      "target": "function:web/classic/src/components/layout/components/SkeletonWrapper.jsx:SkeletonWrapper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/ActionButtons.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/ActionButtons.jsx:ActionButtons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/HeaderLogo.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/HeaderLogo.jsx:HeaderLogo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/LanguageSelector.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/LanguageSelector.jsx:LanguageSelector",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/MobileMenuButton.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/MobileMenuButton.jsx:MobileMenuButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/Navigation.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/Navigation.jsx:Navigation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/NewYearButton.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/NewYearButton.jsx:NewYearButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/NotificationButton.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/NotificationButton.jsx:NotificationButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/ThemeToggle.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/ThemeToggle.jsx:ThemeToggle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/UserArea.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/UserArea.jsx:UserArea",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/layout/headerbar/index.jsx",
+      "target": "function:web/classic/src/components/layout/headerbar/index.jsx:HeaderBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/model-deployments/DeploymentAccessGuard.jsx",
+      "target": "function:web/classic/src/components/model-deployments/DeploymentAccessGuard.jsx:DeploymentAccessGuard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/ChatArea.jsx",
+      "target": "function:web/classic/src/components/playground/ChatArea.jsx:ChatArea",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/CodeViewer.jsx",
+      "target": "function:web/classic/src/components/playground/CodeViewer.jsx:highlightJson",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/CodeViewer.jsx",
+      "target": "function:web/classic/src/components/playground/CodeViewer.jsx:linkifyHtml",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/CodeViewer.jsx",
+      "target": "function:web/classic/src/components/playground/CodeViewer.jsx:formatContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/CodeViewer.jsx",
+      "target": "function:web/classic/src/components/playground/CodeViewer.jsx:CodeViewer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

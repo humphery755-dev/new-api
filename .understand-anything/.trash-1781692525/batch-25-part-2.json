@@ -1,0 +1,1044 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "type": "file",
+      "name": "model-details-performance.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-performance.tsx",
+      "summary": "展示 AI 模型性能指标详情页，包含吞吐量、延迟、可用性等核心指标卡片和分组性能数据表格。",
+      "tags": ["component", "performance", "metrics", "model-details", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "type": "file",
+      "name": "model-details-quick-stats.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "summary": "展示 AI 模型的快速统计概览卡片，包括上下文窗口大小、最大输出 token 数、知识截止日期和发布日期等关键参数。",
+      "tags": ["component", "ui", "model-details", "stats", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "type": "file",
+      "name": "model-details-uptime-sparkline.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "summary": "提供 AI 模型可用性的迷你趋势图（Sparkline）组件，以简洁的柱状图形式展示多日可用率变化。",
+      "tags": ["component", "uptime", "sparkline", "data-visualization", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "type": "file",
+      "name": "pricing-columns.tsx",
+      "filePath": "web/default/src/features/pricing/components/pricing-columns.tsx",
+      "summary": "定价表格列定义 Hook，根据模型数据动态生成列配置，包括模型名、价格、标签、端点等列，支持 Token 单位和充值价格切换。",
+      "tags": ["hook", "data-table", "columns", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "type": "file",
+      "name": "pricing-sidebar.tsx",
+      "filePath": "web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "summary": "定价页面的侧边栏过滤器，提供供应商、分组、标签和端点类型的多维度过滤功能。",
+      "tags": ["component", "sidebar", "filters", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-performance.tsx:StatCard",
+      "type": "function",
+      "name": "StatCard",
+      "filePath": "web/default/src/features/pricing/components/model-details-performance.tsx",
+      "lineRange": [41, 72],
+      "summary": "React 组件，渲染单个性能统计指标卡片，包含标签、值和可选的颜色状态指示。",
+      "tags": ["component", "react", "stats", "performance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-performance.tsx:toLatencySeries",
+      "type": "function",
+      "name": "toLatencySeries",
+      "filePath": "web/default/src/features/pricing/components/model-details-performance.tsx",
+      "lineRange": [82, 102],
+      "summary": "将分组的性能原始数据转换为延迟趋势图的时序数据格式，按时间戳聚合并计算平均值。",
+      "tags": ["utility", "data-transform", "latency", "performance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-performance.tsx:toUptimeSeries",
+      "type": "function",
+      "name": "toUptimeSeries",
+      "filePath": "web/default/src/features/pricing/components/model-details-performance.tsx",
+      "lineRange": [104, 131],
+      "summary": "将分组的性能原始数据转换为可用率趋势图的时序数据格式，按时间戳聚合成功率数据。",
+      "tags": ["utility", "data-transform", "uptime", "performance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-performance.tsx:toGroupUptimeSeries",
+      "type": "function",
+      "name": "toGroupUptimeSeries",
+      "filePath": "web/default/src/features/pricing/components/model-details-performance.tsx",
+      "lineRange": [133, 140],
+      "summary": "将单个分组的可用率时序数据转换为图表所需的标准系列格式。",
+      "tags": ["utility", "data-transform", "uptime"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-performance.tsx:average",
+      "type": "function",
+      "name": "average",
+      "filePath": "web/default/src/features/pricing/components/model-details-performance.tsx",
+      "lineRange": [142, 151],
+      "summary": "计算数据行数组中指定字段的平均值，过滤无效值后返回四舍五入结果。",
+      "tags": ["utility", "math", "statistics"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "type": "function",
+      "name": "ModelDetailsPerformance",
+      "filePath": "web/default/src/features/pricing/components/model-details-performance.tsx",
+      "lineRange": [153, 341],
+      "summary": "React 组件，展示 AI 模型性能指标详情页，包含统计卡片、延迟/可用性趋势图和分组性能数据表。",
+      "tags": ["component", "react", "performance", "models", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-performance.tsx:SectionHeader",
+      "type": "function",
+      "name": "SectionHeader",
+      "filePath": "web/default/src/features/pricing/components/model-details-performance.tsx",
+      "lineRange": [343, 370],
+      "summary": "React 组件，渲染性能详情页中的分区标题行，包含标题和自定义操作按钮区域。",
+      "tags": ["component", "react", "layout"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:buildStats",
+      "type": "function",
+      "name": "buildStats",
+      "filePath": "web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "lineRange": [48, 103],
+      "summary": "从模型元数据构建快速统计条目数组，包括上下文窗口、最大输出 token 和知识截止日期。",
+      "tags": ["utility", "data-transform", "stats"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:ModalityFlow",
+      "type": "function",
+      "name": "ModalityFlow",
+      "filePath": "web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "lineRange": [105, 113],
+      "summary": "React 组件，渲染输入->处理->输出的模态流转可视化小标签。",
+      "tags": ["component", "react", "modalities"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:ModelDetailsQuickStats",
+      "type": "function",
+      "name": "ModelDetailsQuickStats",
+      "filePath": "web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "lineRange": [115, 147],
+      "summary": "React 组件，展示 AI 模型的快速统计概览卡片网格，整合上下文窗口、输出限制和知识截止日期等关键信息。",
+      "tags": ["component", "react", "stats", "models", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:colourFor",
+      "type": "function",
+      "name": "colourFor",
+      "filePath": "web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "lineRange": [53, 59],
+      "summary": "根据可用率百分比返回对应的颜色 CSS 类名（绿/黄/红），用于可用性可视化。",
+      "tags": ["utility", "color", "uptime"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:heightFor",
+      "type": "function",
+      "name": "heightFor",
+      "filePath": "web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "lineRange": [61, 67],
+      "summary": "将可用率百分比映射为柱状图高度像素值，用于 Sparkline 可视化。",
+      "tags": ["utility", "visualization", "uptime"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:overallTextColour",
+      "type": "function",
+      "name": "overallTextColour",
+      "filePath": "web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "lineRange": [69, 74],
+      "summary": "根据整体可用率百分比返回对应的文字颜色 CSS 类名，用于状态文本显示。",
+      "tags": ["utility", "color", "uptime"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeSparkline",
+      "type": "function",
+      "name": "UptimeSparkline",
+      "filePath": "web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "lineRange": [76, 149],
+      "summary": "React 组件，渲染可用性迷你柱状图（Sparkline），逐天显示可用率变化并计算整体可用率。",
+      "tags": ["component", "react", "uptime", "sparkline", "visualization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeStatusRow",
+      "type": "function",
+      "name": "UptimeStatusRow",
+      "filePath": "web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "lineRange": [155, 226],
+      "summary": "React 组件，显示单个分组的可用性状态行，包含历史趋势 Sparkline 和详细统计信息。",
+      "tags": ["component", "react", "uptime", "status", "sparkline"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:SectionTitle",
+      "type": "function",
+      "name": "SectionTitle",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [76, 82],
+      "summary": "React 组件，渲染模型详情页中的分区标题。",
+      "tags": ["component", "react", "layout"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:CompactCapabilityList",
+      "type": "function",
+      "name": "CompactCapabilityList",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [99, 122],
+      "summary": "React 组件，渲染紧凑的模型能力标签列表，适用于概览区域。",
+      "tags": ["component", "react", "capabilities"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:CompactModalities",
+      "type": "function",
+      "name": "CompactModalities",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [124, 143],
+      "summary": "React 组件，以紧凑形式渲染模型支持的输入/输出模态信息。",
+      "tags": ["component", "react", "modalities"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:ModelSignalsSection",
+      "type": "function",
+      "name": "ModelSignalsSection",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [145, 163],
+      "summary": "React 组件，展示 AI 模型的信号指示区域，包含分组徽章和状态标签。",
+      "tags": ["component", "react", "signals", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:OverviewMetric",
+      "type": "function",
+      "name": "OverviewMetric",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [165, 193],
+      "summary": "React 组件，渲染单个概览指标卡片，包含标签、值和可选的图标。",
+      "tags": ["component", "react", "metrics"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:OverviewSummaryGrid",
+      "type": "function",
+      "name": "OverviewSummaryGrid",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [195, 255],
+      "summary": "React 组件，展示模型性能概览指标网格（成功率、吞吐量、延迟），通过 API 获取实时性能数据。",
+      "tags": ["component", "react", "performance", "metrics", "overview"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:ModelHeader",
+      "type": "function",
+      "name": "ModelHeader",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [261, 329],
+      "summary": "React 组件，渲染模型详情页的头部区域，包含模型名称、图标、标签、信号指示和关闭按钮。",
+      "tags": ["component", "react", "header", "models"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:PriceSection",
+      "type": "function",
+      "name": "PriceSection",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [335, 547],
+      "summary": "React 组件，渲染模型的定价信息区域，根据模型类型（Token 计费/固定价格/动态计费）展示不同的价格表格。",
+      "tags": ["component", "react", "pricing", "models"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:AutoGroupChain",
+      "type": "function",
+      "name": "AutoGroupChain",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [553, 578],
+      "summary": "React 组件，以链式布局展示模型所属的自动分组信息。",
+      "tags": ["component", "react", "groups", "models"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:getDynamicPriceFields",
+      "type": "function",
+      "name": "getDynamicPriceFields",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [584, 595],
+      "summary": "从动态计费阶梯中提取所有唯一的定价字段列表，用于构建价格表格列。",
+      "tags": ["utility", "pricing", "dynamic-pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:getDynamicFormattedPricesByTier",
+      "type": "function",
+      "name": "getDynamicFormattedPricesByTier",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [597, 612],
+      "summary": "按阶梯组织格式化后的动态价格数据，返回 Map<阶梯标签, Map<字段名, 格式化字符串>> 结构。",
+      "tags": ["utility", "pricing", "dynamic-pricing", "formatting"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:GroupPricingSection",
+      "type": "function",
+      "name": "GroupPricingSection",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [618, 875],
+      "summary": "React 组件，按用户分组展示模型的定价详情，支持 Token 计费、固定价格和动态计费三种模式，每个分组独立计算价格。",
+      "tags": ["component", "react", "pricing", "groups", "models"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetailsContent",
+      "type": "function",
+      "name": "ModelDetailsContent",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [901, 982],
+      "summary": "React 组件，整合模型详情页的全部内容区域，包括概览、定价、性能、能力等功能区的 Tab 容器。",
+      "tags": ["component", "react", "model-details", "tabs"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetailsDrawer",
+      "type": "function",
+      "name": "ModelDetailsDrawer",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [993, 1015],
+      "summary": "React 组件，以侧边抽屉形式展示模型详情，使用 Sheet 组件实现滑入/滑出动画。",
+      "tags": ["component", "react", "drawer", "sheet", "model-details"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details.tsx:ModelDetails",
+      "type": "function",
+      "name": "ModelDetails",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "lineRange": [1017, 1121],
+      "summary": "React 组件，模型详情页面的顶层入口，管理路由参数、数据加载和加载状态，协调 ModelDetailsContent 和 ModelDetailsDrawer 的渲染。",
+      "tags": ["component", "react", "entry-point", "model-details", "routing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-perf-badge.tsx:formatCompactThroughput",
+      "type": "function",
+      "name": "formatCompactThroughput",
+      "filePath": "web/default/src/features/pricing/components/model-perf-badge.tsx",
+      "lineRange": [37, 39],
+      "summary": "将吞吐量值格式化为紧凑显示字符串（如 125.3K tokens/s）。",
+      "tags": ["utility", "formatting", "throughput"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "type": "function",
+      "name": "usePricingColumns",
+      "filePath": "web/default/src/features/pricing/components/pricing-columns.tsx",
+      "lineRange": [50, 402],
+      "summary": "React Hook，生成定价表格的列定义，包含模型名称、价格、标签、端点等列的渲染逻辑和自定义排序。",
+      "tags": ["hook", "react", "data-table", "columns", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:countBy",
+      "type": "function",
+      "name": "countBy",
+      "filePath": "web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "lineRange": [77, 82],
+      "summary": "统计模型数组中满足谓词条件的模型数量。",
+      "tags": ["utility", "counting", "filtering"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:formatGroupRatio",
+      "type": "function",
+      "name": "formatGroupRatio",
+      "filePath": "web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "lineRange": [84, 90],
+      "summary": "将分组倍率数值格式化为友好的显示字符串，整数直接显示，小数保留3位。",
+      "tags": ["utility", "formatting", "ratio"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:FilterChip",
+      "type": "function",
+      "name": "FilterChip",
+      "filePath": "web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "lineRange": [92, 127],
+      "summary": "React 组件，渲染单个可点击的过滤芯片按钮，显示标签名称和匹配数量。",
+      "tags": ["component", "react", "filter", "chip"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:FilterSection",
+      "type": "function",
+      "name": "FilterSection",
+      "filePath": "web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "lineRange": [129, 155],
+      "summary": "React 组件，渲染一个过滤区块，包含标题和一组 FilterChip 选项。",
+      "tags": ["component", "react", "filter", "section"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:PricingSidebar",
+      "type": "function",
+      "name": "PricingSidebar",
+      "filePath": "web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "lineRange": [157, 308],
+      "summary": "React 组件，定价页面的侧边栏过滤器，提供供应商、分组、标签和端点类型的多维度过滤功能。",
+      "tags": ["component", "react", "sidebar", "filters", "pricing"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:StatCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:toLatencySeries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:toUptimeSeries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:toGroupUptimeSeries",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:average",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:SectionHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/components/group-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/features/performance-metrics/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/features/performance-metrics/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/features/performance-metrics/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "target": "function:web/default/src/features/performance-metrics/lib/format.ts:formatThroughput",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "target": "function:web/default/src/features/performance-metrics/lib/format.ts:formatLatency",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "target": "function:web/default/src/features/performance-metrics/lib/format.ts:formatUptimePct",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:toLatencySeries",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:toUptimeSeries",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:toGroupUptimeSeries",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-performance.tsx:ModelDetailsPerformance",
+      "target": "function:web/default/src/features/pricing/components/model-details-performance.tsx:average",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:buildStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:ModalityFlow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:ModelDetailsQuickStats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:ModelDetailsQuickStats",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "target": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:buildStats",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:formatTokenCount",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:buildStats",
+      "target": "function:web/default/src/features/pricing/lib/model-metadata.ts:formatYearMonth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:ModelDetailsQuickStats",
+      "target": "function:web/default/src/features/pricing/components/model-details-quick-stats.tsx:buildStats",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:colourFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:heightFor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:overallTextColour",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeSparkline",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeSparkline",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeStatusRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeStatusRow",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "file:web/default/src/features/performance-metrics/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeSparkline",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:colourFor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeSparkline",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:heightFor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeSparkline",
+      "target": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:overallTextColour",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeStatusRow",
+      "target": "function:web/default/src/features/performance-metrics/lib/format.ts:formatUptimePct",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx:UptimeStatusRow",
+      "target": "function:web/default/src/features/pricing/lib/mock-stats.ts:aggregateUptime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/components/group-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/features/pricing/lib/filters.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/features/pricing/lib/price.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-columns.tsx",
+      "target": "file:web/default/src/lib/lobe-icon.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingSummary",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicDisplayGroupRatio",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "target": "function:web/default/src/features/pricing/lib/model-helpers.ts:isTokenBasedModel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:stripTrailingZeros",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatPrice",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "target": "function:web/default/src/features/pricing/lib/price.ts:formatRequestPrice",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-columns.tsx:usePricingColumns",
+      "target": "function:web/default/src/features/pricing/lib/filters.ts:parseTags",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:countBy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:formatGroupRatio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:FilterChip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:FilterSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:PricingSidebar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:PricingSidebar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "file:web/default/src/components/ui/badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "file:web/default/src/features/pricing/lib/filters.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "file:web/default/src/lib/lobe-icon.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/pricing-sidebar.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:PricingSidebar",
+      "target": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:countBy",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:PricingSidebar",
+      "target": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:formatGroupRatio",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:PricingSidebar",
+      "target": "function:web/default/src/features/pricing/constants.ts:getQuotaTypeLabels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/pricing-sidebar.tsx:PricingSidebar",
+      "target": "function:web/default/src/features/pricing/constants.ts:getEndpointTypeLabels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

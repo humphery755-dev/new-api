@@ -1,0 +1,966 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "type": "file",
+      "name": "DeploymentsColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "summary": "模型部署表格的列定义模块，导出 getDeploymentsColumns 函数，定义状态、资源配置、实例数、剩余时间等列的渲染逻辑。",
+      "tags": [
+        "model-deployments",
+        "column-definitions",
+        "table-config",
+        "rendering"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/DeploymentsFilters.jsx",
+      "type": "file",
+      "name": "DeploymentsFilters.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsFilters.jsx",
+      "summary": "模型部署页面的筛选器组件，提供按状态、名称等条件筛选部署记录。",
+      "tags": [
+        "model-deployments",
+        "filters",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "type": "file",
+      "name": "DeploymentsTable.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "summary": "模型部署表格组件，渲染部署记录列表，集成操作按钮（查看详情、编辑、延期、更新配置等）和确认对话框。",
+      "tags": [
+        "model-deployments",
+        "table",
+        "data-display",
+        "ui-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/index.jsx",
+      "summary": "模型部署页面的主入口组件，组合部署表格、筛选器、操作栏和所有弹窗，提供完整的部署管理界面。",
+      "tags": [
+        "model-deployments",
+        "entry-point",
+        "table-page",
+        "deployment-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/modals/ColumnSelectorModal.jsx",
+      "type": "file",
+      "name": "ColumnSelectorModal.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ColumnSelectorModal.jsx",
+      "summary": "模型部署表格的列选择器模态框，允许用户自定义表格列的显示和隐藏。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "column-selector",
+        "table-config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/modals/ConfirmationDialog.jsx",
+      "type": "file",
+      "name": "ConfirmationDialog.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ConfirmationDialog.jsx",
+      "summary": "通用确认对话框组件，用于部署相关操作（如停止、重启）的危险操作二次确认。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "confirmation",
+        "dialog"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx",
+      "type": "file",
+      "name": "CreateDeploymentModal.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx",
+      "summary": "创建模型部署模态框（1500+ 行），提供完整的部署配置表单，包括容器镜像、资源配置、环境变量、端口映射、健康检查、自动扩缩容等 Kubernetes 部署参数。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "create",
+        "deployment-config",
+        "complex-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx",
+      "type": "file",
+      "name": "EditDeploymentModal.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx",
+      "summary": "编辑模型部署模态框，允许修改已有部署的基本信息（名称、描述等）。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "edit",
+        "deployment-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/modals/ExtendDurationModal.jsx",
+      "type": "file",
+      "name": "ExtendDurationModal.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ExtendDurationModal.jsx",
+      "summary": "延长部署时长模态框，允许用户为模型部署延长运行时间，支持按小时/天设置延长期限。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "duration-extension",
+        "time-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/modals/UpdateConfigModal.jsx",
+      "type": "file",
+      "name": "UpdateConfigModal.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/UpdateConfigModal.jsx",
+      "summary": "更新部署配置模态框，提供环境变量、资源限制等运行时配置的热更新功能。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "config-update",
+        "runtime-config"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-deployments/modals/ViewDetailsModal.jsx",
+      "type": "file",
+      "name": "ViewDetailsModal.jsx",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ViewDetailsModal.jsx",
+      "summary": "查看部署详情模态框，展示部署的完整配置信息、运行状态、资源使用情况和事件日志。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "detail-view",
+        "monitoring"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:parsePercentValue",
+      "type": "function",
+      "name": "parsePercentValue",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "lineRange": [
+        107,
+        117
+      ],
+      "summary": "解析百分比字符串或数值，提取数值部分用于进度计算。",
+      "tags": [
+        "model-deployments",
+        "utility",
+        "parsing",
+        "percentage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:formatRemainingMinutes",
+      "type": "function",
+      "name": "formatRemainingMinutes",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "lineRange": [
+        124,
+        145
+      ],
+      "summary": "将剩余分钟数格式化为可读的时长字符串（天/时/分），用于部署到期倒计时显示。",
+      "tags": [
+        "model-deployments",
+        "utility",
+        "formatting",
+        "time",
+        "countdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getRemainingTheme",
+      "type": "function",
+      "name": "getRemainingTheme",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "lineRange": [
+        147,
+        177
+      ],
+      "summary": "根据剩余时间和部署状态返回对应的视觉主题色（正常/警告/危险/已过期）。",
+      "tags": [
+        "model-deployments",
+        "utility",
+        "theme",
+        "status-indicator"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:renderStatus",
+      "type": "function",
+      "name": "renderStatus",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "lineRange": [
+        179,
+        197
+      ],
+      "summary": "渲染部署状态列，将状态码映射为带颜色的状态标签。",
+      "tags": [
+        "model-deployments",
+        "column-renderer",
+        "status-display",
+        "tag"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:ContainerNameCell",
+      "type": "function",
+      "name": "ContainerNameCell",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "lineRange": [
+        200,
+        226
+      ],
+      "summary": "渲染容器名称列，解析容器镜像 URL 提取镜像名和标签，支持点击复制。",
+      "tags": [
+        "model-deployments",
+        "column-renderer",
+        "container-info",
+        "image-parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:renderResourceConfig",
+      "type": "function",
+      "name": "renderResourceConfig",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "lineRange": [
+        229,
+        256
+      ],
+      "summary": "渲染资源配置列，格式化展示 CPU/内存/GPU 的请求和限制值。",
+      "tags": [
+        "model-deployments",
+        "column-renderer",
+        "resource-config",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:renderInstanceCount",
+      "type": "function",
+      "name": "renderInstanceCount",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "lineRange": [
+        259,
+        269
+      ],
+      "summary": "渲染实例数列，展示当前运行实例与总实例的比例。",
+      "tags": [
+        "model-deployments",
+        "column-renderer",
+        "instance-count"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "type": "function",
+      "name": "getDeploymentsColumns",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "lineRange": [
+        272,
+        702
+      ],
+      "summary": "导出函数，构建模型部署表格的完整列定义数组，组合状态、容器、资源、实例、剩余时间等列。",
+      "tags": [
+        "model-deployments",
+        "column-definitions",
+        "exported-function",
+        "table-config"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsFilters.jsx:DeploymentsFilters",
+      "type": "function",
+      "name": "DeploymentsFilters",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsFilters.jsx",
+      "lineRange": [
+        24,
+        128
+      ],
+      "summary": "模型部署筛选器组件，提供按状态、名称等条件筛选部署记录。",
+      "tags": [
+        "model-deployments",
+        "filters",
+        "ui-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx:DeploymentsTable",
+      "type": "function",
+      "name": "DeploymentsTable",
+      "filePath": "web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "lineRange": [
+        36,
+        245
+      ],
+      "summary": "模型部署数据表格组件，集成列定义、紧凑模式，每行提供查看详情、编辑、延期、更新配置等操作入口。",
+      "tags": [
+        "model-deployments",
+        "table",
+        "data-display",
+        "action-buttons"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/index.jsx:DeploymentsPage",
+      "type": "function",
+      "name": "DeploymentsPage",
+      "filePath": "web/classic/src/components/table/model-deployments/index.jsx",
+      "lineRange": [
+        32,
+        150
+      ],
+      "summary": "模型部署管理页面主组件，组合表格、筛选器、操作栏和所有弹窗，管理部署的完整生命周期。",
+      "tags": [
+        "model-deployments",
+        "entry-point",
+        "table-page",
+        "deployment-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "function",
+      "name": "ColumnSelectorModal",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ColumnSelectorModal.jsx",
+      "lineRange": [
+        23,
+        125
+      ],
+      "summary": "模型部署表格列选择器，允许用户自定义列的显示和隐藏。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "column-selector",
+        "table-config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/modals/ConfirmationDialog.jsx:ConfirmationDialog",
+      "type": "function",
+      "name": "ConfirmationDialog",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ConfirmationDialog.jsx",
+      "lineRange": [
+        25,
+        97
+      ],
+      "summary": "通用确认对话框，用于部署停止、重启等危险操作的二次确认，支持自定义标题和确认文案。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "confirmation",
+        "dialog"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx:generateRandomKey",
+      "type": "function",
+      "name": "generateRandomKey",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx",
+      "lineRange": [
+        57,
+        68
+      ],
+      "summary": "生成随机密钥字符串，用于部署的环境变量或访问令牌。",
+      "tags": [
+        "model-deployments",
+        "utility",
+        "random-key",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx:CreateDeploymentModal",
+      "type": "function",
+      "name": "CreateDeploymentModal",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx",
+      "lineRange": [
+        70,
+        1509
+      ],
+      "summary": "创建模型部署核心模态框，提供完整的 K8s 部署配置表单，包括容器镜像、资源限制、环境变量、端口映射、健康检查、扩缩容等全面参数配置。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "create",
+        "deployment-config",
+        "complex-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx:EditDeploymentModal",
+      "type": "function",
+      "name": "EditDeploymentModal",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx",
+      "lineRange": [
+        44,
+        239
+      ],
+      "summary": "编辑模型部署模态框，允许修改部署名称和描述等基本信息。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "edit",
+        "deployment-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/modals/ExtendDurationModal.jsx:ExtendDurationModal",
+      "type": "function",
+      "name": "ExtendDurationModal",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ExtendDurationModal.jsx",
+      "lineRange": [
+        44,
+        540
+      ],
+      "summary": "延长部署时长模态框，支持按小时或天数延长运行时间，含费用预览和确认流程。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "duration-extension",
+        "time-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/modals/UpdateConfigModal.jsx:UpdateConfigModal",
+      "type": "function",
+      "name": "UpdateConfigModal",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/UpdateConfigModal.jsx",
+      "lineRange": [
+        51,
+        495
+      ],
+      "summary": "更新部署配置模态框，支持环境变量、资源限制等运行时配置的热更新，含 JSON 编辑器。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "config-update",
+        "runtime-config",
+        "json-editor"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-deployments/modals/ViewDetailsModal.jsx:ViewDetailsModal",
+      "type": "function",
+      "name": "ViewDetailsModal",
+      "filePath": "web/classic/src/components/table/model-deployments/modals/ViewDetailsModal.jsx",
+      "lineRange": [
+        55,
+        599
+      ],
+      "summary": "查看部署详情模态框，以标签页形式展示部署的配置详情、运行状态、事件日志和 YAML 导出。",
+      "tags": [
+        "model-deployments",
+        "modal",
+        "detail-view",
+        "monitoring",
+        "yaml-export"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:parsePercentValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:formatRemainingMinutes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getRemainingTheme",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:renderStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:ContainerNameCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:renderResourceConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:renderInstanceCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsFilters.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsFilters.jsx:DeploymentsFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx:DeploymentsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/index.jsx:DeploymentsPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/ColumnSelectorModal.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/ConfirmationDialog.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/ConfirmationDialog.jsx:ConfirmationDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx:generateRandomKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx:CreateDeploymentModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx:EditDeploymentModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/ExtendDurationModal.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/ExtendDurationModal.jsx:ExtendDurationModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/UpdateConfigModal.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/UpdateConfigModal.jsx:UpdateConfigModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/ViewDetailsModal.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/ViewDetailsModal.jsx:ViewDetailsModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/ConfirmationDialog.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/ExtendDurationModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/UpdateConfigModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/ViewDetailsModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/ViewLogsModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/DeploymentsActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/DeploymentsFilters.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/ColumnSelectorModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/ExtendDurationModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/UpdateConfigModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/modals/ViewDetailsModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/index.jsx:DeploymentsPage",
+      "target": "function:web/classic/src/hooks/model-deployments/useDeploymentsData.jsx:useDeploymentsData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/index.jsx:DeploymentsPage",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx:EditDeploymentModal",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/DeploymentsActions.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/DeploymentsFilters.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/ColumnSelectorModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/index.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/EditDeploymentModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/ConfirmationDialog.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/ExtendDurationModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/UpdateConfigModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/modals/ViewDetailsModal.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-deployments/DeploymentsTable.jsx",
+      "target": "file:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx:CreateDeploymentModal",
+      "target": "function:web/classic/src/components/table/model-deployments/modals/CreateDeploymentModal.jsx:generateRandomKey",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:parsePercentValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:formatRemainingMinutes",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getRemainingTheme",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:renderStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:ContainerNameCell",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:renderResourceConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:getDeploymentsColumns",
+      "target": "function:web/classic/src/components/table/model-deployments/DeploymentsColumnDefs.jsx:renderInstanceCount",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

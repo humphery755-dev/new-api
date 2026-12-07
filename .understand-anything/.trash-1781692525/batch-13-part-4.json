@@ -1,0 +1,996 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/command-menu.tsx",
+      "type": "file",
+      "name": "command-menu.tsx",
+      "filePath": "web/default/src/components/command-menu.tsx",
+      "summary": "命令面板菜单组件，提供键盘驱动的全局搜索和导航功能，集成主题切换和侧边栏导航项搜索。",
+      "tags": [
+        "react-component",
+        "command-palette",
+        "search",
+        "keyboard-navigation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/command-menu.tsx:CommandMenu",
+      "type": "function",
+      "name": "CommandMenu",
+      "filePath": "web/default/src/components/command-menu.tsx",
+      "lineRange": [
+        39,
+        123
+      ],
+      "summary": "组件/函数：CommandMenu",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/config-drawer.tsx",
+      "type": "file",
+      "name": "config-drawer.tsx",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "summary": "主题与布局配置抽屉面板，支持主题预设、字体、圆角、缩放比例、侧边栏和内容布局等多种可视化配置选项。",
+      "tags": [
+        "react-component",
+        "configuration",
+        "theme",
+        "settings"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:ConfigDrawer",
+      "type": "function",
+      "name": "ConfigDrawer",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        67,
+        128
+      ],
+      "summary": "组件/函数：ConfigDrawer",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:SectionTitle",
+      "type": "function",
+      "name": "SectionTitle",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        130,
+        157
+      ],
+      "summary": "标题组件：SectionTitle",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "title"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:RadioGroupItem",
+      "type": "function",
+      "name": "RadioGroupItem",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        159,
+        210
+      ],
+      "summary": "列表项组件：RadioGroupItem",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:ThemeConfig",
+      "type": "function",
+      "name": "ThemeConfig",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        212,
+        242
+      ],
+      "summary": "组件/函数：ThemeConfig",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:PresetConfig",
+      "type": "function",
+      "name": "PresetConfig",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        244,
+        305
+      ],
+      "summary": "组件/函数：PresetConfig",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:FontConfig",
+      "type": "function",
+      "name": "FontConfig",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        329,
+        389
+      ],
+      "summary": "组件/函数：FontConfig",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:RadiusConfig",
+      "type": "function",
+      "name": "RadiusConfig",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        405,
+        457
+      ],
+      "summary": "组件/函数：RadiusConfig",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:ScalePreview",
+      "type": "function",
+      "name": "ScalePreview",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        463,
+        479
+      ],
+      "summary": "组件/函数：ScalePreview",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:ScaleConfig",
+      "type": "function",
+      "name": "ScaleConfig",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        481,
+        540
+      ],
+      "summary": "组件/函数：ScaleConfig",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:SidebarConfig",
+      "type": "function",
+      "name": "SidebarConfig",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        542,
+        576
+      ],
+      "summary": "组件/函数：SidebarConfig",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:LayoutConfig",
+      "type": "function",
+      "name": "LayoutConfig",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        578,
+        628
+      ],
+      "summary": "组件/函数：LayoutConfig",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:ContentLayoutConfig",
+      "type": "function",
+      "name": "ContentLayoutConfig",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        630,
+        681
+      ],
+      "summary": "内容区组件：ContentLayoutConfig",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:ContentLayoutPreview",
+      "type": "function",
+      "name": "ContentLayoutPreview",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        687,
+        702
+      ],
+      "summary": "内容区组件：ContentLayoutPreview",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/config-drawer.tsx:DirConfig",
+      "type": "function",
+      "name": "DirConfig",
+      "filePath": "web/default/src/components/config-drawer.tsx",
+      "lineRange": [
+        704,
+        745
+      ],
+      "summary": "组件/函数：DirConfig",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/confirm-dialog.tsx",
+      "type": "file",
+      "name": "confirm-dialog.tsx",
+      "filePath": "web/default/src/components/confirm-dialog.tsx",
+      "summary": "确认对话框组件，基于 AlertDialog 封装的通用确认弹窗，支持自定义标题、描述和确认/取消操作。",
+      "tags": [
+        "react-component",
+        "dialog",
+        "confirmation",
+        "modal"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/confirm-dialog.tsx:ConfirmDialog",
+      "type": "function",
+      "name": "ConfirmDialog",
+      "filePath": "web/default/src/components/confirm-dialog.tsx",
+      "lineRange": [
+        47,
+        87
+      ],
+      "summary": "组件/函数：ConfirmDialog",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/copy-button.tsx",
+      "type": "file",
+      "name": "copy-button.tsx",
+      "filePath": "web/default/src/components/copy-button.tsx",
+      "summary": "复制按钮组件，提供一键复制到剪贴板功能，带复制成功提示和超时恢复机制。",
+      "tags": [
+        "react-component",
+        "clipboard",
+        "copy",
+        "tooltip"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/copy-button.tsx:CopyButton",
+      "type": "function",
+      "name": "CopyButton",
+      "filePath": "web/default/src/components/copy-button.tsx",
+      "lineRange": [
+        43,
+        91
+      ],
+      "summary": "按钮组件：CopyButton",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "button"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/badge-list-cell.tsx",
+      "type": "file",
+      "name": "badge-list-cell.tsx",
+      "filePath": "web/default/src/components/data-table/core/badge-list-cell.tsx",
+      "summary": "数据表格徽章列表单元格组件，用于在表格中渲染多个状态徽章，支持 Tooltip 溢出展示。",
+      "tags": [
+        "data-table",
+        "react-component",
+        "badge",
+        "cell-renderer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/badge-list-cell.tsx:BadgeListCell",
+      "type": "function",
+      "name": "BadgeListCell",
+      "filePath": "web/default/src/components/data-table/core/badge-list-cell.tsx",
+      "lineRange": [
+        39,
+        74
+      ],
+      "summary": "组件/函数：BadgeListCell",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/column-header.tsx",
+      "type": "file",
+      "name": "column-header.tsx",
+      "filePath": "web/default/src/components/data-table/core/column-header.tsx",
+      "summary": "数据表格列头组件，支持排序切换和下拉菜单操作（升降序、隐藏列等），是表格列头标准实现。",
+      "tags": [
+        "data-table",
+        "react-component",
+        "column",
+        "sort"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/column-header.tsx:DataTableColumnHeader",
+      "type": "function",
+      "name": "DataTableColumnHeader",
+      "filePath": "web/default/src/components/data-table/core/column-header.tsx",
+      "lineRange": [
+        43,
+        96
+      ],
+      "summary": "头部组件：DataTableColumnHeader",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/column-pinning.ts",
+      "type": "file",
+      "name": "column-pinning.ts",
+      "filePath": "web/default/src/components/data-table/core/column-pinning.ts",
+      "summary": "列固定工具函数模块，提供列固定状态计算和 CSS 类名解析，支持左/右固定列和分组固定。",
+      "tags": [
+        "data-table",
+        "column",
+        "pinning",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/column-pinning.ts:getResolvedColumnClassName",
+      "type": "function",
+      "name": "getResolvedColumnClassName",
+      "filePath": "web/default/src/components/data-table/core/column-pinning.ts",
+      "lineRange": [
+        22,
+        30
+      ],
+      "summary": "组件/函数：getResolvedColumnClassName",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/column-pinning.ts:getResolvedColumnClassNameFromMap",
+      "type": "function",
+      "name": "getResolvedColumnClassNameFromMap",
+      "filePath": "web/default/src/components/data-table/core/column-pinning.ts",
+      "lineRange": [
+        32,
+        44
+      ],
+      "summary": "组件/函数：getResolvedColumnClassNameFromMap",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/column-pinning.ts:getPinnedColumnClassName",
+      "type": "function",
+      "name": "getPinnedColumnClassName",
+      "filePath": "web/default/src/components/data-table/core/column-pinning.ts",
+      "lineRange": [
+        52,
+        73
+      ],
+      "summary": "组件/函数：getPinnedColumnClassName",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/data-table/core/data-table-colgroup.tsx",
+      "type": "file",
+      "name": "data-table-colgroup.tsx",
+      "filePath": "web/default/src/components/data-table/core/data-table-colgroup.tsx",
+      "summary": "数据表格列组组件，渲染 HTML colgroup 元素以控制表格列宽，支持固定列的宽度配置。",
+      "tags": [
+        "data-table",
+        "react-component",
+        "colgroup",
+        "column-width"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/data-table/core/data-table-colgroup.tsx:DataTableColgroup",
+      "type": "function",
+      "name": "DataTableColgroup",
+      "filePath": "web/default/src/components/data-table/core/data-table-colgroup.tsx",
+      "lineRange": [
+        21,
+        44
+      ],
+      "summary": "组件/函数：DataTableColgroup",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/command-menu.tsx",
+      "target": "function:web/default/src/components/command-menu.tsx:CommandMenu",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/command-menu.tsx",
+      "target": "function:web/default/src/components/command-menu.tsx:CommandMenu",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/command-menu.tsx",
+      "target": "file:web/default/src/components/layout/lib/sidebar-view-registry.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/command-menu.tsx",
+      "target": "file:web/default/src/components/ui/command.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/command-menu.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/command-menu.tsx",
+      "target": "file:web/default/src/context/search-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/command-menu.tsx",
+      "target": "file:web/default/src/context/theme-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/command-menu.tsx",
+      "target": "file:web/default/src/hooks/use-sidebar-data.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:ConfigDrawer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:ConfigDrawer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:SectionTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:RadioGroupItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:ThemeConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:PresetConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:FontConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:RadiusConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:ScalePreview",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:ScaleConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:SidebarConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:LayoutConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:ContentLayoutConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:ContentLayoutPreview",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "function:web/default/src/components/config-drawer.tsx:DirConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-dir.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-layout-compact.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-layout-default.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-layout-full.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-sidebar-floating.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-sidebar-inset.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-sidebar-sidebar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-theme-dark.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-theme-light.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/assets/custom/icon-theme-system.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/components/drawer-layout.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/components/ui/sheet.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/components/ui/sidebar.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/context/direction-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/context/layout-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/context/theme-customization-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/context/theme-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/lib/theme-customization.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/config-drawer.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/confirm-dialog.tsx",
+      "target": "function:web/default/src/components/confirm-dialog.tsx:ConfirmDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/confirm-dialog.tsx",
+      "target": "function:web/default/src/components/confirm-dialog.tsx:ConfirmDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/confirm-dialog.tsx",
+      "target": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/confirm-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/confirm-dialog.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/copy-button.tsx",
+      "target": "function:web/default/src/components/copy-button.tsx:CopyButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/copy-button.tsx",
+      "target": "function:web/default/src/components/copy-button.tsx:CopyButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/copy-button.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/copy-button.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/copy-button.tsx",
+      "target": "file:web/default/src/hooks/use-copy-to-clipboard.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/copy-button.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/badge-list-cell.tsx",
+      "target": "function:web/default/src/components/data-table/core/badge-list-cell.tsx:BadgeListCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/badge-list-cell.tsx",
+      "target": "function:web/default/src/components/data-table/core/badge-list-cell.tsx:BadgeListCell",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/badge-list-cell.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/badge-list-cell.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-header.tsx",
+      "target": "function:web/default/src/components/data-table/core/column-header.tsx:DataTableColumnHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-header.tsx",
+      "target": "function:web/default/src/components/data-table/core/column-header.tsx:DataTableColumnHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-header.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-header.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-header.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-pinning.ts",
+      "target": "function:web/default/src/components/data-table/core/column-pinning.ts:getResolvedColumnClassName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-pinning.ts",
+      "target": "function:web/default/src/components/data-table/core/column-pinning.ts:getResolvedColumnClassName",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-pinning.ts",
+      "target": "function:web/default/src/components/data-table/core/column-pinning.ts:getResolvedColumnClassNameFromMap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-pinning.ts",
+      "target": "function:web/default/src/components/data-table/core/column-pinning.ts:getResolvedColumnClassNameFromMap",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-pinning.ts",
+      "target": "function:web/default/src/components/data-table/core/column-pinning.ts:getPinnedColumnClassName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-pinning.ts",
+      "target": "file:web/default/src/components/data-table/core/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/column-pinning.ts",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-colgroup.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-colgroup.tsx:DataTableColgroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/data-table/core/data-table-colgroup.tsx",
+      "target": "function:web/default/src/components/data-table/core/data-table-colgroup.tsx:DataTableColgroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

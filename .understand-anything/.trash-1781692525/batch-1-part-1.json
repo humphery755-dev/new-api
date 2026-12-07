@@ -1,0 +1,1245 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/App.jsx",
+      "type": "file",
+      "name": "App.jsx",
+      "filePath": "web/classic/src/App.jsx",
+      "summary": "经典主题的 React 应用根组件，定义路由表并组装登录、注册、仪表盘、聊天、设置等全部页面模块，是前端路由和全局布局的统一入口。",
+      "tags": [
+        "entry-point",
+        "router",
+        "react-component",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "type": "file",
+      "name": "LoginForm.jsx",
+      "filePath": "web/classic/src/components/auth/LoginForm.jsx",
+      "summary": "登录表单组件，支持邮箱/密码登录、GitHub/Discord/OIDC/LinuxDo/微信/Telegram/Passkey 等多种 OAuth 和 WebAuthn 认证方式，包含 Turnstile 人机验证和 2FA 流程。",
+      "tags": [
+        "authentication",
+        "login",
+        "oauth",
+        "passkey",
+        "react-component"
+      ],
+      "complexity": "complex",
+      "languageNotes": "巨型组件（983行），内含多个内联渲染函数处理不同登录方式，使用了 useMemo、useEffect 和大量 useState 管理复杂认证状态。"
+    },
+    {
+      "id": "file:web/classic/src/components/auth/OAuth2Callback.jsx",
+      "type": "file",
+      "name": "OAuth2Callback.jsx",
+      "filePath": "web/classic/src/components/auth/OAuth2Callback.jsx",
+      "summary": "OAuth2 回调处理组件，从 URL 参数中获取授权码并调用后端 API 完成 OAuth 登录流程，成功后存储用户信息并跳转。",
+      "tags": [
+        "authentication",
+        "oauth",
+        "callback",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/auth/PasswordResetConfirm.jsx",
+      "type": "file",
+      "name": "PasswordResetConfirm.jsx",
+      "filePath": "web/classic/src/components/auth/PasswordResetConfirm.jsx",
+      "summary": "密码重置确认组件，用户通过邮箱收到的链接进入此页面，输入验证码和新密码完成密码重置操作。",
+      "tags": [
+        "authentication",
+        "password-reset",
+        "verification",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/auth/PasswordResetForm.jsx",
+      "type": "file",
+      "name": "PasswordResetForm.jsx",
+      "filePath": "web/classic/src/components/auth/PasswordResetForm.jsx",
+      "summary": "密码重置请求表单，用户输入注册邮箱发起密码重置请求，系统发送验证邮件。",
+      "tags": [
+        "authentication",
+        "password-reset",
+        "form",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/auth/RegisterForm.jsx",
+      "type": "file",
+      "name": "RegisterForm.jsx",
+      "filePath": "web/classic/src/components/auth/RegisterForm.jsx",
+      "summary": "用户注册表单组件，支持邮箱注册（含邮箱验证码）、多种 OAuth 第三方注册（GitHub/Discord/OIDC/LinuxDo/微信/Telegram），包含 Turnstile 人机验证和用户协议确认。",
+      "tags": [
+        "authentication",
+        "registration",
+        "oauth",
+        "react-component"
+      ],
+      "complexity": "complex",
+      "languageNotes": "与 LoginForm 结构类似的巨型组件（805行），包含多种注册方式的内联渲染逻辑。"
+    },
+    {
+      "id": "file:web/classic/src/components/auth/TwoFAVerification.jsx",
+      "type": "file",
+      "name": "TwoFAVerification.jsx",
+      "filePath": "web/classic/src/components/auth/TwoFAVerification.jsx",
+      "summary": "两步验证（2FA）组件，在用户登录成功后要求输入 6 位验证码或备用恢复码，验证通过后完成最终登录。",
+      "tags": [
+        "authentication",
+        "two-factor",
+        "security",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "type": "file",
+      "name": "DocumentRenderer/index.jsx",
+      "filePath": "web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "summary": "通用文档渲染组件，支持从 API 加载 HTML/URL/Markdown 内容，内置 HTML 净化（sanitizeHtml）和内容类型自动检测，可用于显示用户协议、隐私政策等文档。",
+      "tags": [
+        "document-renderer",
+        "html-sanitizer",
+        "content-display",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/common/ErrorBoundary.jsx",
+      "type": "file",
+      "name": "ErrorBoundary.jsx",
+      "filePath": "web/classic/src/components/common/ErrorBoundary.jsx",
+      "summary": "React 错误边界组件，捕获子组件渲染错误并显示友好的错误提示页面，提供「重试」按钮用于重新加载。",
+      "tags": [
+        "error-handling",
+        "error-boundary",
+        "react-component",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/common/examples/ChannelKeyViewExample.jsx",
+      "type": "file",
+      "name": "ChannelKeyViewExample.jsx",
+      "filePath": "web/classic/src/components/common/examples/ChannelKeyViewExample.jsx",
+      "summary": "ChannelKeyDisplay 和安全验证功能的示例用法组件，演示如何集成 useSecureVerification hook 和安全验证弹窗来查看渠道密钥。",
+      "tags": [
+        "example",
+        "channel-key",
+        "verification",
+        "documentation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/common/logo/LinuxDoIcon.jsx",
+      "type": "file",
+      "name": "LinuxDoIcon.jsx",
+      "filePath": "web/classic/src/components/common/logo/LinuxDoIcon.jsx",
+      "summary": "LinuxDo OAuth 登录按钮的 SVG 图标组件。",
+      "tags": [
+        "icon",
+        "oauth",
+        "svg",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/common/logo/OIDCIcon.jsx",
+      "type": "file",
+      "name": "OIDCIcon.jsx",
+      "filePath": "web/classic/src/components/common/logo/OIDCIcon.jsx",
+      "summary": "OIDC（OpenID Connect）登录按钮的 SVG 图标组件。",
+      "tags": [
+        "icon",
+        "oauth",
+        "oidc",
+        "svg",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/common/logo/WeChatIcon.jsx",
+      "type": "file",
+      "name": "WeChatIcon.jsx",
+      "filePath": "web/classic/src/components/common/logo/WeChatIcon.jsx",
+      "summary": "微信登录按钮的 SVG 图标组件。",
+      "tags": [
+        "icon",
+        "oauth",
+        "wechat",
+        "svg",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "type": "file",
+      "name": "MarkdownRenderer.jsx",
+      "filePath": "web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "summary": "Markdown 渲染器组件，提供 Mermaid 图表渲染、代码高亮与复制、HTML 预览、数学公式（KaTeX）、音频/视频嵌入等丰富的 Markdown 扩展功能。",
+      "tags": [
+        "markdown",
+        "mermaid",
+        "code-highlight",
+        "katex",
+        "react-component"
+      ],
+      "complexity": "complex",
+      "languageNotes": "使用 react-markdown + rehype/remark 插件生态，整合 Mermaid.js、KaTeX 和 DOMPurify，支持代码块折叠和沙箱化 HTML 预览。"
+    },
+    {
+      "id": "file:web/classic/src/components/common/modals/RiskAcknowledgementModal.jsx",
+      "type": "file",
+      "name": "RiskAcknowledgementModal.jsx",
+      "filePath": "web/classic/src/components/common/modals/RiskAcknowledgementModal.jsx",
+      "summary": "风险确认弹窗组件，在用户执行高风险操作（如查看渠道密钥、修改敏感配置）前要求确认风险并输入验证信息。",
+      "tags": [
+        "modal",
+        "risk-acknowledgement",
+        "security",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/common/modals/SecureVerificationModal.jsx",
+      "type": "file",
+      "name": "SecureVerificationModal.jsx",
+      "filePath": "web/classic/src/components/common/modals/SecureVerificationModal.jsx",
+      "summary": "安全验证弹窗组件，提供输入验证码的模态框界面，支持动画过渡效果和键盘操作，用于在执行敏感操作前进行身份确认。",
+      "tags": [
+        "modal",
+        "verification",
+        "security",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "file",
+      "name": "CardPro.jsx",
+      "filePath": "web/classic/src/components/common/ui/CardPro.jsx",
+      "summary": "增强版卡片 UI 组件，支持标题、自定义操作区、折叠/展开、移动端适配的操作菜单，作为数据表格和内容面板的容器。",
+      "tags": [
+        "ui-component",
+        "card",
+        "responsive",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "file",
+      "name": "CardTable.jsx",
+      "filePath": "web/classic/src/components/common/ui/CardTable.jsx",
+      "summary": "移动端卡片式表格组件，在移动设备上将传统的 Ant Design Table 渲染为卡片视图，支持骨架屏加载、行展开和响应式布局。",
+      "tags": [
+        "ui-component",
+        "table",
+        "mobile",
+        "responsive",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/App.jsx:App",
+      "type": "function",
+      "name": "App",
+      "filePath": "web/classic/src/App.jsx",
+      "lineRange": [
+        64,
+        384
+      ],
+      "summary": "应用根组件，使用 React Router 定义全部页面路由、设置全局状态提供者和布局包装，是经典主题前端的入口函数。",
+      "tags": [
+        "entry-point",
+        "router",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/auth/LoginForm.jsx:LoginForm",
+      "type": "function",
+      "name": "LoginForm",
+      "filePath": "web/classic/src/components/auth/LoginForm.jsx",
+      "lineRange": [
+        70,
+        981
+      ],
+      "summary": "登录表单主函数组件，管理全部认证状态并编排邮箱登录、OAuth（GitHub/Discord/OIDC/LinuxDo/微信/Telegram）、Passkey、2FA 和密码重置等多种认证流程。",
+      "tags": [
+        "authentication",
+        "login",
+        "oauth",
+        "passkey",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/auth/OAuth2Callback.jsx:OAuth2Callback",
+      "type": "function",
+      "name": "OAuth2Callback",
+      "filePath": "web/classic/src/components/auth/OAuth2Callback.jsx",
+      "lineRange": [
+        33,
+        105
+      ],
+      "summary": "OAuth2 回调处理函数，解析 URL 参数中的授权码，发送 API 请求完成 OAuth 登录并保存用户会话。",
+      "tags": [
+        "authentication",
+        "oauth",
+        "callback",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/auth/PasswordResetConfirm.jsx:PasswordResetConfirm",
+      "type": "function",
+      "name": "PasswordResetConfirm",
+      "filePath": "web/classic/src/components/auth/PasswordResetConfirm.jsx",
+      "lineRange": [
+        36,
+        218
+      ],
+      "summary": "密码重置确认页组件，包含验证码倒计时、新密码表单和后端 API 调用逻辑，成功后显示新密码并支持复制。",
+      "tags": [
+        "authentication",
+        "password-reset",
+        "form",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/auth/PasswordResetForm.jsx:PasswordResetForm",
+      "type": "function",
+      "name": "PasswordResetForm",
+      "filePath": "web/classic/src/components/auth/PasswordResetForm.jsx",
+      "lineRange": [
+        37,
+        191
+      ],
+      "summary": "密码重置请求表单组件，包含邮箱输入、Turnstile 人机验证和 API 提交逻辑，带有倒计时防重复提交。",
+      "tags": [
+        "authentication",
+        "password-reset",
+        "form",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/auth/RegisterForm.jsx:RegisterForm",
+      "type": "function",
+      "name": "RegisterForm",
+      "filePath": "web/classic/src/components/auth/RegisterForm.jsx",
+      "lineRange": [
+        68,
+        803
+      ],
+      "summary": "注册表单主函数组件，管理邮箱注册（含验证码）、多种 OAuth 第三方注册、Turnstile 验证和用户协议确认的完整流程。",
+      "tags": [
+        "authentication",
+        "registration",
+        "oauth",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/auth/TwoFAVerification.jsx:TwoFAVerification",
+      "type": "function",
+      "name": "TwoFAVerification",
+      "filePath": "web/classic/src/components/auth/TwoFAVerification.jsx",
+      "lineRange": [
+        32,
+        242
+      ],
+      "summary": "两步验证组件，提供 6 位验证码输入界面和备用恢复码切换功能，验证通过后触发登录成功回调。",
+      "tags": [
+        "authentication",
+        "two-factor",
+        "security",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/common/DocumentRenderer/index.jsx:DocumentRenderer",
+      "type": "function",
+      "name": "DocumentRenderer",
+      "filePath": "web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "lineRange": [
+        71,
+        230
+      ],
+      "summary": "文档渲染组件主函数，根据内容类型自动选择渲染方式（HTML/URL/Markdown），支持从 API 加载内容并注入样式到文档头部。",
+      "tags": [
+        "document-renderer",
+        "content-display",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/common/DocumentRenderer/index.jsx:sanitizeHtml",
+      "type": "function",
+      "name": "sanitizeHtml",
+      "filePath": "web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "lineRange": [
+        50,
+        62
+      ],
+      "summary": "HTML 净化函数，提取 `<style>` 标签内容并将内联样式注入到 `<body>`，用于安全地渲染服务端返回的 HTML 文档。",
+      "tags": [
+        "html-sanitizer",
+        "security",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:web/classic/src/components/common/ErrorBoundary.jsx:ErrorBoundary",
+      "type": "class",
+      "name": "ErrorBoundary",
+      "filePath": "web/classic/src/components/common/ErrorBoundary.jsx",
+      "lineRange": [
+        9,
+        50
+      ],
+      "summary": "React ErrorBoundary 类组件，通过 getDerivedStateFromError 和 componentDidCatch 捕获子组件错误并显示友好错误界面。",
+      "tags": [
+        "error-handling",
+        "error-boundary",
+        "react-class-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/common/examples/ChannelKeyViewExample.jsx:ChannelKeyViewExample",
+      "type": "function",
+      "name": "ChannelKeyViewExample",
+      "filePath": "web/classic/src/components/common/examples/ChannelKeyViewExample.jsx",
+      "lineRange": [
+        32,
+        111
+      ],
+      "summary": "渠道密钥查看示例组件，演示如何集成安全验证流程（useSecureVerification）和 ChannelKeyDisplay 来展示敏感密钥数据。",
+      "tags": [
+        "example",
+        "channel-key",
+        "verification",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:Mermaid",
+      "type": "function",
+      "name": "Mermaid",
+      "filePath": "web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "lineRange": [
+        45,
+        94
+      ],
+      "summary": "Mermaid 图表渲染组件，使用 mermaid.js 将 Mermaid 语法文本渲染为 SVG 图表，支持在新窗口中查看和错误回退显示。",
+      "tags": [
+        "mermaid",
+        "diagram",
+        "chart",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:PreCode",
+      "type": "function",
+      "name": "PreCode",
+      "filePath": "web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "lineRange": [
+        139,
+        278
+      ],
+      "summary": "预格式化代码块组件，自动检测代码语言并渲染为 Mermaid 图表或 HTML 预览，支持代码复制和行内代码自动换行。",
+      "tags": [
+        "code-block",
+        "syntax-highlight",
+        "mermaid",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:_MarkdownContent",
+      "type": "function",
+      "name": "_MarkdownContent",
+      "filePath": "web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "lineRange": [
+        381,
+        633
+      ],
+      "summary": "核心 Markdown 渲染内容组件，配置 react-markdown 的 rehype/remark 插件链，处理数学公式、HTML 安全过滤、链接处理、音频/视频嵌入和自定义代码块渲染。",
+      "tags": [
+        "markdown",
+        "rendering",
+        "katex",
+        "content-security"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:MarkdownRenderer",
+      "type": "function",
+      "name": "MarkdownRenderer",
+      "filePath": "web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "lineRange": [
+        637,
+        695
+      ],
+      "summary": "Markdown 渲染器顶层包装组件，对传入的 Markdown 文本做 HTML 代码包裹和转义预处理后委托给 _MarkdownContent 渲染。",
+      "tags": [
+        "markdown",
+        "rendering",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:CustomCode",
+      "type": "function",
+      "name": "CustomCode",
+      "filePath": "web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "lineRange": [
+        280,
+        341
+      ],
+      "summary": "自定义代码块组件，检测代码块高度并添加「展开/折叠」按钮，处理长代码块的折叠显示。",
+      "tags": [
+        "code-block",
+        "ui-component",
+        "collapsible"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:SandboxedHtmlPreview",
+      "type": "function",
+      "name": "SandboxedHtmlPreview",
+      "filePath": "web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "lineRange": [
+        96,
+        137
+      ],
+      "summary": "沙箱化 HTML 预览组件，将 HTML 代码在 `<iframe sandbox>` 中安全渲染，自动调整 iframe 高度以适应内容。",
+      "tags": [
+        "html-preview",
+        "sandbox",
+        "security",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/common/modals/SecureVerificationModal.jsx:SecureVerificationModal",
+      "type": "function",
+      "name": "SecureVerificationModal",
+      "filePath": "web/classic/src/components/common/modals/SecureVerificationModal.jsx",
+      "lineRange": [
+        47,
+        320
+      ],
+      "summary": "安全验证弹窗组件，提供验证码输入模态框，支持逐字符输入、自动聚焦、键盘操作（回车确认、Esc取消）和动画状态过渡。",
+      "tags": [
+        "modal",
+        "verification",
+        "security",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/common/ui/CardPro.jsx:CardPro",
+      "type": "function",
+      "name": "CardPro",
+      "filePath": "web/classic/src/components/common/ui/CardPro.jsx",
+      "lineRange": [
+        44,
+        174
+      ],
+      "summary": "增强版卡片组件，支持标题、操作区域、移动端弹出菜单和页脚，作为管理后台表格、面板的通用容器。",
+      "tags": [
+        "ui-component",
+        "card",
+        "responsive",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/common/ui/CardTable.jsx:CardTable",
+      "type": "function",
+      "name": "CardTable",
+      "filePath": "web/classic/src/components/common/ui/CardTable.jsx",
+      "lineRange": [
+        42,
+        232
+      ],
+      "summary": "响应式卡片表格组件，在移动端将 Ant Design Table 转为卡片布局，支持骨架屏加载、行展开和自定义列渲染。",
+      "tags": [
+        "ui-component",
+        "table",
+        "mobile",
+        "responsive",
+        "react-component"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/components/auth/OAuth2Callback.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/components/auth/PasswordResetConfirm.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/components/auth/PasswordResetForm.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/components/auth/RegisterForm.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/components/common/ui/Loading.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/components/layout/SetupCheck.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Channel/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Chat/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Chat2Link/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Forbidden/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Log/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Midjourney/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Model/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/ModelDeployment/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/NotFound/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Playground/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Pricing/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Redemption/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Setting/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Setup/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Subscription/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Task/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/Token/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/TopUp/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "file:web/classic/src/pages/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "target": "file:web/classic/src/components/auth/TwoFAVerification.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "target": "file:web/classic/src/components/common/logo/LinuxDoIcon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "target": "file:web/classic/src/components/common/logo/OIDCIcon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "target": "file:web/classic/src/components/common/logo/WeChatIcon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/OAuth2Callback.jsx",
+      "target": "file:web/classic/src/components/common/ui/Loading.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/OAuth2Callback.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/OAuth2Callback.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/PasswordResetConfirm.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/PasswordResetForm.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/RegisterForm.jsx",
+      "target": "file:web/classic/src/components/common/logo/LinuxDoIcon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/RegisterForm.jsx",
+      "target": "file:web/classic/src/components/common/logo/OIDCIcon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/RegisterForm.jsx",
+      "target": "file:web/classic/src/components/common/logo/WeChatIcon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/RegisterForm.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/RegisterForm.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/RegisterForm.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/auth/TwoFAVerification.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "target": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/examples/ChannelKeyViewExample.jsx",
+      "target": "file:web/classic/src/components/common/modals/SecureVerificationModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/examples/ChannelKeyViewExample.jsx",
+      "target": "file:web/classic/src/components/common/ui/ChannelKeyDisplay.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/examples/ChannelKeyViewExample.jsx",
+      "target": "file:web/classic/src/hooks/common/useSecureVerification.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/examples/ChannelKeyViewExample.jsx",
+      "target": "file:web/classic/src/services/secureVerification.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "file:web/classic/src/components/common/markdown/markdown.css",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/modals/RiskAcknowledgementModal.jsx",
+      "target": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/modals/RiskAcknowledgementModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/App.jsx",
+      "target": "function:web/classic/src/App.jsx:App",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "target": "function:web/classic/src/components/auth/LoginForm.jsx:LoginForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/auth/OAuth2Callback.jsx",
+      "target": "function:web/classic/src/components/auth/OAuth2Callback.jsx:OAuth2Callback",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/auth/PasswordResetConfirm.jsx",
+      "target": "function:web/classic/src/components/auth/PasswordResetConfirm.jsx:PasswordResetConfirm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/auth/PasswordResetForm.jsx",
+      "target": "function:web/classic/src/components/auth/PasswordResetForm.jsx:PasswordResetForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/auth/RegisterForm.jsx",
+      "target": "function:web/classic/src/components/auth/RegisterForm.jsx:RegisterForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/auth/TwoFAVerification.jsx",
+      "target": "function:web/classic/src/components/auth/TwoFAVerification.jsx:TwoFAVerification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "target": "function:web/classic/src/components/common/DocumentRenderer/index.jsx:DocumentRenderer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "target": "function:web/classic/src/components/common/DocumentRenderer/index.jsx:sanitizeHtml",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/ErrorBoundary.jsx",
+      "target": "class:web/classic/src/components/common/ErrorBoundary.jsx:ErrorBoundary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/examples/ChannelKeyViewExample.jsx",
+      "target": "function:web/classic/src/components/common/examples/ChannelKeyViewExample.jsx:ChannelKeyViewExample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:Mermaid",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:PreCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:_MarkdownContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:MarkdownRenderer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:CustomCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:SandboxedHtmlPreview",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/modals/SecureVerificationModal.jsx",
+      "target": "function:web/classic/src/components/common/modals/SecureVerificationModal.jsx:SecureVerificationModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "target": "function:web/classic/src/components/common/ui/CardPro.jsx:CardPro",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "target": "function:web/classic/src/components/common/ui/CardTable.jsx:CardTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:Mermaid",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:PreCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "target": "function:web/classic/src/components/common/markdown/MarkdownRenderer.jsx:MarkdownRenderer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/auth/LoginForm.jsx",
+      "target": "file:web/classic/src/components/auth/TwoFAVerification.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "target": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/common/ErrorBoundary.jsx",
+      "target": "file:web/classic/src/components/layout/PageLayout.jsx",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:web/classic/src/components/auth/LoginForm.jsx:LoginForm",
+      "target": "function:web/classic/src/components/auth/TwoFAVerification.jsx:TwoFAVerification",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/auth/OAuth2Callback.jsx",
+      "target": "file:web/classic/src/components/common/ui/Loading.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

@@ -1,0 +1,2038 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/auth/sign-up/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/auth/sign-up/index.tsx",
+      "summary": "注册页面入口组件，渲染AuthLayout布局、SignUpForm注册表单和TermsFooter页脚。",
+      "tags": [
+        "entry-point",
+        "page",
+        "authentication",
+        "registration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/auth/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "web/default/src/features/auth/types.ts",
+      "summary": "认证模块的类型定义文件，包含登录/注册/2FA等API请求响应接口、系统状态类型和OAuth提供商类型。",
+      "tags": [
+        "type-definition",
+        "interface",
+        "authentication",
+        "api"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "纯TypeScript类型文件，定义API通信契约（请求/响应DTO）、SystemStatus扁平属性和OAuth提供商配置类型。"
+    },
+    {
+      "id": "file:web/default/src/features/channels/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "summary": "渠道(Channel)管理API层，封装渠道CRUD、多密钥管理、Codex凭证刷新、标签操作、Ollama模型删除和预填组查询等全部后端接口。",
+      "tags": [
+        "api",
+        "data-access",
+        "channel-management",
+        "crud"
+      ],
+      "complexity": "complex",
+      "languageNotes": "使用自定义api实例和channelActionConfig统一跳过业务错误处理，包含38个导出函数覆盖渠道管理的全部操作。"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "type": "file",
+      "name": "channels-columns.tsx",
+      "filePath": "web/default/src/features/channels/components/channels-columns.tsx",
+      "summary": "渠道表格列定义组件，定义渠道列表的列结构、渲染逻辑和优先级/权重/余额等内联编辑单元格。",
+      "tags": [
+        "component",
+        "data-table",
+        "columns",
+        "inline-editing"
+      ],
+      "complexity": "complex",
+      "languageNotes": "React表格列定义，使用TanStack Table定义列结构，包含优先级、权重、余额等内联编辑单元格组件和上游更新标签组件。"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "type": "file",
+      "name": "channels-dialogs.tsx",
+      "filePath": "web/default/src/features/channels/components/channels-dialogs.tsx",
+      "summary": "渠道弹窗聚合组件，根据Context中的open状态条件渲染对应的对话框或抽屉（创建/更新/测试/余额查询等）。",
+      "tags": [
+        "component",
+        "dialog",
+        "aggregator",
+        "conditional-rendering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "type": "file",
+      "name": "channels-primary-buttons.tsx",
+      "filePath": "web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "summary": "渠道管理主页操作按钮组，提供创建渠道、批量操作（删除禁用/修复能力/测试全部/更新余额）、标签模式切换等功能。",
+      "tags": [
+        "component",
+        "action-buttons",
+        "batch-operations",
+        "toolbar"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "file",
+      "name": "channels-provider.tsx",
+      "filePath": "web/default/src/features/channels/components/channels-provider.tsx",
+      "summary": "渠道管理Context Provider，通过React Context管理渠道页面的全局状态（当前打开弹窗、选中行、标签模式、ID排序等）。",
+      "tags": [
+        "context",
+        "provider",
+        "state-management",
+        "react-context"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "使用React Context + useState实现轻量级状态管理，集成useChannelUpstreamUpdates监听上游模型变更。"
+    },
+    {
+      "id": "function:web/default/src/features/auth/sign-up/index.tsx:SignUp",
+      "type": "function",
+      "name": "SignUp",
+      "filePath": "web/default/src/features/auth/sign-up/index.tsx",
+      "lineRange": [
+        26,
+        59
+      ],
+      "summary": "注册页面组件，组合AuthLayout布局、SignUpForm注册表单和TermsFooter页脚，引导新用户创建账户。",
+      "tags": [
+        "page",
+        "entry-point",
+        "registration",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getChannels",
+      "type": "function",
+      "name": "getChannels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        77,
+        82
+      ],
+      "summary": "获取渠道分页列表",
+      "tags": [
+        "api",
+        "channel",
+        "pagination",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:searchChannels",
+      "type": "function",
+      "name": "searchChannels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        87,
+        92
+      ],
+      "summary": "按条件搜索渠道",
+      "tags": [
+        "api",
+        "channel",
+        "search",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getChannel",
+      "type": "function",
+      "name": "getChannel",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        97,
+        100
+      ],
+      "summary": "获取单个渠道详情",
+      "tags": [
+        "api",
+        "channel",
+        "detail",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:createChannel",
+      "type": "function",
+      "name": "createChannel",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        106,
+        111
+      ],
+      "summary": "创建新渠道（支持单条、批量和多密钥模式）",
+      "tags": [
+        "api",
+        "channel",
+        "create",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:updateChannel",
+      "type": "function",
+      "name": "updateChannel",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        116,
+        126
+      ],
+      "summary": "更新渠道配置",
+      "tags": [
+        "api",
+        "channel",
+        "update",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:deleteChannel",
+      "type": "function",
+      "name": "deleteChannel",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        131,
+        136
+      ],
+      "summary": "删除单个渠道",
+      "tags": [
+        "api",
+        "channel",
+        "delete",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:batchDeleteChannels",
+      "type": "function",
+      "name": "batchDeleteChannels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        141,
+        146
+      ],
+      "summary": "批量删除渠道",
+      "tags": [
+        "api",
+        "channel",
+        "batch-delete",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:batchSetChannelTag",
+      "type": "function",
+      "name": "batchSetChannelTag",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        151,
+        160
+      ],
+      "summary": "批量设置渠道标签",
+      "tags": [
+        "api",
+        "channel",
+        "batch-tag",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:testChannel",
+      "type": "function",
+      "name": "testChannel",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        169,
+        178
+      ],
+      "summary": "测试渠道连通性",
+      "tags": [
+        "api",
+        "channel",
+        "test",
+        "connectivity"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:updateChannelBalance",
+      "type": "function",
+      "name": "updateChannelBalance",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        183,
+        191
+      ],
+      "summary": "更新渠道余额",
+      "tags": [
+        "api",
+        "channel",
+        "balance",
+        "update"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:fetchUpstreamModels",
+      "type": "function",
+      "name": "fetchUpstreamModels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        196,
+        204
+      ],
+      "summary": "从上游渠道获取可用模型列表",
+      "tags": [
+        "api",
+        "channel",
+        "model-fetch",
+        "upstream"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:copyChannel",
+      "type": "function",
+      "name": "copyChannel",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        209,
+        219
+      ],
+      "summary": "复制/克隆渠道",
+      "tags": [
+        "api",
+        "channel",
+        "copy",
+        "clone"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:fixChannelAbilities",
+      "type": "function",
+      "name": "fixChannelAbilities",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        224,
+        235
+      ],
+      "summary": "修复渠道能力映射",
+      "tags": [
+        "api",
+        "channel",
+        "fix",
+        "maintenance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:deleteDisabledChannels",
+      "type": "function",
+      "name": "deleteDisabledChannels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        240,
+        247
+      ],
+      "summary": "删除所有已禁用渠道",
+      "tags": [
+        "api",
+        "channel",
+        "cleanup",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getChannelKey",
+      "type": "function",
+      "name": "getChannelKey",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        252,
+        263
+      ],
+      "summary": "获取渠道密钥（需2FA验证）",
+      "tags": [
+        "api",
+        "channel",
+        "key",
+        "security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:refreshCodexCredential",
+      "type": "function",
+      "name": "refreshCodexCredential",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        269,
+        278
+      ],
+      "summary": "刷新Codex渠道凭证",
+      "tags": [
+        "api",
+        "codex",
+        "credential",
+        "refresh"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getCodexUsage",
+      "type": "function",
+      "name": "getCodexUsage",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        280,
+        288
+      ],
+      "summary": "获取Codex渠道用量统计",
+      "tags": [
+        "api",
+        "codex",
+        "usage",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:manageMultiKeys",
+      "type": "function",
+      "name": "manageMultiKeys",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        297,
+        306
+      ],
+      "summary": "管理多密钥渠道（启用/禁用/删除密钥）",
+      "tags": [
+        "api",
+        "multi-key",
+        "manage",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getMultiKeyStatus",
+      "type": "function",
+      "name": "getMultiKeyStatus",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        311,
+        324
+      ],
+      "summary": "获取多密钥渠道的密钥状态列表",
+      "tags": [
+        "api",
+        "multi-key",
+        "status",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:enableMultiKey",
+      "type": "function",
+      "name": "enableMultiKey",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        329,
+        338
+      ],
+      "summary": "启用多密钥渠道中的单个密钥",
+      "tags": [
+        "api",
+        "multi-key",
+        "enable",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:disableMultiKey",
+      "type": "function",
+      "name": "disableMultiKey",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        343,
+        352
+      ],
+      "summary": "禁用多密钥渠道中的单个密钥",
+      "tags": [
+        "api",
+        "multi-key",
+        "disable",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:deleteMultiKey",
+      "type": "function",
+      "name": "deleteMultiKey",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        357,
+        366
+      ],
+      "summary": "删除多密钥渠道中的单个密钥",
+      "tags": [
+        "api",
+        "multi-key",
+        "delete",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:enableAllMultiKeys",
+      "type": "function",
+      "name": "enableAllMultiKeys",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        371,
+        378
+      ],
+      "summary": "启用多密钥渠道中的所有密钥",
+      "tags": [
+        "api",
+        "multi-key",
+        "enable-all",
+        "batch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:disableAllMultiKeys",
+      "type": "function",
+      "name": "disableAllMultiKeys",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        383,
+        390
+      ],
+      "summary": "禁用多密钥渠道中的所有密钥",
+      "tags": [
+        "api",
+        "multi-key",
+        "disable-all",
+        "batch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:deleteDisabledMultiKeys",
+      "type": "function",
+      "name": "deleteDisabledMultiKeys",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        395,
+        402
+      ],
+      "summary": "删除多密钥渠道中所有已禁用密钥",
+      "tags": [
+        "api",
+        "multi-key",
+        "cleanup",
+        "batch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:enableTagChannels",
+      "type": "function",
+      "name": "enableTagChannels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        411,
+        420
+      ],
+      "summary": "启用指定标签下的所有渠道",
+      "tags": [
+        "api",
+        "tag",
+        "enable",
+        "batch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:disableTagChannels",
+      "type": "function",
+      "name": "disableTagChannels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        425,
+        434
+      ],
+      "summary": "禁用指定标签下的所有渠道",
+      "tags": [
+        "api",
+        "tag",
+        "disable",
+        "batch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:editTagChannels",
+      "type": "function",
+      "name": "editTagChannels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        439,
+        444
+      ],
+      "summary": "编辑指定标签下所有渠道的配置",
+      "tags": [
+        "api",
+        "tag",
+        "edit",
+        "batch"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getTagModels",
+      "type": "function",
+      "name": "getTagModels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        449,
+        454
+      ],
+      "summary": "获取指定标签的模型列表",
+      "tags": [
+        "api",
+        "tag",
+        "models",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:fetchModels",
+      "type": "function",
+      "name": "fetchModels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        463,
+        474
+      ],
+      "summary": "从自定义端点获取模型列表",
+      "tags": [
+        "api",
+        "model-fetch",
+        "custom-endpoint"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:deleteOllamaModel",
+      "type": "function",
+      "name": "deleteOllamaModel",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        479,
+        488
+      ],
+      "summary": "删除Ollama渠道上的指定模型",
+      "tags": [
+        "api",
+        "ollama",
+        "model-delete",
+        "mutation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:testAllChannels",
+      "type": "function",
+      "name": "testAllChannels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        493,
+        499
+      ],
+      "summary": "测试所有已启用渠道",
+      "tags": [
+        "api",
+        "channel",
+        "batch-test",
+        "maintenance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:updateAllChannelsBalance",
+      "type": "function",
+      "name": "updateAllChannelsBalance",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        504,
+        513
+      ],
+      "summary": "更新所有已启用渠道的余额",
+      "tags": [
+        "api",
+        "channel",
+        "batch-balance",
+        "maintenance"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getAllModels",
+      "type": "function",
+      "name": "getAllModels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        518,
+        525
+      ],
+      "summary": "获取所有可用模型",
+      "tags": [
+        "api",
+        "models",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getEnabledModels",
+      "type": "function",
+      "name": "getEnabledModels",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        530,
+        537
+      ],
+      "summary": "获取所有已启用模型",
+      "tags": [
+        "api",
+        "models",
+        "enabled",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getOllamaVersion",
+      "type": "function",
+      "name": "getOllamaVersion",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        546,
+        551
+      ],
+      "summary": "获取Ollama渠道的Ollama版本号",
+      "tags": [
+        "api",
+        "ollama",
+        "version",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/api.ts:getPrefillGroups",
+      "type": "function",
+      "name": "getPrefillGroups",
+      "filePath": "web/default/src/features/channels/api.ts",
+      "lineRange": [
+        569,
+        578
+      ],
+      "summary": "获取预填分组（模型分组快速选择）",
+      "tags": [
+        "api",
+        "prefill-group",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-columns.tsx:parseIonetMeta",
+      "type": "function",
+      "name": "parseIonetMeta",
+      "filePath": "web/default/src/features/channels/components/channels-columns.tsx",
+      "lineRange": [
+        85,
+        99
+      ],
+      "summary": "解析渠道otherInfo中的ionet元数据，提取ionet相关信息。",
+      "tags": [
+        "utility",
+        "parser",
+        "ionet",
+        "metadata"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-columns.tsx:UpstreamUpdateTags",
+      "type": "function",
+      "name": "UpstreamUpdateTags",
+      "filePath": "web/default/src/features/channels/components/channels-columns.tsx",
+      "lineRange": [
+        104,
+        157
+      ],
+      "summary": "上游更新标签组件，展示渠道的上游模型变更状态（新增/移除模型）。",
+      "tags": [
+        "component",
+        "badge",
+        "upstream-update",
+        "model-change"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-columns.tsx:PriorityCell",
+      "type": "function",
+      "name": "PriorityCell",
+      "filePath": "web/default/src/features/channels/components/channels-columns.tsx",
+      "lineRange": [
+        162,
+        212
+      ],
+      "summary": "优先级内联编辑单元格，支持直接在表格中修改渠道优先级。",
+      "tags": [
+        "component",
+        "inline-edit",
+        "priority",
+        "table-cell"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-columns.tsx:WeightCell",
+      "type": "function",
+      "name": "WeightCell",
+      "filePath": "web/default/src/features/channels/components/channels-columns.tsx",
+      "lineRange": [
+        217,
+        267
+      ],
+      "summary": "权重内联编辑单元格，支持直接在表格中修改渠道权重值。",
+      "tags": [
+        "component",
+        "inline-edit",
+        "weight",
+        "table-cell"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-columns.tsx:BalanceCell",
+      "type": "function",
+      "name": "BalanceCell",
+      "filePath": "web/default/src/features/channels/components/channels-columns.tsx",
+      "lineRange": [
+        272,
+        421
+      ],
+      "summary": "余额展示单元格，显示渠道余额(USD和本地货币)，支持Codex渠道的详细余额信息展示。",
+      "tags": [
+        "component",
+        "balance",
+        "currency",
+        "table-cell",
+        "codex"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-columns.tsx:useChannelsColumns",
+      "type": "function",
+      "name": "useChannelsColumns",
+      "filePath": "web/default/src/features/channels/components/channels-columns.tsx",
+      "lineRange": [
+        426,
+        1016
+      ],
+      "summary": "渠道表格列定义Hook，返回完整的TanStack Table列配置，包含所有列的渲染逻辑和内联编辑处理。",
+      "tags": [
+        "hook",
+        "columns",
+        "data-table",
+        "tanstack-table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-dialogs.tsx:ChannelsDialogs",
+      "type": "function",
+      "name": "ChannelsDialogs",
+      "filePath": "web/default/src/features/channels/components/channels-dialogs.tsx",
+      "lineRange": [
+        31,
+        103
+      ],
+      "summary": "渠道弹窗聚合组件，根据Context状态条件渲染11种不同的弹窗/抽屉组件。",
+      "tags": [
+        "component",
+        "dialog-aggregator",
+        "conditional-rendering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-primary-buttons.tsx:ChannelsPrimaryButtons",
+      "type": "function",
+      "name": "ChannelsPrimaryButtons",
+      "filePath": "web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "lineRange": [
+        55,
+        241
+      ],
+      "summary": "渠道主页操作按钮栏，包含创建渠道按钮、批量操作下拉菜单和标签模式/ID排序切换。",
+      "tags": [
+        "component",
+        "toolbar",
+        "action-buttons",
+        "dropdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-provider.tsx:ChannelsProvider",
+      "type": "function",
+      "name": "ChannelsProvider",
+      "filePath": "web/default/src/features/channels/components/channels-provider.tsx",
+      "lineRange": [
+        71,
+        107
+      ],
+      "summary": "渠道管理Context Provider组件，提供全局状态（弹窗类型、当前行、标签模式、ID排序）和上游更新检测。",
+      "tags": [
+        "context",
+        "provider",
+        "state-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "function",
+      "name": "useChannels",
+      "filePath": "web/default/src/features/channels/components/channels-provider.tsx",
+      "lineRange": [
+        113,
+        119
+      ],
+      "summary": "渠道管理Context消费Hook，获取ChannelsProvider提供的全局状态和操作方法。",
+      "tags": [
+        "hook",
+        "context-consumer",
+        "state-access"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/auth/sign-up/index.tsx",
+      "target": "file:web/default/src/features/auth/auth-layout.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/index.tsx",
+      "target": "file:web/default/src/features/auth/components/terms-footer.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/index.tsx",
+      "target": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/index.tsx",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/types.ts",
+      "target": "file:web/default/src/features/users/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "file:web/default/src/features/users/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/confirm-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/group-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/provider-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/table-id.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/truncated-text.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/components/data-table-row-actions.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/components/data-table-tag-row-actions.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/codex-usage-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/components/numeric-spinner-input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/lib/upstream-update-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/lib/currency.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/balance-query-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/ollama-models-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/tag-batch-edit-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/upstream-update-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/drawers/channel-mutate-drawer.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "file:web/default/src/components/confirm-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "file:web/default/src/components/ui/switch.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "target": "file:web/default/src/features/channels/hooks/use-channel-upstream-updates.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/index.tsx",
+      "target": "function:web/default/src/features/auth/sign-up/index.tsx:SignUp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:searchChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:createChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:updateChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:batchDeleteChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:batchSetChannelTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:testChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:updateChannelBalance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:fetchUpstreamModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:copyChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:fixChannelAbilities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteDisabledChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getChannelKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:refreshCodexCredential",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getCodexUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:manageMultiKeys",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getMultiKeyStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:enableMultiKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:disableMultiKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteMultiKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:enableAllMultiKeys",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:disableAllMultiKeys",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteDisabledMultiKeys",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:enableTagChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:disableTagChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:editTagChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getTagModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:fetchModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteOllamaModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:testAllChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:updateAllChannelsBalance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getAllModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getEnabledModels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getOllamaVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getPrefillGroups",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-columns.tsx:parseIonetMeta",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-columns.tsx:UpstreamUpdateTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-columns.tsx:PriorityCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-columns.tsx:WeightCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-columns.tsx:BalanceCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-columns.tsx:useChannelsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-dialogs.tsx:ChannelsDialogs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-primary-buttons.tsx:ChannelsPrimaryButtons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:ChannelsProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/index.tsx",
+      "target": "function:web/default/src/features/auth/sign-up/index.tsx:SignUp",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:searchChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:createChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:updateChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:batchDeleteChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:batchSetChannelTag",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:testChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:updateChannelBalance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:fetchUpstreamModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:copyChannel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:fixChannelAbilities",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteDisabledChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getChannelKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:refreshCodexCredential",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getCodexUsage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:manageMultiKeys",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getMultiKeyStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:enableMultiKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:disableMultiKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteMultiKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:enableAllMultiKeys",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:disableAllMultiKeys",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteDisabledMultiKeys",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:enableTagChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:disableTagChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:editTagChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getTagModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:fetchModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:deleteOllamaModel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:testAllChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:updateAllChannelsBalance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getAllModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getEnabledModels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getOllamaVersion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "function:web/default/src/features/channels/api.ts:getPrefillGroups",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-columns.tsx:useChannelsColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-dialogs.tsx:ChannelsDialogs",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-primary-buttons.tsx:ChannelsPrimaryButtons",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:ChannelsProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/channels-columns.tsx:UpstreamUpdateTags",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/channels-columns.tsx:BalanceCell",
+      "target": "function:web/default/src/features/channels/api.ts:getCodexUsage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/channels-dialogs.tsx:ChannelsDialogs",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/channels-primary-buttons.tsx:ChannelsPrimaryButtons",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-dialogs.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-columns.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/channels-primary-buttons.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/index.tsx",
+      "target": "file:web/default/src/features/auth/auth-layout.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/index.tsx",
+      "target": "file:web/default/src/features/auth/components/terms-footer.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/api.ts",
+      "target": "file:web/default/src/features/channels/components/dialogs/channel-test-dialog.tsx",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

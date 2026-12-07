@@ -1,0 +1,1209 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "type": "file",
+      "name": "log-stat-cards.tsx",
+      "filePath": "web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "summary": "日志统计卡片组件，展示仪表盘的关键指标（RPM/TPM、请求数、成功率等），支持加载/错误状态。",
+      "tags": [
+        "dashboard",
+        "stat-cards",
+        "metrics",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "type": "file",
+      "name": "consumption-distribution-chart.tsx",
+      "filePath": "web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "summary": "消耗分布图表组件，使用 VChart 渲染饼图/柱状图展示不同维度的消耗分布，支持主题切换和图表类型切换。",
+      "tags": [
+        "dashboard",
+        "chart",
+        "vchart",
+        "consumption-distribution",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "type": "file",
+      "name": "chat-links.ts",
+      "filePath": "web/default/src/features/chat/lib/chat-links.ts",
+      "summary": "聊天链接处理核心库，包含 Base64 编码、链接类型检测、配置解析、URL 模板替换（OpenWebUI/LibreChat/LobeChat）等。",
+      "tags": [
+        "chat-links",
+        "url-template",
+        "base64",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "type": "file",
+      "name": "model-charts.tsx",
+      "filePath": "web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "summary": "模型分析图表组件，使用 VChart 渲染趋势图展示模型请求量、Token 消耗等时序数据，支持多维度切换。",
+      "tags": [
+        "dashboard",
+        "chart",
+        "vchart",
+        "model-analytics",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/default/src/features/dashboard/api.ts",
+      "summary": "仪表盘数据 API 层，提供用户配额日期查询、按用户聚合的数据查询和运行状态查询接口。",
+      "tags": [
+        "api-layer",
+        "dashboard",
+        "data-fetching",
+        "quota"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "type": "file",
+      "name": "announcement-detail-dialog.tsx",
+      "filePath": "web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "summary": "公告详情对话框组件，以模态框形式展示公告的 Markdown 内容和发布时间。",
+      "tags": [
+        "dashboard",
+        "announcement",
+        "dialog",
+        "markdown",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "type": "file",
+      "name": "announcements-panel.tsx",
+      "filePath": "web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "summary": "公告面板组件，在仪表盘概览页面展示公告列表，支持点击查看详情。",
+      "tags": [
+        "dashboard",
+        "announcement",
+        "panel",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/chat/lib/send-to-fluent.ts",
+      "type": "file",
+      "name": "send-to-fluent.ts",
+      "filePath": "web/default/src/features/chat/lib/send-to-fluent.ts",
+      "summary": "发送到 Fluent Chat 客户端的功能函数，通过 DOM 事件机制将 API Key 传递给 Fluent 容器。",
+      "tags": [
+        "chat-client",
+        "fluent",
+        "dom-event",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "type": "file",
+      "name": "performance-overview.tsx",
+      "filePath": "web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "summary": "性能概览组件，展示各模型的成功率、延迟和吞吐量等性能指标的汇总概览。",
+      "tags": [
+        "dashboard",
+        "performance",
+        "metrics",
+        "overview",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "type": "file",
+      "name": "models-chart-preferences.tsx",
+      "filePath": "web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "summary": "模型图表偏好设置对话框，允许用户配置时间范围、粒度和图表类型等个性化展示选项。",
+      "tags": [
+        "dashboard",
+        "preferences",
+        "chart-config",
+        "dialog",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "type": "file",
+      "name": "models-filter-dialog.tsx",
+      "filePath": "web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "summary": "模型数据筛选对话框，提供时间范围、粒度、模型名称和分组等多维度筛选条件。",
+      "tags": [
+        "dashboard",
+        "filter",
+        "dialog",
+        "date-picker",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/chat/lib/chat-links.ts:detectChatLinkType",
+      "type": "function",
+      "name": "detectChatLinkType",
+      "filePath": "web/default/src/features/chat/lib/chat-links.ts",
+      "lineRange": [
+        77,
+        85
+      ],
+      "summary": "根据 URL 模式检测聊天链接类型（OpenWebUI/LibreChat/LobeChat/Generic）。",
+      "tags": [
+        "chat-links",
+        "url-detection",
+        "classification"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/chat/lib/chat-links.ts:chatLinkRequiresApiKey",
+      "type": "function",
+      "name": "chatLinkRequiresApiKey",
+      "filePath": "web/default/src/features/chat/lib/chat-links.ts",
+      "lineRange": [
+        87,
+        94
+      ],
+      "summary": "判断指定聊天 URL 是否需要 API Key（OpenWebUI/LibreChat/LobeChat 需要）。",
+      "tags": [
+        "chat-links",
+        "api-key",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/chat/lib/chat-links.ts:parseChatConfig",
+      "type": "function",
+      "name": "parseChatConfig",
+      "filePath": "web/default/src/features/chat/lib/chat-links.ts",
+      "lineRange": [
+        96,
+        140
+      ],
+      "summary": "解析 JSON/CSV 格式的聊天配置字符串为 ChatPreset 数组，支持多种输入格式。",
+      "tags": [
+        "chat-links",
+        "parsing",
+        "configuration"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/chat/lib/chat-links.ts:resolveChatUrl",
+      "type": "function",
+      "name": "resolveChatUrl",
+      "filePath": "web/default/src/features/chat/lib/chat-links.ts",
+      "lineRange": [
+        152,
+        202
+      ],
+      "summary": "根据聊天类型将模板 URL 解析为最终可访问的 URL，替换 API Key 和服务器地址占位符。",
+      "tags": [
+        "chat-links",
+        "url-template",
+        "token-replacement"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/chat/lib/chat-links.ts:getFirstActiveKey",
+      "type": "function",
+      "name": "getFirstActiveKey",
+      "filePath": "web/default/src/features/chat/lib/chat-links.ts",
+      "lineRange": [
+        204,
+        209
+      ],
+      "summary": "从 Key 列表中获取第一个激活状态的 API Key。",
+      "tags": [
+        "api-key",
+        "selection",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/chat/lib/send-to-fluent.ts:sendToFluent",
+      "type": "function",
+      "name": "sendToFluent",
+      "filePath": "web/default/src/features/chat/lib/send-to-fluent.ts",
+      "lineRange": [
+        19,
+        42
+      ],
+      "summary": "通过 DOM 自定义事件将 API Key 和服务器地址发送给 Fluent Chat 客户端。",
+      "tags": [
+        "chat-client",
+        "fluent",
+        "dom-event"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/api.ts:getUserQuotaDates",
+      "type": "function",
+      "name": "getUserQuotaDates",
+      "filePath": "web/default/src/features/dashboard/api.ts",
+      "lineRange": [
+        32,
+        47
+      ],
+      "summary": "查询用户配额日期数据，支持管理员和普通用户两种查询模式。",
+      "tags": [
+        "api",
+        "quota",
+        "dashboard",
+        "data-fetching"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/api.ts:getUserQuotaDataByUsers",
+      "type": "function",
+      "name": "getUserQuotaDataByUsers",
+      "filePath": "web/default/src/features/dashboard/api.ts",
+      "lineRange": [
+        53,
+        62
+      ],
+      "summary": "按用户聚合查询配额数据。",
+      "tags": [
+        "api",
+        "quota",
+        "aggregation",
+        "data-fetching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/api.ts:getUptimeStatus",
+      "type": "function",
+      "name": "getUptimeStatus",
+      "filePath": "web/default/src/features/dashboard/api.ts",
+      "lineRange": [
+        65,
+        70
+      ],
+      "summary": "查询系统运行状态。",
+      "tags": [
+        "api",
+        "uptime",
+        "status",
+        "data-fetching"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx:ConsumptionDistributionChart",
+      "type": "function",
+      "name": "ConsumptionDistributionChart",
+      "filePath": "web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "lineRange": [
+        57,
+        176
+      ],
+      "summary": "消耗分布图表组件，使用 VChart 动态加载渲染饼图/柱状图，支持主题自适应和图表类型切换。",
+      "tags": [
+        "chart",
+        "vchart",
+        "consumption",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/models/log-stat-cards.tsx:LogStatCards",
+      "type": "function",
+      "name": "LogStatCards",
+      "filePath": "web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "lineRange": [
+        41,
+        160
+      ],
+      "summary": "日志统计卡片组件，异步加载并计算 RPM/TPM/请求数等仪表盘关键指标，支持加载/错误状态。",
+      "tags": [
+        "stat-cards",
+        "metrics",
+        "dashboard",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/models/model-charts.tsx:ModelCharts",
+      "type": "function",
+      "name": "ModelCharts",
+      "filePath": "web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "lineRange": [
+        57,
+        173
+      ],
+      "summary": "模型分析图表组件，使用 VChart 渲染趋势图，支持请求量/Token 等多维度数据切换和主题自适应。",
+      "tags": [
+        "chart",
+        "vchart",
+        "model-analytics",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx:ModelsChartPreferences",
+      "type": "function",
+      "name": "ModelsChartPreferences",
+      "filePath": "web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "lineRange": [
+        51,
+        223
+      ],
+      "summary": "图表偏好设置对话框，配置时间默认范围、粒度和消费分布/模型分析图表类型偏好。",
+      "tags": [
+        "preferences",
+        "chart-config",
+        "dialog",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx:ModelsFilter",
+      "type": "function",
+      "name": "ModelsFilter",
+      "filePath": "web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "lineRange": [
+        72,
+        272
+      ],
+      "summary": "模型数据多维度筛选对话框，支持时间范围、粒度、模型名称、分组和状态筛选，含快速选择预设。",
+      "tags": [
+        "filter",
+        "dialog",
+        "date-picker",
+        "dashboard",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/models/performance-overview.tsx:PerformanceOverview",
+      "type": "function",
+      "name": "PerformanceOverview",
+      "filePath": "web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "lineRange": [
+        96,
+        184
+      ],
+      "summary": "性能概览组件，展示 Top5 模型的成功率、延迟和吞吐量摘要及详细指标。",
+      "tags": [
+        "performance",
+        "metrics",
+        "dashboard",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx:AnnouncementDetailModal",
+      "type": "function",
+      "name": "AnnouncementDetailModal",
+      "filePath": "web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "lineRange": [
+        37,
+        79
+      ],
+      "summary": "公告详情模态框，以 Markdown 格式渲染公告完整内容并显示发布时间。",
+      "tags": [
+        "announcement",
+        "dialog",
+        "markdown",
+        "react-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/announcements-panel.tsx:AnnouncementsPanel",
+      "type": "function",
+      "name": "AnnouncementsPanel",
+      "filePath": "web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "lineRange": [
+        45,
+        117
+      ],
+      "summary": "公告列表面板组件，展示公告标题、预览和发布时间，支持点击打开详情弹窗。",
+      "tags": [
+        "announcement",
+        "panel",
+        "dashboard",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "file:web/default/src/features/keys/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/api.ts",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/api.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "file:web/default/src/context/theme-customization-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "file:web/default/src/context/theme-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "file:web/default/src/lib/theme-radius.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "file:web/default/src/lib/vchart.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "file:web/default/src/context/theme-customization-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "file:web/default/src/context/theme-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "file:web/default/src/lib/theme-radius.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "file:web/default/src/lib/vchart.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "target": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/components/datetime-picker.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "target": "file:web/default/src/features/performance-metrics/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "target": "file:web/default/src/features/performance-metrics/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "target": "file:web/default/src/features/performance-metrics/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "target": "file:web/default/src/components/ui/markdown.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/lib/colors.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:detectChatLinkType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:detectChatLinkType",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:chatLinkRequiresApiKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:chatLinkRequiresApiKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:parseChatConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:parseChatConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:resolveChatUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:resolveChatUrl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:getFirstActiveKey",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/chat-links.ts",
+      "target": "function:web/default/src/features/chat/lib/chat-links.ts:getFirstActiveKey",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/send-to-fluent.ts",
+      "target": "function:web/default/src/features/chat/lib/send-to-fluent.ts:sendToFluent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/chat/lib/send-to-fluent.ts",
+      "target": "function:web/default/src/features/chat/lib/send-to-fluent.ts:sendToFluent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/api.ts",
+      "target": "function:web/default/src/features/dashboard/api.ts:getUserQuotaDates",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/api.ts",
+      "target": "function:web/default/src/features/dashboard/api.ts:getUserQuotaDates",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/api.ts",
+      "target": "function:web/default/src/features/dashboard/api.ts:getUserQuotaDataByUsers",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/api.ts",
+      "target": "function:web/default/src/features/dashboard/api.ts:getUserQuotaDataByUsers",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/api.ts",
+      "target": "function:web/default/src/features/dashboard/api.ts:getUptimeStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/api.ts",
+      "target": "function:web/default/src/features/dashboard/api.ts:getUptimeStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx:ConsumptionDistributionChart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx:ConsumptionDistributionChart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/log-stat-cards.tsx:LogStatCards",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/log-stat-cards.tsx:LogStatCards",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/model-charts.tsx:ModelCharts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/model-charts.tsx:ModelCharts",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx:ModelsChartPreferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx:ModelsChartPreferences",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx:ModelsFilter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx:ModelsFilter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/performance-overview.tsx:PerformanceOverview",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/performance-overview.tsx",
+      "target": "function:web/default/src/features/dashboard/components/models/performance-overview.tsx:PerformanceOverview",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx:AnnouncementDetailModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx:AnnouncementDetailModal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/announcements-panel.tsx:AnnouncementsPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/announcements-panel.tsx:AnnouncementsPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/announcement-detail-dialog.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/consumption-distribution-chart.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/model-charts.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/models/log-stat-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/api.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

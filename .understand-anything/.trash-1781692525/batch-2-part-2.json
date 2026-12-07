@@ -1,0 +1,894 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/playground/ConfigManager.jsx",
+      "type": "file",
+      "name": "ConfigManager.jsx",
+      "filePath": "web/classic/src/components/playground/ConfigManager.jsx",
+      "summary": "Playground 配置管理器组件，提供配置的导出（JSON 文件下载）、导入（文件上传）和重置功能，显示当前存储配置的时间戳和状态。",
+      "tags": ["component", "playground", "config", "import-export"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/ConfigManager.jsx:ConfigManager",
+      "type": "function",
+      "name": "ConfigManager",
+      "filePath": "web/classic/src/components/playground/ConfigManager.jsx",
+      "lineRange": [32, 279],
+      "summary": "Playground 配置管理组件，支持导出配置为 JSON 文件、导入 JSON 配置文件、重置配置到默认值，处理本地缓存和时间戳。",
+      "tags": ["component", "config", "import-export"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/CustomInputRender.jsx",
+      "type": "file",
+      "name": "CustomInputRender.jsx",
+      "filePath": "web/classic/src/components/playground/CustomInputRender.jsx",
+      "summary": "自定义输入渲染器，包裹 Ant Design Input.TextArea 以支持粘贴图片（通过 onPaste 事件读取剪贴板图片并转为 base64）。",
+      "tags": ["component", "playground", "input", "image-paste"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/CustomInputRender.jsx:CustomInputRender",
+      "type": "function",
+      "name": "CustomInputRender",
+      "filePath": "web/classic/src/components/playground/CustomInputRender.jsx",
+      "lineRange": [25, 153],
+      "summary": "增强型输入框组件，使用 React.cloneElement 包裹子组件，拦截粘贴事件将图片转为 base64 并触发 onPasteImage 回调。",
+      "tags": ["component", "input", "image-paste"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/CustomRequestEditor.jsx",
+      "type": "file",
+      "name": "CustomRequestEditor.jsx",
+      "filePath": "web/classic/src/components/playground/CustomRequestEditor.jsx",
+      "summary": "自定义请求体编辑器，支持 JSON 模式（TextArea 编辑 + 实时校验）和表单模式切换，提供 JSON 格式化和校验功能。",
+      "tags": ["component", "playground", "json-editor", "request"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/CustomRequestEditor.jsx:CustomRequestEditor",
+      "type": "function",
+      "name": "CustomRequestEditor",
+      "filePath": "web/classic/src/components/playground/CustomRequestEditor.jsx",
+      "lineRange": [31, 215],
+      "summary": "请求体编辑器，支持 JSON 文本编辑与表单模式切换，实时 JSON 校验和格式化，通过回调将请求体变更通知父组件。",
+      "tags": ["component", "json-editor", "request"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/DebugPanel.jsx",
+      "type": "file",
+      "name": "DebugPanel.jsx",
+      "filePath": "web/classic/src/components/playground/DebugPanel.jsx",
+      "summary": "调试面板组件，使用 Tabs 切换展示 CodeViewer 和 SSEViewer，支持请求/响应数据预览和时间戳显示。",
+      "tags": ["component", "playground", "debug", "tabs"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/DebugPanel.jsx:DebugPanel",
+      "type": "function",
+      "name": "DebugPanel",
+      "filePath": "web/classic/src/components/playground/DebugPanel.jsx",
+      "lineRange": [34, 222],
+      "summary": "调试信息面板，通过标签页切换展示代码查看器（请求/响应 JSON）和 SSE 事件流查看器，含预览和发送时间戳。",
+      "tags": ["component", "debug", "tabs"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/FloatingButtons.jsx",
+      "type": "file",
+      "name": "FloatingButtons.jsx",
+      "filePath": "web/classic/src/components/playground/FloatingButtons.jsx",
+      "summary": "浮动操作按钮组，固定在页面右下角，提供清空消息和重置配置两个快捷操作按钮。",
+      "tags": ["component", "playground", "floating", "actions"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/FloatingButtons.jsx:FloatingButtons",
+      "type": "function",
+      "name": "FloatingButtons",
+      "filePath": "web/classic/src/components/playground/FloatingButtons.jsx",
+      "lineRange": [24, 84],
+      "summary": "右下角浮动按钮组，提供清空全部消息和重置所有配置的快捷操作，带确认提示。",
+      "tags": ["component", "floating", "actions"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/ImageUrlInput.jsx",
+      "type": "file",
+      "name": "ImageUrlInput.jsx",
+      "filePath": "web/classic/src/components/playground/ImageUrlInput.jsx",
+      "summary": "图片 URL 输入管理组件，支持添加/编辑/删除多张图片 URL，提供图片预览、输入框和缩略图列表。",
+      "tags": ["component", "playground", "image", "url-input"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/ImageUrlInput.jsx:ImageUrlInput",
+      "type": "function",
+      "name": "ImageUrlInput",
+      "filePath": "web/classic/src/components/playground/ImageUrlInput.jsx",
+      "lineRange": [26, 140],
+      "summary": "多图片 URL 输入组件，支持增删改图片链接，提供缩略图预览和加载失败回退显示。",
+      "tags": ["component", "image", "url-input"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/MessageActions.jsx",
+      "type": "file",
+      "name": "MessageActions.jsx",
+      "filePath": "web/classic/src/components/playground/MessageActions.jsx",
+      "summary": "消息操作按钮组件，为每条消息提供复制、编辑、重置、删除和角色切换（user/assistant）操作。",
+      "tags": ["component", "playground", "message", "actions"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/MessageActions.jsx:MessageActions",
+      "type": "function",
+      "name": "MessageActions",
+      "filePath": "web/classic/src/components/playground/MessageActions.jsx",
+      "lineRange": [25, 150],
+      "summary": "消息操作工具栏，提供复制文本、编辑消息、重置内容、角色切换和删除消息五项操作按钮。",
+      "tags": ["component", "message", "actions"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/MessageContent.jsx",
+      "type": "file",
+      "name": "MessageContent.jsx",
+      "filePath": "web/classic/src/components/playground/MessageContent.jsx",
+      "summary": "消息内容渲染组件，支持多模态内容（文本+图片）、Markdown 渲染、思考标签（<think>）解析、内联编辑和流式动画效果。",
+      "tags": ["component", "playground", "message", "markdown", "multimodal"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/MessageContent.jsx:MessageContent",
+      "type": "function",
+      "name": "MessageContent",
+      "filePath": "web/classic/src/components/playground/MessageContent.jsx",
+      "lineRange": [28, 410],
+      "summary": "消息内容展示组件，处理多模态内容数组（文本/图片）、Markdown 渲染、<think> 标签解析分离、流式动画和内联编辑模式。",
+      "tags": ["component", "message", "markdown", "multimodal"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "type": "file",
+      "name": "OptimizedComponents.js",
+      "filePath": "web/classic/src/components/playground/OptimizedComponents.js",
+      "summary": "性能优化 barrel 文件，使用 React.memo 包装 MessageContent、MessageActions、SettingsPanel 和 DebugPanel 并统一导出，减少不必要的重渲染。",
+      "tags": ["barrel", "performance", "memo", "optimization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedMessageContent",
+      "type": "function",
+      "name": "OptimizedMessageContent",
+      "filePath": "web/classic/src/components/playground/OptimizedComponents.js",
+      "lineRange": [27, 45],
+      "summary": "使用 React.memo 包装的 MessageContent，通过浅比较 props 避免不必要的重渲染。",
+      "tags": ["wrapper", "memo", "performance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedMessageActions",
+      "type": "function",
+      "name": "OptimizedMessageActions",
+      "filePath": "web/classic/src/components/playground/OptimizedComponents.js",
+      "lineRange": [48, 59],
+      "summary": "使用 React.memo 包装的 MessageActions，优化消息操作按钮的渲染性能。",
+      "tags": ["wrapper", "memo", "performance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedSettingsPanel",
+      "type": "function",
+      "name": "OptimizedSettingsPanel",
+      "filePath": "web/classic/src/components/playground/OptimizedComponents.js",
+      "lineRange": [62, 80],
+      "summary": "使用 React.memo 包装的 SettingsPanel，优化设置面板的渲染性能。",
+      "tags": ["wrapper", "memo", "performance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedDebugPanel",
+      "type": "function",
+      "name": "OptimizedDebugPanel",
+      "filePath": "web/classic/src/components/playground/OptimizedComponents.js",
+      "lineRange": [83, 95],
+      "summary": "使用 React.memo 包装的 DebugPanel，优化调试面板的渲染性能。",
+      "tags": ["wrapper", "memo", "performance"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/ParameterControl.jsx",
+      "type": "file",
+      "name": "ParameterControl.jsx",
+      "filePath": "web/classic/src/components/playground/ParameterControl.jsx",
+      "summary": "API 参数控制组件，提供 temperature、top_p、max_tokens、presence_penalty、frequency_penalty 等模型参数的开关和数值输入。",
+      "tags": ["component", "playground", "parameters", "model-config"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/ParameterControl.jsx:ParameterControl",
+      "type": "function",
+      "name": "ParameterControl",
+      "filePath": "web/classic/src/components/playground/ParameterControl.jsx",
+      "lineRange": [41, 301],
+      "summary": "模型参数控制器，管理 temperature、top_p、max_tokens、presence_penalty、frequency_penalty 等参数的启用/禁用和数值调节。",
+      "tags": ["component", "parameters", "model-config"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/SSEViewer.jsx",
+      "type": "file",
+      "name": "SSEViewer.jsx",
+      "filePath": "web/classic/src/components/playground/SSEViewer.jsx",
+      "summary": "SSE（Server-Sent Events）事件流查看器，解析 SSE 数据流并以 Collapse 面板展示每条事件，支持 JSON 格式化、内容预览和全部复制。",
+      "tags": ["component", "playground", "sse", "debug", "stream"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/SSEViewer.jsx:SSEViewer",
+      "type": "function",
+      "name": "SSEViewer",
+      "filePath": "web/classic/src/components/playground/SSEViewer.jsx",
+      "lineRange": [46, 312],
+      "summary": "SSE 事件流查看器，解析 data-only、event+data 等 SSE 格式，以折叠面板展示事件详情，支持单条和全部复制。",
+      "tags": ["component", "sse", "debug", "stream"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/SettingsPanel.jsx",
+      "type": "file",
+      "name": "SettingsPanel.jsx",
+      "filePath": "web/classic/src/components/playground/SettingsPanel.jsx",
+      "summary": "Playground 设置面板，配置模型选择、API 端点、自定义请求体模式、图片 URL、参数控制和配置管理（ConfigManager）。",
+      "tags": ["component", "playground", "settings", "config"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/SettingsPanel.jsx:SettingsPanel",
+      "type": "function",
+      "name": "SettingsPanel",
+      "filePath": "web/classic/src/components/playground/SettingsPanel.jsx",
+      "lineRange": [30, 243],
+      "summary": "Playground 设置面板，整合模型选择器、API 端点、请求模式切换、图片 URL 输入、参数控制和配置导入导出。",
+      "tags": ["component", "settings", "config"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/ThinkingContent.jsx",
+      "type": "file",
+      "name": "ThinkingContent.jsx",
+      "filePath": "web/classic/src/components/playground/ThinkingContent.jsx",
+      "summary": "思考内容展示组件，解析 <think> 标签中的模型思考过程，以可折叠面板展示，支持流式动画效果。",
+      "tags": ["component", "playground", "reasoning", "think-tag", "collapsible"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/ThinkingContent.jsx:ThinkingContent",
+      "type": "function",
+      "name": "ThinkingContent",
+      "filePath": "web/classic/src/components/playground/ThinkingContent.jsx",
+      "lineRange": [26, 178],
+      "summary": "模型推理过程展示组件，提取 <think> 标签内容，使用 MarkdownRenderer 渲染并在可折叠面板中展示，支持展开/折叠和流式更新。",
+      "tags": ["component", "reasoning", "think-tag"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/playground/configStorage.js",
+      "type": "file",
+      "name": "configStorage.js",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "summary": "Playground 配置持久化工具模块，提供 localStorage 读写、配置和消息的导入/导出（JSON 文件）、时间戳管理和缓存清理。",
+      "tags": ["utility", "storage", "config", "localStorage", "import-export"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:saveConfig",
+      "type": "function",
+      "name": "saveConfig",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [31, 41],
+      "summary": "将 playground 配置保存到 localStorage，附带时间戳。",
+      "tags": ["utility", "storage", "localStorage"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:saveMessages",
+      "type": "function",
+      "name": "saveMessages",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [47, 57],
+      "summary": "将聊天消息数组保存到 localStorage，附带时间戳。",
+      "tags": ["utility", "storage", "localStorage"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:loadConfig",
+      "type": "function",
+      "name": "loadConfig",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [63, 97],
+      "summary": "从 localStorage 加载已保存的 playground 配置，进行超时检查并返回解析后的配置对象。",
+      "tags": ["utility", "storage", "config"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:loadMessages",
+      "type": "function",
+      "name": "loadMessages",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [103, 115],
+      "summary": "从 localStorage 加载已保存的聊天消息数组。",
+      "tags": ["utility", "storage", "messages"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:clearConfig",
+      "type": "function",
+      "name": "clearConfig",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [120, 127],
+      "summary": "清除 localStorage 中的配置和消息数据。",
+      "tags": ["utility", "storage", "cleanup"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:clearMessages",
+      "type": "function",
+      "name": "clearMessages",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [132, 138],
+      "summary": "清除 localStorage 中的聊天消息数据。",
+      "tags": ["utility", "storage", "cleanup"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:hasStoredConfig",
+      "type": "function",
+      "name": "hasStoredConfig",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [144, 151],
+      "summary": "检查 localStorage 中是否存在已保存的 playground 配置。",
+      "tags": ["utility", "storage", "check"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:getConfigTimestamp",
+      "type": "function",
+      "name": "getConfigTimestamp",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [157, 168],
+      "summary": "获取已保存配置的时间戳，用于展示配置的保存时间。",
+      "tags": ["utility", "storage", "timestamp"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:exportConfig",
+      "type": "function",
+      "name": "exportConfig",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [175, 196],
+      "summary": "将当前配置和消息导出为 JSON 文件并触发浏览器下载，文件名包含时间戳。",
+      "tags": ["utility", "export", "json"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/playground/configStorage.js:importConfig",
+      "type": "function",
+      "name": "importConfig",
+      "filePath": "web/classic/src/components/playground/configStorage.js",
+      "lineRange": [203, 234],
+      "summary": "从用户选择的 JSON 文件导入配置和消息，解析后保存到 localStorage，返回 Promise。",
+      "tags": ["utility", "import", "json"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/ChannelSelectorModal.jsx",
+      "type": "file",
+      "name": "ChannelSelectorModal.jsx",
+      "filePath": "web/classic/src/components/settings/ChannelSelectorModal.jsx",
+      "summary": "渠道选择器弹窗组件，以表格展示渠道列表，支持按类型过滤、端点配置、状态展示和渠道选择操作。",
+      "tags": ["component", "settings", "channel", "modal", "table"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/ChatsSetting.jsx",
+      "type": "file",
+      "name": "ChatsSetting.jsx",
+      "filePath": "web/classic/src/components/settings/ChatsSetting.jsx",
+      "summary": "聊天设置组件，管理聊天相关选项（如侧边栏默认折叠），通过 API 获取和更新用户选项配置。",
+      "tags": ["component", "settings", "chat", "options"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/ChatsSetting.jsx:ChatsSetting",
+      "type": "function",
+      "name": "ChatsSetting",
+      "filePath": "web/classic/src/components/settings/ChatsSetting.jsx",
+      "lineRange": [25, 80],
+      "summary": "聊天偏好设置组件，管理 DefaultCollapseSidebar 等选项，通过 API 获取配置并渲染为开关按钮。",
+      "tags": ["component", "settings", "chat"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/CustomOAuthSetting.jsx",
+      "type": "file",
+      "name": "CustomOAuthSetting.jsx",
+      "filePath": "web/classic/src/components/settings/CustomOAuthSetting.jsx",
+      "summary": "自定义 OAuth 提供商设置组件，支持预设模板（GitHub、GitLab、Google 等）、OIDC 自动发现、访问策略模板、表单管理和 CRUD 操作。",
+      "tags": ["component", "settings", "oauth", "oidc", "authentication"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/CustomOAuthSetting.jsx:CustomOAuthSetting",
+      "type": "function",
+      "name": "CustomOAuthSetting",
+      "filePath": "web/classic/src/components/settings/CustomOAuthSetting.jsx",
+      "lineRange": [192, 1051],
+      "summary": "OAuth 提供商管理组件，支持增删改查、OIDC 发现自动填充、access_policy 模板、denied 模板、表单验证和高级配置折叠面板。",
+      "tags": ["component", "oauth", "oidc", "authentication"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/playground/ConfigManager.jsx",
+      "target": "file:web/classic/src/components/playground/configStorage.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/CustomInputRender.jsx",
+      "target": "file:web/classic/src/contexts/PlaygroundContext.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/DebugPanel.jsx",
+      "target": "file:web/classic/src/components/playground/CodeViewer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/DebugPanel.jsx",
+      "target": "file:web/classic/src/components/playground/SSEViewer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/MessageContent.jsx",
+      "target": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/MessageContent.jsx",
+      "target": "file:web/classic/src/components/playground/ThinkingContent.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/MessageContent.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "file:web/classic/src/components/playground/DebugPanel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "file:web/classic/src/components/playground/MessageActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "file:web/classic/src/components/playground/MessageContent.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "file:web/classic/src/components/playground/SettingsPanel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/SSEViewer.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/SettingsPanel.jsx",
+      "target": "file:web/classic/src/components/playground/ConfigManager.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/SettingsPanel.jsx",
+      "target": "file:web/classic/src/components/playground/CustomRequestEditor.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/SettingsPanel.jsx",
+      "target": "file:web/classic/src/components/playground/ImageUrlInput.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/SettingsPanel.jsx",
+      "target": "file:web/classic/src/components/playground/ParameterControl.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/SettingsPanel.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/ThinkingContent.jsx",
+      "target": "file:web/classic/src/components/common/markdown/MarkdownRenderer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ChannelSelectorModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ChatsSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ChatsSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Chat/SettingsChats.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/CustomOAuthSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/playground/ConfigManager.jsx",
+      "target": "function:web/classic/src/components/playground/ConfigManager.jsx:ConfigManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/CustomInputRender.jsx",
+      "target": "function:web/classic/src/components/playground/CustomInputRender.jsx:CustomInputRender",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/CustomRequestEditor.jsx",
+      "target": "function:web/classic/src/components/playground/CustomRequestEditor.jsx:CustomRequestEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/DebugPanel.jsx",
+      "target": "function:web/classic/src/components/playground/DebugPanel.jsx:DebugPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/FloatingButtons.jsx",
+      "target": "function:web/classic/src/components/playground/FloatingButtons.jsx:FloatingButtons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/ImageUrlInput.jsx",
+      "target": "function:web/classic/src/components/playground/ImageUrlInput.jsx:ImageUrlInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/MessageActions.jsx",
+      "target": "function:web/classic/src/components/playground/MessageActions.jsx:MessageActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/MessageContent.jsx",
+      "target": "function:web/classic/src/components/playground/MessageContent.jsx:MessageContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedMessageContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedMessageActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedSettingsPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedDebugPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/ParameterControl.jsx",
+      "target": "function:web/classic/src/components/playground/ParameterControl.jsx:ParameterControl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/SSEViewer.jsx",
+      "target": "function:web/classic/src/components/playground/SSEViewer.jsx:SSEViewer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/SettingsPanel.jsx",
+      "target": "function:web/classic/src/components/playground/SettingsPanel.jsx:SettingsPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/ThinkingContent.jsx",
+      "target": "function:web/classic/src/components/playground/ThinkingContent.jsx:ThinkingContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:saveConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:saveMessages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:loadConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:loadMessages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:clearConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:clearMessages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:hasStoredConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:getConfigTimestamp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:exportConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:importConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ChatsSetting.jsx",
+      "target": "function:web/classic/src/components/settings/ChatsSetting.jsx:ChatsSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/CustomOAuthSetting.jsx",
+      "target": "function:web/classic/src/components/settings/CustomOAuthSetting.jsx:CustomOAuthSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedMessageContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedMessageActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedSettingsPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/OptimizedComponents.js",
+      "target": "function:web/classic/src/components/playground/OptimizedComponents.js:OptimizedDebugPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:saveConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:saveMessages",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:loadConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:loadMessages",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:clearConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:clearMessages",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:hasStoredConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:getConfigTimestamp",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:exportConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/playground/configStorage.js",
+      "target": "function:web/classic/src/components/playground/configStorage.js:importConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Local Docker environment — full build with frontend included
+#
+# Usage:
+#   ./run.sh docker build   — build the image
+#   ./run.sh docker start   — start the container
+#   ./run.sh docker stop    — stop the container
+#
+# Stop:
+#   docker compose -f docker-compose.local.yml down
+#
+# Reset data:
+#   docker compose -f docker-compose.local.yml down -v
+#
+# Credentials are read from .env.local (SQL_DSN, REDIS_CONN_STRING):
+#   docker compose --env-file .env.local -f docker-compose.local.yml up -d
+
+services:
+  new-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: new-api:local
+    container_name: new-api-dev
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - dev_data:/data
+    environment:
+      - SQL_DSN=${SQL_DSN:?SQL_DSN not set, use --env-file .env.local}
+      - REDIS_CONN_STRING=${REDIS_CONN_STRING:?REDIS_CONN_STRING not set, use --env-file .env.local}
+      - TZ=Asia/Shanghai
+      - BATCH_UPDATE_ENABLED=true
+
+volumes:
+  dev_data:

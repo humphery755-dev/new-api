@@ -1,0 +1,1421 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "type": "file",
+      "name": "DynamicPricingBreakdown.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "summary": "动态定价分解详情组件，解析模型的计费表达式（支持分层定价和请求规则条件），展示价格分层明细、条件触发规则和 Token 换算提示，支持从 constants 读取计费变量标签。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx:formatConditionSummary",
+      "type": "function",
+      "name": "formatConditionSummary",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "lineRange": [
+        51,
+        63
+      ],
+      "summary": "格式化计费条件摘要为可读字符串的辅助函数（13 行）。",
+      "tags": [
+        "utility",
+        "formatting",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx:describeCondition",
+      "type": "function",
+      "name": "describeCondition",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "lineRange": [
+        66,
+        82
+      ],
+      "summary": "描述单个计费条件为可读文本的辅助函数（17 行）。",
+      "tags": [
+        "utility",
+        "formatting",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx:DynamicPricingBreakdown",
+      "type": "function",
+      "name": "DynamicPricingBreakdown",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "lineRange": [
+        89,
+        206
+      ],
+      "summary": "动态定价分解详情组件，解析计费表达式、展示价格分层和请求规则条件（118 行）。",
+      "tags": [
+        "dynamic-pricing",
+        "billing",
+        "detail-panel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "type": "file",
+      "name": "FilterModalContent.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "summary": "筛选弹窗内容组件，在模态框中整合所有定价过滤器：显示设置、端点类型、分组、配额类型、标签、供应商，利用 usePricingFilterCounts 获取各过滤器计数。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal",
+        "filter"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx:FilterModalContent",
+      "type": "function",
+      "name": "FilterModalContent",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "lineRange": [
+        29,
+        138
+      ],
+      "summary": "筛选弹窗内容组件，整合所有定价过滤器在模态框中（110 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalFooter.jsx",
+      "type": "file",
+      "name": "FilterModalFooter.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/FilterModalFooter.jsx",
+      "summary": "筛选弹窗底部按钮组件，提供取消和重置筛选两个操作按钮。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal",
+        "filter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/components/FilterModalFooter.jsx:FilterModalFooter",
+      "type": "function",
+      "name": "FilterModalFooter",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/FilterModalFooter.jsx",
+      "lineRange": [
+        23,
+        34
+      ],
+      "summary": "筛选弹窗底部按钮组件，提供取消和重置操作（12 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/modal/components/ModelBasicInfo.jsx",
+      "type": "file",
+      "name": "ModelBasicInfo.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/ModelBasicInfo.jsx",
+      "summary": "模型基本信息展示组件，显示模型描述、标签（支持字符串转彩色标签）、创建时间等基本信息。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/components/ModelBasicInfo.jsx:ModelBasicInfo",
+      "type": "function",
+      "name": "ModelBasicInfo",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/ModelBasicInfo.jsx",
+      "lineRange": [
+        27,
+        87
+      ],
+      "summary": "模型基本信息展示组件，显示描述、标签和创建时间（61 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/modal/components/ModelEndpoints.jsx",
+      "type": "file",
+      "name": "ModelEndpoints.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/ModelEndpoints.jsx",
+      "summary": "模型端点列表展示组件，渲染模型支持的 API 端点路径（支持代占位符替换），未设置时显示默认端点。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/components/ModelEndpoints.jsx:ModelEndpoints",
+      "type": "function",
+      "name": "ModelEndpoints",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/ModelEndpoints.jsx",
+      "lineRange": [
+        26,
+        80
+      ],
+      "summary": "模型端点列表展示组件，渲染支持的 API 端点路径（55 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/modal/components/ModelHeader.jsx",
+      "type": "file",
+      "name": "ModelHeader.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/ModelHeader.jsx",
+      "summary": "模型详情头部组件，展示模型名称、图标（LobeHub 图标或首字母回退）、复制名称按钮和供应商信息。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/components/ModelHeader.jsx:ModelHeader",
+      "type": "function",
+      "name": "ModelHeader",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/ModelHeader.jsx",
+      "lineRange": [
+        32,
+        94
+      ],
+      "summary": "模型详情头部组件，展示模型名称、图标和供应商信息（63 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/modal/components/ModelPricingTable.jsx",
+      "type": "file",
+      "name": "ModelPricingTable.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/ModelPricingTable.jsx",
+      "summary": "模型定价表格组件，按价格分组展示模型的定价详情，包含动态价格计算（calculateModelPrice）、分组启用判断和价格列配置，支持自动分组链展示。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "modal",
+        "pricing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/modal/components/ModelPricingTable.jsx:ModelPricingTable",
+      "type": "function",
+      "name": "ModelPricingTable",
+      "filePath": "web/classic/src/components/table/model-pricing/modal/components/ModelPricingTable.jsx",
+      "lineRange": [
+        27,
+        199
+      ],
+      "summary": "模型定价表格组件，按分组展示定价详情和动态价格计算（173 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardSkeleton.jsx",
+      "type": "file",
+      "name": "PricingCardSkeleton.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/view/card/PricingCardSkeleton.jsx",
+      "summary": "定价卡片骨架屏组件，在数据加载时展示模拟卡片布局的占位动画，模拟真实卡片的内容结构（头像、标题、标签、价格行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "pricing",
+        "skeleton"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/view/card/PricingCardSkeleton.jsx:PricingCardSkeleton",
+      "type": "function",
+      "name": "PricingCardSkeleton",
+      "filePath": "web/classic/src/components/table/model-pricing/view/card/PricingCardSkeleton.jsx",
+      "lineRange": [
+        23,
+        142
+      ],
+      "summary": "定价卡片骨架屏组件，在加载时展示模拟卡片布局的占位动画（120 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "type": "file",
+      "name": "PricingCardView.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "summary": "定价卡片视图组件，以卡片形式展示模型定价，支持行选择、模型图标展示、标签渲染、动态价格汇总、分页、移动端适配和骨架屏加载状态。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "pricing",
+        "data-display"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx:PricingCardView",
+      "type": "function",
+      "name": "PricingCardView",
+      "filePath": "web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "lineRange": [
+        57,
+        387
+      ],
+      "summary": "定价卡片视图组件，以卡片形式展示模型定价、支持行选择和分页（331 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx",
+      "type": "file",
+      "name": "PricingTable.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx",
+      "summary": "定价表格视图组件，使用 Ant Design Table 展示模型定价数据，支持排序、筛选、行点击打开详情、分页和自适应列配置。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "pricing",
+        "table"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx:PricingTable",
+      "type": "function",
+      "name": "PricingTable",
+      "filePath": "web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx",
+      "lineRange": [
+        28,
+        145
+      ],
+      "summary": "定价表格视图组件，使用 Ant Design Table 展示模型定价数据（118 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "type": "file",
+      "name": "PricingTableColumns.jsx",
+      "filePath": "web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "summary": "定价表格列配置模块，定义表格的列结构，包含模型名称、配额类型、标签、端点、供应商、倍率等列的渲染逻辑，支持缓存价格计算结果。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "pricing",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:renderQuotaType",
+      "type": "function",
+      "name": "renderQuotaType",
+      "filePath": "web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "lineRange": [
+        36,
+        53
+      ],
+      "summary": "渲染配额类型标签的辅助函数，将类型值映射为可读文本（18 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:renderVendor",
+      "type": "function",
+      "name": "renderVendor",
+      "filePath": "web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "lineRange": [
+        56,
+        67
+      ],
+      "summary": "渲染供应商名称和图标的辅助函数（12 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:renderTags",
+      "type": "function",
+      "name": "renderTags",
+      "filePath": "web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "lineRange": [
+        70,
+        87
+      ],
+      "summary": "渲染标签列表的辅助函数，解析逗号分隔的标签字符串为彩色标签（18 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:renderSupportedEndpoints",
+      "type": "function",
+      "name": "renderSupportedEndpoints",
+      "filePath": "web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "lineRange": [
+        89,
+        102
+      ],
+      "summary": "渲染支持端点列表的辅助函数，将端点文本映射为彩色标签（14 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:getPricingTableColumns",
+      "type": "function",
+      "name": "getPricingTableColumns",
+      "filePath": "web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "lineRange": [
+        104,
+        259
+      ],
+      "summary": "定价表格列定义工厂函数，生成包含模型名、配额类型、标签、端点等列的完整表格列配置（156 行）。",
+      "tags": [
+        "column-definition",
+        "factory-function",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "type": "file",
+      "name": "ModelsActions.jsx",
+      "filePath": "web/classic/src/components/table/models/ModelsActions.jsx",
+      "summary": "模型管理操作栏组件，提供批量操作（同步上游、删除、复制名称、添加到预填组、显示缺失模型）和单个模型操作（编辑、管理）按钮，管理多个模态框状态。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "model-management",
+        "actions"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsActions.jsx:ModelsActions",
+      "type": "function",
+      "name": "ModelsActions",
+      "filePath": "web/classic/src/components/table/models/ModelsActions.jsx",
+      "lineRange": [
+        31,
+        257
+      ],
+      "summary": "模型管理操作栏组件，提供批量同步、删除、复制、预填组管理等操作按钮（227 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "type": "file",
+      "name": "ModelsColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "summary": "模型表格列定义模块，定义模型管理表格的所有列结构（图标、名称、描述、供应商、分组、标签、端点、配额类型、绑定渠道、时间戳、操作），包含各列的渲染帮助函数。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "model-management",
+        "column-definition"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderVendorTag",
+      "type": "function",
+      "name": "renderVendorTag",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "lineRange": [
+        58,
+        70
+      ],
+      "summary": "渲染供应商标签的辅助函数，根据供应商ID显示图标和名称（13 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderGroups",
+      "type": "function",
+      "name": "renderGroups",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "lineRange": [
+        73,
+        83
+      ],
+      "summary": "渲染模型分组列表的辅助函数，以彩色标签展示分组信息（11 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderTags",
+      "type": "function",
+      "name": "renderTags",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "lineRange": [
+        86,
+        97
+      ],
+      "summary": "渲染标签列表的辅助函数，解析逗号分隔的标签字符串为彩色标签（12 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderEndpoints",
+      "type": "function",
+      "name": "renderEndpoints",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "lineRange": [
+        100,
+        132
+      ],
+      "summary": "渲染模型端点列表的辅助函数，解析 JSON 或数组格式的端点数据为彩色标签（33 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderQuotaTypes",
+      "type": "function",
+      "name": "renderQuotaTypes",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "lineRange": [
+        135,
+        162
+      ],
+      "summary": "渲染配额类型列表的辅助函数，将类型数组映射为可读文本标签（28 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderBoundChannels",
+      "type": "function",
+      "name": "renderBoundChannels",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "lineRange": [
+        165,
+        175
+      ],
+      "summary": "渲染绑定渠道列表的辅助函数，以彩色标签展示渠道信息（11 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderOperations",
+      "type": "function",
+      "name": "renderOperations",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "lineRange": [
+        178,
+        237
+      ],
+      "summary": "渲染操作按钮的辅助函数，生成编辑、启用/禁用、删除等操作链接（60 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderNameRule",
+      "type": "function",
+      "name": "renderNameRule",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "lineRange": [
+        240,
+        274
+      ],
+      "summary": "渲染名称规则的辅助函数，展示模型的名称匹配规则和匹配到的模型列表（35 行）。",
+      "tags": [
+        "render-helper",
+        "column-renderer",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:getModelsColumns",
+      "type": "function",
+      "name": "getModelsColumns",
+      "filePath": "web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "lineRange": [
+        276,
+        380
+      ],
+      "summary": "模型表格列定义工厂函数，生成完整的模型管理表格列配置（105 行）。",
+      "tags": [
+        "column-definition",
+        "factory-function",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/ModelsDescription.jsx",
+      "type": "file",
+      "name": "ModelsDescription.jsx",
+      "filePath": "web/classic/src/components/table/models/ModelsDescription.jsx",
+      "summary": "模型页面描述横幅组件，展示模型管理页面的标题和说明文字，包含紧凑模式切换按钮。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "model-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsDescription.jsx:ModelsDescription",
+      "type": "function",
+      "name": "ModelsDescription",
+      "filePath": "web/classic/src/components/table/models/ModelsDescription.jsx",
+      "lineRange": [
+        27,
+        42
+      ],
+      "summary": "模型页面描述横幅组件，展示标题和说明文字（16 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/ModelsFilters.jsx",
+      "type": "file",
+      "name": "ModelsFilters.jsx",
+      "filePath": "web/classic/src/components/table/models/ModelsFilters.jsx",
+      "summary": "模型筛选搜索表单组件，提供模型名称关键字搜索和标签筛选功能，搜索条件变化时自动触发查询。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "model-management",
+        "filter"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsFilters.jsx:ModelsFilters",
+      "type": "function",
+      "name": "ModelsFilters",
+      "filePath": "web/classic/src/components/table/models/ModelsFilters.jsx",
+      "lineRange": [
+        24,
+        104
+      ],
+      "summary": "模型筛选搜索表单组件，提供名称关键字和标签筛选功能（81 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/ModelsTable.jsx",
+      "type": "file",
+      "name": "ModelsTable.jsx",
+      "filePath": "web/classic/src/components/table/models/ModelsTable.jsx",
+      "summary": "模型数据表格组件，使用卡片样式表格展示模型列表数据，利用 getModelsColumns 生成列定义，支持刷新和行选择。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "model-management",
+        "table"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsTable.jsx:ModelsTable",
+      "type": "function",
+      "name": "ModelsTable",
+      "filePath": "web/classic/src/components/table/models/ModelsTable.jsx",
+      "lineRange": [
+        29,
+        106
+      ],
+      "summary": "模型数据表格组件，使用卡片样式展示模型列表（78 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/ModelsTabs.jsx",
+      "type": "file",
+      "name": "ModelsTabs.jsx",
+      "filePath": "web/classic/src/components/table/models/ModelsTabs.jsx",
+      "summary": "模型供应商标签页切换组件，按供应商以标签页形式组织模型列表，支持编辑/删除供应商、添加新供应商，切换标签时重新加载对应数据。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "classic-ui",
+        "model-management",
+        "tabs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/ModelsTabs.jsx:ModelsTabs",
+      "type": "function",
+      "name": "ModelsTabs",
+      "filePath": "web/classic/src/components/table/models/ModelsTabs.jsx",
+      "lineRange": [
+        26,
+        176
+      ],
+      "summary": "模型供应商标签页组件，按供应商以标签页形式组织模型列表（151 行）。",
+      "tags": [
+        "react-component",
+        "frontend",
+        "ui"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx:formatConditionSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx:describeCondition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx:DynamicPricingBreakdown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx:DynamicPricingBreakdown",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx:FilterModalContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingDisplaySettings.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingTags.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalFooter.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/FilterModalFooter.jsx:FilterModalFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/ModelBasicInfo.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/ModelBasicInfo.jsx:ModelBasicInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/ModelBasicInfo.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/ModelEndpoints.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/ModelEndpoints.jsx:ModelEndpoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/ModelHeader.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/ModelHeader.jsx:ModelHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/ModelHeader.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/ModelPricingTable.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/modal/components/ModelPricingTable.jsx:ModelPricingTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/ModelPricingTable.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardSkeleton.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/view/card/PricingCardSkeleton.jsx:PricingCardSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx:PricingCardView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "target": "file:web/classic/src/components/common/ui/RenderUtils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardSkeleton.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx:PricingTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:renderQuotaType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:renderVendor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:renderTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:renderSupportedEndpoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:getPricingTableColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "target": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:getPricingTableColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "target": "file:web/classic/src/components/common/ui/RenderUtils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsActions.jsx:ModelsActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "target": "file:web/classic/src/components/table/models/components/SelectionNotification.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "target": "file:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "target": "file:web/classic/src/components/table/models/modals/MissingModelsModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "target": "file:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "target": "file:web/classic/src/components/table/models/modals/SyncWizardModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "target": "file:web/classic/src/components/table/models/modals/UpstreamConflictModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderVendorTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderGroups",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderEndpoints",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderQuotaTypes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderBoundChannels",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderOperations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:renderNameRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:getModelsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:getModelsColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "file:web/classic/src/components/common/ui/RenderUtils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsDescription.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsDescription.jsx:ModelsDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsDescription.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsFilters.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsFilters.jsx:ModelsFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsTable.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsTable.jsx:ModelsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsTable.jsx",
+      "target": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsTabs.jsx",
+      "target": "function:web/classic/src/components/table/models/ModelsTabs.jsx:ModelsTabs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsTabs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx:DynamicPricingBreakdown",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:splitBillingExprAndRequestRules",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/modal/components/DynamicPricingBreakdown.jsx:DynamicPricingBreakdown",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:tryParseRequestRuleExpr",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx:PricingCardView",
+      "target": "function:web/classic/src/components/common/ui/RenderUtils.jsx:renderLimitedItems",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx:PricingCardView",
+      "target": "function:web/classic/src/components/common/ui/RenderUtils.jsx:renderDescription",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx:PricingCardView",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx:PricingCardView",
+      "target": "function:web/classic/src/hooks/common/useMinimumLoadingTime.js:useMinimumLoadingTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:getPricingTableColumns",
+      "target": "function:web/classic/src/components/common/ui/RenderUtils.jsx:renderLimitedItems",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:getPricingTableColumns",
+      "target": "function:web/classic/src/components/common/ui/RenderUtils.jsx:renderDescription",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx:getPricingTableColumns",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:getModelsColumns",
+      "target": "function:web/classic/src/components/common/ui/RenderUtils.jsx:renderLimitedItems",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/models/ModelsColumnDefs.jsx:getModelsColumns",
+      "target": "function:web/classic/src/components/common/ui/RenderUtils.jsx:renderDescription",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx:FilterModalContent",
+      "target": "function:web/classic/src/hooks/model-pricing/usePricingFilterCounts.js:usePricingFilterCounts",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingDisplaySettings.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingEndpointTypes.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingGroups.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingQuotaTypes.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingTags.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/modal/components/FilterModalContent.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/filter/PricingVendors.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardView.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/view/card/PricingCardSkeleton.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/model-pricing/view/table/PricingTable.jsx",
+      "target": "file:web/classic/src/components/table/model-pricing/view/table/PricingTableColumns.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/ModelsTable.jsx",
+      "target": "file:web/classic/src/components/table/models/ModelsColumnDefs.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

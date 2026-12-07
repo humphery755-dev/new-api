@@ -1,0 +1,868 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/helpers/secureApiCall.js",
+      "type": "file",
+      "name": "secureApiCall.js",
+      "filePath": "web/classic/src/helpers/secureApiCall.js",
+      "summary": "安全验证 API 调用辅助，检测 API 错误是否需要二次验证（如通行密钥），并从错误响应中提取验证信息。",
+      "tags": [
+        "utility",
+        "security",
+        "verification",
+        "api"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/helpers/subscriptionFormat.js",
+      "type": "file",
+      "name": "subscriptionFormat.js",
+      "filePath": "web/classic/src/helpers/subscriptionFormat.js",
+      "summary": "订阅周期格式化工具，将订阅计划的周期和重置频率转换为人类可读的中文描述。",
+      "tags": [
+        "utility",
+        "subscription",
+        "formatting",
+        "i18n"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/helpers/token.js",
+      "type": "file",
+      "name": "token.js",
+      "filePath": "web/classic/src/helpers/token.js",
+      "summary": "令牌/密钥管理工具，支持获取单个/批量令牌、解析与编码渠道连接字符串（Clipboard 导入导出格式）及获取服务器地址。",
+      "tags": [
+        "utility",
+        "token",
+        "channel",
+        "connection-string"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/helpers/utils.jsx",
+      "type": "file",
+      "name": "utils.jsx",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "summary": "通用工具函数集（前端第二大文件），涵盖 Toast 通知、时间格式化、对象比较、消息处理（Think Tag 解析/消息构建）、模型价格计算、定价筛选与分页等核心功能。",
+      "tags": [
+        "utility",
+        "toast",
+        "time",
+        "message",
+        "pricing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/hooks/channels/upstreamUpdateUtils.js",
+      "type": "file",
+      "name": "upstreamUpdateUtils.js",
+      "filePath": "web/classic/src/hooks/channels/upstreamUpdateUtils.js",
+      "summary": "渠道上游更新工具函数，提供上游模型列表标准化和上游更新元数据解析功能。",
+      "tags": [
+        "utility",
+        "channel",
+        "upstream",
+        "model-list"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/secureApiCall.js:isVerificationRequiredError",
+      "type": "function",
+      "name": "isVerificationRequiredError",
+      "filePath": "web/classic/src/helpers/secureApiCall.js",
+      "lineRange": [
+        30,
+        47
+      ],
+      "summary": "检测 API 错误响应是否要求进行安全二次验证（如 Passkey 验证）。",
+      "tags": [
+        "utility",
+        "security",
+        "verification",
+        "error-handling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionDuration",
+      "type": "function",
+      "name": "formatSubscriptionDuration",
+      "filePath": "web/classic/src/helpers/subscriptionFormat.js",
+      "lineRange": [
+        1,
+        18
+      ],
+      "summary": "将订阅计划的周期信息（如 monthly/quarterly/yearly）格式化为中文描述。",
+      "tags": [
+        "utility",
+        "subscription",
+        "formatting",
+        "i18n"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionResetPeriod",
+      "type": "function",
+      "name": "formatSubscriptionResetPeriod",
+      "filePath": "web/classic/src/helpers/subscriptionFormat.js",
+      "lineRange": [
+        20,
+        34
+      ],
+      "summary": "将订阅配额重置周期格式化为中文描述（如每月/每季度/每年重置）。",
+      "tags": [
+        "utility",
+        "subscription",
+        "formatting",
+        "i18n"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/token.js:fetchTokenKeys",
+      "type": "function",
+      "name": "fetchTokenKeys",
+      "filePath": "web/classic/src/helpers/token.js",
+      "lineRange": [
+        54,
+        72
+      ],
+      "summary": "获取当前用户的所有令牌/API Key 列表，用于密钥管理页面。",
+      "tags": [
+        "utility",
+        "token",
+        "api",
+        "key-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/token.js:getServerAddress",
+      "type": "function",
+      "name": "getServerAddress",
+      "filePath": "web/classic/src/helpers/token.js",
+      "lineRange": [
+        78,
+        96
+      ],
+      "summary": "获取并格式化 API 服务器地址，处理协议和端口拼接。",
+      "tags": [
+        "utility",
+        "token",
+        "server",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/token.js:parseChannelConnectionString",
+      "type": "function",
+      "name": "parseChannelConnectionString",
+      "filePath": "web/classic/src/helpers/token.js",
+      "lineRange": [
+        117,
+        134
+      ],
+      "summary": "解析渠道连接字符串（Base64 编码），提取密钥和服务器地址用于剪贴板导入。",
+      "tags": [
+        "utility",
+        "token",
+        "channel",
+        "parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:copy",
+      "type": "function",
+      "name": "copy",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        72,
+        95
+      ],
+      "summary": "复制文本到系统剪贴板，支持多种浏览器和降级方案。",
+      "tags": [
+        "utility",
+        "clipboard",
+        "copy"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:showError",
+      "type": "function",
+      "name": "showError",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        122,
+        151
+      ],
+      "summary": "显示错误 Toast 通知，支持详细信息折叠展开和复制功能。",
+      "tags": [
+        "utility",
+        "toast",
+        "error",
+        "notification"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:timestamp2string",
+      "type": "function",
+      "name": "timestamp2string",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        192,
+        218
+      ],
+      "summary": "将 Unix 时间戳格式化为中文日期时间字符串（精确到分钟）。",
+      "tags": [
+        "utility",
+        "time",
+        "formatting",
+        "timestamp"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:timestamp2string1",
+      "type": "function",
+      "name": "timestamp2string1",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        220,
+        261
+      ],
+      "summary": "将 Unix 时间戳格式化为中文日期时间字符串（精确到秒，含时区信息）。",
+      "tags": [
+        "utility",
+        "time",
+        "formatting",
+        "timestamp"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:compareObjects",
+      "type": "function",
+      "name": "compareObjects",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        314,
+        331
+      ],
+      "summary": "深度比较两个对象的差异，返回变更字段集合，用于表单脏检测。",
+      "tags": [
+        "utility",
+        "comparison",
+        "object"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:processThinkTags",
+      "type": "function",
+      "name": "processThinkTags",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        351,
+        383
+      ],
+      "summary": "处理 AI 回复中的思考标签（<thinking>/<think>等），提取并格式化思考内容。",
+      "tags": [
+        "utility",
+        "message",
+        "think-tag",
+        "parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:processIncompleteThinkTags",
+      "type": "function",
+      "name": "processIncompleteThinkTags",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        386,
+        410
+      ],
+      "summary": "处理流式回复中未闭合的思考标签，防止渲染异常。",
+      "tags": [
+        "utility",
+        "message",
+        "think-tag",
+        "streaming"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:buildMessageContent",
+      "type": "function",
+      "name": "buildMessageContent",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        413,
+        435
+      ],
+      "summary": "构建统一的消息内容结构，支持文本、图片和多模态内容。",
+      "tags": [
+        "utility",
+        "message",
+        "construction"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:getLastUserMessage",
+      "type": "function",
+      "name": "getLastUserMessage",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        481,
+        490
+      ],
+      "summary": "从消息列表中获取最后一条用户消息，用于上下文提取。",
+      "tags": [
+        "utility",
+        "message",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:getLastAssistantMessage",
+      "type": "function",
+      "name": "getLastAssistantMessage",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        493,
+        502
+      ],
+      "summary": "从消息列表中获取最后一条助手消息，用于对话历史管理。",
+      "tags": [
+        "utility",
+        "message",
+        "query"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:getRelativeTime",
+      "type": "function",
+      "name": "getRelativeTime",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        505,
+        547
+      ],
+      "summary": "将时间戳转换为相对时间描述（如 3分钟前、2小时前、昨天等）。",
+      "tags": [
+        "utility",
+        "time",
+        "relative",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:calculateModelPrice",
+      "type": "function",
+      "name": "calculateModelPrice",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        611,
+        772
+      ],
+      "summary": "核心模型价格计算函数，根据计费表达式、模型倍率和 token 数量计算最终价格。",
+      "tags": [
+        "utility",
+        "pricing",
+        "calculation",
+        "billing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:getModelPriceItems",
+      "type": "function",
+      "name": "getModelPriceItems",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        774,
+        897
+      ],
+      "summary": "获取并格式化模型价格明细列表，包含各计费维度的单价和总计。",
+      "tags": [
+        "utility",
+        "pricing",
+        "model-price",
+        "billing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:formatDynamicPriceSummary",
+      "type": "function",
+      "name": "formatDynamicPriceSummary",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        900,
+        989
+      ],
+      "summary": "格式化动态计费表达式摘要，将复杂的表达式转换为人类可读的价格描述。",
+      "tags": [
+        "utility",
+        "pricing",
+        "dynamic",
+        "billing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:formatPriceInfo",
+      "type": "function",
+      "name": "formatPriceInfo",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        992,
+        1004
+      ],
+      "summary": "格式化价格信息为简洁展示文本，包含倍率和最终价格。",
+      "tags": [
+        "utility",
+        "pricing",
+        "formatting",
+        "billing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:createCardProPagination",
+      "type": "function",
+      "name": "createCardProPagination",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        1009,
+        1053
+      ],
+      "summary": "创建卡片式分页组件配置，用于模型定价页面的卡片视图分页。",
+      "tags": [
+        "utility",
+        "pagination",
+        "pricing",
+        "ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/helpers/utils.jsx:resetPricingFilters",
+      "type": "function",
+      "name": "resetPricingFilters",
+      "filePath": "web/classic/src/helpers/utils.jsx",
+      "lineRange": [
+        1072,
+        1098
+      ],
+      "summary": "重置所有定价筛选器（供应商、类型、搜索等）到默认状态。",
+      "tags": [
+        "utility",
+        "pricing",
+        "filter",
+        "reset"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/hooks/channels/upstreamUpdateUtils.js:parseUpstreamUpdateMeta",
+      "type": "function",
+      "name": "parseUpstreamUpdateMeta",
+      "filePath": "web/classic/src/hooks/channels/upstreamUpdateUtils.js",
+      "lineRange": [
+        27,
+        56
+      ],
+      "summary": "解析渠道上游更新的元数据，提取新增/移除模型列表和配置变更信息。",
+      "tags": [
+        "utility",
+        "channel",
+        "upstream",
+        "parsing"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/helpers/token.js",
+      "target": "file:web/classic/src/helpers/api.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "file:web/classic/src/constants/playground.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/helpers/secureApiCall.js",
+      "target": "function:web/classic/src/helpers/secureApiCall.js:isVerificationRequiredError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/subscriptionFormat.js",
+      "target": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionDuration",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/subscriptionFormat.js",
+      "target": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionResetPeriod",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/token.js",
+      "target": "function:web/classic/src/helpers/token.js:fetchTokenKeys",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/token.js",
+      "target": "function:web/classic/src/helpers/token.js:getServerAddress",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/token.js",
+      "target": "function:web/classic/src/helpers/token.js:parseChannelConnectionString",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:copy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:showError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:compareObjects",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:processThinkTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:processIncompleteThinkTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:buildMessageContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:getLastUserMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:getLastAssistantMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:getRelativeTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:calculateModelPrice",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:getModelPriceItems",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:formatDynamicPriceSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:formatPriceInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:createCardProPagination",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:resetPricingFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/upstreamUpdateUtils.js",
+      "target": "function:web/classic/src/hooks/channels/upstreamUpdateUtils.js:parseUpstreamUpdateMeta",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/helpers/secureApiCall.js",
+      "target": "function:web/classic/src/helpers/secureApiCall.js:isVerificationRequiredError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/subscriptionFormat.js",
+      "target": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionDuration",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/subscriptionFormat.js",
+      "target": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionResetPeriod",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/token.js",
+      "target": "function:web/classic/src/helpers/token.js:fetchTokenKeys",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/token.js",
+      "target": "function:web/classic/src/helpers/token.js:getServerAddress",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/token.js",
+      "target": "function:web/classic/src/helpers/token.js:parseChannelConnectionString",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:copy",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:showError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:timestamp2string1",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:compareObjects",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:processThinkTags",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:processIncompleteThinkTags",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:buildMessageContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:getLastUserMessage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:getLastAssistantMessage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:getRelativeTime",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:calculateModelPrice",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:getModelPriceItems",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:formatDynamicPriceSummary",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:formatPriceInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:createCardProPagination",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/helpers/utils.jsx",
+      "target": "function:web/classic/src/helpers/utils.jsx:resetPricingFilters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/hooks/channels/upstreamUpdateUtils.js",
+      "target": "function:web/classic/src/hooks/channels/upstreamUpdateUtils.js:parseUpstreamUpdateMeta",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

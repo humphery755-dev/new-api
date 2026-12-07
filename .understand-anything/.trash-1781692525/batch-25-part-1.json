@@ -1,0 +1,401 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-capabilities.tsx",
+      "type": "file",
+      "name": "model-details-capabilities.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-capabilities.tsx",
+      "summary": "展示 AI 模型能力（如 Function Calling、Vision、Structured Output 等）的详细信息组件，按预定义顺序排列并以彩色标签形式呈现。",
+      "tags": ["component", "ui", "model-details", "capabilities", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "type": "file",
+      "name": "model-details-charts.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-charts.tsx",
+      "summary": "提供模型性能趋势图表的组件集合，包含延迟趋势折线图、可用性趋势图和吞吐量柱状图，使用 ECharts 实现数据可视化。",
+      "tags": ["component", "charts", "data-visualization", "performance", "pricing"],
+      "complexity": "complex",
+      "languageNotes": "使用 ECharts 进行数据可视化，支持动态主题切换和圆角半径适配。"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "type": "file",
+      "name": "model-details-modalities.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "summary": "展示 AI 模型输入/输出模态（文本、图像、音频、视频等）的矩阵视图和图标列表组件，支持双向能力映射。",
+      "tags": ["component", "ui", "model-details", "modalities", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-performance.tsx",
+      "type": "file",
+      "name": "model-details-performance.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-performance.tsx",
+      "summary": "展示 AI 模型性能指标详情页，包含吞吐量、延迟、可用性等核心指标卡片和分组性能数据表格。",
+      "tags": ["component", "performance", "metrics", "model-details", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "type": "file",
+      "name": "model-details-quick-stats.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-quick-stats.tsx",
+      "summary": "展示 AI 模型的快速统计概览卡片，包括上下文窗口大小、最大输出 token 数、知识截止日期和发布日期等关键参数。",
+      "tags": ["component", "ui", "model-details", "stats", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "type": "file",
+      "name": "model-details-uptime-sparkline.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-uptime-sparkline.tsx",
+      "summary": "提供 AI 模型可用性的迷你趋势图（Sparkline）组件，以简洁的柱状图形式展示多日可用率变化。",
+      "tags": ["component", "uptime", "sparkline", "data-visualization", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details.tsx",
+      "type": "file",
+      "name": "model-details.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details.tsx",
+      "summary": "AI 模型详情页的核心组件，整合价格信息、性能指标、模态支持、能力列表和快速统计等所有子模块，支持抽屉式和全页面两种展示模式。",
+      "tags": ["component", "entry-point", "model-details", "pricing", "api-handler"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-capabilities.tsx:orderCapabilities",
+      "type": "function",
+      "name": "orderCapabilities",
+      "filePath": "web/default/src/features/pricing/components/model-details-capabilities.tsx",
+      "lineRange": [128, 135],
+      "summary": "按预定义优先级顺序对模型能力列表进行排序，确保已知能力排在前面。",
+      "tags": ["utility", "sorting", "capabilities"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-capabilities.tsx:ModelDetailsCapabilities",
+      "type": "function",
+      "name": "ModelDetailsCapabilities",
+      "filePath": "web/default/src/features/pricing/components/model-details-capabilities.tsx",
+      "lineRange": [137, 181],
+      "summary": "React 组件，以彩色标签列表形式展示 AI 模型的能力集合，按优先级排序并显示能力数量概览。",
+      "tags": ["component", "react", "capabilities", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-charts.tsx:formatHourLabel",
+      "type": "function",
+      "name": "formatHourLabel",
+      "filePath": "web/default/src/features/pricing/components/model-details-charts.tsx",
+      "lineRange": [29, 33],
+      "summary": "将 ISO 时间字符串格式化为小时标签（HH:00），用于图表 X 轴。",
+      "tags": ["utility", "formatting", "charts"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-charts.tsx:formatDayLabel",
+      "type": "function",
+      "name": "formatDayLabel",
+      "filePath": "web/default/src/features/pricing/components/model-details-charts.tsx",
+      "lineRange": [35, 48],
+      "summary": "将日期字符串转换为本地化的日期标签（月-日 或 周几 格式），用于图表 X 轴。",
+      "tags": ["utility", "formatting", "charts", "i18n"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-charts.tsx:getChartThemeTokens",
+      "type": "function",
+      "name": "getChartThemeTokens",
+      "filePath": "web/default/src/features/pricing/components/model-details-charts.tsx",
+      "lineRange": [50, 61],
+      "summary": "从主题配置中提取 ECharts 可用的颜色 token，包括文字颜色、分割线颜色和强调色。",
+      "tags": ["utility", "charts", "theme", "echarts"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-charts.tsx:LatencyTrendChart",
+      "type": "function",
+      "name": "LatencyTrendChart",
+      "filePath": "web/default/src/features/pricing/components/model-details-charts.tsx",
+      "lineRange": [67, 159],
+      "summary": "React 组件，使用 ECharts 渲染 AI 模型的延迟趋势折线图，支持多系列数据对比和空状态提示。",
+      "tags": ["component", "react", "charts", "latency", "echarts"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-charts.tsx:UptimeTrendChart",
+      "type": "function",
+      "name": "UptimeTrendChart",
+      "filePath": "web/default/src/features/pricing/components/model-details-charts.tsx",
+      "lineRange": [165, 278],
+      "summary": "React 组件，使用 ECharts 渲染 AI 模型的可用性趋势面积图，支持日/小时粒度切换和状态指示。",
+      "tags": ["component", "react", "charts", "uptime", "echarts"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-charts.tsx:ThroughputBarChart",
+      "type": "function",
+      "name": "ThroughputBarChart",
+      "filePath": "web/default/src/features/pricing/components/model-details-charts.tsx",
+      "lineRange": [284, 371],
+      "summary": "React 组件，使用 ECharts 渲染 AI 模型的吞吐量柱状图，支持自定义圆角、分组视图和空状态处理。",
+      "tags": ["component", "react", "charts", "throughput", "echarts"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-modalities.tsx:ModalityIcons",
+      "type": "function",
+      "name": "ModalityIcons",
+      "filePath": "web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "lineRange": [52, 85],
+      "summary": "React 组件，以图标列表形式展示模型支持的输入/输出模态类型，带有视觉提示和 tooltip。",
+      "tags": ["component", "react", "modalities", "icons"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-modalities.tsx:ModalitiesMatrix",
+      "type": "function",
+      "name": "ModalitiesMatrix",
+      "filePath": "web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "lineRange": [91, 160],
+      "summary": "React 组件，以矩阵表格形式展示模型的输入/输出模态双向映射关系，支持自动识别和排序。",
+      "tags": ["component", "react", "modalities", "matrix"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-capabilities.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-capabilities.tsx:orderCapabilities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-capabilities.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-capabilities.tsx:ModelDetailsCapabilities",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-capabilities.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-capabilities.tsx:ModelDetailsCapabilities",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-capabilities.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-capabilities.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:formatHourLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:formatDayLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:getChartThemeTokens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:LatencyTrendChart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:LatencyTrendChart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:UptimeTrendChart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:UptimeTrendChart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:ThroughputBarChart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:ThroughputBarChart",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "file:web/default/src/context/theme-customization-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "file:web/default/src/lib/theme-radius.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "file:web/default/src/lib/use-chart-theme.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-charts.tsx",
+      "target": "file:web/default/src/lib/vchart.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-charts.tsx:LatencyTrendChart",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:getChartThemeTokens",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-charts.tsx:LatencyTrendChart",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:formatHourLabel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-charts.tsx:UptimeTrendChart",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:getChartThemeTokens",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-charts.tsx:UptimeTrendChart",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:formatDayLabel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-charts.tsx:ThroughputBarChart",
+      "target": "function:web/default/src/features/pricing/components/model-details-charts.tsx:getChartThemeTokens",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-modalities.tsx:ModalityIcons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-modalities.tsx:ModalityIcons",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-modalities.tsx:ModalitiesMatrix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-modalities.tsx:ModalitiesMatrix",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-modalities.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

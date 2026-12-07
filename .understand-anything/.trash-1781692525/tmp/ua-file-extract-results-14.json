@@ -1,0 +1,4509 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 35,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "web/default/src/components/data-table/core/data-table-header.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 73,
+      "nonEmptyLines": 66,
+      "functions": [
+        {
+          "name": "DataTableHeader",
+          "startLine": 32,
+          "endLine": 57,
+          "params": [
+            "{\n  table,\n  applyHeaderSize,\n  className,\n  rowClassName,\n  getColumnClassName,\n}"
+          ]
+        },
+        {
+          "name": "renderHeaderContent",
+          "startLine": 59,
+          "endLine": 73,
+          "params": [
+            "header"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataTableHeader",
+          "line": 32,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataTableHeader",
+          "callee": "table.getHeaderGroups().map",
+          "lineNumber": 41
+        },
+        {
+          "caller": "DataTableHeader",
+          "callee": "table.getHeaderGroups",
+          "lineNumber": 41
+        },
+        {
+          "caller": "DataTableHeader",
+          "callee": "headerGroup.headers.map",
+          "lineNumber": 43
+        },
+        {
+          "caller": "DataTableHeader",
+          "callee": "getColumnClassName",
+          "lineNumber": 47
+        },
+        {
+          "caller": "DataTableHeader",
+          "callee": "header.getSize",
+          "lineNumber": 48
+        },
+        {
+          "caller": "DataTableHeader",
+          "callee": "renderHeaderContent",
+          "lineNumber": 50
+        },
+        {
+          "caller": "renderHeaderContent",
+          "callee": "flexRender",
+          "lineNumber": 72
+        },
+        {
+          "caller": "renderHeaderContent",
+          "callee": "header.getContext",
+          "lineNumber": 72
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/core/data-table-row.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 63,
+      "nonEmptyLines": 56,
+      "functions": [
+        {
+          "name": "DataTableRowInner",
+          "startLine": 30,
+          "endLine": 52,
+          "params": [
+            "{\n  row,\n  className,\n  getColumnClassName,\n  ...rowProps\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataTableRow",
+          "line": 54,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataTableRowInner",
+          "callee": "row.getIsSelected",
+          "lineNumber": 38
+        },
+        {
+          "caller": "DataTableRowInner",
+          "callee": "row.getVisibleCells().map",
+          "lineNumber": 42
+        },
+        {
+          "caller": "DataTableRowInner",
+          "callee": "row.getVisibleCells",
+          "lineNumber": 42
+        },
+        {
+          "caller": "DataTableRowInner",
+          "callee": "getColumnClassName",
+          "lineNumber": 45
+        },
+        {
+          "caller": "DataTableRowInner",
+          "callee": "flexRender",
+          "lineNumber": 47
+        },
+        {
+          "caller": "DataTableRowInner",
+          "callee": "cell.getContext",
+          "lineNumber": 47
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/core/data-table-view.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 325,
+      "nonEmptyLines": 295,
+      "functions": [
+        {
+          "name": "DataTableView",
+          "startLine": 47,
+          "endLine": 84,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "UnifiedTableView",
+          "startLine": 86,
+          "endLine": 114,
+          "params": [
+            "{\n  props,\n  rows,\n  colSpan,\n  getColumnClassName,\n}"
+          ]
+        },
+        {
+          "name": "SplitHeaderTableView",
+          "startLine": 116,
+          "endLine": 166,
+          "params": [
+            "{\n  props,\n  rows,\n  colSpan,\n  getColumnClassName,\n}"
+          ]
+        },
+        {
+          "name": "useResolvedColumnClassName",
+          "startLine": 168,
+          "endLine": 188,
+          "params": [
+            "table",
+            "getColumnClassName",
+            "pinnedColumns"
+          ]
+        },
+        {
+          "name": "getMetaPinnedColumns",
+          "startLine": 190,
+          "endLine": 199,
+          "params": [
+            "table"
+          ]
+        },
+        {
+          "name": "mergePinnedColumns",
+          "startLine": 201,
+          "endLine": 223,
+          "params": [
+            "explicitPinnedColumns",
+            "metaPinnedColumns"
+          ]
+        },
+        {
+          "name": "getTableSizing",
+          "startLine": 225,
+          "endLine": 241,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "renderTableBody",
+          "startLine": 243,
+          "endLine": 254,
+          "params": [
+            "props",
+            "rows",
+            "colSpan",
+            "getColumnClassName"
+          ]
+        },
+        {
+          "name": "renderTableBodyContent",
+          "startLine": 256,
+          "endLine": 284,
+          "params": [
+            "props",
+            "rows",
+            "colSpan",
+            "getColumnClassName"
+          ]
+        },
+        {
+          "name": "renderEmptyState",
+          "startLine": 286,
+          "endLine": 310,
+          "params": [
+            "props",
+            "colSpan"
+          ]
+        },
+        {
+          "name": "renderDefaultRow",
+          "startLine": 312,
+          "endLine": 325,
+          "params": [
+            "props",
+            "row",
+            "getColumnClassName"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataTableColumnClassName",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "DataTablePinnedColumn",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableRenderRowHelpers",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableViewProps",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableRow",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableView",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataTableView",
+          "callee": "props.table.getRowModel",
+          "lineNumber": 48
+        },
+        {
+          "caller": "DataTableView",
+          "callee": "React.useMemo",
+          "lineNumber": 49
+        },
+        {
+          "caller": "DataTableView",
+          "callee": "props.table.getVisibleLeafColumns",
+          "lineNumber": 50
+        },
+        {
+          "caller": "DataTableView",
+          "callee": "useResolvedColumnClassName",
+          "lineNumber": 53
+        },
+        {
+          "caller": "DataTableView",
+          "callee": "cn",
+          "lineNumber": 61
+        },
+        {
+          "caller": "UnifiedTableView",
+          "callee": "getTableSizing",
+          "lineNumber": 97
+        },
+        {
+          "caller": "UnifiedTableView",
+          "callee": "renderTableBody",
+          "lineNumber": 110
+        },
+        {
+          "caller": "SplitHeaderTableView",
+          "callee": "getTableSizing",
+          "lineNumber": 127
+        },
+        {
+          "caller": "SplitHeaderTableView",
+          "callee": "cn",
+          "lineNumber": 131
+        },
+        {
+          "caller": "SplitHeaderTableView",
+          "callee": "cn",
+          "lineNumber": 137
+        },
+        {
+          "caller": "SplitHeaderTableView",
+          "callee": "cn",
+          "lineNumber": 147
+        },
+        {
+          "caller": "SplitHeaderTableView",
+          "callee": "cn",
+          "lineNumber": 157
+        },
+        {
+          "caller": "SplitHeaderTableView",
+          "callee": "renderTableBody",
+          "lineNumber": 161
+        },
+        {
+          "caller": "useResolvedColumnClassName",
+          "callee": "React.useMemo",
+          "lineNumber": 173
+        },
+        {
+          "caller": "useResolvedColumnClassName",
+          "callee": "getMetaPinnedColumns",
+          "lineNumber": 174
+        },
+        {
+          "caller": "useResolvedColumnClassName",
+          "callee": "mergePinnedColumns",
+          "lineNumber": 175
+        },
+        {
+          "caller": "useResolvedColumnClassName",
+          "callee": "React.useMemo",
+          "lineNumber": 178
+        },
+        {
+          "caller": "useResolvedColumnClassName",
+          "callee": "getPinnedColumnMap",
+          "lineNumber": 179
+        },
+        {
+          "caller": "useResolvedColumnClassName",
+          "callee": "React.useMemo",
+          "lineNumber": 183
+        },
+        {
+          "caller": "useResolvedColumnClassName",
+          "callee": "getResolvedColumnClassNameFromMap",
+          "lineNumber": 185
+        },
+        {
+          "caller": "getMetaPinnedColumns",
+          "callee": "table.getAllColumns().flatMap",
+          "lineNumber": 193
+        },
+        {
+          "caller": "getMetaPinnedColumns",
+          "callee": "table.getAllColumns",
+          "lineNumber": 193
+        },
+        {
+          "caller": "mergePinnedColumns",
+          "callee": "explicitPinnedColumns.map",
+          "lineNumber": 214
+        },
+        {
+          "caller": "mergePinnedColumns",
+          "callee": "metaPinnedColumns.filter",
+          "lineNumber": 219
+        },
+        {
+          "caller": "mergePinnedColumns",
+          "callee": "explicitColumnIds.has",
+          "lineNumber": 220
+        },
+        {
+          "caller": "getTableSizing",
+          "callee": "getTableSizeStyle",
+          "lineNumber": 239
+        },
+        {
+          "caller": "renderTableBody",
+          "callee": "renderTableBodyContent",
+          "lineNumber": 251
+        },
+        {
+          "caller": "renderTableBodyContent",
+          "callee": "renderEmptyState",
+          "lineNumber": 273
+        },
+        {
+          "caller": "renderTableBodyContent",
+          "callee": "rows.map",
+          "lineNumber": 276
+        },
+        {
+          "caller": "renderTableBodyContent",
+          "callee": "props.renderRow",
+          "lineNumber": 278
+        },
+        {
+          "caller": "renderTableBodyContent",
+          "callee": "cn",
+          "lineNumber": 280
+        },
+        {
+          "caller": "renderTableBodyContent",
+          "callee": "getColumnClassName",
+          "lineNumber": 280
+        },
+        {
+          "caller": "renderTableBodyContent",
+          "callee": "renderDefaultRow",
+          "lineNumber": 282
+        },
+        {
+          "caller": "renderDefaultRow",
+          "callee": "cn",
+          "lineNumber": 321
+        },
+        {
+          "caller": "renderDefaultRow",
+          "callee": "props.getRowClassName",
+          "lineNumber": 321
+        }
+      ],
+      "metrics": {
+        "importCount": 10,
+        "exportCount": 6,
+        "functionCount": 11,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/core/pagination.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 168,
+      "nonEmptyLines": 156,
+      "functions": [
+        {
+          "name": "DataTablePagination",
+          "startLine": 48,
+          "endLine": 168,
+          "params": [
+            "{\n  table,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataTablePagination",
+          "line": 48,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataTablePagination",
+          "callee": "useTranslation",
+          "lineNumber": 51
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.getState",
+          "lineNumber": 52
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.getPageCount",
+          "lineNumber": 55
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.getRowCount",
+          "lineNumber": 56
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "getPageNumbers",
+          "lineNumber": 57
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "cn",
+          "lineNumber": 61
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "t",
+          "lineNumber": 68
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "totalRows.toLocaleString",
+          "lineNumber": 70
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "t",
+          "lineNumber": 76
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.setPageSize",
+          "lineNumber": 82
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "Number",
+          "lineNumber": 82
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "PAGE_SIZE_OPTIONS.map",
+          "lineNumber": 90
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.setPageIndex",
+          "lineNumber": 104
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.getCanPreviousPage",
+          "lineNumber": 105
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "t",
+          "lineNumber": 107
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.previousPage",
+          "lineNumber": 113
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.getCanPreviousPage",
+          "lineNumber": 114
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "t",
+          "lineNumber": 116
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "pageNumbers.map",
+          "lineNumber": 120
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "cn",
+          "lineNumber": 129
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.setPageIndex",
+          "lineNumber": 135
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "t",
+          "lineNumber": 138
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.nextPage",
+          "lineNumber": 149
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.getCanNextPage",
+          "lineNumber": 150
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "t",
+          "lineNumber": 152
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.setPageIndex",
+          "lineNumber": 158
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.getPageCount",
+          "lineNumber": 158
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "table.getCanNextPage",
+          "lineNumber": 159
+        },
+        {
+          "caller": "DataTablePagination",
+          "callee": "t",
+          "lineNumber": 161
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/core/table-empty.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 81,
+      "functions": [
+        {
+          "name": "TableEmpty",
+          "startLine": 60,
+          "endLine": 87,
+          "params": [
+            "{\n  colSpan,\n  title,\n  description,\n  icon,\n  children,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "TableEmpty",
+          "line": 60,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TableEmpty",
+          "callee": "useTranslation",
+          "lineNumber": 67
+        },
+        {
+          "caller": "TableEmpty",
+          "callee": "t",
+          "lineNumber": 68
+        },
+        {
+          "caller": "TableEmpty",
+          "callee": "t",
+          "lineNumber": 70
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/core/table-sizing.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 24,
+      "functions": [
+        {
+          "name": "getTableSizeStyle",
+          "startLine": 22,
+          "endLine": 30,
+          "params": [
+            "table"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getTableSizeStyle",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getTableSizeStyle",
+          "callee": "table\n    .getVisibleLeafColumns()\n    .reduce",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getTableSizeStyle",
+          "callee": "table\n    .getVisibleLeafColumns",
+          "lineNumber": 25
+        },
+        {
+          "caller": "getTableSizeStyle",
+          "callee": "column.getSize",
+          "lineNumber": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/core/table-skeleton.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 88,
+      "nonEmptyLines": 78,
+      "functions": [
+        {
+          "name": "TableSkeleton",
+          "startLine": 44,
+          "endLine": 88,
+          "params": [
+            "{\n  table,\n  rowCount,\n  rowHeight = 'h-[52px]',\n  keyPrefix = 'skeleton',\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "TableSkeleton",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TableSkeleton",
+          "callee": "table.getVisibleLeafColumns",
+          "lineNumber": 50
+        },
+        {
+          "caller": "TableSkeleton",
+          "callee": "Math.min",
+          "lineNumber": 53
+        },
+        {
+          "caller": "TableSkeleton",
+          "callee": "table.getState",
+          "lineNumber": 53
+        },
+        {
+          "caller": "TableSkeleton",
+          "callee": "Array.from",
+          "lineNumber": 57
+        },
+        {
+          "caller": "TableSkeleton",
+          "callee": "cn",
+          "lineNumber": 60
+        },
+        {
+          "caller": "TableSkeleton",
+          "callee": "visibleColumns.map",
+          "lineNumber": 62
+        },
+        {
+          "caller": "TableSkeleton",
+          "callee": "cn",
+          "lineNumber": 71
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/core/types.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 71,
+      "nonEmptyLines": 63,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 49,
+      "nonEmptyLines": 43,
+      "exports": [
+        {
+          "name": "DataTablePagination",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableColumnHeader",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "BadgeListCell",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableViewOptions",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableToolbar",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableBulkActions",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "StaticDataTable",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "StaticDataTableColumn",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "staticDataTableClassNames",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableRow",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableView",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableColumnClassName",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "DataTablePinnedColumn",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "DataTableRenderRowHelpers",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "MobileCardList",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "DataTablePage",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "DataTablePageProps",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "useDataTable",
+          "line": 42,
+          "isDefault": false
+        },
+        {
+          "name": "useDebouncedColumnFilter",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "DISABLED_ROW_DESKTOP",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "DISABLED_ROW_MOBILE",
+          "line": 48,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 21,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/layout/data-table-page.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 363,
+      "nonEmptyLines": 316,
+      "functions": [
+        {
+          "name": "DataTablePage",
+          "startLine": 235,
+          "endLine": 267,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "renderToolbar",
+          "startLine": 269,
+          "endLine": 282,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "renderPagination",
+          "startLine": 284,
+          "endLine": 296,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "renderMobile",
+          "startLine": 298,
+          "endLine": 322,
+          "params": [
+            "props",
+            "showMobile"
+          ]
+        },
+        {
+          "name": "renderDesktop",
+          "startLine": 324,
+          "endLine": 363,
+          "params": [
+            "props",
+            "showMobile"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataTablePage",
+          "line": 235,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataTablePage",
+          "callee": "useMediaQuery",
+          "lineNumber": 236
+        },
+        {
+          "caller": "DataTablePage",
+          "callee": "renderToolbar",
+          "lineNumber": 239
+        },
+        {
+          "caller": "DataTablePage",
+          "callee": "renderMobile",
+          "lineNumber": 240
+        },
+        {
+          "caller": "DataTablePage",
+          "callee": "renderDesktop",
+          "lineNumber": 241
+        },
+        {
+          "caller": "DataTablePage",
+          "callee": "renderPagination",
+          "lineNumber": 242
+        },
+        {
+          "caller": "DataTablePage",
+          "callee": "cn",
+          "lineNumber": 247
+        },
+        {
+          "caller": "renderMobile",
+          "callee": "ownGetRowClassName",
+          "lineNumber": 308
+        },
+        {
+          "caller": "renderDesktop",
+          "callee": "cn",
+          "lineNumber": 346
+        },
+        {
+          "caller": "renderDesktop",
+          "callee": "cn",
+          "lineNumber": 352
+        },
+        {
+          "caller": "renderDesktop",
+          "callee": "props.getRowClassName",
+          "lineNumber": 359
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 1,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/layout/mobile-card-list.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 325,
+      "nonEmptyLines": 296,
+      "functions": [
+        {
+          "name": "getCellLabel",
+          "startLine": 48,
+          "endLine": 53,
+          "params": [
+            "cell"
+          ]
+        },
+        {
+          "name": "renderCellContent",
+          "startLine": 55,
+          "endLine": 61,
+          "params": [
+            "cell"
+          ]
+        },
+        {
+          "name": "ListSkeleton",
+          "startLine": 63,
+          "endLine": 86,
+          "params": []
+        },
+        {
+          "name": "FallbackListSkeleton",
+          "startLine": 88,
+          "endLine": 103,
+          "params": []
+        },
+        {
+          "name": "CompactRow",
+          "startLine": 115,
+          "endLine": 185,
+          "params": [
+            "{ row }"
+          ]
+        },
+        {
+          "name": "FallbackRow",
+          "startLine": 191,
+          "endLine": 245,
+          "params": [
+            "{ row }"
+          ]
+        },
+        {
+          "name": "MobileCardList",
+          "startLine": 262,
+          "endLine": 325,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MobileCardList",
+          "line": 262,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "renderCellContent",
+          "callee": "flexRender",
+          "lineNumber": 58
+        },
+        {
+          "caller": "renderCellContent",
+          "callee": "cell.getContext",
+          "lineNumber": 58
+        },
+        {
+          "caller": "renderCellContent",
+          "callee": "cell.getValue",
+          "lineNumber": 60
+        },
+        {
+          "caller": "ListSkeleton",
+          "callee": "[1, 2, 3, 4, 5].map",
+          "lineNumber": 66
+        },
+        {
+          "caller": "FallbackListSkeleton",
+          "callee": "[1, 2, 3, 4, 5].map",
+          "lineNumber": 91
+        },
+        {
+          "caller": "FallbackListSkeleton",
+          "callee": "[1, 2, 3].map",
+          "lineNumber": 93
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "row\n    .getVisibleCells()\n    .filter",
+          "lineNumber": 116
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "row\n    .getVisibleCells",
+          "lineNumber": 116
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "React.useMemo",
+          "lineNumber": 121
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "allCells.map",
+          "lineNumber": 122
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "allCells.map((c) => c.id).join",
+          "lineNumber": 124
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "allCells.map",
+          "lineNumber": 124
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "allCells.find",
+          "lineNumber": 127
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "allCells.find",
+          "lineNumber": 128
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "allCells.find",
+          "lineNumber": 129
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "allCells.filter",
+          "lineNumber": 130
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "renderCellContent",
+          "lineNumber": 144
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "renderCellContent",
+          "lineNumber": 149
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "fieldCells.map",
+          "lineNumber": 157
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "getCellLabel",
+          "lineNumber": 158
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "renderCellContent",
+          "lineNumber": 168
+        },
+        {
+          "caller": "CompactRow",
+          "callee": "renderCellContent",
+          "lineNumber": 180
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "row\n    .getVisibleCells()\n    .filter",
+          "lineNumber": 192
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "row\n    .getVisibleCells",
+          "lineNumber": 192
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "React.useMemo",
+          "lineNumber": 196
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "allCells.map",
+          "lineNumber": 197
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "allCells.map((c) => c.id).join",
+          "lineNumber": 199
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "allCells.map",
+          "lineNumber": 199
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "allCells.find",
+          "lineNumber": 202
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "allCells.filter",
+          "lineNumber": 203
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "contentCells.map",
+          "lineNumber": 209
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "getCellLabel",
+          "lineNumber": 210
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "renderCellContent",
+          "lineNumber": 216
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "renderCellContent",
+          "lineNumber": 232
+        },
+        {
+          "caller": "FallbackRow",
+          "callee": "renderCellContent",
+          "lineNumber": 240
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "useTranslation",
+          "lineNumber": 271
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "t",
+          "lineNumber": 273
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "t",
+          "lineNumber": 274
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "table.getVisibleLeafColumns",
+          "lineNumber": 276
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "React.useMemo",
+          "lineNumber": 277
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "visibleColumns.some",
+          "lineNumber": 279
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "table.getRowModel",
+          "lineNumber": 290
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "rows.map",
+          "lineNumber": 312
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "getRowKey",
+          "lineNumber": 313
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "cn",
+          "lineNumber": 317
+        },
+        {
+          "caller": "MobileCardList",
+          "callee": "getRowClassName",
+          "lineNumber": 317
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/static/static-data-table-classnames.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 42,
+      "exports": [
+        {
+          "name": "staticDataTableClassNames",
+          "line": 19,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/static/static-data-table.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 206,
+      "nonEmptyLines": 187,
+      "functions": [
+        {
+          "name": "StaticDataTable",
+          "startLine": 71,
+          "endLine": 90,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "StaticDataTableWithColumns",
+          "startLine": 92,
+          "endLine": 140,
+          "params": [
+            "{\n  columns,\n  data,\n  getRowKey,\n  getRowClassName,\n  renderRow,\n  empty,\n  emptyContent,\n  emptyClassName,\n  headerRowClassName,\n}"
+          ]
+        },
+        {
+          "name": "StaticDataTableRow",
+          "startLine": 150,
+          "endLine": 173,
+          "params": [
+            "{\n  row,\n  index,\n  columns,\n  getRowClassName,\n  renderRow,\n}"
+          ]
+        },
+        {
+          "name": "getStaticCellClassName",
+          "startLine": 175,
+          "endLine": 183,
+          "params": [
+            "column",
+            "row",
+            "index"
+          ]
+        },
+        {
+          "name": "StaticDataTableEmptyRow",
+          "startLine": 191,
+          "endLine": 206,
+          "params": [
+            "{\n  colSpan,\n  children,\n  className,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "StaticDataTable",
+          "line": 71,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "StaticDataTable",
+          "callee": "cn",
+          "lineNumber": 78
+        },
+        {
+          "caller": "StaticDataTableWithColumns",
+          "callee": "data.map",
+          "lineNumber": 104
+        },
+        {
+          "caller": "StaticDataTableWithColumns",
+          "callee": "getRowKey",
+          "lineNumber": 106
+        },
+        {
+          "caller": "StaticDataTableWithColumns",
+          "callee": "columns.map",
+          "lineNumber": 119
+        },
+        {
+          "caller": "StaticDataTableRow",
+          "callee": "renderRow",
+          "lineNumber": 158
+        },
+        {
+          "caller": "StaticDataTableRow",
+          "callee": "getRowClassName",
+          "lineNumber": 162
+        },
+        {
+          "caller": "StaticDataTableRow",
+          "callee": "columns.map",
+          "lineNumber": 163
+        },
+        {
+          "caller": "StaticDataTableRow",
+          "callee": "getStaticCellClassName",
+          "lineNumber": 166
+        },
+        {
+          "caller": "StaticDataTableRow",
+          "callee": "column.cell",
+          "lineNumber": 168
+        },
+        {
+          "caller": "getStaticCellClassName",
+          "callee": "column.cellClassName",
+          "lineNumber": 181
+        },
+        {
+          "caller": "StaticDataTableEmptyRow",
+          "callee": "cn",
+          "lineNumber": 200
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/toolbar/bulk-actions.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 237,
+      "nonEmptyLines": 213,
+      "functions": [
+        {
+          "name": "DataTableBulkActions",
+          "startLine": 49,
+          "endLine": 237,
+          "params": [
+            "{\n  table,\n  entityName,\n  children,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataTableBulkActions",
+          "line": 49,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "useTranslation",
+          "lineNumber": 54
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "table.getFilteredSelectedRowModel",
+          "lineNumber": 55
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "useRef",
+          "lineNumber": 57
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "useRef",
+          "lineNumber": 58
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "useState",
+          "lineNumber": 59
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "useLayoutEffect",
+          "lineNumber": 61
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "toolbarRef.current?.querySelectorAll",
+          "lineNumber": 62
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "useEffect",
+          "lineNumber": 66
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "setAnnouncement",
+          "lineNumber": 70
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "setTimeout",
+          "lineNumber": 73
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "setAnnouncement",
+          "lineNumber": 73
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "clearTimeout",
+          "lineNumber": 74
+        },
+        {
+          "caller": "handleClearSelection",
+          "callee": "table.resetRowSelection",
+          "lineNumber": 79
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "Array.from(buttons).findIndex",
+          "lineNumber": 86
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "Array.from",
+          "lineNumber": 86
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 92
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "buttons[nextIndex]?.focus",
+          "lineNumber": 94
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 98
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "buttons[prevIndex]?.focus",
+          "lineNumber": 101
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 105
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "buttons[0]?.focus",
+          "lineNumber": 106
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 109
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "buttons[buttons.length - 1]?.focus",
+          "lineNumber": 110
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "target?.getAttribute",
+          "lineNumber": 120
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "activeElement?.getAttribute",
+          "lineNumber": 121
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "target?.closest",
+          "lineNumber": 123
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "activeElement?.closest",
+          "lineNumber": 124
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "activeElement?.closest",
+          "lineNumber": 128
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "target?.closest",
+          "lineNumber": 129
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 137
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "handleClearSelection",
+          "lineNumber": 138
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "cn",
+          "lineNumber": 167
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "cn",
+          "lineNumber": 174
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "t",
+          "lineNumber": 189
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "t",
+          "lineNumber": 190
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "t",
+          "lineNumber": 195
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "t",
+          "lineNumber": 198
+        },
+        {
+          "caller": "DataTableBulkActions",
+          "callee": "t",
+          "lineNumber": 223
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/toolbar/faceted-filter.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 212,
+      "nonEmptyLines": 199,
+      "functions": [
+        {
+          "name": "DataTableFacetedFilterInner",
+          "startLine": 56,
+          "endLine": 189,
+          "params": [
+            "{\n  column,\n  title,\n  options,\n  singleSelect = false,\n}"
+          ]
+        },
+        {
+          "name": "getNextSelectedValues",
+          "startLine": 195,
+          "endLine": 212,
+          "params": [
+            "selectedValues",
+            "optionValue",
+            "singleSelect"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataTableFacetedFilter",
+          "line": 191,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "useTranslation",
+          "lineNumber": 62
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "column?.getFacetedUniqueValues",
+          "lineNumber": 63
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "column?.getFilterValue",
+          "lineNumber": 64
+        },
+        {
+          "caller": "handleOptionSelect",
+          "callee": "getNextSelectedValues",
+          "lineNumber": 68
+        },
+        {
+          "caller": "handleOptionSelect",
+          "callee": "column?.setFilterValue",
+          "lineNumber": 74
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "t",
+          "lineNumber": 103
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "options\n                  .filter((option) => selectedValues.has(option.value))\n                  .map",
+          "lineNumber": 106
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "options\n                  .filter",
+          "lineNumber": 106
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "selectedValues.has",
+          "lineNumber": 107
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "t",
+          "lineNumber": 114
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "t",
+          "lineNumber": 126
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "options.map",
+          "lineNumber": 128
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "selectedValues.has",
+          "lineNumber": 129
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "handleOptionSelect",
+          "lineNumber": 133
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "cn",
+          "lineNumber": 136
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "cn",
+          "lineNumber": 143
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "t",
+          "lineNumber": 154
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "t",
+          "lineNumber": 156
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "facets?.get",
+          "lineNumber": 162
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "facets.get",
+          "lineNumber": 164
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "column?.setFilterValue",
+          "lineNumber": 176
+        },
+        {
+          "caller": "DataTableFacetedFilterInner",
+          "callee": "t",
+          "lineNumber": 179
+        },
+        {
+          "caller": "getNextSelectedValues",
+          "callee": "selectedValues.has",
+          "lineNumber": 201
+        },
+        {
+          "caller": "getNextSelectedValues",
+          "callee": "nextSelectedValues.has",
+          "lineNumber": 205
+        },
+        {
+          "caller": "getNextSelectedValues",
+          "callee": "nextSelectedValues.delete",
+          "lineNumber": 206
+        },
+        {
+          "caller": "getNextSelectedValues",
+          "callee": "nextSelectedValues.add",
+          "lineNumber": 208
+        },
+        {
+          "caller": "getNextSelectedValues",
+          "callee": "Array.from",
+          "lineNumber": 211
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/toolbar/toolbar.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 381,
+      "nonEmptyLines": 346,
+      "functions": [
+        {
+          "name": "DataTableToolbar",
+          "startLine": 146,
+          "endLine": 381,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataTableToolbar",
+          "line": 146,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataTableToolbar",
+          "callee": "useTranslation",
+          "lineNumber": 147
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "useState",
+          "lineNumber": 148
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "useState",
+          "lineNumber": 149
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "props.table.getState",
+          "lineNumber": 156
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "props.table.getState",
+          "lineNumber": 157
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "t",
+          "lineNumber": 160
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "props.table.getColumn(props.searchKey)?.getFilterValue",
+          "lineNumber": 162
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "props.table.getColumn",
+          "lineNumber": 162
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "props.table.getState",
+          "lineNumber": 164
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "useState",
+          "lineNumber": 166
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "Math.max",
+          "lineNumber": 173
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "useDebounce",
+          "lineNumber": 174
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "React.useCallback",
+          "lineNumber": 176
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "props.table.getColumn(props.searchKey)?.setFilterValue",
+          "lineNumber": 183
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "props.table.getColumn",
+          "lineNumber": 183
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "props.table.setGlobalFilter",
+          "lineNumber": 187
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "React.useEffect",
+          "lineNumber": 192
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "commitSearchValue",
+          "lineNumber": 201
+        },
+        {
+          "caller": "queueSearchValue",
+          "callee": "commitSearchValue",
+          "lineNumber": 212
+        },
+        {
+          "caller": "handleSearchChange",
+          "callee": "setSearchDraft",
+          "lineNumber": 218
+        },
+        {
+          "caller": "handleSearchChange",
+          "callee": "queueSearchValue",
+          "lineNumber": 221
+        },
+        {
+          "caller": "handleSearchCompositionStart",
+          "callee": "setIsSearchComposing",
+          "lineNumber": 226
+        },
+        {
+          "caller": "handleSearchCompositionEnd",
+          "callee": "setIsSearchComposing",
+          "lineNumber": 232
+        },
+        {
+          "caller": "handleSearchCompositionEnd",
+          "callee": "setSearchDraft",
+          "lineNumber": 234
+        },
+        {
+          "caller": "handleSearchCompositionEnd",
+          "callee": "queueSearchValue",
+          "lineNumber": 235
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "React.useMemo",
+          "lineNumber": 249
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "filters.map",
+          "lineNumber": 251
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "props.table.getColumn",
+          "lineNumber": 252
+        },
+        {
+          "caller": "handleReset",
+          "callee": "setIsSearchComposing",
+          "lineNumber": 269
+        },
+        {
+          "caller": "handleReset",
+          "callee": "setSearchDraft",
+          "lineNumber": 270
+        },
+        {
+          "caller": "handleReset",
+          "callee": "props.table.resetColumnFilters",
+          "lineNumber": 271
+        },
+        {
+          "caller": "handleReset",
+          "callee": "props.table.setGlobalFilter",
+          "lineNumber": 272
+        },
+        {
+          "caller": "handleReset",
+          "callee": "props.onReset",
+          "lineNumber": 273
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "t",
+          "lineNumber": 281
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "t",
+          "lineNumber": 289
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "t",
+          "lineNumber": 297
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "setExpanded",
+          "lineNumber": 308
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "cn",
+          "lineNumber": 310
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "t",
+          "lineNumber": 317
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "t",
+          "lineNumber": 317
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "cn",
+          "lineNumber": 319
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "cn",
+          "lineNumber": 331
+        },
+        {
+          "caller": "DataTableToolbar",
+          "callee": "cn",
+          "lineNumber": 362
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/data-table/toolbar/view-options.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 86,
+      "nonEmptyLines": 78,
+      "functions": [
+        {
+          "name": "DataTableViewOptions",
+          "startLine": 36,
+          "endLine": 86,
+          "params": [
+            "{\n  table,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DataTableViewOptions",
+          "line": 36,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "useTranslation",
+          "lineNumber": 39
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "React.useMemo",
+          "lineNumber": 41
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "table\n        .getAllColumns()\n        .filter",
+          "lineNumber": 43
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "table\n        .getAllColumns",
+          "lineNumber": 43
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "column.getCanHide",
+          "lineNumber": 47
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "t",
+          "lineNumber": 59
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "t",
+          "lineNumber": 63
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "t",
+          "lineNumber": 67
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "hideableColumns.map",
+          "lineNumber": 68
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "column.getIsVisible",
+          "lineNumber": 73
+        },
+        {
+          "caller": "DataTableViewOptions",
+          "callee": "column.toggleVisibility",
+          "lineNumber": 74
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/date-picker.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 80,
+      "functions": [
+        {
+          "name": "DatePicker",
+          "startLine": 46,
+          "endLine": 87,
+          "params": [
+            "{\n  selected,\n  onSelect,\n  placeholder,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DatePicker",
+          "line": 46,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DatePicker",
+          "callee": "useTranslation",
+          "lineNumber": 51
+        },
+        {
+          "caller": "DatePicker",
+          "callee": "t",
+          "lineNumber": 52
+        },
+        {
+          "caller": "DatePicker",
+          "callee": "dayjs(selected).format",
+          "lineNumber": 67
+        },
+        {
+          "caller": "DatePicker",
+          "callee": "dayjs",
+          "lineNumber": 67
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/datetime-picker.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 161,
+      "nonEmptyLines": 148,
+      "functions": [
+        {
+          "name": "DateTimePicker",
+          "startLine": 50,
+          "endLine": 161,
+          "params": [
+            "{\n  value,\n  onChange,\n  placeholder,\n  className,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "DateTimePicker",
+          "line": 50,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DateTimePicker",
+          "callee": "useTranslation",
+          "lineNumber": 56
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "t",
+          "lineNumber": 57
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "React.useState",
+          "lineNumber": 60
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "React.useState",
+          "lineNumber": 61
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "React.useState",
+          "lineNumber": 62
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "React.useState",
+          "lineNumber": 63
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "React.useEffect",
+          "lineNumber": 65
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "setDate",
+          "lineNumber": 66
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "setMonth",
+          "lineNumber": 67
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "value.getHours().toString().padStart",
+          "lineNumber": 69
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "value.getHours().toString",
+          "lineNumber": 69
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "value.getHours",
+          "lineNumber": 69
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "value.getMinutes().toString().padStart",
+          "lineNumber": 70
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "value.getMinutes().toString",
+          "lineNumber": 70
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "value.getMinutes",
+          "lineNumber": 70
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "setTime",
+          "lineNumber": 71
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "time.split(':').map",
+          "lineNumber": 77
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "time.split",
+          "lineNumber": 77
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "newDate.setHours",
+          "lineNumber": 79
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "setDate",
+          "lineNumber": 80
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "setMonth",
+          "lineNumber": 81
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "onChange",
+          "lineNumber": 82
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "setOpen",
+          "lineNumber": 83
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "setDate",
+          "lineNumber": 85
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "setMonth",
+          "lineNumber": 86
+        },
+        {
+          "caller": "handleDateSelect",
+          "callee": "onChange",
+          "lineNumber": 87
+        },
+        {
+          "caller": "handleTimeChange",
+          "callee": "setTime",
+          "lineNumber": 93
+        },
+        {
+          "caller": "handleTimeChange",
+          "callee": "newTime.split(':').map",
+          "lineNumber": 96
+        },
+        {
+          "caller": "handleTimeChange",
+          "callee": "newTime.split",
+          "lineNumber": 96
+        },
+        {
+          "caller": "handleTimeChange",
+          "callee": "newDate.setHours",
+          "lineNumber": 98
+        },
+        {
+          "caller": "handleTimeChange",
+          "callee": "setDate",
+          "lineNumber": 99
+        },
+        {
+          "caller": "handleTimeChange",
+          "callee": "onChange",
+          "lineNumber": 100
+        },
+        {
+          "caller": "handleClear",
+          "callee": "setDate",
+          "lineNumber": 105
+        },
+        {
+          "caller": "handleClear",
+          "callee": "setMonth",
+          "lineNumber": 106
+        },
+        {
+          "caller": "handleClear",
+          "callee": "setTime",
+          "lineNumber": 107
+        },
+        {
+          "caller": "handleClear",
+          "callee": "onChange",
+          "lineNumber": 108
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "cn",
+          "lineNumber": 112
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "cn",
+          "lineNumber": 118
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "dayjs(date).format",
+          "lineNumber": 125
+        },
+        {
+          "caller": "DateTimePicker",
+          "callee": "dayjs",
+          "lineNumber": 125
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/dialog.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 127,
+      "nonEmptyLines": 118,
+      "functions": [
+        {
+          "name": "Dialog",
+          "startLine": 51,
+          "endLine": 127,
+          "params": [
+            "{\n  title,\n  description,\n  children,\n  trigger,\n  footer,\n  contentHeight = 'auto',\n  contentClassName,\n  headerClassName,\n  titleClassName,\n  descriptionClassName,\n  bodyClassName,\n  footerClassName,\n  initialFocus,\n  showCloseButton,\n  ...dialogProps\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Dialog",
+          "line": 51,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Dialog",
+          "callee": "cn",
+          "lineNumber": 72
+        },
+        {
+          "caller": "Dialog",
+          "callee": "cn",
+          "lineNumber": 86
+        },
+        {
+          "caller": "Dialog",
+          "callee": "cn",
+          "lineNumber": 97
+        },
+        {
+          "caller": "Dialog",
+          "callee": "cn",
+          "lineNumber": 103
+        },
+        {
+          "caller": "Dialog",
+          "callee": "cn",
+          "lineNumber": 116
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/drawer-layout.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 105,
+      "nonEmptyLines": 93,
+      "functions": [
+        {
+          "name": "sideDrawerContentClassName",
+          "startLine": 22,
+          "endLine": 26,
+          "params": [
+            "className"
+          ]
+        },
+        {
+          "name": "sideDrawerHeaderClassName",
+          "startLine": 28,
+          "endLine": 32,
+          "params": [
+            "className"
+          ]
+        },
+        {
+          "name": "sideDrawerFormClassName",
+          "startLine": 34,
+          "endLine": 38,
+          "params": [
+            "className"
+          ]
+        },
+        {
+          "name": "sideDrawerFooterClassName",
+          "startLine": 40,
+          "endLine": 44,
+          "params": [
+            "className"
+          ]
+        },
+        {
+          "name": "sideDrawerSectionClassName",
+          "startLine": 46,
+          "endLine": 50,
+          "params": [
+            "className"
+          ]
+        },
+        {
+          "name": "sideDrawerSwitchItemClassName",
+          "startLine": 52,
+          "endLine": 56,
+          "params": [
+            "className"
+          ]
+        },
+        {
+          "name": "SideDrawerSection",
+          "startLine": 58,
+          "endLine": 67,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "SideDrawerSectionHeader",
+          "startLine": 69,
+          "endLine": 105,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "sideDrawerContentClassName",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "sideDrawerHeaderClassName",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "sideDrawerFormClassName",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "sideDrawerFooterClassName",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "sideDrawerSectionClassName",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "sideDrawerSwitchItemClassName",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "SideDrawerSection",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "SideDrawerSectionHeader",
+          "line": 69,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "sideDrawerContentClassName",
+          "callee": "cn",
+          "lineNumber": 23
+        },
+        {
+          "caller": "sideDrawerHeaderClassName",
+          "callee": "cn",
+          "lineNumber": 29
+        },
+        {
+          "caller": "sideDrawerFormClassName",
+          "callee": "cn",
+          "lineNumber": 35
+        },
+        {
+          "caller": "sideDrawerFooterClassName",
+          "callee": "cn",
+          "lineNumber": 41
+        },
+        {
+          "caller": "sideDrawerSectionClassName",
+          "callee": "cn",
+          "lineNumber": 47
+        },
+        {
+          "caller": "sideDrawerSwitchItemClassName",
+          "callee": "cn",
+          "lineNumber": 53
+        },
+        {
+          "caller": "SideDrawerSection",
+          "callee": "createElement",
+          "lineNumber": 62
+        },
+        {
+          "caller": "SideDrawerSection",
+          "callee": "sideDrawerSectionClassName",
+          "lineNumber": 64
+        },
+        {
+          "caller": "SideDrawerSectionHeader",
+          "callee": "createElement",
+          "lineNumber": 75
+        },
+        {
+          "caller": "SideDrawerSectionHeader",
+          "callee": "cn",
+          "lineNumber": 77
+        },
+        {
+          "caller": "SideDrawerSectionHeader",
+          "callee": "createElement",
+          "lineNumber": 79
+        },
+        {
+          "caller": "SideDrawerSectionHeader",
+          "callee": "createElement",
+          "lineNumber": 88
+        },
+        {
+          "caller": "SideDrawerSectionHeader",
+          "callee": "createElement",
+          "lineNumber": 91
+        },
+        {
+          "caller": "SideDrawerSectionHeader",
+          "callee": "createElement",
+          "lineNumber": 97
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/empty-state.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 61,
+      "functions": [
+        {
+          "name": "EmptyState",
+          "startLine": 42,
+          "endLine": 68,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "EmptyState",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "EmptyState",
+          "callee": "useTranslation",
+          "lineNumber": 43
+        },
+        {
+          "caller": "EmptyState",
+          "callee": "cn",
+          "lineNumber": 49
+        },
+        {
+          "caller": "EmptyState",
+          "callee": "t",
+          "lineNumber": 59
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/error-state.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 65,
+      "functions": [
+        {
+          "name": "ErrorState",
+          "startLine": 43,
+          "endLine": 72,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ErrorState",
+          "line": 43,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ErrorState",
+          "callee": "useTranslation",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ErrorState",
+          "callee": "cn",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ErrorState",
+          "callee": "t",
+          "lineNumber": 55
+        },
+        {
+          "caller": "ErrorState",
+          "callee": "t",
+          "lineNumber": 64
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/group-badge.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 105,
+      "nonEmptyLines": 94,
+      "functions": [
+        {
+          "name": "getGroupRatioClassName",
+          "startLine": 32,
+          "endLine": 40,
+          "params": [
+            "ratio"
+          ]
+        },
+        {
+          "name": "getGroupLabel",
+          "startLine": 42,
+          "endLine": 53,
+          "params": [
+            "params"
+          ]
+        },
+        {
+          "name": "GroupBadge",
+          "startLine": 55,
+          "endLine": 105,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GroupBadge",
+          "line": 55,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getGroupLabel",
+          "callee": "params.t",
+          "lineNumber": 50
+        },
+        {
+          "caller": "getGroupLabel",
+          "callee": "params.t",
+          "lineNumber": 51
+        },
+        {
+          "caller": "GroupBadge",
+          "callee": "useTranslation",
+          "lineNumber": 56
+        },
+        {
+          "caller": "GroupBadge",
+          "callee": "group?.trim",
+          "lineNumber": 65
+        },
+        {
+          "caller": "GroupBadge",
+          "callee": "getGroupLabel",
+          "lineNumber": 69
+        },
+        {
+          "caller": "GroupBadge",
+          "callee": "cn",
+          "lineNumber": 96
+        },
+        {
+          "caller": "GroupBadge",
+          "callee": "getGroupRatioClassName",
+          "lineNumber": 98
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/json-code-editor.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 284,
+      "nonEmptyLines": 262,
+      "functions": [
+        {
+          "name": "JsonCodeEditor",
+          "startLine": 39,
+          "endLine": 284,
+          "params": [
+            "{\n  value,\n  onChange,\n  disabled,\n  heightClassName = 'h-56 min-h-56 max-h-56',\n  className,\n  id,\n  'aria-describedby': ariaDescribedBy,\n  'aria-invalid': ariaInvalid,\n  ...rootProps\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JsonCodeEditor",
+          "line": 39,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "useTranslation",
+          "lineNumber": 50
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "useRef",
+          "lineNumber": 51
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "useState",
+          "lineNumber": 52
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "useMemo",
+          "lineNumber": 53
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "Math.max",
+          "lineNumber": 54
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "value.split",
+          "lineNumber": 54
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "Array.from",
+          "lineNumber": 55
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "useMemo",
+          "lineNumber": 57
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "value.trim",
+          "lineNumber": 58
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "t",
+          "lineNumber": 59
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "JSON.parse",
+          "lineNumber": 61
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "t",
+          "lineNumber": 62
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "t",
+          "lineNumber": 64
+        },
+        {
+          "caller": "formatJson",
+          "callee": "value.trim",
+          "lineNumber": 69
+        },
+        {
+          "caller": "formatJson",
+          "callee": "onChange",
+          "lineNumber": 72
+        },
+        {
+          "caller": "formatJson",
+          "callee": "JSON.stringify",
+          "lineNumber": 72
+        },
+        {
+          "caller": "formatJson",
+          "callee": "JSON.parse",
+          "lineNumber": 72
+        },
+        {
+          "caller": "updateValueWithSelection",
+          "callee": "onChange",
+          "lineNumber": 83
+        },
+        {
+          "caller": "updateValueWithSelection",
+          "callee": "window.requestAnimationFrame",
+          "lineNumber": 84
+        },
+        {
+          "caller": "updateValueWithSelection",
+          "callee": "textareaRef.current?.setSelectionRange",
+          "lineNumber": 85
+        },
+        {
+          "caller": "getLineIndent",
+          "callee": "text.lastIndexOf",
+          "lineNumber": 90
+        },
+        {
+          "caller": "getLineIndent",
+          "callee": "text.slice(lineStart, cursor).match",
+          "lineNumber": 91
+        },
+        {
+          "caller": "getLineIndent",
+          "callee": "text.slice",
+          "lineNumber": 91
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 98
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 99
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 100
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 103
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "selected.includes",
+          "lineNumber": 105
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.lastIndexOf",
+          "lineNumber": 106
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 107
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "selectedBlock.split",
+          "lineNumber": 108
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "lines\n              .map((line) =>\n                line.startsWith('  ')\n                  ? line.slice(2)\n                  : line.startsWith('\\t')\n                    ? line.slice(1)\n                    : line\n              )\n              .join",
+          "lineNumber": 110
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "lines\n              .map",
+          "lineNumber": 110
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "line.startsWith",
+          "lineNumber": 112
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "line.slice",
+          "lineNumber": 113
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "line.startsWith",
+          "lineNumber": 114
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "line.slice",
+          "lineNumber": 115
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "lines.map((line) => `  ${line}`).join",
+          "lineNumber": 119
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "lines.map",
+          "lineNumber": 119
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 121
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 121
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "updateValueWithSelection",
+          "lineNumber": 122
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.lastIndexOf",
+          "lineNumber": 131
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 132
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "updateValueWithSelection",
+          "lineNumber": 134
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 135
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 135
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "Math.max",
+          "lineNumber": 136
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "Math.max",
+          "lineNumber": 137
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "updateValueWithSelection",
+          "lineNumber": 143
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 148
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "getLineIndent",
+          "lineNumber": 149
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "before.trimEnd().at",
+          "lineNumber": 150
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "before.trimEnd",
+          "lineNumber": 150
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "after.trimStart().at",
+          "lineNumber": 151
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "after.trimStart",
+          "lineNumber": 151
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "updateValueWithSelection",
+          "lineNumber": 160
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "updateValueWithSelection",
+          "lineNumber": 169
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "Object.values",
+          "lineNumber": 181
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "closingChars.has",
+          "lineNumber": 183
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 184
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "textareaRef.current?.setSelectionRange",
+          "lineNumber": 185
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 190
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "updateValueWithSelection",
+          "lineNumber": 193
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 205
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "updateValueWithSelection",
+          "lineNumber": 206
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 207
+        },
+        {
+          "caller": "handleEditorKeyDown",
+          "callee": "value.slice",
+          "lineNumber": 207
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "cn",
+          "lineNumber": 216
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "t",
+          "lineNumber": 225
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "cn",
+          "lineNumber": 229
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "value.trim",
+          "lineNumber": 247
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "t",
+          "lineNumber": 250
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "cn",
+          "lineNumber": 254
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "lineNumbers.map",
+          "lineNumber": 260
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "onChange",
+          "lineNumber": 272
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "setScrollTop",
+          "lineNumber": 274
+        },
+        {
+          "caller": "JsonCodeEditor",
+          "callee": "cn",
+          "lineNumber": 275
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/json-editor.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 299,
+      "nonEmptyLines": 279,
+      "functions": [
+        {
+          "name": "JsonEditor",
+          "startLine": 46,
+          "endLine": 299,
+          "params": [
+            "{\n  value,\n  onChange,\n  disabled = false,\n  keyPlaceholder,\n  valuePlaceholder,\n  keyLabel,\n  valueLabel,\n  emptyMessage,\n  template,\n  valueType = 'string',\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "JsonEditor",
+          "line": 46,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "JsonEditor",
+          "callee": "useTranslation",
+          "lineNumber": 58
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "t",
+          "lineNumber": 60
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "t",
+          "lineNumber": 61
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "t",
+          "lineNumber": 62
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "t",
+          "lineNumber": 63
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "t",
+          "lineNumber": 64
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "useState",
+          "lineNumber": 65
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "useState",
+          "lineNumber": 66
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "useState",
+          "lineNumber": 67
+        },
+        {
+          "caller": "parseJsonToRows",
+          "callee": "json.trim",
+          "lineNumber": 71
+        },
+        {
+          "caller": "parseJsonToRows",
+          "callee": "setRows",
+          "lineNumber": 72
+        },
+        {
+          "caller": "parseJsonToRows",
+          "callee": "JSON.parse",
+          "lineNumber": 75
+        },
+        {
+          "caller": "parseJsonToRows",
+          "callee": "Object.entries(parsed).map",
+          "lineNumber": 76
+        },
+        {
+          "caller": "parseJsonToRows",
+          "callee": "Object.entries",
+          "lineNumber": 76
+        },
+        {
+          "caller": "parseJsonToRows",
+          "callee": "Date.now",
+          "lineNumber": 78
+        },
+        {
+          "caller": "parseJsonToRows",
+          "callee": "JSON.stringify",
+          "lineNumber": 80
+        },
+        {
+          "caller": "parseJsonToRows",
+          "callee": "String",
+          "lineNumber": 80
+        },
+        {
+          "caller": "parseJsonToRows",
+          "callee": "setRows",
+          "lineNumber": 83
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "useEffect",
+          "lineNumber": 90
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "setJsonValue",
+          "lineNumber": 92
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "parseJsonToRows",
+          "lineNumber": 93
+        },
+        {
+          "caller": "convertRowsToJson",
+          "callee": "updatedRows.forEach",
+          "lineNumber": 103
+        },
+        {
+          "caller": "convertRowsToJson",
+          "callee": "row.key.trim",
+          "lineNumber": 104
+        },
+        {
+          "caller": "convertRowsToJson",
+          "callee": "row.value.trim",
+          "lineNumber": 105
+        },
+        {
+          "caller": "convertRowsToJson",
+          "callee": "Number",
+          "lineNumber": 109
+        },
+        {
+          "caller": "convertRowsToJson",
+          "callee": "JSON.parse",
+          "lineNumber": 113
+        },
+        {
+          "caller": "convertRowsToJson",
+          "callee": "row.value.trim",
+          "lineNumber": 116
+        },
+        {
+          "caller": "convertRowsToJson",
+          "callee": "row.key.trim",
+          "lineNumber": 120
+        },
+        {
+          "caller": "convertRowsToJson",
+          "callee": "JSON.stringify",
+          "lineNumber": 123
+        },
+        {
+          "caller": "handleAddRow",
+          "callee": "Date.now",
+          "lineNumber": 128
+        },
+        {
+          "caller": "handleAddRow",
+          "callee": "setRows",
+          "lineNumber": 133
+        },
+        {
+          "caller": "handleDeleteRow",
+          "callee": "rows.filter",
+          "lineNumber": 137
+        },
+        {
+          "caller": "handleDeleteRow",
+          "callee": "setRows",
+          "lineNumber": 138
+        },
+        {
+          "caller": "handleDeleteRow",
+          "callee": "convertRowsToJson",
+          "lineNumber": 139
+        },
+        {
+          "caller": "handleDeleteRow",
+          "callee": "setJsonValue",
+          "lineNumber": 140
+        },
+        {
+          "caller": "handleDeleteRow",
+          "callee": "onChange",
+          "lineNumber": 141
+        },
+        {
+          "caller": "handleRowChange",
+          "callee": "rows.map",
+          "lineNumber": 149
+        },
+        {
+          "caller": "handleRowChange",
+          "callee": "setRows",
+          "lineNumber": 152
+        },
+        {
+          "caller": "handleRowChange",
+          "callee": "convertRowsToJson",
+          "lineNumber": 153
+        },
+        {
+          "caller": "handleRowChange",
+          "callee": "setJsonValue",
+          "lineNumber": 154
+        },
+        {
+          "caller": "handleRowChange",
+          "callee": "onChange",
+          "lineNumber": 155
+        },
+        {
+          "caller": "handleJsonChange",
+          "callee": "setJsonValue",
+          "lineNumber": 159
+        },
+        {
+          "caller": "handleJsonChange",
+          "callee": "onChange",
+          "lineNumber": 160
+        },
+        {
+          "caller": "handleJsonChange",
+          "callee": "parseJsonToRows",
+          "lineNumber": 161
+        },
+        {
+          "caller": "handleFillTemplate",
+          "callee": "JSON.stringify",
+          "lineNumber": 166
+        },
+        {
+          "caller": "handleFillTemplate",
+          "callee": "setJsonValue",
+          "lineNumber": 167
+        },
+        {
+          "caller": "handleFillTemplate",
+          "callee": "onChange",
+          "lineNumber": 168
+        },
+        {
+          "caller": "handleFillTemplate",
+          "callee": "parseJsonToRows",
+          "lineNumber": 169
+        },
+        {
+          "caller": "toggleMode",
+          "callee": "convertRowsToJson",
+          "lineNumber": 175
+        },
+        {
+          "caller": "toggleMode",
+          "callee": "setJsonValue",
+          "lineNumber": 176
+        },
+        {
+          "caller": "toggleMode",
+          "callee": "onChange",
+          "lineNumber": 177
+        },
+        {
+          "caller": "toggleMode",
+          "callee": "setMode",
+          "lineNumber": 178
+        },
+        {
+          "caller": "toggleMode",
+          "callee": "parseJsonToRows",
+          "lineNumber": 181
+        },
+        {
+          "caller": "toggleMode",
+          "callee": "setMode",
+          "lineNumber": 182
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "t",
+          "lineNumber": 200
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "t",
+          "lineNumber": 205
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "t",
+          "lineNumber": 218
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "rows.map",
+          "lineNumber": 233
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "handleRowChange",
+          "lineNumber": 241
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "handleRowChange",
+          "lineNumber": 249
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "handleDeleteRow",
+          "lineNumber": 259
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "t",
+          "lineNumber": 282
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "handleJsonChange",
+          "lineNumber": 288
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "JSON.stringify",
+          "lineNumber": 290
+        },
+        {
+          "caller": "JsonEditor",
+          "callee": "cn",
+          "lineNumber": 294
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/language-switcher.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 83,
+      "nonEmptyLines": 76,
+      "functions": [
+        {
+          "name": "LanguageSwitcher",
+          "startLine": 37,
+          "endLine": 83,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "LanguageSwitcher",
+          "line": 37,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "useTranslation",
+          "lineNumber": 38
+        },
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "useAuthStore",
+          "lineNumber": 39
+        },
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "normalizeInterfaceLanguage",
+          "lineNumber": 40
+        },
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "useCallback",
+          "lineNumber": 42
+        },
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "i18n.changeLanguage",
+          "lineNumber": 44
+        },
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "api.put",
+          "lineNumber": 47
+        },
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "t",
+          "lineNumber": 62
+        },
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "INTERFACE_LANGUAGE_OPTIONS.map",
+          "lineNumber": 65
+        },
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "handleChangeLanguage",
+          "lineNumber": 68
+        },
+        {
+          "caller": "LanguageSwitcher",
+          "callee": "cn",
+          "lineNumber": 73
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/app-header.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 149,
+      "nonEmptyLines": 139,
+      "functions": [
+        {
+          "name": "AppHeader",
+          "startLine": 95,
+          "endLine": 149,
+          "params": [
+            "{\n  navLinks = defaultTopNavLinks,\n  showTopNav = true,\n  leftContent,\n  showSearch = true,\n  rightContent,\n  showNotifications = true,\n  showConfigDrawer = true,\n  showProfileDropdown = true,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AppHeader",
+          "line": 95,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AppHeader",
+          "callee": "useTopNavLinks",
+          "lineNumber": 106
+        },
+        {
+          "caller": "AppHeader",
+          "callee": "useNotifications",
+          "lineNumber": 110
+        }
+      ],
+      "metrics": {
+        "importCount": 12,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/app-sidebar.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 75,
+      "nonEmptyLines": 67,
+      "functions": [
+        {
+          "name": "AppSidebar",
+          "startLine": 44,
+          "endLine": 75,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "AppSidebar",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AppSidebar",
+          "callee": "useLayout",
+          "lineNumber": 45
+        },
+        {
+          "caller": "AppSidebar",
+          "callee": "useSidebarView",
+          "lineNumber": 46
+        },
+        {
+          "caller": "AppSidebar",
+          "callee": "useReducedMotion",
+          "lineNumber": 47
+        },
+        {
+          "caller": "AppSidebar",
+          "callee": "navGroups.map",
+          "lineNumber": 65
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/authenticated-layout.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 52,
+      "functions": [
+        {
+          "name": "AuthenticatedLayout",
+          "startLine": 33,
+          "endLine": 59,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "AuthenticatedLayout",
+          "line": 33,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AuthenticatedLayout",
+          "callee": "getCookie",
+          "lineNumber": 34
+        },
+        {
+          "caller": "AuthenticatedLayout",
+          "callee": "cn",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 9,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/chat-presets-item.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 284,
+      "nonEmptyLines": 262,
+      "functions": [
+        {
+          "name": "ChatMenuItem",
+          "startLine": 56,
+          "endLine": 111,
+          "params": [
+            "{\n  preset,\n  active,\n  loading,\n  onOpen,\n  onNavigate,\n}"
+          ]
+        },
+        {
+          "name": "DropdownPresetItem",
+          "startLine": 116,
+          "endLine": 150,
+          "params": [
+            "{\n  preset,\n  loading,\n  onOpen,\n}"
+          ]
+        },
+        {
+          "name": "ChatPresetsItem",
+          "startLine": 155,
+          "endLine": 284,
+          "params": [
+            "{ item }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ChatPresetsItem",
+          "line": 155,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ChatMenuItem",
+          "callee": "onOpen",
+          "lineNumber": 94
+        },
+        {
+          "caller": "DropdownPresetItem",
+          "callee": "onOpen",
+          "lineNumber": 139
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "useTranslation",
+          "lineNumber": 156
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "useChatPresets",
+          "lineNumber": 157
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "useSidebar",
+          "lineNumber": 158
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "useLocation",
+          "lineNumber": 159
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "useState",
+          "lineNumber": 160
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "useRef",
+          "lineNumber": 161
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "useMemo",
+          "lineNumber": 163
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "chatPresets.filter",
+          "lineNumber": 164
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "useCallback",
+          "lineNumber": 168
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "chatLinkRequiresApiKey",
+          "lineNumber": 172
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "toast.info",
+          "lineNumber": 176
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "t",
+          "lineNumber": 176
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "setLoadingPresetId",
+          "lineNumber": 182
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "fetchActiveChatKey",
+          "lineNumber": 184
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "t",
+          "lineNumber": 189
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "toast.error",
+          "lineNumber": 192
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "setLoadingPresetId",
+          "lineNumber": 196
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "resolveChatUrl",
+          "lineNumber": 200
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "toast.error",
+          "lineNumber": 207
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "t",
+          "lineNumber": 207
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "window.open",
+          "lineNumber": 213
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "setOpenMobile",
+          "lineNumber": 214
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "normalizeHref",
+          "lineNumber": 219
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "visiblePresets.map",
+          "lineNumber": 239
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "normalizedHref.startsWith",
+          "lineNumber": 256
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "visiblePresets.map",
+          "lineNumber": 270
+        },
+        {
+          "caller": "ChatPresetsItem",
+          "callee": "setOpenMobile",
+          "lineNumber": 277
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 1,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/footer.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 307,
+      "nonEmptyLines": 286,
+      "functions": [
+        {
+          "name": "FooterLinkItem",
+          "startLine": 50,
+          "endLine": 76,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "LegalLinks",
+          "startLine": 81,
+          "endLine": 121,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "ProjectAttribution",
+          "startLine": 125,
+          "endLine": 149,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "Footer",
+          "startLine": 151,
+          "endLine": 307,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Footer",
+          "line": 151,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "FooterLinkItem",
+          "callee": "useTranslation",
+          "lineNumber": 51
+        },
+        {
+          "caller": "FooterLinkItem",
+          "callee": "props.link.href.startsWith",
+          "lineNumber": 52
+        },
+        {
+          "caller": "FooterLinkItem",
+          "callee": "t",
+          "lineNumber": 53
+        },
+        {
+          "caller": "LegalLinks",
+          "callee": "useTranslation",
+          "lineNumber": 82
+        },
+        {
+          "caller": "LegalLinks",
+          "callee": "useStatus",
+          "lineNumber": 83
+        },
+        {
+          "caller": "LegalLinks",
+          "callee": "items.push",
+          "lineNumber": 86
+        },
+        {
+          "caller": "LegalLinks",
+          "callee": "t",
+          "lineNumber": 88
+        },
+        {
+          "caller": "LegalLinks",
+          "callee": "items.push",
+          "lineNumber": 93
+        },
+        {
+          "caller": "LegalLinks",
+          "callee": "t",
+          "lineNumber": 95
+        },
+        {
+          "caller": "LegalLinks",
+          "callee": "items.map",
+          "lineNumber": 104
+        },
+        {
+          "caller": "ProjectAttribution",
+          "callee": "useTranslation",
+          "lineNumber": 126
+        },
+        {
+          "caller": "ProjectAttribution",
+          "callee": "t",
+          "lineNumber": 136
+        },
+        {
+          "caller": "ProjectAttribution",
+          "callee": "t",
+          "lineNumber": 138
+        },
+        {
+          "caller": "Footer",
+          "callee": "useTranslation",
+          "lineNumber": 152
+        },
+        {
+          "caller": "Footer",
+          "callee": "useSystemConfig",
+          "lineNumber": 158
+        },
+        {
+          "caller": "Footer",
+          "callee": "Boolean",
+          "lineNumber": 162
+        },
+        {
+          "caller": "Footer",
+          "callee": "new Date().getFullYear",
+          "lineNumber": 163
+        },
+        {
+          "caller": "Footer",
+          "callee": "useMemo",
+          "lineNumber": 165
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 168
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 171
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 175
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 179
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 185
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 188
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 192
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 196
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 202
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 205
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 209
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 213
+        },
+        {
+          "caller": "Footer",
+          "callee": "cn",
+          "lineNumber": 227
+        },
+        {
+          "caller": "Footer",
+          "callee": "cn",
+          "lineNumber": 250
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 267
+        },
+        {
+          "caller": "Footer",
+          "callee": "displayColumns.map",
+          "lineNumber": 274
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 277
+        },
+        {
+          "caller": "Footer",
+          "callee": "column.links.map",
+          "lineNumber": 280
+        },
+        {
+          "caller": "Footer",
+          "callee": "t",
+          "lineNumber": 298
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/glow.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 57,
+      "functions": [
+        {
+          "name": "Glow",
+          "startLine": 43,
+          "endLine": 64,
+          "params": [
+            "{ className, variant, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Glow",
+          "line": 43,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Glow",
+          "callee": "cn",
+          "lineNumber": 47
+        },
+        {
+          "caller": "Glow",
+          "callee": "glowVariants",
+          "lineNumber": 47
+        },
+        {
+          "caller": "Glow",
+          "callee": "cn",
+          "lineNumber": 51
+        },
+        {
+          "caller": "Glow",
+          "callee": "cn",
+          "lineNumber": 57
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/header-logo.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 51,
+      "nonEmptyLines": 45,
+      "functions": [
+        {
+          "name": "HeaderLogo",
+          "startLine": 33,
+          "endLine": 51,
+          "params": [
+            "{\n  src,\n  alt = 'logo',\n  loading,\n  logoLoaded,\n  className,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "HeaderLogo",
+          "line": 33,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "HeaderLogo",
+          "callee": "cn",
+          "lineNumber": 44
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/header.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 33,
+      "functions": [
+        {
+          "name": "Header",
+          "startLine": 24,
+          "endLine": 39,
+          "params": [
+            "{ className, children, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Header",
+          "line": 24,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Header",
+          "callee": "cn",
+          "lineNumber": 27
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1090 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/pricing/lib/seed.ts",
+      "type": "file",
+      "name": "seed.ts",
+      "filePath": "web/default/src/features/pricing/lib/seed.ts",
+      "summary": "确定性随机种子工具库，提供字符串哈希种子生成（hashStringToSeed）和基于种子的伪随机数生成器（seededRandom），确保模拟数据可复现。",
+      "tags": ["utility", "random", "seeded", "deterministic", "math"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "type": "file",
+      "name": "tier-expr.ts",
+      "filePath": "web/default/src/features/pricing/lib/tier-expr.ts",
+      "summary": "阶梯计费可视化配置解析器，提供可视化配置与计费表达式之间的双向转换（parse/generate），支持缓存模式检测和本地表达式求值。",
+      "tags": ["utility", "tiered-pricing", "expression", "visual-config", "billing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "web/default/src/features/pricing/types.ts",
+      "summary": "定价模块的核心类型定义文件，声明 AI 模型、供应商、性能指标和定价相关的 TypeScript 接口和类型。",
+      "tags": ["type-definition", "typescript", "pricing", "models"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/profile/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "summary": "用户个人资料相关 API 封装，提供获取/更新用户资料、设置管理、语言切换、账号删除、Token 生成、邮箱绑定和签到等接口调用。",
+      "tags": ["api-handler", "profile", "user", "api", "service"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "type": "file",
+      "name": "checkin-calendar-card.tsx",
+      "filePath": "web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "summary": "签到日历卡片组件，展示用户月度签到日历、奖励概览，支持签到操作和 Turnstile 验证。",
+      "tags": ["component", "checkin", "calendar", "profile", "ui"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/profile/components/dialogs/access-token-dialog.tsx",
+      "type": "file",
+      "name": "access-token-dialog.tsx",
+      "filePath": "web/default/src/features/profile/components/dialogs/access-token-dialog.tsx",
+      "summary": "访问 Token 管理对话框，用于生成和展示用户 API 访问令牌，支持一键复制。",
+      "tags": ["component", "dialog", "token", "profile", "security"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/profile/components/dialogs/change-password-dialog.tsx",
+      "type": "file",
+      "name": "change-password-dialog.tsx",
+      "filePath": "web/default/src/features/profile/components/dialogs/change-password-dialog.tsx",
+      "summary": "修改密码对话框，要求用户输入旧密码和新密码，进行校验后提交。",
+      "tags": ["component", "dialog", "password", "profile", "security"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "type": "file",
+      "name": "delete-account-dialog.tsx",
+      "filePath": "web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "summary": "账号删除确认对话框，要求用户二次确认并输入验证信息后永久删除账号，操作不可逆。",
+      "tags": ["component", "dialog", "delete", "profile", "security"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/profile/components/dialogs/email-bind-dialog.tsx",
+      "type": "file",
+      "name": "email-bind-dialog.tsx",
+      "filePath": "web/default/src/features/profile/components/dialogs/email-bind-dialog.tsx",
+      "summary": "邮箱绑定对话框，支持发送验证码和验证绑定两步流程，包含倒计时功能。",
+      "tags": ["component", "dialog", "email", "binding", "profile"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/profile/components/dialogs/telegram-bind-dialog.tsx",
+      "type": "file",
+      "name": "telegram-bind-dialog.tsx",
+      "filePath": "web/default/src/features/profile/components/dialogs/telegram-bind-dialog.tsx",
+      "summary": "Telegram 绑定对话框，展示 Telegram Bot 绑定指引和二维码/链接信息。",
+      "tags": ["component", "dialog", "telegram", "binding", "profile"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/profile/components/dialogs/two-fa-backup-dialog.tsx",
+      "type": "file",
+      "name": "two-fa-backup-dialog.tsx",
+      "filePath": "web/default/src/features/profile/components/dialogs/two-fa-backup-dialog.tsx",
+      "summary": "双因素认证备份码管理对话框，用于验证身份后查看和复制备份恢复码。",
+      "tags": ["component", "dialog", "2fa", "security", "profile"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/seed.ts:hashStringToSeed",
+      "type": "function",
+      "name": "hashStringToSeed",
+      "filePath": "web/default/src/features/pricing/lib/seed.ts",
+      "lineRange": [30, 36],
+      "summary": "将任意字符串哈希为确定性整数种子值，用于可复现的伪随机序列。",
+      "tags": ["utility", "hash", "seed", "deterministic"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/seed.ts:seededRandom",
+      "type": "function",
+      "name": "seededRandom",
+      "filePath": "web/default/src/features/pricing/lib/seed.ts",
+      "lineRange": [39, 45],
+      "summary": "基于种子的伪随机数生成器（mulberry32 算法），返回 0-1 之间的确定性浮点数。",
+      "tags": ["utility", "random", "prng", "deterministic"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/seed.ts:randomInRange",
+      "type": "function",
+      "name": "randomInRange",
+      "filePath": "web/default/src/features/pricing/lib/seed.ts",
+      "lineRange": [48, 54],
+      "summary": "在指定范围内生成确定性随机浮点数。",
+      "tags": ["utility", "random", "range"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/seed.ts:randomIntInRange",
+      "type": "function",
+      "name": "randomIntInRange",
+      "filePath": "web/default/src/features/pricing/lib/seed.ts",
+      "lineRange": [57, 63],
+      "summary": "在指定范围内生成确定性随机整数。",
+      "tags": ["utility", "random", "integer", "range"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/tier-expr.ts:getTierCacheMode",
+      "type": "function",
+      "name": "getTierCacheMode",
+      "filePath": "web/default/src/features/pricing/lib/tier-expr.ts",
+      "lineRange": [51, 59],
+      "summary": "检测阶梯的缓存模式（timed/generic），根据 cache_ttl 或 cache_read_ttl 字段判断。",
+      "tags": ["utility", "cache", "tiers", "detection"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/tier-expr.ts:normalizeVisualTier",
+      "type": "function",
+      "name": "normalizeVisualTier",
+      "filePath": "web/default/src/features/pricing/lib/tier-expr.ts",
+      "lineRange": [61, 79],
+      "summary": "规范化可视化阶梯数据，将服务端返回的阶梯字段映射为前端可视化编辑器所需的标准格式。",
+      "tags": ["utility", "normalization", "tiers", "visual-config"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/tier-expr.ts:createDefaultVisualConfig",
+      "type": "function",
+      "name": "createDefaultVisualConfig",
+      "filePath": "web/default/src/features/pricing/lib/tier-expr.ts",
+      "lineRange": [81, 93],
+      "summary": "创建默认的可视化配置模板，包含一个空阶梯的初始状态。",
+      "tags": ["utility", "defaults", "visual-config"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/tier-expr.ts:normalizeVisualConfig",
+      "type": "function",
+      "name": "normalizeVisualConfig",
+      "filePath": "web/default/src/features/pricing/lib/tier-expr.ts",
+      "lineRange": [95, 105],
+      "summary": "规范化完整的可视化配置对象，确保阶梯数组格式正确。",
+      "tags": ["utility", "normalization", "visual-config"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/tier-expr.ts:generateExprFromVisualConfig",
+      "type": "function",
+      "name": "generateExprFromVisualConfig",
+      "filePath": "web/default/src/features/pricing/lib/tier-expr.ts",
+      "lineRange": [128, 161],
+      "summary": "从可视化配置生成计费表达式字符串，将编辑器的结构化数据序列化为后端使用的表达式格式。",
+      "tags": ["utility", "generator", "expression", "visual-config"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/tier-expr.ts:tryParseVisualConfig",
+      "type": "function",
+      "name": "tryParseVisualConfig",
+      "filePath": "web/default/src/features/pricing/lib/tier-expr.ts",
+      "lineRange": [163, 244],
+      "summary": "尝试将计费表达式解析为可视化配置，提取阶梯信息和缓存配置，并验证解析结果与原始表达式的一致性。",
+      "tags": ["parser", "expression", "visual-config", "tiers"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/lib/tier-expr.ts:evalExprLocally",
+      "type": "function",
+      "name": "evalExprLocally",
+      "filePath": "web/default/src/features/pricing/lib/tier-expr.ts",
+      "lineRange": [271, 315],
+      "summary": "在前端本地对计费表达式求值，使用自定义函数沙箱安全计算给定 Token 数量下的预估费用。",
+      "tags": ["utility", "evaluation", "expression", "sandbox"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:getUserProfile",
+      "type": "function",
+      "name": "getUserProfile",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [37, 40],
+      "summary": "获取当前用户的个人资料信息。",
+      "tags": ["api", "profile", "user"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:updateUserProfile",
+      "type": "function",
+      "name": "updateUserProfile",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [45, 50],
+      "summary": "更新用户个人资料（昵称、头像等）。",
+      "tags": ["api", "profile", "update"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:updateUserSettings",
+      "type": "function",
+      "name": "updateUserSettings",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [55, 60],
+      "summary": "更新用户设置（通知偏好等）。",
+      "tags": ["api", "settings", "user"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:updateUserLanguage",
+      "type": "function",
+      "name": "updateUserLanguage",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [65, 70],
+      "summary": "更新用户界面语言偏好。",
+      "tags": ["api", "language", "i18n"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:deleteUserAccount",
+      "type": "function",
+      "name": "deleteUserAccount",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [75, 80],
+      "summary": "删除用户账号（不可逆操作）。",
+      "tags": ["api", "delete", "account", "security"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:generateAccessToken",
+      "type": "function",
+      "name": "generateAccessToken",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [85, 88],
+      "summary": "生成新的 API 访问令牌。",
+      "tags": ["api", "token", "security"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:sendEmailVerification",
+      "type": "function",
+      "name": "sendEmailVerification",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [97, 107],
+      "summary": "发送邮箱验证码，支持 Turnstile 人机验证。",
+      "tags": ["api", "email", "verification", "security"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:bindEmail",
+      "type": "function",
+      "name": "bindEmail",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [112, 121],
+      "summary": "使用验证码绑定邮箱地址。",
+      "tags": ["api", "email", "binding"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:bindWeChat",
+      "type": "function",
+      "name": "bindWeChat",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [126, 129],
+      "summary": "通过微信授权码绑定微信账号。",
+      "tags": ["api", "wechat", "binding", "oauth"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:getSelfOAuthBindings",
+      "type": "function",
+      "name": "getSelfOAuthBindings",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [144, 149],
+      "summary": "获取当前用户的所有 OAuth 绑定信息。",
+      "tags": ["api", "oauth", "bindings"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:unbindCustomOAuth",
+      "type": "function",
+      "name": "unbindCustomOAuth",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [154, 159],
+      "summary": "解除指定 OAuth 提供商的账号绑定。",
+      "tags": ["api", "oauth", "unbinding"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:getCheckinStatus",
+      "type": "function",
+      "name": "getCheckinStatus",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [168, 173],
+      "summary": "获取指定月份的签到状态和记录。",
+      "tags": ["api", "checkin", "calendar"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/api.ts:performCheckin",
+      "type": "function",
+      "name": "performCheckin",
+      "filePath": "web/default/src/features/profile/api.ts",
+      "lineRange": [178, 186],
+      "summary": "执行签到操作，支持 Turnstile 人机验证。",
+      "tags": ["api", "checkin", "action"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/profile/components/checkin-calendar-card.tsx:CheckinCalendarCard",
+      "type": "function",
+      "name": "CheckinCalendarCard",
+      "filePath": "web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "lineRange": [53, 482],
+      "summary": "React 组件，渲染签到日历卡片，包含月度日历视图、奖励概览和签到交互，支持 Turnstile 验证。",
+      "tags": ["component", "react", "checkin", "calendar", "profile"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/pricing/lib/seed.ts",
+      "target": "function:web/default/src/features/pricing/lib/seed.ts:hashStringToSeed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/seed.ts",
+      "target": "function:web/default/src/features/pricing/lib/seed.ts:hashStringToSeed",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/seed.ts",
+      "target": "function:web/default/src/features/pricing/lib/seed.ts:seededRandom",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/seed.ts",
+      "target": "function:web/default/src/features/pricing/lib/seed.ts:seededRandom",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/seed.ts",
+      "target": "function:web/default/src/features/pricing/lib/seed.ts:randomInRange",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/seed.ts",
+      "target": "function:web/default/src/features/pricing/lib/seed.ts:randomInRange",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/seed.ts",
+      "target": "function:web/default/src/features/pricing/lib/seed.ts:randomIntInRange",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/seed.ts",
+      "target": "function:web/default/src/features/pricing/lib/seed.ts:randomIntInRange",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/seed.ts:randomIntInRange",
+      "target": "function:web/default/src/features/pricing/lib/seed.ts:randomInRange",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:getTierCacheMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:getTierCacheMode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:normalizeVisualTier",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:normalizeVisualTier",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:createDefaultVisualConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:createDefaultVisualConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:normalizeVisualConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:normalizeVisualConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:generateExprFromVisualConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:generateExprFromVisualConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:tryParseVisualConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:tryParseVisualConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:evalExprLocally",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:evalExprLocally",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/lib/tier-expr.ts",
+      "target": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/tier-expr.ts:tryParseVisualConfig",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:normalizeVisualConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/tier-expr.ts:tryParseVisualConfig",
+      "target": "function:web/default/src/features/pricing/lib/tier-expr.ts:generateExprFromVisualConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPriceEntries",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:formatDynamicUnitPrice",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingSummary",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingTiers",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPricingSummary",
+      "target": "function:web/default/src/features/pricing/lib/dynamic-price.ts:getDynamicPriceEntries",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:getUserProfile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:getUserProfile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:updateUserProfile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:updateUserProfile",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:updateUserSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:updateUserSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:updateUserLanguage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:updateUserLanguage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:deleteUserAccount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:deleteUserAccount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:generateAccessToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:generateAccessToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:sendEmailVerification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:sendEmailVerification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:bindEmail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:bindEmail",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:bindWeChat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:bindWeChat",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:getSelfOAuthBindings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:getSelfOAuthBindings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:unbindCustomOAuth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:unbindCustomOAuth",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:getCheckinStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:getCheckinStatus",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:performCheckin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "function:web/default/src/features/profile/api.ts:performCheckin",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "file:web/default/src/features/profile/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/api.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "function:web/default/src/features/profile/components/checkin-calendar-card.tsx:CheckinCalendarCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "function:web/default/src/features/profile/components/checkin-calendar-card.tsx:CheckinCalendarCard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/components/turnstile.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/features/profile/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/features/profile/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/lib/currency.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/lib/dayjs.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/checkin-calendar-card.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/features/profile/components/checkin-calendar-card.tsx:CheckinCalendarCard",
+      "target": "function:web/default/src/features/profile/api.ts:getCheckinStatus",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/profile/components/checkin-calendar-card.tsx:CheckinCalendarCard",
+      "target": "function:web/default/src/features/profile/api.ts:performCheckin",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/access-token-dialog.tsx",
+      "target": "file:web/default/src/components/copy-button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/access-token-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/access-token-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/access-token-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/access-token-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/access-token-dialog.tsx",
+      "target": "file:web/default/src/features/profile/hooks/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/change-password-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/change-password-dialog.tsx",
+      "target": "file:web/default/src/components/password-input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/change-password-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/change-password-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/change-password-dialog.tsx",
+      "target": "file:web/default/src/features/profile/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "target": "file:web/default/src/components/ui/alert.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "target": "file:web/default/src/features/profile/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/delete-account-dialog.tsx",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/email-bind-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/email-bind-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/email-bind-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/email-bind-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/email-bind-dialog.tsx",
+      "target": "file:web/default/src/features/profile/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/email-bind-dialog.tsx",
+      "target": "file:web/default/src/hooks/use-countdown.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/telegram-bind-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/telegram-bind-dialog.tsx",
+      "target": "file:web/default/src/components/ui/alert.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/two-fa-backup-dialog.tsx",
+      "target": "file:web/default/src/components/copy-button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/two-fa-backup-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/two-fa-backup-dialog.tsx",
+      "target": "file:web/default/src/components/ui/alert.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/two-fa-backup-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/two-fa-backup-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/two-fa-backup-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/profile/components/dialogs/two-fa-backup-dialog.tsx",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

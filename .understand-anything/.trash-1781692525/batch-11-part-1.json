@@ -1,0 +1,824 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx",
+      "type": "file",
+      "name": "SettingsSensitiveWords.jsx",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx",
+      "summary": "敏感词管理设置页面组件，提供敏感词输入表单的增删改查功能，支持批量保存、表单校验和编辑状态跟踪。",
+      "tags": ["api-handler", "component", "settings", "sensitive-words", "form"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx:SettingsSensitiveWords",
+      "type": "function",
+      "name": "SettingsSensitiveWords",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx",
+      "lineRange": [31, 157],
+      "summary": "敏感词管理页面的主组件，管理敏感词列表的加载、编辑和批量提交，包含表单验证与Promise队列批量保存逻辑。",
+      "tags": ["component", "react", "settings", "form-handler"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx",
+      "type": "file",
+      "name": "SettingsSidebarModulesAdmin.jsx",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx",
+      "summary": "管理员侧边栏模块配置页面，管理不同Section下模块的启用状态、可见性和顺序，支持通过StatusContext同步配置变更。",
+      "tags": ["api-handler", "component", "settings", "sidebar", "admin"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx:SettingsSidebarModulesAdmin",
+      "type": "function",
+      "name": "SettingsSidebarModulesAdmin",
+      "filePath": "web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx",
+      "lineRange": [36, 438],
+      "summary": "管理员侧边栏模块配置主组件，通过StatusContext持久化模块配置，支持Section级别和单个模块的启用/禁用切换与重置。",
+      "tags": ["component", "react", "sidebar", "admin", "configuration"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx",
+      "type": "file",
+      "name": "SettingsGeneralPayment.jsx",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx",
+      "summary": "通用支付设置页面，配置支付系统的基础参数，如支付开关、默认货币等全局支付选项。",
+      "tags": ["api-handler", "component", "settings", "payment", "configuration"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx:SettingsGeneralPayment",
+      "type": "function",
+      "name": "SettingsGeneralPayment",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx",
+      "lineRange": [30, 248],
+      "summary": "通用支付设置表单主组件，管理支付系统的全局开关、货币选择等基础配置项，通过API持久化设置。",
+      "tags": ["component", "react", "payment", "configuration", "form-handler"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx",
+      "type": "file",
+      "name": "SettingsPaymentGateway.jsx",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx",
+      "summary": "支付网关通用配置页面，管理支付网关的公共参数和渠道路由策略。",
+      "tags": ["api-handler", "component", "settings", "payment", "gateway"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx:SettingsPaymentGateway",
+      "type": "function",
+      "name": "SettingsPaymentGateway",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx",
+      "lineRange": [30, 185],
+      "summary": "支付网关配置主组件，管理支付渠道选择、网关参数配置及路由策略的保存与实时切换。",
+      "tags": ["component", "react", "payment", "gateway", "configuration"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx",
+      "type": "file",
+      "name": "SettingsPaymentGatewayCreem.jsx",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx",
+      "summary": "Creem支付网关配置页面，管理Creem支付渠道的API密钥、Webhook签名密钥及沙盒/生产环境模式。",
+      "tags": ["api-handler", "component", "settings", "payment", "creem"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx:SettingsPaymentGatewayCreem",
+      "type": "function",
+      "name": "SettingsPaymentGatewayCreem",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx",
+      "lineRange": [30, 430],
+      "summary": "Creem支付网关配置主组件，管理API Key、Webhook签名和支付环境切换，含表单校验与API持久化。",
+      "tags": ["component", "react", "payment", "creem", "configuration"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx",
+      "type": "file",
+      "name": "SettingsPaymentGatewayStripe.jsx",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx",
+      "summary": "Stripe支付网关配置页面，管理Stripe的Publishable Key、Secret Key和Webhook Secret等参数。",
+      "tags": ["api-handler", "component", "settings", "payment", "stripe"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx:SettingsPaymentGateway",
+      "type": "function",
+      "name": "SettingsPaymentGateway",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx",
+      "lineRange": [24, 266],
+      "summary": "Stripe支付网关配置主组件，管理Stripe密钥对、Webhook Secret及支付模式切换，支持API保存与验证。",
+      "tags": ["component", "react", "payment", "stripe", "configuration"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx",
+      "type": "file",
+      "name": "SettingsPaymentGatewayWaffo.jsx",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx",
+      "summary": "Waffo（易支付）支付网关配置页面，管理API地址、商户ID/密钥、通知URL以及支付宝/微信/QQ钱包等支付通道的开关配置。",
+      "tags": ["api-handler", "component", "settings", "payment", "waffo"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx:SettingsPaymentGatewayWaffo",
+      "type": "function",
+      "name": "SettingsPaymentGatewayWaffo",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx",
+      "lineRange": [50, 701],
+      "summary": "Waffo支付网关配置主组件，管理多支付通道（支付宝/微信/QQ）的启用开关与API参数配置。",
+      "tags": ["component", "react", "payment", "waffo", "configuration"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffoPancake.jsx",
+      "type": "file",
+      "name": "SettingsPaymentGatewayWaffoPancake.jsx",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffoPancake.jsx",
+      "summary": "Waffo Pancake（易支付Pancake主题）支付网关配置页面，提供针对Pancake前端主题的Waffo支付集成参数配置。",
+      "tags": ["api-handler", "component", "settings", "payment", "waffo-pancake"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffoPancake.jsx:SettingsPaymentGatewayWaffoPancake",
+      "type": "function",
+      "name": "SettingsPaymentGatewayWaffoPancake",
+      "filePath": "web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffoPancake.jsx",
+      "lineRange": [25, 202],
+      "summary": "Waffo Pancake支付配置主组件，管理Pancake主题下的支付集成参数，包括API地址、商户信息和支付通道选择。",
+      "tags": ["component", "react", "payment", "waffo-pancake", "configuration"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx",
+      "type": "file",
+      "name": "SettingsPerformance.jsx",
+      "filePath": "web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx",
+      "summary": "性能监控设置页面，展示系统资源使用情况（内存）、Go运行时指标以及各模块的缓存命中率统计面板。",
+      "tags": ["api-handler", "component", "settings", "performance", "monitoring"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx:SettingsPerformance",
+      "type": "function",
+      "name": "SettingsPerformance",
+      "filePath": "web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx",
+      "lineRange": [27, 736],
+      "summary": "性能监控主组件，展示内存使用、Goroutine数量等系统指标及各功能模块的缓存命中率，支持手动刷新。",
+      "tags": ["component", "react", "performance", "monitoring", "dashboard"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "type": "file",
+      "name": "SettingsSidebarModulesUser.jsx",
+      "filePath": "web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "summary": "用户侧边栏模块个人设置页面，允许用户自定义侧边栏各Section和模块的可见性与顺序，结合UserContext和用户权限控制显示。",
+      "tags": ["api-handler", "component", "settings", "sidebar", "user"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx:SettingsSidebarModulesUser",
+      "type": "function",
+      "name": "SettingsSidebarModulesUser",
+      "filePath": "web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "lineRange": [42, 482],
+      "summary": "用户侧边栏模块配置主组件，结合UserContext和useUserPermissions控制模块可见性，支持Section和Module级别的启用/禁用与重置。",
+      "tags": ["component", "react", "sidebar", "user", "configuration"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx",
+      "type": "file",
+      "name": "SettingsRequestRateLimit.jsx",
+      "filePath": "web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx",
+      "summary": "请求频率限制设置页面，配置全局API请求速率限制策略，包括每分钟/每小时/每天的最大请求数和突发限制。",
+      "tags": ["api-handler", "component", "settings", "rate-limit", "configuration"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx:RequestRateLimit",
+      "type": "function",
+      "name": "RequestRateLimit",
+      "filePath": "web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx",
+      "lineRange": [17, 242],
+      "summary": "请求速率限制配置主组件，管理全局API速率限制策略，支持多种时间窗口的请求数配额和突发限制配置。",
+      "tags": ["component", "react", "rate-limit", "configuration", "form-handler"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "type": "file",
+      "name": "GroupRatioSettings.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "summary": "分组倍率设置页面，集成管理用户组级别的模型倍率、分组倍率规则、特殊可用规则和分组表格视图，是Ratio设置的核心入口。",
+      "tags": ["api-handler", "component", "settings", "ratio", "group"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx:GroupRatioSettings",
+      "type": "function",
+      "name": "GroupRatioSettings",
+      "filePath": "web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "lineRange": [48, 758],
+      "summary": "分组倍率设置主组件，协调AutoGroupList、GroupGroupRatioRules、GroupSpecialUsableRules和GroupTable四个子模块的加载、编辑和批量保存。",
+      "tags": ["component", "react", "ratio", "group", "orchestrator"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx",
+      "type": "file",
+      "name": "ModelPricingCombined.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx",
+      "summary": "模型定价组合页面，将ModelPricingEditor和ModelRatioSettings整合为统一的模型定价管理界面。",
+      "tags": ["component", "settings", "ratio", "pricing", "combined-view"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx:ModelPricingCombined",
+      "type": "function",
+      "name": "ModelPricingCombined",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx",
+      "lineRange": [1, 50],
+      "summary": "模型定价组合视图组件，在同一页面渲染ModelPricingEditor和ModelRatioSettings，提供一站式模型定价配置入口。",
+      "tags": ["component", "react", "pricing", "combined-view"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx",
+      "type": "file",
+      "name": "ModelRatioSettings.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx",
+      "summary": "模型倍率设置页面，管理各AI模型的倍率系数、完成倍率和模型启用/禁用状态，支持搜索过滤和批量操作。",
+      "tags": ["api-handler", "component", "settings", "ratio", "model"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx:ModelRatioSettings",
+      "type": "function",
+      "name": "ModelRatioSettings",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx",
+      "lineRange": [18, 348],
+      "summary": "模型倍率配置主组件，管理模型列表的倍率系数编辑、搜索过滤、启用/禁用切换及批量保存功能。",
+      "tags": ["component", "react", "ratio", "model", "configuration"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx",
+      "type": "file",
+      "name": "ModelRationNotSetEditor.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx",
+      "summary": "未设置倍率模型的编辑器页面，展示尚未配置定价的模型列表，引导用户快速进入ModelPricingEditor进行首次定价。",
+      "tags": ["component", "settings", "ratio", "model", "editor"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx:ModelRatioNotSetEditor",
+      "type": "function",
+      "name": "ModelRatioNotSetEditor",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx",
+      "lineRange": [1, 64],
+      "summary": "未设置倍率模型编辑器，列出缺失定价配置的模型并打开ModelPricingEditor进行补全。",
+      "tags": ["component", "react", "ratio", "model", "editor"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/ModelSettingsVisualEditor.jsx",
+      "type": "file",
+      "name": "ModelSettingsVisualEditor.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ModelSettingsVisualEditor.jsx",
+      "summary": "模型设置可视化编辑器，薄封装层，将ModelPricingEditor以可视化方式嵌入模型设置流程。",
+      "tags": ["component", "settings", "ratio", "visual-editor", "wrapper"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/ModelSettingsVisualEditor.jsx:ModelSettingsVisualEditor",
+      "type": "function",
+      "name": "ModelSettingsVisualEditor",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ModelSettingsVisualEditor.jsx",
+      "lineRange": [1, 25],
+      "summary": "模型设置可视化编辑器组件，封装ModelPricingEditor并传递模型数据，提供可视化定价入口。",
+      "tags": ["component", "react", "visual-editor", "wrapper"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx",
+      "type": "file",
+      "name": "ToolPriceSettings.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx",
+      "summary": "工具价格设置页面，管理AI工具调用（Function Calling）的定价配置，以表格形式编辑工具名称、模型和价格参数。",
+      "tags": ["api-handler", "component", "settings", "ratio", "tool-price"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx:ToolPriceSettings",
+      "type": "function",
+      "name": "ToolPriceSettings",
+      "filePath": "web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx",
+      "lineRange": [30, 283],
+      "summary": "工具价格配置主组件，管理Function Calling工具定价的增删改，支持表格编辑模式和批量API提交。",
+      "tags": ["component", "react", "tool-price", "configuration", "form-handler"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "type": "file",
+      "name": "UpstreamRatioSync.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "summary": "上游倍率同步页面，从上游AI渠道获取官方模型定价，支持变更检测、冲突确认和批量同步到本地倍率配置。",
+      "tags": ["api-handler", "component", "settings", "ratio", "sync"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx:UpstreamRatioSync",
+      "type": "function",
+      "name": "UpstreamRatioSync",
+      "filePath": "web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "lineRange": [111, 1118],
+      "summary": "上游倍率同步主组件，管理渠道选择、模型列表获取、定价变更对比和冲突确认的完整同步工作流。",
+      "tags": ["component", "react", "ratio", "sync", "upstream"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx:SettingsSensitiveWords",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx:SettingsSensitiveWords",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx:SettingsSidebarModulesAdmin",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx",
+      "target": "function:web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx:SettingsSidebarModulesAdmin",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx:SettingsGeneralPayment",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx:SettingsGeneralPayment",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx:SettingsPaymentGateway",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx:SettingsPaymentGateway",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx:SettingsPaymentGatewayCreem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx:SettingsPaymentGatewayCreem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx:SettingsPaymentGateway",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx:SettingsPaymentGateway",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx:SettingsPaymentGatewayWaffo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx:SettingsPaymentGatewayWaffo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffoPancake.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffoPancake.jsx:SettingsPaymentGatewayWaffoPancake",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffoPancake.jsx",
+      "target": "function:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffoPancake.jsx:SettingsPaymentGatewayWaffoPancake",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffoPancake.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx",
+      "target": "function:web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx:SettingsPerformance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx",
+      "target": "function:web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx:SettingsPerformance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "target": "function:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx:SettingsSidebarModulesUser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "target": "function:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx:SettingsSidebarModulesUser",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "target": "file:web/classic/src/hooks/common/useSidebar.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Personal/SettingsSidebarModulesUser.jsx",
+      "target": "file:web/classic/src/hooks/common/useUserPermissions.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx",
+      "target": "function:web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx:RequestRateLimit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx",
+      "target": "function:web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx:RequestRateLimit",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx:GroupRatioSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx:GroupRatioSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/AutoGroupList.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx:ModelPricingCombined",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx:ModelPricingCombined",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx:ModelRatioSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx:ModelRatioSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelRatioSettings.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx:ModelRatioNotSetEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx:ModelRatioNotSetEditor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelSettingsVisualEditor.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ModelSettingsVisualEditor.jsx:ModelSettingsVisualEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelSettingsVisualEditor.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ModelSettingsVisualEditor.jsx:ModelSettingsVisualEditor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ModelSettingsVisualEditor.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx:ToolPriceSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx:ToolPriceSettings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx:UpstreamRatioSync",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx:UpstreamRatioSync",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "target": "file:web/classic/src/components/settings/ChannelSelectorModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

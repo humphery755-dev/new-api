@@ -1,0 +1,743 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "type": "file",
+      "name": "copy-channel-dialog.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "summary": "渠道复制弹窗，支持以指定数量复制选中渠道，可选择复制模型映射和密钥配置。",
+      "tags": [
+        "dialog",
+        "copy",
+        "clone",
+        "batch-create"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "type": "file",
+      "name": "edit-tag-dialog.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "summary": "标签编辑弹窗，支持修改标签下渠道的模型映射、分组、模型列表和响应时间/余额阈值等批量配置。",
+      "tags": [
+        "dialog",
+        "tag-editing",
+        "batch-config",
+        "model-mapping"
+      ],
+      "complexity": "complex",
+      "languageNotes": "大型标签批量编辑弹窗，集成模型映射编辑器，支持多种渠道属性的批量修改。"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "type": "file",
+      "name": "fetch-models-dialog.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "summary": "模型获取弹窗，从上游渠道获取可用模型列表，支持选择模型添加到渠道的模型映射中，含已存在模型去重。",
+      "tags": [
+        "dialog",
+        "model-fetch",
+        "upstream",
+        "model-selection"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx",
+      "type": "file",
+      "name": "missing-models-confirmation-dialog.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx",
+      "summary": "缺失模型确认弹窗，在关闭模型获取弹窗时提示用户有未选择的模型，确认是否放弃。",
+      "tags": [
+        "dialog",
+        "confirmation",
+        "model",
+        "alert"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "type": "file",
+      "name": "multi-key-manage-dialog.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "summary": "多密钥管理弹窗，展示多密钥渠道的密钥列表和状态统计，支持单个/批量启用、禁用和删除密钥。",
+      "tags": [
+        "dialog",
+        "multi-key",
+        "key-management",
+        "batch-operations"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/multi-key-statistics-card.tsx",
+      "type": "file",
+      "name": "multi-key-statistics-card.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/multi-key-statistics-card.tsx",
+      "summary": "多密钥统计卡片组件，展示密钥的启用/禁用/总计数量统计信息。",
+      "tags": [
+        "component",
+        "statistics",
+        "card",
+        "multi-key"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx",
+      "type": "file",
+      "name": "multi-key-table-row-actions.tsx",
+      "filePath": "web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx",
+      "summary": "多密钥表格行操作组件，提供单个密钥的启用和禁用操作。",
+      "tags": [
+        "component",
+        "row-actions",
+        "multi-key",
+        "toggle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx:CopyChannelDialog",
+      "type": "function",
+      "name": "CopyChannelDialog",
+      "filePath": "web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "lineRange": [
+        36,
+        128
+      ],
+      "summary": "渠道复制弹窗，支持以指定份数复制选中渠道，可选复制模型映射和密钥配置。",
+      "tags": [
+        "dialog",
+        "channel-copy",
+        "clone",
+        "batch"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx:EditTagDialog",
+      "type": "function",
+      "name": "EditTagDialog",
+      "filePath": "web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "lineRange": [
+        56,
+        442
+      ],
+      "summary": "标签批量编辑弹窗，支持修改标签下渠道的模型映射、分组、模型列表等批量配置。",
+      "tags": [
+        "dialog",
+        "tag-edit",
+        "batch-config",
+        "model-mapping"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx:FetchModelsDialog",
+      "type": "function",
+      "name": "FetchModelsDialog",
+      "filePath": "web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "lineRange": [
+        66,
+        510
+      ],
+      "summary": "模型获取弹窗，从上游渠道拉取可用模型，支持搜索过滤、选择添加和已存在模型去重。",
+      "tags": [
+        "dialog",
+        "model-fetch",
+        "upstream",
+        "selection",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx:MissingModelsConfirmationDialog",
+      "type": "function",
+      "name": "MissingModelsConfirmationDialog",
+      "filePath": "web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx",
+      "lineRange": [
+        48,
+        102
+      ],
+      "summary": "缺失模型确认弹窗，提示用户有未选择的模型，确认是否放弃添加。",
+      "tags": [
+        "dialog",
+        "confirmation",
+        "alert",
+        "model"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx:MultiKeyManageDialog",
+      "type": "function",
+      "name": "MultiKeyManageDialog",
+      "filePath": "web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "lineRange": [
+        65,
+        448
+      ],
+      "summary": "多密钥管理弹窗，展示密钥列表和状态统计，支持批量启用/禁用/删除密钥操作。",
+      "tags": [
+        "dialog",
+        "multi-key",
+        "key-management",
+        "batch-operations"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/multi-key-statistics-card.tsx:StatisticsCard",
+      "type": "function",
+      "name": "StatisticsCard",
+      "filePath": "web/default/src/features/channels/components/dialogs/multi-key-statistics-card.tsx",
+      "lineRange": [
+        27,
+        42
+      ],
+      "summary": "密钥统计卡片，显示密钥的启用/禁用/总计数量。",
+      "tags": [
+        "component",
+        "statistics",
+        "card",
+        "counter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx:MultiKeyTableRowActions",
+      "type": "function",
+      "name": "MultiKeyTableRowActions",
+      "filePath": "web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx",
+      "lineRange": [
+        29,
+        65
+      ],
+      "summary": "单密钥行操作组件，提供启用和禁用单个密钥的操作按钮。",
+      "tags": [
+        "component",
+        "row-actions",
+        "toggle",
+        "multi-key"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/group-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/features/channels/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/tabs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/tooltip.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/features/channels/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx",
+      "target": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/components/confirm-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/features/channels/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/multi-key-statistics-card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/features/channels/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/features/channels/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx",
+      "target": "file:web/default/src/features/channels/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx:CopyChannelDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx:EditTagDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx:FetchModelsDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx:MissingModelsConfirmationDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx:MultiKeyManageDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-statistics-card.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/multi-key-statistics-card.tsx:StatisticsCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx:MultiKeyTableRowActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx:CopyChannelDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx:EditTagDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx:FetchModelsDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/missing-models-confirmation-dialog.tsx:MissingModelsConfirmationDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx:MultiKeyManageDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-statistics-card.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/multi-key-statistics-card.tsx:StatisticsCard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx",
+      "target": "function:web/default/src/features/channels/components/dialogs/multi-key-table-row-actions.tsx:MultiKeyTableRowActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx:CopyChannelDialog",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx:EditTagDialog",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx:EditTagDialog",
+      "target": "function:web/default/src/features/channels/api.ts:getTagModels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx:FetchModelsDialog",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx:MultiKeyManageDialog",
+      "target": "function:web/default/src/features/channels/components/channels-provider.tsx:useChannels",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/copy-channel-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/edit-tag-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/fetch-models-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/channels/components/dialogs/multi-key-manage-dialog.tsx",
+      "target": "file:web/default/src/features/channels/components/channels-provider.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

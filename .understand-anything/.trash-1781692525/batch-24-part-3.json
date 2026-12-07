@@ -1,0 +1,1157 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/playground/lib/storage.ts",
+      "type": "file",
+      "name": "storage.ts",
+      "filePath": "web/default/src/features/playground/lib/storage.ts",
+      "summary": "Playground 数据持久化工具，提供配置、参数开关、消息列表的 localStorage 读写和清除操作。",
+      "tags": ["utility", "storage", "localstorage", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/storage.ts:loadConfig",
+      "type": "function",
+      "name": "loadConfig",
+      "filePath": "web/default/src/features/playground/lib/storage.ts",
+      "lineRange": [26, 37],
+      "summary": "从 localStorage 加载 Playground 配置，失败时返回默认配置。",
+      "tags": ["storage", "config", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/storage.ts:saveConfig",
+      "type": "function",
+      "name": "saveConfig",
+      "filePath": "web/default/src/features/playground/lib/storage.ts",
+      "lineRange": [42, 49],
+      "summary": "将 Playground 配置序列化后存入 localStorage。",
+      "tags": ["storage", "config", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/storage.ts:loadParameterEnabled",
+      "type": "function",
+      "name": "loadParameterEnabled",
+      "filePath": "web/default/src/features/playground/lib/storage.ts",
+      "lineRange": [54, 65],
+      "summary": "从 localStorage 加载参数启用状态，失败时返回默认值。",
+      "tags": ["storage", "parameters", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/storage.ts:saveParameterEnabled",
+      "type": "function",
+      "name": "saveParameterEnabled",
+      "filePath": "web/default/src/features/playground/lib/storage.ts",
+      "lineRange": [70, 82],
+      "summary": "将参数启用状态序列化后持久化到 localStorage。",
+      "tags": ["storage", "parameters", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/storage.ts:loadMessages",
+      "type": "function",
+      "name": "loadMessages",
+      "filePath": "web/default/src/features/playground/lib/storage.ts",
+      "lineRange": [87, 107],
+      "summary": "从 localStorage 加载消息列表，进行清洗处理并回写修正后的数据。",
+      "tags": ["storage", "messages", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/storage.ts:saveMessages",
+      "type": "function",
+      "name": "saveMessages",
+      "filePath": "web/default/src/features/playground/lib/storage.ts",
+      "lineRange": [112, 119],
+      "summary": "将消息列表序列化后存入 localStorage。",
+      "tags": ["storage", "messages", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/storage.ts:clearPlaygroundData",
+      "type": "function",
+      "name": "clearPlaygroundData",
+      "filePath": "web/default/src/features/playground/lib/storage.ts",
+      "lineRange": [124, 133],
+      "summary": "清除所有 Playground 相关的 localStorage 数据（配置、参数、消息）。",
+      "tags": ["storage", "cleanup", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/playground/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "web/default/src/features/playground/types.ts",
+      "summary": "定义 Playground 模块的 TypeScript 类型，包括消息结构、配置参数、API 类型和文件源等数据类型。",
+      "tags": ["type-definition", "data-model", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/api.ts",
+      "type": "file",
+      "name": "api.ts",
+      "filePath": "web/default/src/features/pricing/api.ts",
+      "summary": "封装定价模块的 API 请求，提供获取模型定价数据的接口函数。",
+      "tags": ["api-handler", "pricing", "data-fetching"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/api.ts:getPricing",
+      "type": "function",
+      "name": "getPricing",
+      "filePath": "web/default/src/features/pricing/api.ts",
+      "lineRange": [27, 30],
+      "summary": "调用 API 获取所有模型的定价数据列表。",
+      "tags": ["api-handler", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "type": "file",
+      "name": "dynamic-pricing-breakdown.tsx",
+      "filePath": "web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "summary": "动态定价分解展示组件，解析 billing 表达式并渲染阶梯定价表、条件规则和缓存配置的可视化面板。",
+      "tags": ["component", "dynamic-pricing", "billing", "data-visualization"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:formatTokenHint",
+      "type": "function",
+      "name": "formatTokenHint",
+      "filePath": "web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "lineRange": [81, 91],
+      "summary": "将 token 数值格式化为 K/M 可读单位（如 1.5K、2.3M）。",
+      "tags": ["formatting", "token", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:formatConditionSummary",
+      "type": "function",
+      "name": "formatConditionSummary",
+      "filePath": "web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "lineRange": [93, 105],
+      "summary": "将条件数组格式化为可读的摘要字符串，显示变量、运算符和阈值。",
+      "tags": ["formatting", "conditions", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:describeCondition",
+      "type": "function",
+      "name": "describeCondition",
+      "filePath": "web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "lineRange": [107, 138],
+      "summary": "将单个条件对象翻译为人类可读的描述文本，支持多种匹配操作符。",
+      "tags": ["formatting", "conditions", "localization", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:DynamicPricingBreakdown",
+      "type": "function",
+      "name": "DynamicPricingBreakdown",
+      "filePath": "web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "lineRange": [149, 409],
+      "summary": "动态定价分解主组件，解析 billing 表达式后展示阶梯定价、缓存价格表、请求规则等结构化信息。",
+      "tags": ["component", "dynamic-pricing", "billing", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/empty-state.tsx",
+      "type": "file",
+      "name": "empty-state.tsx",
+      "filePath": "web/default/src/features/pricing/components/empty-state.tsx",
+      "summary": "定价页面的空状态展示组件，根据搜索查询结果为空时显示友好提示和清除过滤操作。",
+      "tags": ["component", "empty-state", "ui", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/empty-state.tsx:EmptyState",
+      "type": "function",
+      "name": "EmptyState",
+      "filePath": "web/default/src/features/pricing/components/empty-state.tsx",
+      "lineRange": [29, 57],
+      "summary": "空状态展示组件，检测搜索条件并显示对应的空结果提示和清除筛选按钮。",
+      "tags": ["component", "empty-state", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/pricing/components/index.ts",
+      "summary": "定价模块组件桶文件，集中 re-export 侧边栏、工具栏、卡片网格、详情抽屉、搜索栏和表格组件。",
+      "tags": ["barrel", "components", "pricing", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "type": "file",
+      "name": "loading-skeleton.tsx",
+      "filePath": "web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "summary": "定价页面的骨架屏加载组件集，包括卡片网格骨架、筛选栏骨架和表格骨架，用于数据加载中的占位展示。",
+      "tags": ["component", "skeleton", "loading", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/loading-skeleton.tsx:LoadingSkeleton",
+      "type": "function",
+      "name": "LoadingSkeleton",
+      "filePath": "web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "lineRange": [26, 44],
+      "summary": "加载骨架屏入口组件，根据布局模式渲染卡片或表格骨架。",
+      "tags": ["component", "skeleton", "loading", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/loading-skeleton.tsx:CardContentSkeleton",
+      "type": "function",
+      "name": "CardContentSkeleton",
+      "filePath": "web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "lineRange": [46, 78],
+      "summary": "卡片布局骨架屏，渲染 9 个占位卡片模拟数据加载中的网格布局。",
+      "tags": ["component", "skeleton", "loading", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/loading-skeleton.tsx:FilterBarSkeleton",
+      "type": "function",
+      "name": "FilterBarSkeleton",
+      "filePath": "web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "lineRange": [80, 103],
+      "summary": "筛选栏骨架屏，渲染搜索框、排序和视图切换的占位元素。",
+      "tags": ["component", "skeleton", "loading", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/loading-skeleton.tsx:TableContentSkeleton",
+      "type": "function",
+      "name": "TableContentSkeleton",
+      "filePath": "web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "lineRange": [105, 154],
+      "summary": "表格布局骨架屏，渲染表头行和 10 行占位数据模拟表格加载状态。",
+      "tags": ["component", "skeleton", "loading", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-card-grid.tsx",
+      "type": "file",
+      "name": "model-card-grid.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-card-grid.tsx",
+      "summary": "模型卡片网格组件，实现分页展示、性能指标加载和卡片点击交互，支持翻页导航。",
+      "tags": ["component", "grid", "pagination", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-card-grid.tsx:ModelCardGrid",
+      "type": "function",
+      "name": "ModelCardGrid",
+      "filePath": "web/default/src/features/pricing/components/model-card-grid.tsx",
+      "lineRange": [39, 126],
+      "summary": "分页卡片网格组件，加载性能摘要数据并与模型卡片关联展示，提供前后翻页功能。",
+      "tags": ["component", "grid", "pagination", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "type": "file",
+      "name": "model-card.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-card.tsx",
+      "summary": "单个模型定价卡片组件，展示模型名称、图标、价格信息、标签和性能徽章，支持点击进入详情和复制模型名。",
+      "tags": ["component", "card", "model-pricing", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-card.tsx:ModelCard",
+      "type": "function",
+      "name": "ModelCard",
+      "filePath": "web/default/src/features/pricing/components/model-card.tsx",
+      "lineRange": [47, 270],
+      "summary": "模型定价卡片组件（memo 优化），渲染模型图标、名称、状态徽章、动态/固定价格和性能指标。",
+      "tags": ["component", "card", "model-pricing", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "type": "file",
+      "name": "model-details-api.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "summary": "模型 API 详情页组件集，展示代码示例（多语言）、支持参数表格、速率限制、供应商信息和认证说明。",
+      "tags": ["component", "api-details", "code-samples", "pricing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildChatSample",
+      "type": "function",
+      "name": "buildChatSample",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [87, 161],
+      "summary": "生成 Chat Completions API 的多语言代码示例（curl、Python、JavaScript、fetch）。",
+      "tags": ["code-samples", "chat", "api", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildAnthropicSample",
+      "type": "function",
+      "name": "buildAnthropicSample",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [163, 239],
+      "summary": "生成 Anthropic Messages API 的多语言代码示例（curl、Python、JavaScript、fetch）。",
+      "tags": ["code-samples", "anthropic", "api", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildGeminiSample",
+      "type": "function",
+      "name": "buildGeminiSample",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [241, 292],
+      "summary": "生成 Gemini API 的多语言代码示例（curl、Python、JavaScript、fetch）。",
+      "tags": ["code-samples", "gemini", "api", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildEmbeddingSample",
+      "type": "function",
+      "name": "buildEmbeddingSample",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [294, 354],
+      "summary": "生成 Embeddings API 的多语言代码示例（curl、Python、JavaScript、fetch）。",
+      "tags": ["code-samples", "embeddings", "api", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildImageSample",
+      "type": "function",
+      "name": "buildImageSample",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [356, 426],
+      "summary": "生成 Images API 的多语言代码示例（curl、Python、JavaScript、fetch）。",
+      "tags": ["code-samples", "images", "api", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildSample",
+      "type": "function",
+      "name": "buildSample",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [428, 439],
+      "summary": "根据端点类型分发到对应的代码示例构造函数（chat/anthropic/gemini/embedding/image）。",
+      "tags": ["code-samples", "dispatcher", "api", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:CodeSamplesSection",
+      "type": "function",
+      "name": "CodeSamplesSection",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [445, 551],
+      "summary": "代码示例区域组件，提供语言切换标签（curl/Python/JS/fetch）和端点类型选择器。",
+      "tags": ["component", "code-samples", "api", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:SupportedParametersSection",
+      "type": "function",
+      "name": "SupportedParametersSection",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [557, 627],
+      "summary": "支持参数展示区域，以表格形式列出模型支持的参数名、类型、默认值、范围和可选值。",
+      "tags": ["component", "parameters", "api", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:ParamRangeCell",
+      "type": "function",
+      "name": "ParamRangeCell",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [629, 664],
+      "summary": "参数范围单元格组件，根据参数类型渲染范围值或枚举标签列表。",
+      "tags": ["component", "parameters", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:RateLimitsSection",
+      "type": "function",
+      "name": "RateLimitsSection",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [670, 723],
+      "summary": "速率限制展示区域，以结构化表格显示请求数、token 数和并发限制。",
+      "tags": ["component", "rate-limits", "api", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:ModelDetailsProviderInfo",
+      "type": "function",
+      "name": "ModelDetailsProviderInfo",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [732, 812],
+      "summary": "供应商信息展示组件，显示 base URL、模型名称、API 类型、发布时间等元数据。",
+      "tags": ["component", "provider-info", "metadata", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:InfoCell",
+      "type": "function",
+      "name": "InfoCell",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [814, 823],
+      "summary": "信息单元格组件，格式化展示键值对数据。",
+      "tags": ["component", "display", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:AuthSection",
+      "type": "function",
+      "name": "AuthSection",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [829, 857],
+      "summary": "认证说明区域，展示 API Key 获取路径、环境变量设置和请求头格式。",
+      "tags": ["component", "authentication", "api", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:ModelDetailsApi",
+      "type": "function",
+      "name": "ModelDetailsApi",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [863, 875],
+      "summary": "模型 API 详情页根组件，组合代码示例、参数、速率限制和供应商信息各区块。",
+      "tags": ["component", "api-details", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-api.tsx:SectionTitle",
+      "type": "function",
+      "name": "SectionTitle",
+      "filePath": "web/default/src/features/pricing/components/model-details-api.tsx",
+      "lineRange": [881, 892],
+      "summary": "区域标题组件，渲染带图标的标题行。",
+      "tags": ["component", "heading", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "type": "file",
+      "name": "model-details-apps.tsx",
+      "filePath": "web/default/src/features/pricing/components/model-details-apps.tsx",
+      "summary": "模型应用排名详情组件，展示模型的流行应用集成排名、增长趋势和 token 使用量等数据分析。",
+      "tags": ["component", "app-rankings", "analytics", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-apps.tsx:RankBadge",
+      "type": "function",
+      "name": "RankBadge",
+      "filePath": "web/default/src/features/pricing/components/model-details-apps.tsx",
+      "lineRange": [44, 65],
+      "summary": "排名徽章组件，前三名使用金银铜渐变色，其他名次使用默认样式。",
+      "tags": ["component", "badge", "ranking", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-apps.tsx:GrowthChip",
+      "type": "function",
+      "name": "GrowthChip",
+      "filePath": "web/default/src/features/pricing/components/model-details-apps.tsx",
+      "lineRange": [67, 89],
+      "summary": "增长趋势标签组件，根据正负值显示不同的颜色和箭头图标。",
+      "tags": ["component", "growth", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-apps.tsx:AppLink",
+      "type": "function",
+      "name": "AppLink",
+      "filePath": "web/default/src/features/pricing/components/model-details-apps.tsx",
+      "lineRange": [91, 106],
+      "summary": "应用链接组件，显示应用 Logo 和名称，内置默认图标回退。",
+      "tags": ["component", "link", "app", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/pricing/components/model-details-apps.tsx:ModelDetailsApps",
+      "type": "function",
+      "name": "ModelDetailsApps",
+      "filePath": "web/default/src/features/pricing/components/model-details-apps.tsx",
+      "lineRange": [108, 233],
+      "summary": "模型应用排名主组件，展示应用排行榜数据表，包含排名、增长趋势和 token 使用量指标。",
+      "tags": ["component", "app-rankings", "analytics", "pricing"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "file:web/default/src/features/playground/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "file:web/default/src/features/playground/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/api.ts",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/api.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "file:web/default/src/components/ui/badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "file:web/default/src/features/pricing/lib/billing-expr.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "file:web/default/src/stores/system-config-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/empty-state.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card-grid.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card-grid.tsx",
+      "target": "file:web/default/src/features/performance-metrics/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card-grid.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card-grid.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-perf-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card-grid.tsx",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card-grid.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/features/pricing/components/model-perf-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/features/pricing/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/features/pricing/lib/dynamic-price.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/features/pricing/lib/filters.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/features/pricing/lib/price.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/hooks/use-copy-to-clipboard.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/lib/lobe-icon.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/components/ui/badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/components/ui/tabs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/features/pricing/lib/model-helpers.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/features/pricing/lib/model-metadata.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "target": "file:web/default/src/features/pricing/lib/mock-stats.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "target": "file:web/default/src/features/pricing/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "function:web/default/src/features/playground/lib/storage.ts:loadConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "function:web/default/src/features/playground/lib/storage.ts:saveConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "function:web/default/src/features/playground/lib/storage.ts:loadParameterEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "function:web/default/src/features/playground/lib/storage.ts:saveParameterEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "function:web/default/src/features/playground/lib/storage.ts:loadMessages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "function:web/default/src/features/playground/lib/storage.ts:saveMessages",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/storage.ts",
+      "target": "function:web/default/src/features/playground/lib/storage.ts:clearPlaygroundData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/api.ts",
+      "target": "function:web/default/src/features/pricing/api.ts:getPricing",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/api.ts",
+      "target": "function:web/default/src/features/pricing/api.ts:getPricing",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:formatTokenHint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:formatConditionSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:describeCondition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:DynamicPricingBreakdown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx",
+      "target": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:DynamicPricingBreakdown",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/empty-state.tsx",
+      "target": "function:web/default/src/features/pricing/components/empty-state.tsx:EmptyState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/empty-state.tsx",
+      "target": "function:web/default/src/features/pricing/components/empty-state.tsx:EmptyState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "target": "function:web/default/src/features/pricing/components/loading-skeleton.tsx:LoadingSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "target": "function:web/default/src/features/pricing/components/loading-skeleton.tsx:CardContentSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "target": "function:web/default/src/features/pricing/components/loading-skeleton.tsx:FilterBarSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "target": "function:web/default/src/features/pricing/components/loading-skeleton.tsx:TableContentSkeleton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/loading-skeleton.tsx",
+      "target": "function:web/default/src/features/pricing/components/loading-skeleton.tsx:LoadingSkeleton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card-grid.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-card-grid.tsx:ModelCardGrid",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card-grid.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-card-grid.tsx:ModelCardGrid",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-card.tsx:ModelCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-card.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-card.tsx:ModelCard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildChatSample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildAnthropicSample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildGeminiSample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildEmbeddingSample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildImageSample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildSample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:CodeSamplesSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:SupportedParametersSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:ParamRangeCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:RateLimitsSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:ModelDetailsProviderInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:InfoCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:AuthSection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:ModelDetailsApi",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:SectionTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:ModelDetailsProviderInfo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-api.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:ModelDetailsApi",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-apps.tsx:RankBadge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-apps.tsx:GrowthChip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-apps.tsx:AppLink",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-apps.tsx:ModelDetailsApps",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/pricing/components/model-details-apps.tsx",
+      "target": "function:web/default/src/features/pricing/components/model-details-apps.tsx:ModelDetailsApps",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/playground/lib/storage.ts:loadMessages",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:sanitizeMessagesOnLoad",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:formatConditionSummary",
+      "target": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:formatTokenHint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:DynamicPricingBreakdown",
+      "target": "function:web/default/src/features/pricing/components/dynamic-pricing-breakdown.tsx:formatConditionSummary",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildSample",
+      "target": "function:web/default/src/features/pricing/components/model-details-api.tsx:buildChatSample",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/pricing/components/model-card-grid.tsx:ModelCardGrid",
+      "target": "function:web/default/src/features/performance-metrics/api.ts:getPerfMetricsSummary",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

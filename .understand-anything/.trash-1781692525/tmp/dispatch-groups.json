@@ -1,0 +1,434 @@
+[
+  {
+    "groupId": 0,
+    "batchIndices": [
+      1
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 1,
+    "batchIndices": [
+      2
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 2,
+    "batchIndices": [
+      3
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 3,
+    "batchIndices": [
+      4
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 4,
+    "batchIndices": [
+      5
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 5,
+    "batchIndices": [
+      6
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 6,
+    "batchIndices": [
+      7
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 7,
+    "batchIndices": [
+      8
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 8,
+    "batchIndices": [
+      9
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 9,
+    "batchIndices": [
+      10
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 10,
+    "batchIndices": [
+      11
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 11,
+    "batchIndices": [
+      12
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 12,
+    "batchIndices": [
+      13
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 13,
+    "batchIndices": [
+      14
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 14,
+    "batchIndices": [
+      15
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 15,
+    "batchIndices": [
+      16
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 16,
+    "batchIndices": [
+      17
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 17,
+    "batchIndices": [
+      18
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 18,
+    "batchIndices": [
+      19
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 19,
+    "batchIndices": [
+      20
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 20,
+    "batchIndices": [
+      21
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 21,
+    "batchIndices": [
+      22
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 22,
+    "batchIndices": [
+      23
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 23,
+    "batchIndices": [
+      24
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 24,
+    "batchIndices": [
+      25
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 25,
+    "batchIndices": [
+      26
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 26,
+    "batchIndices": [
+      27
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 27,
+    "batchIndices": [
+      28
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 28,
+    "batchIndices": [
+      29
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 29,
+    "batchIndices": [
+      30
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 30,
+    "batchIndices": [
+      31
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 31,
+    "batchIndices": [
+      32
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 32,
+    "batchIndices": [
+      33
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 33,
+    "batchIndices": [
+      34
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 34,
+    "batchIndices": [
+      35
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 35,
+    "batchIndices": [
+      36
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 36,
+    "batchIndices": [
+      37
+    ],
+    "totalFiles": 34
+  },
+  {
+    "groupId": 37,
+    "batchIndices": [
+      38
+    ],
+    "totalFiles": 34
+  },
+  {
+    "groupId": 38,
+    "batchIndices": [
+      39
+    ],
+    "totalFiles": 34
+  },
+  {
+    "groupId": 39,
+    "batchIndices": [
+      40
+    ],
+    "totalFiles": 34
+  },
+  {
+    "groupId": 40,
+    "batchIndices": [
+      41
+    ],
+    "totalFiles": 34
+  },
+  {
+    "groupId": 41,
+    "batchIndices": [
+      42
+    ],
+    "totalFiles": 34
+  },
+  {
+    "groupId": 42,
+    "batchIndices": [
+      43
+    ],
+    "totalFiles": 34
+  },
+  {
+    "groupId": 43,
+    "batchIndices": [
+      44
+    ],
+    "totalFiles": 34
+  },
+  {
+    "groupId": 44,
+    "batchIndices": [
+      45
+    ],
+    "totalFiles": 32
+  },
+  {
+    "groupId": 45,
+    "batchIndices": [
+      46
+    ],
+    "totalFiles": 32
+  },
+  {
+    "groupId": 46,
+    "batchIndices": [
+      47
+    ],
+    "totalFiles": 32
+  },
+  {
+    "groupId": 47,
+    "batchIndices": [
+      48
+    ],
+    "totalFiles": 32
+  },
+  {
+    "groupId": 48,
+    "batchIndices": [
+      49
+    ],
+    "totalFiles": 32
+  },
+  {
+    "groupId": 49,
+    "batchIndices": [
+      50
+    ],
+    "totalFiles": 32
+  },
+  {
+    "groupId": 50,
+    "batchIndices": [
+      51
+    ],
+    "totalFiles": 32
+  },
+  {
+    "groupId": 51,
+    "batchIndices": [
+      52
+    ],
+    "totalFiles": 32
+  },
+  {
+    "groupId": 52,
+    "batchIndices": [
+      53
+    ],
+    "totalFiles": 32
+  },
+  {
+    "groupId": 53,
+    "batchIndices": [
+      54,
+      55
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 54,
+    "batchIndices": [
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "totalFiles": 35
+  },
+  {
+    "groupId": 55,
+    "batchIndices": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "totalFiles": 38
+  },
+  {
+    "groupId": 56,
+    "batchIndices": [
+      68,
+      69
+    ],
+    "totalFiles": 28
+  },
+  {
+    "groupId": 57,
+    "batchIndices": [
+      70
+    ],
+    "totalFiles": 25
+  },
+  {
+    "groupId": 58,
+    "batchIndices": [
+      71
+    ],
+    "totalFiles": 25
+  },
+  {
+    "groupId": 59,
+    "batchIndices": [
+      72
+    ],
+    "totalFiles": 17
+  }
+]

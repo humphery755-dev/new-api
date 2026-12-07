@@ -1,0 +1,618 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "type": "file",
+      "name": "secure-verification-dialog.tsx",
+      "filePath": "web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "summary": "两步验证(2FA)和Passkey二次验证弹窗组件，根据用户可用验证方式动态展示验证码输入或生物识别验证界面。",
+      "tags": [
+        "component",
+        "authentication",
+        "2fa",
+        "passkey",
+        "dialog"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "React组件，包含Tabs切换2FA/Passkey两种验证方式，使用react-hook-form管理表单状态。"
+    },
+    {
+      "id": "file:web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts",
+      "type": "file",
+      "name": "use-secure-verification.ts",
+      "filePath": "web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts",
+      "summary": "安全验证自定义Hook，封装二次验证的完整流程：检测可用验证方法、发送验证请求、处理成功/错误回调及自动重置。",
+      "tags": [
+        "hook",
+        "authentication",
+        "2fa",
+        "passkey",
+        "verification"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "React自定义Hook，使用useState/useCallback管理验证状态机，集成安全验证API调用。"
+    },
+    {
+      "id": "file:web/default/src/features/auth/secure-verification/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/auth/secure-verification/index.ts",
+      "summary": "安全验证模块的桶文件(barrel)，集中导出API、类型、Hook和组件，提供统一的模块导入入口。",
+      "tags": [
+        "barrel",
+        "entry-point",
+        "exports"
+      ],
+      "complexity": "simple",
+      "languageNotes": "TypeScript桶文件，通过export *重导出子模块。"
+    },
+    {
+      "id": "file:web/default/src/features/auth/secure-verification/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "web/default/src/features/auth/secure-verification/types.ts",
+      "summary": "安全验证模块的类型定义，包含验证方法枚举、验证状态接口和Hook配置选项类型。",
+      "tags": [
+        "type-definition",
+        "interface",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "type": "file",
+      "name": "user-auth-form.tsx",
+      "filePath": "web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "summary": "用户登录表单组件，支持用户名/密码登录、2FA二次验证、Passkey生物识别登录、OAuth第三方登录，集成Turnstile人机验证。",
+      "tags": [
+        "component",
+        "authentication",
+        "login",
+        "form",
+        "oauth"
+      ],
+      "complexity": "complex",
+      "languageNotes": "大型React表单组件，使用react-hook-form + zod校验，集成多种登录方式（密码、Passkey、OAuth），含2FA流程和Turnstile验证。"
+    },
+    {
+      "id": "file:web/default/src/features/auth/sign-in/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/auth/sign-in/index.tsx",
+      "summary": "登录页面入口组件，渲染AuthLayout布局、UserAuthForm登录表单和TermsFooter页脚。",
+      "tags": [
+        "entry-point",
+        "page",
+        "authentication",
+        "login"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "type": "file",
+      "name": "sign-up-form.tsx",
+      "filePath": "web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "summary": "用户注册表单组件，支持用户名/密码注册、邮箱验证、OAuth第三方注册、推广码输入和Turnstile人机验证。",
+      "tags": [
+        "component",
+        "authentication",
+        "registration",
+        "form",
+        "oauth"
+      ],
+      "complexity": "complex",
+      "languageNotes": "大型React表单组件，使用react-hook-form + zod校验，集成邮箱验证码倒计时、OAuth注册和Turnstile验证。"
+    },
+    {
+      "id": "function:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx:SecureVerificationDialog",
+      "type": "function",
+      "name": "SecureVerificationDialog",
+      "filePath": "web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "lineRange": [
+        43,
+        201
+      ],
+      "summary": "安全验证弹窗组件，根据用户可用验证方式(2FA/Passkey)动态渲染对应的验证界面，管理验证码输入和验证流程。",
+      "tags": [
+        "component",
+        "dialog",
+        "verification",
+        "2fa",
+        "passkey"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts:useSecureVerification",
+      "type": "function",
+      "name": "useSecureVerification",
+      "filePath": "web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts",
+      "lineRange": [
+        56,
+        238
+      ],
+      "summary": "安全验证核心Hook，管理验证方法检测、验证码发送、结果处理和状态重置的完整生命周期。",
+      "tags": [
+        "hook",
+        "verification",
+        "state-machine",
+        "authentication"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/auth/sign-in/components/user-auth-form.tsx:UserAuthForm",
+      "type": "function",
+      "name": "UserAuthForm",
+      "filePath": "web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "lineRange": [
+        57,
+        473
+      ],
+      "summary": "登录表单主组件，协调用户名密码登录、Passkey生物识别登录、OAuth第三方登录和2FA二次验证的完整登录流程。",
+      "tags": [
+        "component",
+        "login",
+        "form",
+        "oauth",
+        "passkey",
+        "2fa"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/auth/sign-in/index.tsx:SignIn",
+      "type": "function",
+      "name": "SignIn",
+      "filePath": "web/default/src/features/auth/sign-in/index.tsx",
+      "lineRange": [
+        26,
+        63
+      ],
+      "summary": "登录页面组件，组合AuthLayout布局、UserAuthForm表单和TermsFooter页脚，展示登录界面并向未注册用户提供注册链接。",
+      "tags": [
+        "page",
+        "entry-point",
+        "login",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/auth/sign-up/components/sign-up-form.tsx:SignUpForm",
+      "type": "function",
+      "name": "SignUpForm",
+      "filePath": "web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "lineRange": [
+        54,
+        446
+      ],
+      "summary": "注册表单主组件，处理用户名密码注册、邮箱验证码发送与校验、OAuth注册和推广码绑定等完整注册流程。",
+      "tags": [
+        "component",
+        "registration",
+        "form",
+        "email-verification",
+        "oauth"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "target": "file:web/default/src/components/ui/tabs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "target": "file:web/default/src/features/auth/secure-verification/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts",
+      "target": "file:web/default/src/features/auth/secure-verification/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts",
+      "target": "file:web/default/src/features/auth/secure-verification/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts",
+      "target": "file:web/default/src/lib/secure-verification.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/components/password-input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/components/turnstile.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/components/ui/form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/features/auth/components/legal-consent.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/features/auth/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/features/auth/hooks/use-turnstile.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/features/auth/passkey/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/features/auth/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/lib/passkey.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/index.tsx",
+      "target": "file:web/default/src/features/auth/auth-layout.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/index.tsx",
+      "target": "file:web/default/src/features/auth/components/terms-footer.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/index.tsx",
+      "target": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/index.tsx",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/components/password-input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/components/turnstile.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/components/ui/form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/features/auth/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/features/auth/components/legal-consent.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/features/auth/components/oauth-providers.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/features/auth/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/features/auth/hooks/use-auth-redirect.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/features/auth/hooks/use-email-verification.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/features/auth/hooks/use-turnstile.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/features/auth/lib/storage.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "target": "function:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx:SecureVerificationDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts",
+      "target": "function:web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts:useSecureVerification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "function:web/default/src/features/auth/sign-in/components/user-auth-form.tsx:UserAuthForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/index.tsx",
+      "target": "function:web/default/src/features/auth/sign-in/index.tsx:SignIn",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "function:web/default/src/features/auth/sign-up/components/sign-up-form.tsx:SignUpForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx",
+      "target": "function:web/default/src/features/auth/secure-verification/components/secure-verification-dialog.tsx:SecureVerificationDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts",
+      "target": "function:web/default/src/features/auth/secure-verification/hooks/use-secure-verification.ts:useSecureVerification",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/components/user-auth-form.tsx",
+      "target": "function:web/default/src/features/auth/sign-in/components/user-auth-form.tsx:UserAuthForm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/index.tsx",
+      "target": "function:web/default/src/features/auth/sign-in/index.tsx:SignIn",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-up/components/sign-up-form.tsx",
+      "target": "function:web/default/src/features/auth/sign-up/components/sign-up-form.tsx:SignUpForm",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/index.tsx",
+      "target": "file:web/default/src/features/auth/auth-layout.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/auth/sign-in/index.tsx",
+      "target": "file:web/default/src/features/auth/components/terms-footer.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

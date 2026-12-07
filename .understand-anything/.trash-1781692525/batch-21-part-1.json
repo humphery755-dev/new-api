@@ -1,0 +1,1273 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "type": "file",
+      "name": "api-info-item.tsx",
+      "filePath": "web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "summary": "单个API端点信息展示组件，显示端点URL、延迟状态、测试按钮和额外操作，支持手动延迟检测和外部测速。",
+      "tags": ["component", "ui", "api-info", "latency", "dashboard"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "type": "file",
+      "name": "api-info-panel.tsx",
+      "filePath": "web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "summary": "API信息面板组件，聚合多个API端点信息项，使用PanelWrapper包裹并提供ping状态管理和延迟检测功能。",
+      "tags": ["component", "ui", "api-info", "panel", "dashboard"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "type": "file",
+      "name": "faq-panel.tsx",
+      "filePath": "web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "summary": "FAQ面板组件，从系统状态数据中获取常见问题列表，使用手风琴组件渲染Markdown格式的问答内容。",
+      "tags": ["component", "ui", "faq", "panel", "dashboard"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "type": "file",
+      "name": "overview-dashboard.tsx",
+      "filePath": "web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "summary": "概览仪表板核心组件，提供API密钥设置向导、快速操作入口、入门步骤引导和请求预览功能，是仪表板概览页面的主要容器。",
+      "tags": ["component", "dashboard", "overview", "setup-guide", "entry-point"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "type": "file",
+      "name": "performance-health-panel.tsx",
+      "filePath": "web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "summary": "性能健康面板组件，展示系统可用性、延迟和吞吐量等关键性能指标，支持按模型维度展示健康状态。",
+      "tags": ["component", "performance", "metrics", "dashboard", "health"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "type": "file",
+      "name": "summary-cards.tsx",
+      "filePath": "web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "summary": "摘要卡片组件，展示用户配额余额、今日使用量、消耗健康度和剩余天数的统计概览，包含迷你趋势图。",
+      "tags": ["component", "summary", "quota", "stats", "dashboard"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "type": "file",
+      "name": "uptime-panel.tsx",
+      "filePath": "web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "summary": "正常运行时间面板组件，展示各渠道组的服务可用性状态和监控数据，支持刷新和加载状态。",
+      "tags": ["component", "uptime", "monitoring", "panel", "dashboard"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "type": "file",
+      "name": "panel-wrapper.tsx",
+      "filePath": "web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "summary": "通用面板包装组件，为仪表板各面板提供统一的卡片容器，包含面板头部（图标、标题、副标题、操作栏）和内容区。",
+      "tags": ["component", "ui", "wrapper", "panel", "dashboard"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "type": "file",
+      "name": "stat-card.tsx",
+      "filePath": "web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "summary": "统计卡片组件，展示单个统计指标的值、标题、描述和迷你趋势图（折线或柱状），支持加载骨架屏。",
+      "tags": ["component", "ui", "stat-card", "sparkline", "dashboard"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "type": "file",
+      "name": "user-charts.tsx",
+      "filePath": "web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "summary": "用户图表组件，使用VChart渲染用户维度的配额消耗趋势图，支持时间粒度、时间范围和Top N用户筛选。",
+      "tags": ["component", "charts", "user", "vchart", "dashboard"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "file",
+      "name": "constants.ts",
+      "filePath": "web/default/src/features/dashboard/constants.ts",
+      "summary": "仪表板常量定义文件，导出时间粒度选项、时间范围预设、图表类型选项和默认过滤器配置等全局常量。",
+      "tags": ["constants", "configuration", "dashboard", "type-definition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "type": "file",
+      "name": "use-dashboard-config.tsx",
+      "filePath": "web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "summary": "仪表板配置Hook集合，提供模型统计卡片配置(useModelStatCardsConfig)和摘要卡片配置(useSummaryCardsConfig)的生成逻辑。",
+      "tags": ["hook", "configuration", "dashboard", "stats"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/api-info-item.tsx:ApiInfoItemComponent",
+      "type": "function",
+      "name": "ApiInfoItemComponent",
+      "filePath": "web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "lineRange": [38, 141],
+      "summary": "渲染单个API端点信息项，显示端点URL、延迟状态标签、测试按钮和额外信息，支持手动ping测试和外部测速链接。",
+      "tags": ["component", "react", "api-info", "latency"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/api-info-panel.tsx:ApiInfoPanel",
+      "type": "function",
+      "name": "ApiInfoPanel",
+      "filePath": "web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "lineRange": [32, 82],
+      "summary": "API信息面板，聚合展示多个API端点的连接信息，提供ping测试触发和状态管理。",
+      "tags": ["component", "react", "api-info", "panel"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/faq-panel.tsx:FAQPanel",
+      "type": "function",
+      "name": "FAQPanel",
+      "filePath": "web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "lineRange": [33, 80],
+      "summary": "FAQ面板，从系统状态数据获取FAQ列表并使用手风琴组件展示Markdown格式的问答。",
+      "tags": ["component", "react", "faq", "panel"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:normalizeEndpoint",
+      "type": "function",
+      "name": "normalizeEndpoint",
+      "filePath": "web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "lineRange": [141, 154],
+      "summary": "标准化API端点URL，自动补全http协议前缀、去除尾部斜杠并追加/channel后缀。",
+      "tags": ["utility", "url", "normalization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:buildCurlCommand",
+      "type": "function",
+      "name": "buildCurlCommand",
+      "filePath": "web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "lineRange": [166, 177],
+      "summary": "构建用于API请求的curl命令行字符串，包含端点、Content-Type、Authorization和请求体。",
+      "tags": ["utility", "curl", "api"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:SetupGuideBackdrop",
+      "type": "function",
+      "name": "SetupGuideBackdrop",
+      "filePath": "web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "lineRange": [179, 215],
+      "summary": "设置向导背景组件，用SVG绘制连接线将入门步骤卡片与对应的面板区域视觉关联。",
+      "tags": ["component", "react", "setup-guide", "visual"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:StartStepItem",
+      "type": "function",
+      "name": "StartStepItem",
+      "filePath": "web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "lineRange": [217, 272],
+      "summary": "入门步骤项组件，显示步骤序号、标题、描述和完成状态，配置完成后可点击跳转。",
+      "tags": ["component", "react", "setup-guide", "step"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:RequestPreview",
+      "type": "function",
+      "name": "RequestPreview",
+      "filePath": "web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "lineRange": [274, 413],
+      "summary": "请求预览组件，显示生成的多语言curl命令示例，支持一键复制，展示请求/响应信号流程。",
+      "tags": ["component", "react", "curl", "preview", "api"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:QuickActionItem",
+      "type": "function",
+      "name": "QuickActionItem",
+      "filePath": "web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "lineRange": [415, 437],
+      "summary": "快速操作项组件，渲染可点击的操作卡片，包含图标、标题和描述。",
+      "tags": ["component", "react", "quick-action", "card"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:CompactQuickAction",
+      "type": "function",
+      "name": "CompactQuickAction",
+      "filePath": "web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "lineRange": [439, 453],
+      "summary": "紧凑快速操作项，在横向空间不足时以精简样式渲染操作卡片。",
+      "tags": ["component", "react", "quick-action", "compact"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:OverviewDashboard",
+      "type": "function",
+      "name": "OverviewDashboard",
+      "filePath": "web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "lineRange": [455, 792],
+      "summary": "概览仪表板主组件，整合API密钥设置向导、快速操作、入门步骤和请求预览，管理设置引导的展开/折叠状态。",
+      "tags": ["component", "react", "dashboard", "overview", "entry-point"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx:simpleAverage",
+      "type": "function",
+      "name": "simpleAverage",
+      "filePath": "web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "lineRange": [38, 52],
+      "summary": "计算性能指标数据的简单平均值，支持按指标字段提取和有效性过滤。",
+      "tags": ["utility", "math", "average", "metrics"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx:PerformanceHealthPanel",
+      "type": "function",
+      "name": "PerformanceHealthPanel",
+      "filePath": "web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "lineRange": [68, 187],
+      "summary": "性能健康面板，获取性能指标摘要数据并渲染可用性、延迟、吞吐量等关键指标卡片和模型级别健康表。",
+      "tags": ["component", "react", "performance", "health", "metrics"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx:MetricCell",
+      "type": "function",
+      "name": "MetricCell",
+      "filePath": "web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "lineRange": [189, 217],
+      "summary": "指标单元格组件，渲染单个模型的性能指标值，使用颜色编码显示健康状态等级。",
+      "tags": ["component", "react", "metrics", "cell"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/summary-cards.tsx:buildSummarySparklines",
+      "type": "function",
+      "name": "buildSummarySparklines",
+      "filePath": "web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "lineRange": [52, 89],
+      "summary": "构建摘要迷你趋势图数据，将配额消耗数据按时间分桶并生成多维度趋势数组。",
+      "tags": ["utility", "sparkline", "data-processing", "quota"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/summary-cards.tsx:SummaryCards",
+      "type": "function",
+      "name": "SummaryCards",
+      "filePath": "web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "lineRange": [137, 346],
+      "summary": "摘要卡片主组件，展示用户配额余额、今日使用量、消费健康度等级和剩余可用天数，含迷你趋势图。",
+      "tags": ["component", "react", "summary", "quota", "stats"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/overview/uptime-panel.tsx:UptimePanel",
+      "type": "function",
+      "name": "UptimePanel",
+      "filePath": "web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "lineRange": [45, 172],
+      "summary": "正常运行时间面板，获取渠道组可用性状态数据，以卡片列表展示各组及其监控项的正常运行时间和刷新功能。",
+      "tags": ["component", "react", "uptime", "monitoring", "panel"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx:PanelHeader",
+      "type": "function",
+      "name": "PanelHeader",
+      "filePath": "web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "lineRange": [37, 63],
+      "summary": "面板头部组件，显示面板图标、标题和可选的操作按钮区域。",
+      "tags": ["component", "react", "ui", "panel-header"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx:PanelWrapper",
+      "type": "function",
+      "name": "PanelWrapper",
+      "filePath": "web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "lineRange": [65, 114],
+      "summary": "面板包装器组件，提供统一的仪表板面板卡片容器，包含面板头部和内容区，支持加载状态。",
+      "tags": ["component", "react", "ui", "wrapper", "panel"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:buildLineSparkline",
+      "type": "function",
+      "name": "buildLineSparkline",
+      "filePath": "web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "lineRange": [83, 116],
+      "summary": "构建折线迷你趋势图的SVG路径数据，将数据值映射到坐标空间并生成路径字符串。",
+      "tags": ["utility", "sparkline", "svg", "data-visualization"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:LineSparkline",
+      "type": "function",
+      "name": "LineSparkline",
+      "filePath": "web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "lineRange": [118, 157],
+      "summary": "折线迷你趋势图组件，使用SVG渲染带渐变填充的折线图，适合展示时间序列趋势。",
+      "tags": ["component", "react", "sparkline", "svg", "chart"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:BarSparkline",
+      "type": "function",
+      "name": "BarSparkline",
+      "filePath": "web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "lineRange": [159, 177],
+      "summary": "柱状迷你趋势图组件，使用SVG渲染多个垂直柱状条展示数据分布。",
+      "tags": ["component", "react", "sparkline", "svg", "chart"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:StatCardDetails",
+      "type": "function",
+      "name": "StatCardDetails",
+      "filePath": "web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "lineRange": [179, 203],
+      "summary": "统计卡片详情组件，渲染卡片的详细指标项列表，每项包含标签和值。",
+      "tags": ["component", "react", "stat-card", "details"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:StatCard",
+      "type": "function",
+      "name": "StatCard",
+      "filePath": "web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "lineRange": [205, 257],
+      "summary": "统计卡片主组件，整合值展示、描述、趋势迷你图和详情列表，支持加载骨架屏。",
+      "tags": ["component", "react", "stat-card", "sparkline"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/components/users/user-charts.tsx:UserCharts",
+      "type": "function",
+      "name": "UserCharts",
+      "filePath": "web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "lineRange": [66, 260],
+      "summary": "用户图表组件，使用VChart库渲染用户配额消耗分析图表，支持时间粒度切换、时间范围筛选和Top N用户限制。",
+      "tags": ["component", "react", "charts", "vchart", "user"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx:useModelStatCardsConfig",
+      "type": "function",
+      "name": "useModelStatCardsConfig",
+      "filePath": "web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "lineRange": [41, 83],
+      "summary": "生成模型维度统计卡片的配置数组，包含请求数、令牌数、成功率等指标的定义和格式。",
+      "tags": ["hook", "react", "configuration", "stats", "models"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx:useSummaryCardsConfig",
+      "type": "function",
+      "name": "useSummaryCardsConfig",
+      "filePath": "web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "lineRange": [85, 121],
+      "summary": "生成摘要卡片的配置数组，包含余额、今日使用量、剩余天数和消费健康度等指标的展示配置。",
+      "tags": ["hook", "react", "configuration", "summary", "quota"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "target": "file:web/default/src/components/copy-button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/api-info.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "target": "file:web/default/src/lib/colors.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/api-info.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "target": "file:web/default/src/components/ui/accordion.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "target": "file:web/default/src/components/ui/markdown.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/components/page-transition.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/announcements-panel.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/features/keys/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/features/keys/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/hooks/use-copy-to-clipboard.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/lib/motion.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/lib/roles.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "target": "file:web/default/src/features/performance-metrics/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "target": "file:web/default/src/features/performance-metrics/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "target": "file:web/default/src/features/performance-metrics/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/components/page-transition.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/lib/currency.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/lib/format.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "target": "file:web/default/src/components/ui/scroll-area.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/components/ui/tabs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/context/theme-customization-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/context/theme-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/features/dashboard/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "file:web/default/src/lib/vchart.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/constants.ts",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/api-info-item.tsx:ApiInfoItemComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-item.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/api-info-item.tsx:ApiInfoItemComponent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/api-info-panel.tsx:ApiInfoPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/api-info-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/api-info-panel.tsx:ApiInfoPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/faq-panel.tsx:FAQPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/faq-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/faq-panel.tsx:FAQPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:normalizeEndpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:buildCurlCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:SetupGuideBackdrop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:StartStepItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:RequestPreview",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:QuickActionItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:CompactQuickAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:OverviewDashboard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:OverviewDashboard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx:simpleAverage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx:PerformanceHealthPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx:PerformanceHealthPanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx:MetricCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/summary-cards.tsx:buildSummarySparklines",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/summary-cards.tsx:SummaryCards",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/summary-cards.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/summary-cards.tsx:SummaryCards",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/uptime-panel.tsx:UptimePanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/overview/uptime-panel.tsx",
+      "target": "function:web/default/src/features/dashboard/components/overview/uptime-panel.tsx:UptimePanel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "target": "function:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx:PanelHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "target": "function:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx:PanelWrapper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx",
+      "target": "function:web/default/src/features/dashboard/components/ui/panel-wrapper.tsx:PanelWrapper",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "target": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:buildLineSparkline",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "target": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:LineSparkline",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "target": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:BarSparkline",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "target": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:StatCardDetails",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "target": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:StatCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/ui/stat-card.tsx",
+      "target": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:StatCard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "function:web/default/src/features/dashboard/components/users/user-charts.tsx:UserCharts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/components/users/user-charts.tsx",
+      "target": "function:web/default/src/features/dashboard/components/users/user-charts.tsx:UserCharts",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "target": "function:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx:useModelStatCardsConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "target": "function:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx:useModelStatCardsConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "target": "function:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx:useSummaryCardsConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx",
+      "target": "function:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx:useSummaryCardsConfig",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/api-info-item.tsx:ApiInfoItemComponent",
+      "target": "function:web/default/src/features/dashboard/lib/api-info.ts:getLatencyColorClass",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/api-info-item.tsx:ApiInfoItemComponent",
+      "target": "function:web/default/src/features/dashboard/lib/api-info.ts:openExternalSpeedTest",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/api-info-panel.tsx:ApiInfoPanel",
+      "target": "function:web/default/src/features/dashboard/lib/api-info.ts:testUrlLatency",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:OverviewDashboard",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:getSavedSetupGuideExpanded",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:OverviewDashboard",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:normalizeEndpoint",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:OverviewDashboard",
+      "target": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:buildCurlCommand",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx:PerformanceHealthPanel",
+      "target": "function:web/default/src/features/dashboard/components/overview/performance-health-panel.tsx:simpleAverage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/summary-cards.tsx:SummaryCards",
+      "target": "function:web/default/src/features/dashboard/components/overview/summary-cards.tsx:buildSummarySparklines",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/summary-cards.tsx:SummaryCards",
+      "target": "function:web/default/src/features/dashboard/hooks/use-dashboard-config.tsx:useSummaryCardsConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:LineSparkline",
+      "target": "function:web/default/src/features/dashboard/components/ui/stat-card.tsx:buildLineSparkline",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/api-info-panel.tsx:ApiInfoPanel",
+      "target": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/faq-panel.tsx:FAQPanel",
+      "target": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx:OverviewDashboard",
+      "target": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

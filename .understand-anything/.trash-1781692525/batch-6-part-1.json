@@ -1,0 +1,1036 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/table/models/components/SelectionNotification.jsx",
+      "type": "file",
+      "name": "SelectionNotification.jsx",
+      "filePath": "web/classic/src/components/table/models/components/SelectionNotification.jsx",
+      "summary": "模型选择通知组件，在用户选中或取消选中模型时显示操作提示信息，支持带有时效性的通知。",
+      "tags": [
+        "notification",
+        "component",
+        "model-management",
+        "ui-feedback"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/components/SelectionNotification.jsx:SelectionNotification",
+      "type": "function",
+      "name": "SelectionNotification",
+      "filePath": "web/classic/src/components/table/models/components/SelectionNotification.jsx",
+      "lineRange": [
+        31,
+        98
+      ],
+      "summary": "React 组件，监听模型选中状态变化并显示通知，包含自动关闭逻辑。",
+      "tags": [
+        "react-component",
+        "notification",
+        "selection-tracking"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/models/index.jsx",
+      "summary": "模型管理页面入口组件，组装模型表格、筛选器、操作按钮和多个编辑弹窗，提供完整的模型管理界面。",
+      "tags": [
+        "entry-point",
+        "page",
+        "model-management",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/index.jsx:ModelsPage",
+      "type": "function",
+      "name": "ModelsPage",
+      "filePath": "web/classic/src/components/table/models/index.jsx",
+      "lineRange": [
+        37,
+        208
+      ],
+      "summary": "模型管理主页面组件，集成模型数据加载、供应商编辑弹窗、选项卡切换和分页功能。",
+      "tags": [
+        "react-component",
+        "page",
+        "model-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/modals/EditModelModal.jsx",
+      "type": "file",
+      "name": "EditModelModal.jsx",
+      "filePath": "web/classic/src/components/table/models/modals/EditModelModal.jsx",
+      "summary": "模型编辑弹窗组件，提供完整的模型配置表单，包括供应商选择、标签管理、端点配置、名称规则和定价设置。",
+      "tags": [
+        "modal",
+        "model-editing",
+        "form",
+        "configuration"
+      ],
+      "complexity": "complex",
+      "languageNotes": "大型表单组件，包含多层级配置项：供应商绑定、预填充分组、名称规则、标签归一化、端点模型映射和动态定价。"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/modals/EditModelModal.jsx:EditModelModal",
+      "type": "function",
+      "name": "EditModelModal",
+      "filePath": "web/classic/src/components/table/models/modals/EditModelModal.jsx",
+      "lineRange": [
+        62,
+        552
+      ],
+      "summary": "模型编辑/创建弹窗，支持模型的所有属性配置，包括标签、端点、名称规则和定价。",
+      "tags": [
+        "react-component",
+        "modal",
+        "form",
+        "model-configuration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx",
+      "type": "file",
+      "name": "EditPrefillGroupModal.jsx",
+      "filePath": "web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx",
+      "summary": "预填充分组编辑弹窗，用于管理模型配置中的标签分组和端点分组数据。",
+      "tags": [
+        "modal",
+        "prefill-group",
+        "configuration",
+        "form"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx:EditPrefillGroupModal",
+      "type": "function",
+      "name": "EditPrefillGroupModal",
+      "filePath": "web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx",
+      "lineRange": [
+        53,
+        273
+      ],
+      "summary": "预填充分组编辑/创建弹窗，支持标签类型和端点类型两种分组模式的增删改。",
+      "tags": [
+        "react-component",
+        "modal",
+        "form",
+        "prefill-group"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/modals/EditVendorModal.jsx",
+      "type": "file",
+      "name": "EditVendorModal.jsx",
+      "filePath": "web/classic/src/components/table/models/modals/EditVendorModal.jsx",
+      "summary": "供应商编辑弹窗，用于创建或修改AI供应商的基本信息和配置。",
+      "tags": [
+        "modal",
+        "vendor",
+        "configuration",
+        "form"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/modals/EditVendorModal.jsx:EditVendorModal",
+      "type": "function",
+      "name": "EditVendorModal",
+      "filePath": "web/classic/src/components/table/models/modals/EditVendorModal.jsx",
+      "lineRange": [
+        28,
+        184
+      ],
+      "summary": "供应商编辑/创建弹窗组件，包含供应商名称、类型和配置信息的表单管理。",
+      "tags": [
+        "react-component",
+        "modal",
+        "form",
+        "vendor-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/modals/MissingModelsModal.jsx",
+      "type": "file",
+      "name": "MissingModelsModal.jsx",
+      "filePath": "web/classic/src/components/table/models/modals/MissingModelsModal.jsx",
+      "summary": "缺失模型弹窗，展示上游供应商有但本地未配置的模型列表，支持搜索和分页，并引导用户快速配置。",
+      "tags": [
+        "modal",
+        "model-sync",
+        "discovery",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/modals/MissingModelsModal.jsx:MissingModelsModal",
+      "type": "function",
+      "name": "MissingModelsModal",
+      "filePath": "web/classic/src/components/table/models/modals/MissingModelsModal.jsx",
+      "lineRange": [
+        39,
+        196
+      ],
+      "summary": "缺失模型浏览弹窗，从API获取缺失模型列表，支持关键词搜索、分页和引导配置操作。",
+      "tags": [
+        "react-component",
+        "modal",
+        "model-sync",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "type": "file",
+      "name": "PrefillGroupManagement.jsx",
+      "filePath": "web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "summary": "预填充分组管理弹窗，以表格形式展示所有预填充分组，支持编辑和删除操作。",
+      "tags": [
+        "modal",
+        "prefill-group",
+        "management",
+        "table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx:PrefillGroupManagement",
+      "type": "function",
+      "name": "PrefillGroupManagement",
+      "filePath": "web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "lineRange": [
+        55,
+        306
+      ],
+      "summary": "预填充分组管理组件，加载并展示所有分组，支持标签和端点分组的编辑、删除和新增。",
+      "tags": [
+        "react-component",
+        "modal",
+        "management",
+        "prefill-group"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/modals/SyncWizardModal.jsx",
+      "type": "file",
+      "name": "SyncWizardModal.jsx",
+      "filePath": "web/classic/src/components/table/models/modals/SyncWizardModal.jsx",
+      "summary": "同步向导弹窗，引导用户通过多步骤流程将上游供应商的模型同步到本地配置。",
+      "tags": [
+        "modal",
+        "wizard",
+        "model-sync",
+        "guided-flow"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/modals/SyncWizardModal.jsx:SyncWizardModal",
+      "type": "function",
+      "name": "SyncWizardModal",
+      "filePath": "web/classic/src/components/table/models/modals/SyncWizardModal.jsx",
+      "lineRange": [
+        24,
+        133
+      ],
+      "summary": "多步骤同步向导组件，引导用户选择同步方式和参数，完成模型从上游供应商的导入。",
+      "tags": [
+        "react-component",
+        "modal",
+        "wizard",
+        "model-sync"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/models/modals/UpstreamConflictModal.jsx",
+      "type": "file",
+      "name": "UpstreamConflictModal.jsx",
+      "filePath": "web/classic/src/components/table/models/modals/UpstreamConflictModal.jsx",
+      "summary": "上游冲突解决弹窗，当同步模型时存在字段冲突，提供逐字段选择合并方案的交互界面。",
+      "tags": [
+        "modal",
+        "conflict-resolution",
+        "model-sync",
+        "data-merge"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/models/modals/UpstreamConflictModal.jsx:UpstreamConflictModal",
+      "type": "function",
+      "name": "UpstreamConflictModal",
+      "filePath": "web/classic/src/components/table/models/modals/UpstreamConflictModal.jsx",
+      "lineRange": [
+        48,
+        322
+      ],
+      "summary": "上游同步冲突解决组件，展示冲突模型列表和字段差异，支持逐字段选择保留哪个版本的数据。",
+      "tags": [
+        "react-component",
+        "modal",
+        "conflict-resolution",
+        "data-merge"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/redemptions/RedemptionsActions.jsx",
+      "type": "file",
+      "name": "RedemptionsActions.jsx",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsActions.jsx",
+      "summary": "兑换码操作按钮组件，提供新增兑换码的按钮入口。",
+      "tags": [
+        "actions",
+        "button",
+        "redemption-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/redemptions/RedemptionsActions.jsx:RedemptionsActions",
+      "type": "function",
+      "name": "RedemptionsActions",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsActions.jsx",
+      "lineRange": [
+        23,
+        69
+      ],
+      "summary": "兑换码操作栏组件，包含新增兑换码按钮，触发编辑弹窗。",
+      "tags": [
+        "react-component",
+        "actions",
+        "button"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx",
+      "type": "file",
+      "name": "RedemptionsColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx",
+      "summary": "兑换码表格列定义文件，导出列配置和辅助渲染函数，包括状态显示、时间戳格式化、配额渲染和操作菜单。",
+      "tags": [
+        "column-definitions",
+        "table",
+        "redemption-management",
+        "render-helpers"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx:renderStatus",
+      "type": "function",
+      "name": "renderStatus",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx",
+      "lineRange": [
+        51,
+        74
+      ],
+      "summary": "渲染兑换码状态列，根据状态值和是否过期显示对应的标签样式。",
+      "tags": [
+        "render-helper",
+        "status-display",
+        "tag"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx:getRedemptionsColumns",
+      "type": "function",
+      "name": "getRedemptionsColumns",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx",
+      "lineRange": [
+        79,
+        222
+      ],
+      "summary": "构建兑换码表格的完整列定义数组，包含所有列的配置、渲染函数和操作菜单。",
+      "tags": [
+        "column-definitions",
+        "table-config",
+        "exported"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/redemptions/RedemptionsDescription.jsx",
+      "type": "file",
+      "name": "RedemptionsDescription.jsx",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsDescription.jsx",
+      "summary": "兑换码页面描述组件，显示兑换码功能的说明文字和紧凑模式切换。",
+      "tags": [
+        "description",
+        "compact-mode",
+        "redemption-management"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/redemptions/RedemptionsFilters.jsx",
+      "type": "file",
+      "name": "RedemptionsFilters.jsx",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsFilters.jsx",
+      "summary": "兑换码筛选器组件，提供按兑换码名称和状态进行搜索过滤的表单。",
+      "tags": [
+        "filters",
+        "search",
+        "redemption-management",
+        "form"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/redemptions/RedemptionsFilters.jsx:RedemptionsFilters",
+      "type": "function",
+      "name": "RedemptionsFilters",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsFilters.jsx",
+      "lineRange": [
+        24,
+        91
+      ],
+      "summary": "兑换码筛选表单组件，支持按名称模糊搜索和按状态筛选，包含重置功能。",
+      "tags": [
+        "react-component",
+        "filters",
+        "search-form"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/redemptions/RedemptionsTable.jsx",
+      "type": "file",
+      "name": "RedemptionsTable.jsx",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsTable.jsx",
+      "summary": "兑换码数据表格组件，使用CardTable容器展示兑换码列表，集成列定义和删除弹窗功能。",
+      "tags": [
+        "table",
+        "redemption-management",
+        "data-display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/redemptions/RedemptionsTable.jsx:RedemptionsTable",
+      "type": "function",
+      "name": "RedemptionsTable",
+      "filePath": "web/classic/src/components/table/redemptions/RedemptionsTable.jsx",
+      "lineRange": [
+        30,
+        142
+      ],
+      "summary": "兑换码表格组件，管理列显示、分页和删除确认弹窗的触发。",
+      "tags": [
+        "react-component",
+        "table",
+        "data-display"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/redemptions/index.jsx",
+      "summary": "兑换码管理页面入口组件，组装操作按钮、筛选器、表格和编辑弹窗，提供完整的兑换码管理界面。",
+      "tags": [
+        "entry-point",
+        "page",
+        "redemption-management",
+        "table"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/redemptions/index.jsx:RedemptionsPage",
+      "type": "function",
+      "name": "RedemptionsPage",
+      "filePath": "web/classic/src/components/table/redemptions/index.jsx",
+      "lineRange": [
+        31,
+        120
+      ],
+      "summary": "兑换码管理主页面，集成数据加载、筛选、分页和编辑弹窗的容器组件。",
+      "tags": [
+        "react-component",
+        "page",
+        "redemption-management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/redemptions/modals/DeleteRedemptionModal.jsx",
+      "type": "file",
+      "name": "DeleteRedemptionModal.jsx",
+      "filePath": "web/classic/src/components/table/redemptions/modals/DeleteRedemptionModal.jsx",
+      "summary": "兑换码删除确认弹窗，在用户确认后调用API删除指定兑换码。",
+      "tags": [
+        "modal",
+        "delete",
+        "redemption-management",
+        "confirmation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/redemptions/modals/DeleteRedemptionModal.jsx:DeleteRedemptionModal",
+      "type": "function",
+      "name": "DeleteRedemptionModal",
+      "filePath": "web/classic/src/components/table/redemptions/modals/DeleteRedemptionModal.jsx",
+      "lineRange": [
+        24,
+        56
+      ],
+      "summary": "删除兑换码确认弹窗，提供二次确认机制后执行删除操作。",
+      "tags": [
+        "react-component",
+        "modal",
+        "delete",
+        "confirmation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx",
+      "type": "file",
+      "name": "EditRedemptionModal.jsx",
+      "filePath": "web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx",
+      "summary": "兑换码编辑弹窗，提供完整的兑换码创建和编辑表单，包括配额设置、过期时间、IP限制和密钥导出功能。",
+      "tags": [
+        "modal",
+        "redemption-editing",
+        "form",
+        "quota-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx:EditRedemptionModal",
+      "type": "function",
+      "name": "EditRedemptionModal",
+      "filePath": "web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx",
+      "lineRange": [
+        59,
+        390
+      ],
+      "summary": "兑换码编辑/创建弹窗，管理兑换码的全部属性，支持配额单位转换、过期时间设置和批量导出。",
+      "tags": [
+        "react-component",
+        "modal",
+        "form",
+        "quota-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/subscriptions/SubscriptionsActions.jsx",
+      "type": "file",
+      "name": "SubscriptionsActions.jsx",
+      "filePath": "web/classic/src/components/table/subscriptions/SubscriptionsActions.jsx",
+      "summary": "订阅计划操作按钮组件，提供新增订阅计划的按钮入口。",
+      "tags": [
+        "actions",
+        "button",
+        "subscription-management"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/table/models/components/SelectionNotification.jsx",
+      "target": "function:web/classic/src/components/table/models/components/SelectionNotification.jsx:SelectionNotification",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "function:web/classic/src/components/table/models/index.jsx:ModelsPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditModelModal.jsx",
+      "target": "function:web/classic/src/components/table/models/modals/EditModelModal.jsx:EditModelModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx",
+      "target": "function:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx:EditPrefillGroupModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditVendorModal.jsx",
+      "target": "function:web/classic/src/components/table/models/modals/EditVendorModal.jsx:EditVendorModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/MissingModelsModal.jsx",
+      "target": "function:web/classic/src/components/table/models/modals/MissingModelsModal.jsx:MissingModelsModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "target": "function:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx:PrefillGroupManagement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/SyncWizardModal.jsx",
+      "target": "function:web/classic/src/components/table/models/modals/SyncWizardModal.jsx:SyncWizardModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/UpstreamConflictModal.jsx",
+      "target": "function:web/classic/src/components/table/models/modals/UpstreamConflictModal.jsx:UpstreamConflictModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsActions.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/RedemptionsActions.jsx:RedemptionsActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx:renderStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx:getRedemptionsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsFilters.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/RedemptionsFilters.jsx:RedemptionsFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsTable.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/RedemptionsTable.jsx:RedemptionsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/index.jsx:RedemptionsPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/modals/DeleteRedemptionModal.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/modals/DeleteRedemptionModal.jsx:DeleteRedemptionModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx:EditRedemptionModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/components/table/models/modals/EditModelModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/components/table/models/modals/EditVendorModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/components/table/models/ModelsActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/components/table/models/ModelsFilters.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/components/table/models/ModelsTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/components/table/models/ModelsTabs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "file:web/classic/src/hooks/models/useModelsData.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditModelModal.jsx",
+      "target": "file:web/classic/src/components/common/ui/JSONEditor.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditModelModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditModelModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx",
+      "target": "file:web/classic/src/components/common/ui/JSONEditor.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditVendorModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/EditVendorModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/MissingModelsModal.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/MissingModelsModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/MissingModelsModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "target": "file:web/classic/src/components/common/ui/RenderUtils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "target": "file:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/SyncWizardModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/UpstreamConflictModal.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/UpstreamConflictModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx",
+      "target": "file:web/classic/src/constants/redemption.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsDescription.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsTable.jsx",
+      "target": "file:web/classic/src/components/table/redemptions/modals/DeleteRedemptionModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsTable.jsx",
+      "target": "file:web/classic/src/components/table/redemptions/RedemptionsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "file:web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "file:web/classic/src/components/table/redemptions/RedemptionsActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "file:web/classic/src/components/table/redemptions/RedemptionsDescription.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "file:web/classic/src/components/table/redemptions/RedemptionsFilters.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "file:web/classic/src/components/table/redemptions/RedemptionsTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "file:web/classic/src/hooks/redemptions/useRedemptionsData.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/modals/DeleteRedemptionModal.jsx",
+      "target": "file:web/classic/src/constants/redemption.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx",
+      "target": "file:web/classic/src/helpers/quota.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/index.jsx",
+      "target": "function:web/classic/src/components/table/models/modals/EditModelModal.jsx:EditModelModal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/models/modals/PrefillGroupManagement.jsx",
+      "target": "function:web/classic/src/components/table/models/modals/EditPrefillGroupModal.jsx:EditPrefillGroupModal",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/RedemptionsTable.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/modals/DeleteRedemptionModal.jsx:DeleteRedemptionModal",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/components/table/redemptions/index.jsx",
+      "target": "function:web/classic/src/components/table/redemptions/modals/EditRedemptionModal.jsx:EditRedemptionModal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

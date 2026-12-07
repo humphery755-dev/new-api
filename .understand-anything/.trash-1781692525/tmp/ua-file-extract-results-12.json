@@ -1,0 +1,1672 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 35,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "web/default/src/assets/brand-icons/icon-discord.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "IconDiscord",
+          "startLine": 22,
+          "endLine": 46,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconDiscord",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconDiscord",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-docker.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 51,
+      "nonEmptyLines": 46,
+      "functions": [
+        {
+          "name": "IconDocker",
+          "startLine": 22,
+          "endLine": 51,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconDocker",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconDocker",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-facebook.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 38,
+      "functions": [
+        {
+          "name": "IconFacebook",
+          "startLine": 22,
+          "endLine": 43,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconFacebook",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconFacebook",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-figma.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 40,
+      "functions": [
+        {
+          "name": "IconFigma",
+          "startLine": 22,
+          "endLine": 45,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconFigma",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconFigma",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-github.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 38,
+      "functions": [
+        {
+          "name": "IconGithub",
+          "startLine": 22,
+          "endLine": 43,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconGithub",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconGithub",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-gitlab.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 38,
+      "functions": [
+        {
+          "name": "IconGitlab",
+          "startLine": 22,
+          "endLine": 43,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconGitlab",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconGitlab",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-gmail.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "IconGmail",
+          "startLine": 22,
+          "endLine": 46,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconGmail",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconGmail",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-linuxdo.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 45,
+      "functions": [
+        {
+          "name": "IconLinuxDo",
+          "startLine": 22,
+          "endLine": 50,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconLinuxDo",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconLinuxDo",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-medium.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 43,
+      "functions": [
+        {
+          "name": "IconMedium",
+          "startLine": 22,
+          "endLine": 48,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconMedium",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconMedium",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-notion.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "IconNotion",
+          "startLine": 22,
+          "endLine": 46,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconNotion",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconNotion",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-skype.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "IconSkype",
+          "startLine": 22,
+          "endLine": 44,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconSkype",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconSkype",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-slack.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 46,
+      "nonEmptyLines": 41,
+      "functions": [
+        {
+          "name": "IconSlack",
+          "startLine": 22,
+          "endLine": 46,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconSlack",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconSlack",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-stripe.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 38,
+      "functions": [
+        {
+          "name": "IconStripe",
+          "startLine": 22,
+          "endLine": 43,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconStripe",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconStripe",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-telegram.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 38,
+      "functions": [
+        {
+          "name": "IconTelegram",
+          "startLine": 22,
+          "endLine": 43,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconTelegram",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconTelegram",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-trello.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 40,
+      "functions": [
+        {
+          "name": "IconTrello",
+          "startLine": 22,
+          "endLine": 45,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconTrello",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconTrello",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-wechat.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 38,
+      "nonEmptyLines": 33,
+      "functions": [
+        {
+          "name": "IconWeChat",
+          "startLine": 22,
+          "endLine": 38,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconWeChat",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconWeChat",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-whatsapp.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "IconWhatsapp",
+          "startLine": 22,
+          "endLine": 44,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconWhatsapp",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconWhatsapp",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/icon-zoom.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "IconZoom",
+          "startLine": 22,
+          "endLine": 44,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconZoom",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconZoom",
+          "callee": "cn",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/brand-icons/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 32,
+      "exports": [
+        {
+          "name": "IconDiscord",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "IconDocker",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "IconFacebook",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "IconFigma",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "IconGithub",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "IconGitlab",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "IconGmail",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "IconLinuxDo",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "IconMedium",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "IconNotion",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "IconSkype",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "IconSlack",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "IconStripe",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "IconTelegram",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "IconTrello",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "IconWeChat",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "IconWhatsapp",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "IconZoom",
+          "line": 36,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 18,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/clerk-logo.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "ClerkLogo",
+          "startLine": 22,
+          "endLine": 41,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ClerkLogo",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ClerkLogo",
+          "callee": "cn",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-dir.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 128,
+      "nonEmptyLines": 122,
+      "functions": [
+        {
+          "name": "IconDir",
+          "startLine": 27,
+          "endLine": 128,
+          "params": [
+            "{ dir, className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconDir",
+          "line": 27,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconDir",
+          "callee": "cn",
+          "lineNumber": 33
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-layout-compact.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 149,
+      "nonEmptyLines": 144,
+      "functions": [
+        {
+          "name": "IconLayoutCompact",
+          "startLine": 21,
+          "endLine": 149,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconLayoutCompact",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-layout-default.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 142,
+      "nonEmptyLines": 137,
+      "functions": [
+        {
+          "name": "IconLayoutDefault",
+          "startLine": 21,
+          "endLine": 142,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconLayoutDefault",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-layout-full.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 118,
+      "nonEmptyLines": 113,
+      "functions": [
+        {
+          "name": "IconLayoutFull",
+          "startLine": 21,
+          "endLine": 118,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconLayoutFull",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-sidebar-floating.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 100,
+      "nonEmptyLines": 95,
+      "functions": [
+        {
+          "name": "IconSidebarFloating",
+          "startLine": 21,
+          "endLine": 100,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconSidebarFloating",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-sidebar-inset.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 76,
+      "nonEmptyLines": 71,
+      "functions": [
+        {
+          "name": "IconSidebarInset",
+          "startLine": 21,
+          "endLine": 76,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconSidebarInset",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-sidebar-sidebar.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 71,
+      "nonEmptyLines": 66,
+      "functions": [
+        {
+          "name": "IconSidebarSidebar",
+          "startLine": 21,
+          "endLine": 71,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconSidebarSidebar",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-theme-dark.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 97,
+      "nonEmptyLines": 92,
+      "functions": [
+        {
+          "name": "IconThemeDark",
+          "startLine": 21,
+          "endLine": 97,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconThemeDark",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-theme-light.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 96,
+      "nonEmptyLines": 91,
+      "functions": [
+        {
+          "name": "IconThemeLight",
+          "startLine": 21,
+          "endLine": 96,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconThemeLight",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/custom/icon-theme-system.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 134,
+      "nonEmptyLines": 129,
+      "functions": [
+        {
+          "name": "IconThemeSystem",
+          "startLine": 22,
+          "endLine": 134,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IconThemeSystem",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "IconThemeSystem",
+          "callee": "cn",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/assets/logo.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 37,
+      "functions": [
+        {
+          "name": "Logo",
+          "startLine": 22,
+          "endLine": 42,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Logo",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Logo",
+          "callee": "cn",
+          "lineNumber": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/ai-elements/actions.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 83,
+      "nonEmptyLines": 72,
+      "functions": [
+        {
+          "name": "Actions",
+          "startLine": 33,
+          "endLine": 37,
+          "params": [
+            "{ className, children, ...props }"
+          ]
+        },
+        {
+          "name": "Action",
+          "startLine": 44,
+          "endLine": 83,
+          "params": [
+            "{\n  tooltip,\n  children,\n  label,\n  className,\n  variant = 'ghost',\n  size = 'sm',\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Actions",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "Action",
+          "line": 44,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Actions",
+          "callee": "cn",
+          "lineNumber": 34
+        },
+        {
+          "caller": "Action",
+          "callee": "cn",
+          "lineNumber": 55
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/ai-elements/artifact.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 169,
+      "nonEmptyLines": 146,
+      "functions": [
+        {
+          "name": "Artifact",
+          "startLine": 35,
+          "endLine": 43,
+          "params": [
+            "{ className, ...props }"
+          ]
+        },
+        {
+          "name": "ArtifactHeader",
+          "startLine": 47,
+          "endLine": 58,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "ArtifactClose",
+          "startLine": 62,
+          "endLine": 85,
+          "params": [
+            "{\n  className,\n  children,\n  size = 'sm',\n  variant = 'ghost',\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "ArtifactTitle",
+          "startLine": 89,
+          "endLine": 94,
+          "params": [
+            "{ className, ...props }"
+          ]
+        },
+        {
+          "name": "ArtifactDescription",
+          "startLine": 98,
+          "endLine": 103,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "ArtifactActions",
+          "startLine": 107,
+          "endLine": 112,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "ArtifactAction",
+          "startLine": 120,
+          "endLine": 160,
+          "params": [
+            "{\n  tooltip,\n  label,\n  icon: Icon,\n  children,\n  className,\n  size = 'sm',\n  variant = 'ghost',\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "ArtifactContent",
+          "startLine": 164,
+          "endLine": 169,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Artifact",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "ArtifactHeader",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "ArtifactClose",
+          "line": 62,
+          "isDefault": false
+        },
+        {
+          "name": "ArtifactTitle",
+          "line": 89,
+          "isDefault": false
+        },
+        {
+          "name": "ArtifactDescription",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "ArtifactActions",
+          "line": 107,
+          "isDefault": false
+        },
+        {
+          "name": "ArtifactAction",
+          "line": 120,
+          "isDefault": false
+        },
+        {
+          "name": "ArtifactContent",
+          "line": 164,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Artifact",
+          "callee": "cn",
+          "lineNumber": 37
+        },
+        {
+          "caller": "ArtifactHeader",
+          "callee": "cn",
+          "lineNumber": 52
+        },
+        {
+          "caller": "ArtifactClose",
+          "callee": "useTranslation",
+          "lineNumber": 69
+        },
+        {
+          "caller": "ArtifactClose",
+          "callee": "cn",
+          "lineNumber": 72
+        },
+        {
+          "caller": "ArtifactClose",
+          "callee": "t",
+          "lineNumber": 82
+        },
+        {
+          "caller": "ArtifactTitle",
+          "callee": "cn",
+          "lineNumber": 91
+        },
+        {
+          "caller": "ArtifactDescription",
+          "callee": "cn",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ArtifactActions",
+          "callee": "cn",
+          "lineNumber": 111
+        },
+        {
+          "caller": "ArtifactAction",
+          "callee": "cn",
+          "lineNumber": 132
+        },
+        {
+          "caller": "ArtifactContent",
+          "callee": "cn",
+          "lineNumber": 168
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/ai-elements/branch.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 245,
+      "nonEmptyLines": 211,
+      "functions": [
+        {
+          "name": "useBranch",
+          "startLine": 48,
+          "endLine": 56,
+          "params": []
+        },
+        {
+          "name": "Branch",
+          "startLine": 63,
+          "endLine": 106,
+          "params": [
+            "{\n  defaultBranch = 0,\n  onBranchChange,\n  className,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "BranchMessages",
+          "startLine": 110,
+          "endLine": 136,
+          "params": [
+            "{ children, ...props }"
+          ]
+        },
+        {
+          "name": "BranchSelector",
+          "startLine": 142,
+          "endLine": 164,
+          "params": [
+            "{\n  className,\n  from,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "BranchPrevious",
+          "startLine": 168,
+          "endLine": 195,
+          "params": [
+            "{\n  className,\n  children,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "BranchNext",
+          "startLine": 199,
+          "endLine": 226,
+          "params": [
+            "{\n  className,\n  children,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "BranchPage",
+          "startLine": 230,
+          "endLine": 245,
+          "params": [
+            "{ className, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Branch",
+          "line": 63,
+          "isDefault": false
+        },
+        {
+          "name": "BranchMessages",
+          "line": 110,
+          "isDefault": false
+        },
+        {
+          "name": "BranchSelector",
+          "line": 142,
+          "isDefault": false
+        },
+        {
+          "name": "BranchPrevious",
+          "line": 168,
+          "isDefault": false
+        },
+        {
+          "name": "BranchNext",
+          "line": 199,
+          "isDefault": false
+        },
+        {
+          "name": "BranchPage",
+          "line": 230,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "useBranch",
+          "callee": "useContext",
+          "lineNumber": 49
+        },
+        {
+          "caller": "Branch",
+          "callee": "useState",
+          "lineNumber": 69
+        },
+        {
+          "caller": "Branch",
+          "callee": "useState",
+          "lineNumber": 70
+        },
+        {
+          "caller": "handleBranchChange",
+          "callee": "setCurrentBranch",
+          "lineNumber": 73
+        },
+        {
+          "caller": "handleBranchChange",
+          "callee": "onBranchChange",
+          "lineNumber": 74
+        },
+        {
+          "caller": "goToPrevious",
+          "callee": "handleBranchChange",
+          "lineNumber": 80
+        },
+        {
+          "caller": "goToNext",
+          "callee": "handleBranchChange",
+          "lineNumber": 86
+        },
+        {
+          "caller": "Branch",
+          "callee": "cn",
+          "lineNumber": 101
+        },
+        {
+          "caller": "BranchMessages",
+          "callee": "useBranch",
+          "lineNumber": 111
+        },
+        {
+          "caller": "BranchMessages",
+          "callee": "useMemo",
+          "lineNumber": 112
+        },
+        {
+          "caller": "BranchMessages",
+          "callee": "Array.isArray",
+          "lineNumber": 113
+        },
+        {
+          "caller": "BranchMessages",
+          "callee": "useEffect",
+          "lineNumber": 118
+        },
+        {
+          "caller": "BranchMessages",
+          "callee": "setBranches",
+          "lineNumber": 120
+        },
+        {
+          "caller": "BranchMessages",
+          "callee": "childrenArray.map",
+          "lineNumber": 124
+        },
+        {
+          "caller": "BranchMessages",
+          "callee": "cn",
+          "lineNumber": 126
+        },
+        {
+          "caller": "BranchSelector",
+          "callee": "useBranch",
+          "lineNumber": 147
+        },
+        {
+          "caller": "BranchSelector",
+          "callee": "cn",
+          "lineNumber": 156
+        },
+        {
+          "caller": "BranchPrevious",
+          "callee": "useTranslation",
+          "lineNumber": 173
+        },
+        {
+          "caller": "BranchPrevious",
+          "callee": "useBranch",
+          "lineNumber": 174
+        },
+        {
+          "caller": "BranchPrevious",
+          "callee": "t",
+          "lineNumber": 178
+        },
+        {
+          "caller": "BranchPrevious",
+          "callee": "cn",
+          "lineNumber": 179
+        },
+        {
+          "caller": "BranchNext",
+          "callee": "useTranslation",
+          "lineNumber": 204
+        },
+        {
+          "caller": "BranchNext",
+          "callee": "useBranch",
+          "lineNumber": 205
+        },
+        {
+          "caller": "BranchNext",
+          "callee": "t",
+          "lineNumber": 209
+        },
+        {
+          "caller": "BranchNext",
+          "callee": "cn",
+          "lineNumber": 210
+        },
+        {
+          "caller": "BranchPage",
+          "callee": "useTranslation",
+          "lineNumber": 231
+        },
+        {
+          "caller": "BranchPage",
+          "callee": "useBranch",
+          "lineNumber": 232
+        },
+        {
+          "caller": "BranchPage",
+          "callee": "cn",
+          "lineNumber": 236
+        },
+        {
+          "caller": "BranchPage",
+          "callee": "t",
+          "lineNumber": 242
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 6,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/ai-elements/canvas.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "Canvas",
+          "startLine": 28,
+          "endLine": 42,
+          "params": [
+            "{ children, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Canvas",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

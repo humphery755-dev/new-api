@@ -1,0 +1,958 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/settings/personal/components/TwoFASetting.jsx",
+      "type": "file",
+      "name": "TwoFASetting.jsx",
+      "filePath": "web/classic/src/components/settings/personal/components/TwoFASetting.jsx",
+      "summary": "二因素认证（2FA）设置组件，管理TOTP密钥生成、二维码展示、验证码校验和2FA启用/禁用流程。",
+      "tags": [
+        "settings",
+        "2fa",
+        "totp",
+        "security",
+        "authentication"
+      ],
+      "complexity": "complex",
+      "languageNotes": "包含完整的TOTP设置流程：密钥生成、QR码渲染、验证码确认和恢复码管理。"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/components/UserInfoHeader.jsx",
+      "type": "file",
+      "name": "UserInfoHeader.jsx",
+      "filePath": "web/classic/src/components/settings/personal/components/UserInfoHeader.jsx",
+      "summary": "用户信息头部组件，展示用户头像、用户名、角色、邮箱、GitHub绑定状态等基本信息。",
+      "tags": [
+        "settings",
+        "user-profile",
+        "avatar",
+        "user-center",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/modals/AccountDeleteModal.jsx",
+      "type": "file",
+      "name": "AccountDeleteModal.jsx",
+      "filePath": "web/classic/src/components/settings/personal/modals/AccountDeleteModal.jsx",
+      "summary": "账户删除确认弹窗，提供验证码输入和账户永久删除功能。",
+      "tags": [
+        "settings",
+        "modal",
+        "account-deletion",
+        "security",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/modals/ChangePasswordModal.jsx",
+      "type": "file",
+      "name": "ChangePasswordModal.jsx",
+      "filePath": "web/classic/src/components/settings/personal/modals/ChangePasswordModal.jsx",
+      "summary": "修改密码弹窗，提供旧密码验证和新密码设置的交互界面。",
+      "tags": [
+        "settings",
+        "modal",
+        "password",
+        "security",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/modals/EmailBindModal.jsx",
+      "type": "file",
+      "name": "EmailBindModal.jsx",
+      "filePath": "web/classic/src/components/settings/personal/modals/EmailBindModal.jsx",
+      "summary": "邮箱绑定弹窗，管理用户邮箱的绑定和验证流程。",
+      "tags": [
+        "settings",
+        "modal",
+        "email",
+        "verification",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/modals/WeChatBindModal.jsx",
+      "type": "file",
+      "name": "WeChatBindModal.jsx",
+      "filePath": "web/classic/src/components/settings/personal/modals/WeChatBindModal.jsx",
+      "summary": "微信绑定弹窗，管理用户微信账号的绑定流程。",
+      "tags": [
+        "settings",
+        "modal",
+        "wechat",
+        "oauth",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/setup/SetupWizard.jsx",
+      "type": "file",
+      "name": "SetupWizard.jsx",
+      "filePath": "web/classic/src/components/setup/SetupWizard.jsx",
+      "summary": "系统安装向导主组件，引导管理员完成数据库配置、管理员账户创建和使用模式选择的初始化流程。",
+      "tags": [
+        "setup",
+        "wizard",
+        "installation",
+        "onboarding",
+        "react-component"
+      ],
+      "complexity": "complex",
+      "languageNotes": "多步骤向导模式，使用步骤导航器串联Database/Admin/UsageMode/Complete四个步骤。"
+    },
+    {
+      "id": "file:web/classic/src/components/setup/components/StepNavigation.jsx",
+      "type": "file",
+      "name": "StepNavigation.jsx",
+      "filePath": "web/classic/src/components/setup/components/StepNavigation.jsx",
+      "summary": "步骤导航组件，为安装向导提供步骤指示器和上一步/下一步导航按钮。",
+      "tags": [
+        "setup",
+        "wizard",
+        "navigation",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/setup/components/steps/AdminStep.jsx",
+      "type": "file",
+      "name": "AdminStep.jsx",
+      "filePath": "web/classic/src/components/setup/components/steps/AdminStep.jsx",
+      "summary": "安装向导的管理员设置步骤，收集管理员用户名、密码和邮箱信息用于系统初始化。",
+      "tags": [
+        "setup",
+        "wizard",
+        "admin",
+        "authentication",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/setup/components/steps/CompleteStep.jsx",
+      "type": "file",
+      "name": "CompleteStep.jsx",
+      "filePath": "web/classic/src/components/setup/components/steps/CompleteStep.jsx",
+      "summary": "安装向导的完成步骤，展示安装成功信息并引导用户前往登录页面。",
+      "tags": [
+        "setup",
+        "wizard",
+        "completion",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/setup/components/steps/DatabaseStep.jsx",
+      "type": "file",
+      "name": "DatabaseStep.jsx",
+      "filePath": "web/classic/src/components/setup/components/steps/DatabaseStep.jsx",
+      "summary": "安装向导的数据库配置步骤，允许管理员选择数据库类型（SQLite/MySQL/PostgreSQL）并配置连接参数。",
+      "tags": [
+        "setup",
+        "wizard",
+        "database",
+        "configuration",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/setup/components/steps/UsageModeStep.jsx",
+      "type": "file",
+      "name": "UsageModeStep.jsx",
+      "filePath": "web/classic/src/components/setup/components/steps/UsageModeStep.jsx",
+      "summary": "安装向导的使用模式步骤，让管理员选择系统使用模式（个人使用或团队使用）。",
+      "tags": [
+        "setup",
+        "wizard",
+        "usage-mode",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/setup/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/setup/index.jsx",
+      "summary": "安装向导模块的 barrel 入口文件，统一导出SetupWizard及其所有子步骤组件。",
+      "tags": [
+        "barrel",
+        "entry-point",
+        "setup",
+        "re-exports"
+      ],
+      "complexity": "simple",
+      "languageNotes": "纯re-export文件，将SetupWizard和5个子组件集中导出。"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/ChannelsActions.jsx",
+      "type": "file",
+      "name": "ChannelsActions.jsx",
+      "filePath": "web/classic/src/components/table/channels/ChannelsActions.jsx",
+      "summary": "渠道操作工具栏组件，提供批量操作按钮（测试、启用/禁用、删除）、紧凑模式切换和响应式操作菜单。",
+      "tags": [
+        "channels",
+        "table-actions",
+        "batch-operations",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "type": "file",
+      "name": "ChannelsColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "summary": "渠道表格列定义模块，定义渠道列表的所有表格列（类型、状态、响应时间、模型映射等），包含渲染器和数据转换工具函数。",
+      "tags": [
+        "channels",
+        "table-columns",
+        "data-rendering",
+        "column-definitions",
+        "react-component"
+      ],
+      "complexity": "complex",
+      "languageNotes": "906行的大型列定义文件，包含7个渲染辅助函数和一个主列配置函数getChannelsColumns。"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/ChannelsFilters.jsx",
+      "type": "file",
+      "name": "ChannelsFilters.jsx",
+      "filePath": "web/classic/src/components/table/channels/ChannelsFilters.jsx",
+      "summary": "渠道筛选组件，提供渠道类型、状态等多维度筛选条件，支持响应式折叠展开。",
+      "tags": [
+        "channels",
+        "filters",
+        "search",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/channels/ChannelsTable.jsx",
+      "type": "file",
+      "name": "ChannelsTable.jsx",
+      "filePath": "web/classic/src/components/table/channels/ChannelsTable.jsx",
+      "summary": "渠道表格主组件，整合列定义和筛选器，基于CardTable封装完整的渠道数据表格展示。",
+      "tags": [
+        "channels",
+        "data-table",
+        "react-component",
+        "composite"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/components/TwoFASetting.jsx:TwoFASetting",
+      "type": "function",
+      "name": "TwoFASetting",
+      "filePath": "web/classic/src/components/settings/personal/components/TwoFASetting.jsx",
+      "lineRange": [
+        46,
+        721
+      ],
+      "summary": "二因素认证设置组件，实现TOTP密钥生成、QR码渲染、验证码确认和2FA启用/禁用的完整流程。",
+      "tags": [
+        "settings",
+        "2fa",
+        "totp",
+        "security",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/components/UserInfoHeader.jsx:UserInfoHeader",
+      "type": "function",
+      "name": "UserInfoHeader",
+      "filePath": "web/classic/src/components/settings/personal/components/UserInfoHeader.jsx",
+      "lineRange": [
+        37,
+        218
+      ],
+      "summary": "用户信息头部组件，渲染用户头像、用户名、角色标签、邮箱和GitHub绑定状态。",
+      "tags": [
+        "settings",
+        "user-profile",
+        "avatar",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/modals/AccountDeleteModal.jsx:AccountDeleteModal",
+      "type": "function",
+      "name": "AccountDeleteModal",
+      "filePath": "web/classic/src/components/settings/personal/modals/AccountDeleteModal.jsx",
+      "lineRange": [
+        25,
+        92
+      ],
+      "summary": "账户删除确认弹窗，提供验证码输入和账户永久删除操作。",
+      "tags": [
+        "modal",
+        "account-deletion",
+        "security",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/modals/ChangePasswordModal.jsx:ChangePasswordModal",
+      "type": "function",
+      "name": "ChangePasswordModal",
+      "filePath": "web/classic/src/components/settings/personal/modals/ChangePasswordModal.jsx",
+      "lineRange": [
+        25,
+        115
+      ],
+      "summary": "修改密码弹窗，提供旧密码验证和新密码设置的交互流程。",
+      "tags": [
+        "modal",
+        "password",
+        "security",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/modals/EmailBindModal.jsx:EmailBindModal",
+      "type": "function",
+      "name": "EmailBindModal",
+      "filePath": "web/classic/src/components/settings/personal/modals/EmailBindModal.jsx",
+      "lineRange": [
+        25,
+        106
+      ],
+      "summary": "邮箱绑定弹窗，管理用户邮箱的绑定和验证流程。",
+      "tags": [
+        "modal",
+        "email",
+        "verification",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/modals/WeChatBindModal.jsx:WeChatBindModal",
+      "type": "function",
+      "name": "WeChatBindModal",
+      "filePath": "web/classic/src/components/settings/personal/modals/WeChatBindModal.jsx",
+      "lineRange": [
+        25,
+        78
+      ],
+      "summary": "微信绑定弹窗，管理用户微信OAuth账号的绑定流程。",
+      "tags": [
+        "modal",
+        "wechat",
+        "oauth",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/setup/SetupWizard.jsx:SetupWizard",
+      "type": "function",
+      "name": "SetupWizard",
+      "filePath": "web/classic/src/components/setup/SetupWizard.jsx",
+      "lineRange": [
+        31,
+        328
+      ],
+      "summary": "安装向导主组件，管理步骤状态和导航，依次引导管理员完成数据库配置、账户创建和使用模式选择。",
+      "tags": [
+        "setup",
+        "wizard",
+        "installation",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/setup/components/StepNavigation.jsx:StepNavigation",
+      "type": "function",
+      "name": "StepNavigation",
+      "filePath": "web/classic/src/components/setup/components/StepNavigation.jsx",
+      "lineRange": [
+        28,
+        69
+      ],
+      "summary": "步骤导航组件，渲染步骤指示器和上一步/下一步按钮。",
+      "tags": [
+        "setup",
+        "wizard",
+        "navigation",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/setup/components/steps/AdminStep.jsx:AdminStep",
+      "type": "function",
+      "name": "AdminStep",
+      "filePath": "web/classic/src/components/setup/components/steps/AdminStep.jsx",
+      "lineRange": [
+        28,
+        118
+      ],
+      "summary": "管理员设置步骤，收集管理员用户名、密码和邮箱信息并提交初始化请求。",
+      "tags": [
+        "setup",
+        "wizard",
+        "admin",
+        "authentication",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/setup/components/steps/CompleteStep.jsx:CompleteStep",
+      "type": "function",
+      "name": "CompleteStep",
+      "filePath": "web/classic/src/components/setup/components/steps/CompleteStep.jsx",
+      "lineRange": [
+        30,
+        73
+      ],
+      "summary": "安装完成步骤，展示成功提示信息并引导用户前往登录页面。",
+      "tags": [
+        "setup",
+        "wizard",
+        "completion",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/setup/components/steps/DatabaseStep.jsx:DatabaseStep",
+      "type": "function",
+      "name": "DatabaseStep",
+      "filePath": "web/classic/src/components/setup/components/steps/DatabaseStep.jsx",
+      "lineRange": [
+        27,
+        128
+      ],
+      "summary": "数据库配置步骤，提供数据库类型选择（SQLite/MySQL/PostgreSQL）和连接参数表单。",
+      "tags": [
+        "setup",
+        "wizard",
+        "database",
+        "configuration",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/setup/components/steps/UsageModeStep.jsx:UsageModeStep",
+      "type": "function",
+      "name": "UsageModeStep",
+      "filePath": "web/classic/src/components/setup/components/steps/UsageModeStep.jsx",
+      "lineRange": [
+        27,
+        69
+      ],
+      "summary": "使用模式选择步骤，让管理员选择个人使用或团队协作模式。",
+      "tags": [
+        "setup",
+        "wizard",
+        "usage-mode",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsActions.jsx:ChannelsActions",
+      "type": "function",
+      "name": "ChannelsActions",
+      "filePath": "web/classic/src/components/table/channels/ChannelsActions.jsx",
+      "lineRange": [
+        31,
+        327
+      ],
+      "summary": "渠道操作工具栏组件，提供批量测试、启用/禁用、删除操作，以及紧凑模式切换和响应式菜单。",
+      "tags": [
+        "channels",
+        "batch-operations",
+        "toolbar",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:renderType",
+      "type": "function",
+      "name": "renderType",
+      "filePath": "web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "lineRange": [
+        55,
+        141
+      ],
+      "summary": "渠道类型列渲染器，根据渠道类型返回对应的UI组件（图标、标签、模型同步指示器等）。",
+      "tags": [
+        "channels",
+        "column-renderer",
+        "type-display",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:renderStatus",
+      "type": "function",
+      "name": "renderStatus",
+      "filePath": "web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "lineRange": [
+        151,
+        189
+      ],
+      "summary": "渠道状态列渲染器，将状态码转换为带颜色的状态标签。",
+      "tags": [
+        "channels",
+        "column-renderer",
+        "status-display",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:renderMultiKeyStatus",
+      "type": "function",
+      "name": "renderMultiKeyStatus",
+      "filePath": "web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "lineRange": [
+        191,
+        218
+      ],
+      "summary": "多渠道密钥状态渲染器，展示多个API密钥的启用/总数统计。",
+      "tags": [
+        "channels",
+        "column-renderer",
+        "key-management",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:renderResponseTime",
+      "type": "function",
+      "name": "renderResponseTime",
+      "filePath": "web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "lineRange": [
+        220,
+        254
+      ],
+      "summary": "响应时间列渲染器，根据响应时间阈值返回不同颜色的延迟标签。",
+      "tags": [
+        "channels",
+        "column-renderer",
+        "latency",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:isRequestPassThroughEnabled",
+      "type": "function",
+      "name": "isRequestPassThroughEnabled",
+      "filePath": "web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "lineRange": [
+        256,
+        276
+      ],
+      "summary": "请求透传检测函数，检查渠道记录是否启用了请求透传功能。",
+      "tags": [
+        "channels",
+        "passthrough",
+        "detection",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:getUpstreamUpdateMeta",
+      "type": "function",
+      "name": "getUpstreamUpdateMeta",
+      "filePath": "web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "lineRange": [
+        278,
+        305
+      ],
+      "summary": "上游更新元数据提取函数，调用upstreamUpdateUtils解析渠道的上游模型更新信息。",
+      "tags": [
+        "channels",
+        "upstream",
+        "metadata",
+        "utility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:getChannelsColumns",
+      "type": "function",
+      "name": "getChannelsColumns",
+      "filePath": "web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "lineRange": [
+        307,
+        906
+      ],
+      "summary": "渠道列表主列配置函数，定义所有表格列（类型、名称、状态、响应时间、分组、密钥、模型映射、余额等），组合所有渲染器。",
+      "tags": [
+        "channels",
+        "column-definitions",
+        "data-table",
+        "configuration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsFilters.jsx:ChannelsFilters",
+      "type": "function",
+      "name": "ChannelsFilters",
+      "filePath": "web/classic/src/components/table/channels/ChannelsFilters.jsx",
+      "lineRange": [
+        24,
+        157
+      ],
+      "summary": "渠道筛选组件，提供渠道类型和状态的多维度筛选功能。",
+      "tags": [
+        "channels",
+        "filters",
+        "search",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/channels/ChannelsTable.jsx:ChannelsTable",
+      "type": "function",
+      "name": "ChannelsTable",
+      "filePath": "web/classic/src/components/table/channels/ChannelsTable.jsx",
+      "lineRange": [
+        29,
+        175
+      ],
+      "summary": "渠道表格主组件，基于CardTable封装，整合列定义和筛选器展示渠道数据。",
+      "tags": [
+        "channels",
+        "data-table",
+        "react-component",
+        "composite"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/settings/personal/components/TwoFASetting.jsx",
+      "target": "function:web/classic/src/components/settings/personal/components/TwoFASetting.jsx:TwoFASetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/components/UserInfoHeader.jsx",
+      "target": "function:web/classic/src/components/settings/personal/components/UserInfoHeader.jsx:UserInfoHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/modals/AccountDeleteModal.jsx",
+      "target": "function:web/classic/src/components/settings/personal/modals/AccountDeleteModal.jsx:AccountDeleteModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/modals/ChangePasswordModal.jsx",
+      "target": "function:web/classic/src/components/settings/personal/modals/ChangePasswordModal.jsx:ChangePasswordModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/modals/EmailBindModal.jsx",
+      "target": "function:web/classic/src/components/settings/personal/modals/EmailBindModal.jsx:EmailBindModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/modals/WeChatBindModal.jsx",
+      "target": "function:web/classic/src/components/settings/personal/modals/WeChatBindModal.jsx:WeChatBindModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/setup/SetupWizard.jsx",
+      "target": "function:web/classic/src/components/setup/SetupWizard.jsx:SetupWizard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/setup/components/StepNavigation.jsx",
+      "target": "function:web/classic/src/components/setup/components/StepNavigation.jsx:StepNavigation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/setup/components/steps/AdminStep.jsx",
+      "target": "function:web/classic/src/components/setup/components/steps/AdminStep.jsx:AdminStep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/setup/components/steps/CompleteStep.jsx",
+      "target": "function:web/classic/src/components/setup/components/steps/CompleteStep.jsx:CompleteStep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/setup/components/steps/DatabaseStep.jsx",
+      "target": "function:web/classic/src/components/setup/components/steps/DatabaseStep.jsx:DatabaseStep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/setup/components/steps/UsageModeStep.jsx",
+      "target": "function:web/classic/src/components/setup/components/steps/UsageModeStep.jsx:UsageModeStep",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsActions.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsActions.jsx:ChannelsActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:renderType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:renderStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:renderMultiKeyStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:renderResponseTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:isRequestPassThroughEnabled",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:getUpstreamUpdateMeta",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:getChannelsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsFilters.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsFilters.jsx:ChannelsFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsTable.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsTable.jsx:ChannelsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/components/TwoFASetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/components/UserInfoHeader.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/setup/SetupWizard.jsx",
+      "target": "file:web/classic/src/components/setup/components/StepNavigation.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/setup/SetupWizard.jsx",
+      "target": "file:web/classic/src/components/setup/components/steps/AdminStep.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/setup/SetupWizard.jsx",
+      "target": "file:web/classic/src/components/setup/components/steps/CompleteStep.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/setup/SetupWizard.jsx",
+      "target": "file:web/classic/src/components/setup/components/steps/DatabaseStep.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/setup/SetupWizard.jsx",
+      "target": "file:web/classic/src/components/setup/components/steps/UsageModeStep.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/setup/SetupWizard.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsActions.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "file:web/classic/src/hooks/channels/upstreamUpdateUtils.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsTable.jsx",
+      "target": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/setup/index.jsx",
+      "target": "function:web/classic/src/components/setup/SetupWizard.jsx:SetupWizard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/setup/index.jsx",
+      "target": "function:web/classic/src/components/setup/components/StepNavigation.jsx:StepNavigation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/setup/index.jsx",
+      "target": "function:web/classic/src/components/setup/components/steps/DatabaseStep.jsx:DatabaseStep",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/setup/index.jsx",
+      "target": "function:web/classic/src/components/setup/components/steps/AdminStep.jsx:AdminStep",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/setup/index.jsx",
+      "target": "function:web/classic/src/components/setup/components/steps/UsageModeStep.jsx:UsageModeStep",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/setup/index.jsx",
+      "target": "function:web/classic/src/components/setup/components/steps/CompleteStep.jsx:CompleteStep",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/channels/ChannelsColumnDefs.jsx:getChannelsColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "type": "file",
+      "name": "missing-models-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "summary": "缺失模型对话框，列出上游供应商已提供但当前系统中不存在的模型，支持批量选择和导入。",
+      "tags": [
+        "component",
+        "dialog",
+        "models-sync",
+        "batch-import"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "type": "file",
+      "name": "prefill-group-management-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "summary": "预填组管理对话框，以表格形式展示和管理预填组列表，支持创建、编辑、删除操作，集成确认对话框。",
+      "tags": [
+        "component",
+        "dialog",
+        "prefill-group",
+        "data-table",
+        "management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/prefill-group-management.tsx",
+      "type": "file",
+      "name": "prefill-group-management.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/prefill-group-management.tsx",
+      "summary": "预填组管理入口组件，组合预填组管理对话框和表单抽屉，作为功能的总入口点。",
+      "tags": [
+        "component",
+        "entry-point",
+        "prefill-group",
+        "composition"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "type": "file",
+      "name": "rename-deployment-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "summary": "部署重命名对话框，允许用户修改部署名称，调用更新API并支持加载和错误状态。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "rename"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "type": "file",
+      "name": "sync-wizard-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "summary": "同步向导对话框，提供上游供应商模型同步功能，支持同步模式选择、差异预览和应用覆盖。",
+      "tags": [
+        "component",
+        "dialog",
+        "sync",
+        "wizard",
+        "models-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "type": "file",
+      "name": "update-config-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "summary": "部署配置更新对话框，提供JSON配置编辑表单，支持折叠面板展示当前配置和新配置的差异对比。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "config-update"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "type": "file",
+      "name": "upstream-conflict-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "summary": "上游冲突解决对话框，展示本地模型与上游供应商模型的差异对比表格，支持逐字段选择覆盖策略并批量应用。",
+      "tags": [
+        "component",
+        "dialog",
+        "upstream",
+        "conflict-resolution",
+        "data-table"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "type": "file",
+      "name": "vendor-mutate-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "summary": "供应商编辑对话框，提供供应商（渠道）的创建和编辑表单，包含JSON配置和测试连接功能。",
+      "tags": [
+        "component",
+        "dialog",
+        "vendor",
+        "form",
+        "mutation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "type": "file",
+      "name": "view-details-dialog.tsx",
+      "filePath": "web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "summary": "部署详情查看对话框，以折叠面板展示部署的完整信息，包括状态、硬件配置、容器列表和环境变量等。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "details",
+        "view"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx:MissingModelsDialog",
+      "type": "function",
+      "name": "MissingModelsDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "lineRange": [
+        46,
+        238
+      ],
+      "summary": "缺失模型对话框，展示上游供应商存在但本地缺失的模型列表，支持筛选和批量导入。",
+      "tags": [
+        "component",
+        "dialog",
+        "models-sync",
+        "batch-import"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx:PrefillGroupManagementDialog",
+      "type": "function",
+      "name": "PrefillGroupManagementDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "lineRange": [
+        70,
+        473
+      ],
+      "summary": "预填组管理对话框，以表格展示预填组列表，支持创建、编辑和删除预填组。",
+      "tags": [
+        "component",
+        "dialog",
+        "prefill-group",
+        "management"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/prefill-group-management.tsx:PrefillGroupManagement",
+      "type": "function",
+      "name": "PrefillGroupManagement",
+      "filePath": "web/default/src/features/models/components/dialogs/prefill-group-management.tsx",
+      "lineRange": [
+        31,
+        80
+      ],
+      "summary": "预填组管理入口组件，组合管理对话框和编辑表单抽屉。",
+      "tags": [
+        "component",
+        "entry-point",
+        "prefill-group"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx:RenameDeploymentDialog",
+      "type": "function",
+      "name": "RenameDeploymentDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "lineRange": [
+        30,
+        145
+      ],
+      "summary": "部署重命名对话框，提交新名称并调用API更新部署。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "rename"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx:SyncWizardDialog",
+      "type": "function",
+      "name": "SyncWizardDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "lineRange": [
+        42,
+        243
+      ],
+      "summary": "同步向导对话框，多步骤引导用户同步上游供应商模型，支持模式选择和差异预览。",
+      "tags": [
+        "component",
+        "dialog",
+        "sync",
+        "wizard"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/update-config-dialog.tsx:normalizeJsonObject",
+      "type": "function",
+      "name": "normalizeJsonObject",
+      "filePath": "web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "lineRange": [
+        63,
+        75
+      ],
+      "summary": "JSON对象标准化工具函数，将表单中的JSON字符串字段转换为对象。",
+      "tags": [
+        "utility",
+        "json",
+        "transformation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/update-config-dialog.tsx:UpdateConfigDialog",
+      "type": "function",
+      "name": "UpdateConfigDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "lineRange": [
+        77,
+        435
+      ],
+      "summary": "部署配置更新对话框，编辑JSON配置并提交更新，支持折叠面板对比。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "config-update"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx:formatValue",
+      "type": "function",
+      "name": "formatValue",
+      "filePath": "web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "lineRange": [
+        70,
+        81
+      ],
+      "summary": "冲突值格式化函数，根据值类型（字符串、数组、对象）进行友好的展示格式化。",
+      "tags": [
+        "utility",
+        "formatting",
+        "conflict-resolution"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx:UpstreamConflictDialog",
+      "type": "function",
+      "name": "UpstreamConflictDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "lineRange": [
+        105,
+        621
+      ],
+      "summary": "上游冲突解决对话框，展示字段级差异对比，支持逐字段选择覆盖策略并批量应用。",
+      "tags": [
+        "component",
+        "dialog",
+        "upstream",
+        "conflict-resolution"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx:VendorMutateDialog",
+      "type": "function",
+      "name": "VendorMutateDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "lineRange": [
+        51,
+        219
+      ],
+      "summary": "供应商编辑对话框，提供创建/编辑供应商的表单，包含JSON配置编辑器。",
+      "tags": [
+        "component",
+        "dialog",
+        "vendor",
+        "form"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/models/components/dialogs/view-details-dialog.tsx:ViewDetailsDialog",
+      "type": "function",
+      "name": "ViewDetailsDialog",
+      "filePath": "web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "lineRange": [
+        34,
+        276
+      ],
+      "summary": "部署详情查看对话框，以折叠面板展示部署的完整配置信息。",
+      "tags": [
+        "component",
+        "dialog",
+        "deployment",
+        "details"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx:MissingModelsDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx:PrefillGroupManagementDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/prefill-group-management.tsx:PrefillGroupManagement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx:RenameDeploymentDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx:SyncWizardDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/update-config-dialog.tsx:normalizeJsonObject",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/update-config-dialog.tsx:UpdateConfigDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx:formatValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx:UpstreamConflictDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx:VendorMutateDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/view-details-dialog.tsx:ViewDetailsDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx:MissingModelsDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx:PrefillGroupManagementDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/prefill-group-management.tsx:PrefillGroupManagement",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx:RenameDeploymentDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx:SyncWizardDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/update-config-dialog.tsx:UpdateConfigDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx:UpstreamConflictDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx:VendorMutateDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "target": "function:web/default/src/features/models/components/dialogs/view-details-dialog.tsx:ViewDetailsDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/empty.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/features/models/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/missing-models-dialog.tsx",
+      "target": "file:web/default/src/hooks/use-mobile.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/components/confirm-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/components/table-id.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/components/ui/alert.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/components/ui/card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/components/ui/empty.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/features/models/components/prefill-group-shared.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/hooks/use-mobile.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management.tsx",
+      "target": "file:web/default/src/features/models/components/dialogs/prefill-group-management-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management.tsx",
+      "target": "file:web/default/src/features/models/components/drawers/prefill-group-form-drawer.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/prefill-group-management.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/rename-deployment-dialog.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/components/ui/radio-group.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/features/models/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/hooks/use-mobile.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/sync-wizard-dialog.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "file:web/default/src/components/ui/form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/update-config-dialog.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/components/data-table/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/components/status-badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/components/ui/popover.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/components/ui/select.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/features/models/components/models-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/upstream-conflict-dialog.tsx",
+      "target": "file:web/default/src/hooks/use-mobile.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "file:web/default/src/components/ui/form.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "file:web/default/src/components/ui/textarea.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "file:web/default/src/features/models/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/vendor-mutate-dialog.tsx",
+      "target": "file:web/default/src/features/models/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "target": "file:web/default/src/components/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "target": "file:web/default/src/components/ui/separator.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/models/components/dialogs/view-details-dialog.tsx",
+      "target": "file:web/default/src/features/models/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "type": "file",
+      "name": "use-status-data.ts",
+      "filePath": "web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "summary": "仪表板状态数据Hook模块，提供useApiInfo、useAnnouncements、useFAQ和useDashboardContentVisibility等自定义Hook，从系统状态中提取特定数据。",
+      "tags": ["hook", "react", "status", "data-access", "dashboard"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/dashboard/index.tsx",
+      "summary": "仪表板主入口页面组件，根据路由section参数渲染不同的仪表板子模块（概览、模型分析、用户分析），管理图表偏好和模型筛选器状态。",
+      "tags": ["component", "entry-point", "dashboard", "routing", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/lib/api-info.ts",
+      "type": "file",
+      "name": "api-info.ts",
+      "filePath": "web/default/src/features/dashboard/lib/api-info.ts",
+      "summary": "API信息工具库，提供延迟检测(testUrlLatency)、延迟颜色编码(getLatencyColorClass)、外部测速链接生成和默认ping状态获取。",
+      "tags": ["utility", "api-info", "latency", "networking", "dashboard"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "type": "file",
+      "name": "charts.ts",
+      "filePath": "web/default/src/features/dashboard/lib/charts.ts",
+      "summary": "图表数据处理核心库(994行)，将原始配额消耗数据转换为VChart所需格式，支持模型维度和用户维度的多图表类型(面积图、折线图、排名图、饼图)数据生成。",
+      "tags": ["utility", "charts", "data-processing", "vchart", "visualization"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "type": "file",
+      "name": "filters.ts",
+      "filePath": "web/default/src/features/dashboard/lib/filters.ts",
+      "summary": "仪表板筛选器和偏好管理工具库，处理时间粒度、图表类型偏好、仪表板筛选器状态的持久化存储(localStorage)和查询参数构建。",
+      "tags": ["utility", "filters", "localStorage", "preferences", "dashboard"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/dashboard/lib/index.ts",
+      "summary": "仪表板工具库的桶文件(barrel)，重新导出filters、api-info、charts和stats模块的所有公共API。",
+      "tags": ["barrel", "re-exports", "dashboard", "index"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/lib/stats.ts",
+      "type": "file",
+      "name": "stats.ts",
+      "filePath": "web/default/src/features/dashboard/lib/stats.ts",
+      "summary": "仪表板统计计算工具库，提供安全除法(safeDivide)和仪表板数据聚合统计(calculateDashboardStats)功能。",
+      "tags": ["utility", "stats", "math", "dashboard"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/section-registry.tsx",
+      "type": "file",
+      "name": "section-registry.tsx",
+      "filePath": "web/default/src/features/dashboard/section-registry.tsx",
+      "summary": "仪表板分区注册模块，使用createSectionRegistry定义仪表板的section（概览、模型、用户），提供基于角色的导航项过滤。",
+      "tags": ["registry", "section", "routing", "role-based", "dashboard"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/dashboard/types.ts",
+      "type": "file",
+      "name": "types.ts",
+      "filePath": "web/default/src/features/dashboard/types.ts",
+      "summary": "仪表板TypeScript类型定义文件，定义了时间粒度、图表类型、仪表板筛选器、统计数据结构等核心类型和接口。",
+      "tags": ["type-definition", "typescript", "dashboard", "interface"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/errors/forbidden.tsx",
+      "type": "file",
+      "name": "forbidden.tsx",
+      "filePath": "web/default/src/features/errors/forbidden.tsx",
+      "summary": "403禁止访问错误页面组件，展示权限不足提示，提供返回上一页和跳转首页的操作按钮。",
+      "tags": ["component", "error", "403", "forbidden", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/errors/general-error.tsx",
+      "type": "file",
+      "name": "general-error.tsx",
+      "filePath": "web/default/src/features/errors/general-error.tsx",
+      "summary": "通用错误页面组件，支持完整和精简两种展示模式，根据HTTP状态码显示不同的错误信息并提供重试和跳转操作。",
+      "tags": ["component", "error", "general", "react", "ui"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/errors/maintenance-error.tsx",
+      "type": "file",
+      "name": "maintenance-error.tsx",
+      "filePath": "web/default/src/features/errors/maintenance-error.tsx",
+      "summary": "503维护模式错误页面组件，展示系统维护中的提示信息。",
+      "tags": ["component", "error", "503", "maintenance", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/hooks/use-status-data.ts:useDashboardContentVisibility",
+      "type": "function",
+      "name": "useDashboardContentVisibility",
+      "filePath": "web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "lineRange": [63, 73],
+      "summary": "获取仪表板各内容区域的可见性配置，根据系统状态数据控制面板的显示/隐藏。",
+      "tags": ["hook", "react", "visibility", "dashboard"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/index.tsx:LogStatCardsFallback",
+      "type": "function",
+      "name": "LogStatCardsFallback",
+      "filePath": "web/default/src/features/dashboard/index.tsx",
+      "lineRange": [80, 94],
+      "summary": "日志统计卡片的加载骨架屏占位组件，渲染5个占位卡片。",
+      "tags": ["component", "react", "fallback", "skeleton", "loading"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/index.tsx:ModelChartsFallback",
+      "type": "function",
+      "name": "ModelChartsFallback",
+      "filePath": "web/default/src/features/dashboard/index.tsx",
+      "lineRange": [96, 108],
+      "summary": "模型图表的加载骨架屏占位组件，在大卡片中渲染单个Skeleton占位。",
+      "tags": ["component", "react", "fallback", "skeleton", "loading"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/index.tsx:PerformanceOverviewFallback",
+      "type": "function",
+      "name": "PerformanceOverviewFallback",
+      "filePath": "web/default/src/features/dashboard/index.tsx",
+      "lineRange": [110, 131],
+      "summary": "性能概览的加载骨架屏占位组件，渲染3个指标卡片和2个图表占位。",
+      "tags": ["component", "react", "fallback", "skeleton", "loading"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/index.tsx:Dashboard",
+      "type": "function",
+      "name": "Dashboard",
+      "filePath": "web/default/src/features/dashboard/index.tsx",
+      "lineRange": [145, 305],
+      "summary": "仪表板主组件，根据路由section参数动态加载对应的仪表板内容(概览/模型/用户)，集成模型筛选器和图表偏好管理。",
+      "tags": ["component", "react", "dashboard", "entry-point", "routing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/api-info.ts:testUrlLatency",
+      "type": "function",
+      "name": "testUrlLatency",
+      "filePath": "web/default/src/features/dashboard/lib/api-info.ts",
+      "lineRange": [37, 52],
+      "summary": "通过发送HEAD请求测量URL的网络延迟，返回毫秒级响应时间，超时则返回null。",
+      "tags": ["utility", "latency", "networking", "fetch"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/charts.ts:getThemeChartColors",
+      "type": "function",
+      "name": "getThemeChartColors",
+      "filePath": "web/default/src/features/dashboard/lib/charts.ts",
+      "lineRange": [49, 61],
+      "summary": "从CSS自定义属性中读取主题图表颜色变量，返回当前主题的色板数组。",
+      "tags": ["utility", "theme", "colors", "css-variables", "charts"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/charts.ts:getVChartDefaultColors",
+      "type": "function",
+      "name": "getVChartDefaultColors",
+      "filePath": "web/default/src/features/dashboard/lib/charts.ts",
+      "lineRange": [63, 78],
+      "summary": "获取VChart图表默认配色方案，根据domain长度循环扩展主题颜色数组。",
+      "tags": ["utility", "vchart", "colors", "theme"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/charts.ts:renderQuotaCompat",
+      "type": "function",
+      "name": "renderQuotaCompat",
+      "filePath": "web/default/src/features/dashboard/lib/charts.ts",
+      "lineRange": [80, 92],
+      "summary": "兼容渲染配额值，支持货币显示模式下的格式化输出，非货币模式返回区域化数字格式。",
+      "tags": ["utility", "quota", "currency", "formatting"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/charts.ts:processChartData",
+      "type": "function",
+      "name": "processChartData",
+      "filePath": "web/default/src/features/dashboard/lib/charts.ts",
+      "lineRange": [97, 720],
+      "summary": "处理模型维度图表数据的核心函数(623行)，将原始消耗数据转换为VChart规范的面积图、折线图、排名图和饼图配置，包含时间填充、模型聚合、工具提示格式化等逻辑。",
+      "tags": ["utility", "charts", "data-processing", "vchart", "models"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/charts.ts:processUserChartData",
+      "type": "function",
+      "name": "processUserChartData",
+      "filePath": "web/default/src/features/dashboard/lib/charts.ts",
+      "lineRange": [735, 994],
+      "summary": "处理用户维度图表数据的核心函数(259行)，将原始消耗数据按用户聚合转换为VChart规范的排名柱状图和趋势折线图配置。",
+      "tags": ["utility", "charts", "data-processing", "vchart", "users"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/filters.ts:cleanFilters",
+      "type": "function",
+      "name": "cleanFilters",
+      "filePath": "web/default/src/features/dashboard/lib/filters.ts",
+      "lineRange": [62, 76],
+      "summary": "清理筛选器对象，移除空字符串值，保留有效的筛选条件。",
+      "tags": ["utility", "filters", "data-cleaning"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/filters.ts:getSavedChartPreferences",
+      "type": "function",
+      "name": "getSavedChartPreferences",
+      "filePath": "web/default/src/features/dashboard/lib/filters.ts",
+      "lineRange": [94, 126],
+      "summary": "从localStorage读取并解析保存的图表偏好设置，包含类型验证和回退逻辑，兼容旧版存储格式。",
+      "tags": ["utility", "localStorage", "preferences", "validation"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/filters.ts:buildDefaultDashboardFilters",
+      "type": "function",
+      "name": "buildDefaultDashboardFilters",
+      "filePath": "web/default/src/features/dashboard/lib/filters.ts",
+      "lineRange": [143, 153],
+      "summary": "根据保存的图表偏好构建默认的仪表板筛选器状态，初始化时间范围和模型过滤条件。",
+      "tags": ["utility", "filters", "initialization", "dashboard"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/dashboard/lib/filters.ts:buildQueryParams",
+      "type": "function",
+      "name": "buildQueryParams",
+      "filePath": "web/default/src/features/dashboard/lib/filters.ts",
+      "lineRange": [155, 169],
+      "summary": "构建API查询参数对象，将时间范围Unix时间戳和筛选器转换为请求参数格式。",
+      "tags": ["utility", "query-params", "api", "filters"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/errors/forbidden.tsx:ForbiddenError",
+      "type": "function",
+      "name": "ForbiddenError",
+      "filePath": "web/default/src/features/errors/forbidden.tsx",
+      "lineRange": [23, 47],
+      "summary": "403禁止访问错误页面，展示权限不足的图标和说明文字，提供返回上一页和前往首页的按钮。",
+      "tags": ["component", "react", "error", "403", "forbidden"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/errors/general-error.tsx:GeneralError",
+      "type": "function",
+      "name": "GeneralError",
+      "filePath": "web/default/src/features/errors/general-error.tsx",
+      "lineRange": [39, 98],
+      "summary": "通用错误页面组件，根据error对象提取HTTP状态码，支持完整和精简(minimal)两种展示模式，提供错误详情和操作按钮。",
+      "tags": ["component", "react", "error", "general", "ui"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/errors/maintenance-error.tsx:MaintenanceError",
+      "type": "function",
+      "name": "MaintenanceError",
+      "filePath": "web/default/src/features/errors/maintenance-error.tsx",
+      "lineRange": [22, 41],
+      "summary": "503维护模式错误页面，展示系统维护中的图标和文字提示。",
+      "tags": ["component", "react", "error", "503", "maintenance"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "target": "file:web/default/src/hooks/use-status.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/components/layout/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/components/page-transition.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/components/ui/skeleton.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/components/ui/tabs.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/features/dashboard/components/models/models-chart-preferences.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/features/dashboard/components/models/models-filter-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/features/dashboard/components/overview/overview-dashboard.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/features/dashboard/section-registry.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/lib/roles.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "file:web/default/src/stores/auth-store.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/api-info.ts",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "file:web/default/src/lib/currency.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/stats.ts",
+      "target": "file:web/default/src/features/dashboard/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/section-registry.tsx",
+      "target": "file:web/default/src/features/system-settings/utils/section-registry.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/types.ts",
+      "target": "file:web/default/src/lib/time.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/errors/forbidden.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/errors/general-error.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/errors/general-error.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/errors/maintenance-error.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "target": "function:web/default/src/features/dashboard/hooks/use-status-data.ts:useDashboardContentVisibility",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/hooks/use-status-data.ts",
+      "target": "function:web/default/src/features/dashboard/hooks/use-status-data.ts:useDashboardContentVisibility",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "function:web/default/src/features/dashboard/index.tsx:LogStatCardsFallback",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "function:web/default/src/features/dashboard/index.tsx:ModelChartsFallback",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "function:web/default/src/features/dashboard/index.tsx:PerformanceOverviewFallback",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "function:web/default/src/features/dashboard/index.tsx:Dashboard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/index.tsx",
+      "target": "function:web/default/src/features/dashboard/index.tsx:Dashboard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/api-info.ts",
+      "target": "function:web/default/src/features/dashboard/lib/api-info.ts:testUrlLatency",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/api-info.ts",
+      "target": "function:web/default/src/features/dashboard/lib/api-info.ts:testUrlLatency",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "function:web/default/src/features/dashboard/lib/charts.ts:getThemeChartColors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "function:web/default/src/features/dashboard/lib/charts.ts:getVChartDefaultColors",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "function:web/default/src/features/dashboard/lib/charts.ts:renderQuotaCompat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "function:web/default/src/features/dashboard/lib/charts.ts:processChartData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "function:web/default/src/features/dashboard/lib/charts.ts:processChartData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "function:web/default/src/features/dashboard/lib/charts.ts:processUserChartData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "target": "function:web/default/src/features/dashboard/lib/charts.ts:processUserChartData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "function:web/default/src/features/dashboard/lib/filters.ts:cleanFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "function:web/default/src/features/dashboard/lib/filters.ts:cleanFilters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "function:web/default/src/features/dashboard/lib/filters.ts:getSavedChartPreferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "function:web/default/src/features/dashboard/lib/filters.ts:getSavedChartPreferences",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "function:web/default/src/features/dashboard/lib/filters.ts:buildDefaultDashboardFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "function:web/default/src/features/dashboard/lib/filters.ts:buildDefaultDashboardFilters",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "function:web/default/src/features/dashboard/lib/filters.ts:buildQueryParams",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "target": "function:web/default/src/features/dashboard/lib/filters.ts:buildQueryParams",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/errors/forbidden.tsx",
+      "target": "function:web/default/src/features/errors/forbidden.tsx:ForbiddenError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/errors/forbidden.tsx",
+      "target": "function:web/default/src/features/errors/forbidden.tsx:ForbiddenError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/errors/general-error.tsx",
+      "target": "function:web/default/src/features/errors/general-error.tsx:GeneralError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/errors/general-error.tsx",
+      "target": "function:web/default/src/features/errors/general-error.tsx:GeneralError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/errors/maintenance-error.tsx",
+      "target": "function:web/default/src/features/errors/maintenance-error.tsx:MaintenanceError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/errors/maintenance-error.tsx",
+      "target": "function:web/default/src/features/errors/maintenance-error.tsx:MaintenanceError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/index.tsx:Dashboard",
+      "target": "file:web/default/src/features/dashboard/section-registry.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/index.tsx:Dashboard",
+      "target": "file:web/default/src/features/dashboard/lib/index.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:web/default/src/features/dashboard/index.tsx:Dashboard",
+      "target": "file:web/default/src/features/dashboard/constants.ts",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/index.ts",
+      "target": "file:web/default/src/features/dashboard/lib/filters.ts",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/index.ts",
+      "target": "file:web/default/src/features/dashboard/lib/api-info.ts",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/index.ts",
+      "target": "file:web/default/src/features/dashboard/lib/charts.ts",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/dashboard/lib/index.ts",
+      "target": "file:web/default/src/features/dashboard/lib/stats.ts",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

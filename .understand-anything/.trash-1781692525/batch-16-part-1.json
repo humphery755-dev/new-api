@@ -1,0 +1,1335 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "type": "file",
+      "name": "risk-acknowledgement-dialog.tsx",
+      "filePath": "web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "summary": "风险确认对话框组件，用于在用户进行高风险操作（如删除、重置）前展示确认提示，包含复选框确认机制。",
+      "tags": [
+        "component",
+        "dialog",
+        "confirmation",
+        "risk-management"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/risk-acknowledgement-dialog.tsx:RiskAcknowledgementDialog",
+      "type": "function",
+      "name": "RiskAcknowledgementDialog",
+      "filePath": "web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "lineRange": [
+        66,
+        308
+      ],
+      "summary": "风险确认对话框主组件，渲染 AlertDialog 并在用户勾选确认复选框后启用操作按钮，用于删除、重置等高风险操作前的二次确认。",
+      "tags": [
+        "component",
+        "dialog",
+        "confirmation",
+        "checkbox"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/components/status-badge.tsx",
+      "type": "file",
+      "name": "status-badge.tsx",
+      "filePath": "web/default/src/components/status-badge.tsx",
+      "summary": "通用状态徽章组件，提供 dotColorMap 和 textColorMap 颜色映射表，以及 StatusBadge 和 StatusBadgeList 子组件，通过 React Context 支持类型化状态显示。",
+      "tags": [
+        "component",
+        "badge",
+        "status",
+        "context-provider",
+        "utility"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/status-badge.tsx:StatusBadge",
+      "type": "function",
+      "name": "StatusBadge",
+      "filePath": "web/default/src/components/status-badge.tsx",
+      "lineRange": [
+        117,
+        188
+      ],
+      "summary": "状态徽章组件，根据 StatusBadgeTypeContext 中的类型配置渲染带颜色圆点和文本的状态标签，支持悬停复制功能。",
+      "tags": [
+        "component",
+        "badge",
+        "status",
+        "context-consumer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/status-badge.tsx:StatusBadgeList",
+      "type": "function",
+      "name": "StatusBadgeList",
+      "filePath": "web/default/src/components/status-badge.tsx",
+      "lineRange": [
+        202,
+        245
+      ],
+      "summary": "状态徽章列表组件，遍历数组渲染多个 StatusBadge 并支持可选分隔符，用于在一行中展示多个状态。",
+      "tags": [
+        "component",
+        "badge-list",
+        "status",
+        "list"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/theme-switch.tsx",
+      "type": "file",
+      "name": "theme-switch.tsx",
+      "filePath": "web/default/src/components/theme-switch.tsx",
+      "summary": "主题切换下拉菜单组件，使用 DropdownMenu 提供亮色/暗色/系统三种主题模式的选择。",
+      "tags": [
+        "component",
+        "theme",
+        "dropdown",
+        "switcher"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/theme-switch.tsx:ThemeSwitch",
+      "type": "function",
+      "name": "ThemeSwitch",
+      "filePath": "web/default/src/components/theme-switch.tsx",
+      "lineRange": [
+        32,
+        78
+      ],
+      "summary": "主题切换下拉菜单，使用 DropdownMenu 和 RadioGroup 提供三个主题选项，选中项带勾选标记。",
+      "tags": [
+        "component",
+        "theme",
+        "dropdown",
+        "radio-group"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "type": "file",
+      "name": "alert-dialog.tsx",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "summary": "警告对话框 UI 组件，基于 Radix UI AlertDialog 封装，提供标题、描述、操作按钮等完整的对话框结构，支持媒体内容展示。",
+      "tags": [
+        "component",
+        "ui",
+        "dialog",
+        "alert",
+        "radix-ui"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogTrigger",
+      "type": "function",
+      "name": "AlertDialogTrigger",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        30,
+        34
+      ],
+      "summary": "警告对话框触发器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogPortal",
+      "type": "function",
+      "name": "AlertDialogPortal",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        36,
+        40
+      ],
+      "summary": "警告对话框传送门，将对话框渲染到 body 层。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogOverlay",
+      "type": "function",
+      "name": "AlertDialogOverlay",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        42,
+        56
+      ],
+      "summary": "对话框遮罩层组件，渲染半透明背景并支持点击关闭。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogContent",
+      "type": "function",
+      "name": "AlertDialogContent",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        58,
+        79
+      ],
+      "summary": "对话框内容容器，组合 Overlay 和内容面板，支持动画出入。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogHeader",
+      "type": "function",
+      "name": "AlertDialogHeader",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        81,
+        95
+      ],
+      "summary": "对话框页眉，包含标题和描述的标准布局容器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogFooter",
+      "type": "function",
+      "name": "AlertDialogFooter",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        97,
+        111
+      ],
+      "summary": "对话框页脚，通常放置取消和确认按钮的操作区域。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogMedia",
+      "type": "function",
+      "name": "AlertDialogMedia",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        113,
+        127
+      ],
+      "summary": "对话框媒体区域，用于在对话框中展示图片或其他媒体内容。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogTitle",
+      "type": "function",
+      "name": "AlertDialogTitle",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        129,
+        143
+      ],
+      "summary": "对话框标题，渲染语义化的标题元素。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogDescription",
+      "type": "function",
+      "name": "AlertDialogDescription",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        145,
+        159
+      ],
+      "summary": "对话框描述文本，渲染辅助说明内容。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogAction",
+      "type": "function",
+      "name": "AlertDialogAction",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        161,
+        172
+      ],
+      "summary": "对话框操作按钮，点击时触发对话框关闭和自定义回调。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogCancel",
+      "type": "function",
+      "name": "AlertDialogCancel",
+      "filePath": "web/default/src/components/ui/alert-dialog.tsx",
+      "lineRange": [
+        174,
+        189
+      ],
+      "summary": "对话框取消按钮，关闭对话框而不执行操作。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/badge.tsx",
+      "type": "file",
+      "name": "badge.tsx",
+      "filePath": "web/default/src/components/ui/badge.tsx",
+      "summary": "徽章 UI 组件，使用 class-variance-authority 定义多种变体（default/secondary/destructive/outline），用于标签和状态展示。",
+      "tags": [
+        "component",
+        "ui",
+        "badge",
+        "cva",
+        "status"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/badge.tsx:Badge",
+      "type": "function",
+      "name": "Badge",
+      "filePath": "web/default/src/components/ui/badge.tsx",
+      "lineRange": [
+        47,
+        67
+      ],
+      "summary": "徽章组件，使用 cva 定义多种变体和尺寸的标签，用于状态标记和分类。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/calendar.tsx",
+      "type": "file",
+      "name": "calendar.tsx",
+      "filePath": "web/default/src/components/ui/calendar.tsx",
+      "summary": "日历 UI 组件，基于 React DayPicker 封装，提供日期选择功能，支持多种选择模式（single/multiple/range）和自定义日期按钮。",
+      "tags": [
+        "component",
+        "ui",
+        "calendar",
+        "date-picker",
+        "daypicker"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/calendar.tsx:Calendar",
+      "type": "function",
+      "name": "Calendar",
+      "filePath": "web/default/src/components/ui/calendar.tsx",
+      "lineRange": [
+        35,
+        216
+      ],
+      "summary": "日历组件，基于 React DayPicker 封装，支持单选、多选和范围选择模式。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/calendar.tsx:CalendarDayButton",
+      "type": "function",
+      "name": "CalendarDayButton",
+      "filePath": "web/default/src/components/ui/calendar.tsx",
+      "lineRange": [
+        218,
+        254
+      ],
+      "summary": "日历日期按钮，渲染单个日期单元格，处理选中、范围中、今天等状态的样式。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "file",
+      "name": "checkbox.tsx",
+      "filePath": "web/default/src/components/ui/checkbox.tsx",
+      "summary": "复选框 UI 组件，基于 Radix UI Checkbox 封装，支持选中/未选中状态和自定义图标。",
+      "tags": [
+        "component",
+        "ui",
+        "checkbox",
+        "radix-ui",
+        "form"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/checkbox.tsx:Checkbox",
+      "type": "function",
+      "name": "Checkbox",
+      "filePath": "web/default/src/components/ui/checkbox.tsx",
+      "lineRange": [
+        26,
+        44
+      ],
+      "summary": "复选框组件，基于 Radix UI Checkbox 封装，支持选中/未选中状态和自定义图标。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/command.tsx",
+      "type": "file",
+      "name": "command.tsx",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "summary": "命令面板 UI 组件，基于 cmdk 封装，提供 Command、CommandDialog、CommandInput、CommandList、CommandItem 等子组件，支持键盘导航和快捷搜索。",
+      "tags": [
+        "component",
+        "ui",
+        "command",
+        "cmdk",
+        "search"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/command.tsx:Command",
+      "type": "function",
+      "name": "Command",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "lineRange": [
+        35,
+        49
+      ],
+      "summary": "命令面板根组件，封装 cmdk Command 组件。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/command.tsx:CommandDialog",
+      "type": "function",
+      "name": "CommandDialog",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "lineRange": [
+        51,
+        82
+      ],
+      "summary": "命令面板对话框，在 Dialog 中渲染命令面板，支持全局快捷键唤起。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/command.tsx:CommandInput",
+      "type": "function",
+      "name": "CommandInput",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "lineRange": [
+        84,
+        109
+      ],
+      "summary": "命令面板输入框，带搜索图标的文本输入。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/command.tsx:CommandList",
+      "type": "function",
+      "name": "CommandList",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "lineRange": [
+        111,
+        125
+      ],
+      "summary": "命令面板列表，渲染可滚动的选项列表容器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/command.tsx:CommandEmpty",
+      "type": "function",
+      "name": "CommandEmpty",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "lineRange": [
+        127,
+        138
+      ],
+      "summary": "命令面板空状态，无匹配结果时的提示。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/command.tsx:CommandGroup",
+      "type": "function",
+      "name": "CommandGroup",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "lineRange": [
+        140,
+        154
+      ],
+      "summary": "命令面板选项组，将相关命令选项分组。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/command.tsx:CommandSeparator",
+      "type": "function",
+      "name": "CommandSeparator",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "lineRange": [
+        156,
+        167
+      ],
+      "summary": "命令面板分隔符，选项组之间的分隔线。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/command.tsx:CommandItem",
+      "type": "function",
+      "name": "CommandItem",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "lineRange": [
+        169,
+        191
+      ],
+      "summary": "命令面板选项，单个可选择执行的命令项，支持键盘导航。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/command.tsx:CommandShortcut",
+      "type": "function",
+      "name": "CommandShortcut",
+      "filePath": "web/default/src/components/ui/command.tsx",
+      "lineRange": [
+        193,
+        207
+      ],
+      "summary": "命令面板快捷键，显示命令对应的键盘快捷键提示。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/dropdown-menu-events.ts",
+      "type": "file",
+      "name": "dropdown-menu-events.ts",
+      "filePath": "web/default/src/components/ui/dropdown-menu-events.ts",
+      "summary": "下拉菜单事件处理工具函数，提供 handleDropdownMenuItemSelect 用于统一处理菜单项选择时的关闭和事件回调逻辑。",
+      "tags": [
+        "utility",
+        "dropdown-menu",
+        "event-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/dropdown-menu-events.ts:handleDropdownMenuItemSelect",
+      "type": "function",
+      "name": "handleDropdownMenuItemSelect",
+      "filePath": "web/default/src/components/ui/dropdown-menu-events.ts",
+      "lineRange": [
+        11,
+        25
+      ],
+      "summary": "下拉菜单项选择事件处理器，阻止默认事件并调用自定义回调，用于统一管理菜单项点击行为。",
+      "tags": [
+        "utility",
+        "event-handler"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "target": "function:web/default/src/components/risk-acknowledgement-dialog.tsx:RiskAcknowledgementDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "target": "function:web/default/src/components/risk-acknowledgement-dialog.tsx:RiskAcknowledgementDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "target": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "target": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/risk-acknowledgement-dialog.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/risk-acknowledgement-dialog.tsx:RiskAcknowledgementDialog",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/risk-acknowledgement-dialog.tsx:RiskAcknowledgementDialog",
+      "target": "file:web/default/src/components/ui/checkbox.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/risk-acknowledgement-dialog.tsx:RiskAcknowledgementDialog",
+      "target": "file:web/default/src/components/ui/input.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/risk-acknowledgement-dialog.tsx:RiskAcknowledgementDialog",
+      "target": "file:web/default/src/components/ui/label.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/status-badge.tsx",
+      "target": "function:web/default/src/components/status-badge.tsx:StatusBadge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/status-badge.tsx",
+      "target": "function:web/default/src/components/status-badge.tsx:StatusBadge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/status-badge.tsx",
+      "target": "function:web/default/src/components/status-badge.tsx:StatusBadgeList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/status-badge.tsx",
+      "target": "function:web/default/src/components/status-badge.tsx:StatusBadgeList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/status-badge.tsx",
+      "target": "file:web/default/src/hooks/use-copy-to-clipboard.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/status-badge.tsx",
+      "target": "file:web/default/src/lib/colors.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/status-badge.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/theme-switch.tsx",
+      "target": "function:web/default/src/components/theme-switch.tsx:ThemeSwitch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/theme-switch.tsx",
+      "target": "function:web/default/src/components/theme-switch.tsx:ThemeSwitch",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/theme-switch.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/theme-switch.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/theme-switch.tsx",
+      "target": "file:web/default/src/context/theme-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/theme-switch.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/theme-switch.tsx:ThemeSwitch",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogPortal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogPortal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogOverlay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogOverlay",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogMedia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogMedia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogAction",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogAction",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogCancel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogCancel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogTrigger",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogPortal",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogOverlay",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogContent",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogHeader",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogFooter",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogMedia",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogTitle",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogDescription",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogAction",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/alert-dialog.tsx:AlertDialogCancel",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/badge.tsx",
+      "target": "function:web/default/src/components/ui/badge.tsx:Badge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/badge.tsx",
+      "target": "function:web/default/src/components/ui/badge.tsx:Badge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/badge.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/calendar.tsx",
+      "target": "function:web/default/src/components/ui/calendar.tsx:Calendar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/calendar.tsx",
+      "target": "function:web/default/src/components/ui/calendar.tsx:Calendar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/calendar.tsx",
+      "target": "function:web/default/src/components/ui/calendar.tsx:CalendarDayButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/calendar.tsx",
+      "target": "function:web/default/src/components/ui/calendar.tsx:CalendarDayButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/calendar.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/calendar.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/ui/calendar.tsx:Calendar",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/calendar.tsx:CalendarDayButton",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/checkbox.tsx",
+      "target": "function:web/default/src/components/ui/checkbox.tsx:Checkbox",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/checkbox.tsx",
+      "target": "function:web/default/src/components/ui/checkbox.tsx:Checkbox",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/checkbox.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:Command",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:Command",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandDialog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandDialog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandEmpty",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandShortcut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "function:web/default/src/components/ui/command.tsx:CommandShortcut",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "file:web/default/src/components/ui/dialog.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "file:web/default/src/components/ui/input-group.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/command.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/dropdown-menu-events.ts",
+      "target": "function:web/default/src/components/ui/dropdown-menu-events.ts:handleDropdownMenuItemSelect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/dropdown-menu-events.ts",
+      "target": "function:web/default/src/components/ui/dropdown-menu-events.ts:handleDropdownMenuItemSelect",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/dropdown-menu-events.ts",
+      "target": "file:web/default/src/components/ui/dropdown-menu.test.tsx",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/default/src/components/ui/alert-dialog.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

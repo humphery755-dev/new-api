@@ -1,0 +1,1136 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/table/tokens/TokensTable.jsx",
+      "type": "file",
+      "name": "TokensTable.jsx",
+      "filePath": "web/classic/src/components/table/tokens/TokensTable.jsx",
+      "summary": "令牌表格组件，基于 CardTable 封装，使用 getTokensColumns 生成列定义，支持紧凑模式切换和响应式操作列。",
+      "tags": ["component", "table", "token-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/tokens/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/tokens/index.jsx",
+      "summary": "令牌管理页面入口组件，组合搜索过滤、令牌表格、编辑/删除弹窗等功能，负责数据加载、状态管理和 Mobile 适配。",
+      "tags": ["entry-point", "token-management", "page-component", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx",
+      "type": "file",
+      "name": "CCSwitchModal.jsx",
+      "filePath": "web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx",
+      "summary": "CC 切换弹窗，支持多应用配置选择、模型字段映射和 URL 构建，用于将令牌信息传递给第三方应用（如 ChatBox、LobeChat 等）。",
+      "tags": ["modal", "integration", "token-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/tokens/modals/CopyTokensModal.jsx",
+      "type": "file",
+      "name": "CopyTokensModal.jsx",
+      "filePath": "web/classic/src/components/table/tokens/modals/CopyTokensModal.jsx",
+      "summary": "复制令牌弹窗，提供按名称复制和仅复制密钥两种模式，调用批量复制 API 完成操作。",
+      "tags": ["modal", "token-management", "clipboard", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/tokens/modals/DeleteTokensModal.jsx",
+      "type": "file",
+      "name": "DeleteTokensModal.jsx",
+      "filePath": "web/classic/src/components/table/tokens/modals/DeleteTokensModal.jsx",
+      "summary": "删除令牌确认弹窗，展示选中令牌列表并提示不可撤销，确认后执行批量删除。",
+      "tags": ["modal", "token-management", "delete-confirmation", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "type": "file",
+      "name": "EditTokenModal.jsx",
+      "filePath": "web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "summary": "编辑/创建令牌弹窗，功能最复杂的令牌管理组件，支持名称、分组、模型限制、过期时间、无限额度等配置，以及模型搜索和配额显示切换。",
+      "tags": ["modal", "token-management", "form", "complex-component", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/UsageLogsActions.jsx",
+      "type": "file",
+      "name": "UsageLogsActions.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsActions.jsx",
+      "summary": "使用日志操作组件，提供紧凑模式切换、列选择器、参数覆盖入口等功能按钮。",
+      "tags": ["component", "toolbar", "usage-logs", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "type": "file",
+      "name": "UsageLogsColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "summary": "使用日志列定义模块，提供 getLogsColumns 函数生成完整的日志表格列配置，包含类型渲染、流状态、计费标签、模型名称、Token 统计等丰富的列渲染逻辑。",
+      "tags": ["column-definition", "usage-logs", "table", "renderer", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/UsageLogsFilters.jsx",
+      "type": "file",
+      "name": "UsageLogsFilters.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsFilters.jsx",
+      "summary": "使用日志筛选组件，提供日志类型、渠道、模型、用户、时间范围等多维度的搜索过滤功能，支持日期预设和表单重置。",
+      "tags": ["filter", "usage-logs", "search", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/UsageLogsTable.jsx",
+      "type": "file",
+      "name": "UsageLogsTable.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsTable.jsx",
+      "summary": "使用日志表格组件，基于 CardTable 封装，支持列可见性控制、可展开行和账单显示模式切换。",
+      "tags": ["component", "table", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/components/ParamOverrideEntry.jsx",
+      "type": "file",
+      "name": "ParamOverrideEntry.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/components/ParamOverrideEntry.jsx",
+      "summary": "参数覆盖入口组件，在表格头部显示参数覆盖状态并提供打开参数覆盖弹窗的入口按钮。",
+      "tags": ["component", "parameter-override", "usage-logs", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/index.jsx",
+      "summary": "使用日志页面入口组件，组合 Actions、Filters、Table 和多个弹窗，通过 useLogsData hook 管理数据流和分页。",
+      "tags": ["entry-point", "page-component", "usage-logs", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/modals/ChannelAffinityUsageCacheModal.jsx",
+      "type": "file",
+      "name": "ChannelAffinityUsageCacheModal.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/ChannelAffinityUsageCacheModal.jsx",
+      "summary": "渠道亲和力使用缓存弹窗，展示渠道路由缓存的详细统计信息，包括命中率、Token 缓存率、限速信息等指标。",
+      "tags": ["modal", "channel-affinity", "cache-stats", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/modals/ColumnSelectorModal.jsx",
+      "type": "file",
+      "name": "ColumnSelectorModal.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/ColumnSelectorModal.jsx",
+      "summary": "列选择器弹窗，允许用户自定义日志表格的可见列，支持全选/反选、计费模式切换和默认列恢复。",
+      "tags": ["modal", "column-selector", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "type": "file",
+      "name": "ParamOverrideModal.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "summary": "参数覆盖审计日志弹窗，解析并展示请求参数覆盖的审计记录，支持按操作类型筛选和一键复制全部日志。",
+      "tags": ["modal", "audit-log", "parameter-override", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/usage-logs/modals/UserInfoModal.jsx",
+      "type": "file",
+      "name": "UserInfoModal.jsx",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/UserInfoModal.jsx",
+      "summary": "用户信息弹窗，展示使用日志关联用户的详细信息，包括余额、消耗统计、状态、分组和绑定信息。",
+      "tags": ["modal", "user-info", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/UsersActions.jsx",
+      "type": "file",
+      "name": "UsersActions.jsx",
+      "filePath": "web/classic/src/components/table/users/UsersActions.jsx",
+      "summary": "用户操作组件，提供添加用户按钮和操作入口。",
+      "tags": ["component", "toolbar", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "type": "file",
+      "name": "UsersColumnDefs.jsx",
+      "filePath": "web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "summary": "用户列定义模块，提供 getUsersColumns 函数生成用户表格列配置，包含用户名、统计、余额、角色、邀请信息和操作列的渲染逻辑。",
+      "tags": ["column-definition", "user-management", "table", "renderer", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/TokensTable.jsx:TokensTable",
+      "type": "function",
+      "name": "TokensTable",
+      "filePath": "web/classic/src/components/table/tokens/TokensTable.jsx",
+      "lineRange": [29, 134],
+      "summary": "令牌表格主组件，根据配置生成列并渲染 CardTable，支持响应式操作列和紧凑模式。",
+      "tags": ["component", "table", "token-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/index.jsx:TokensPage",
+      "type": "function",
+      "name": "TokensPage",
+      "filePath": "web/classic/src/components/table/tokens/index.jsx",
+      "lineRange": [46, 441],
+      "summary": "令牌页面主组件，管理令牌数据加载、模型列表获取、筛选、编辑弹窗和 CC 切换弹窗的状态，以及 Fluent Notification 集成。",
+      "tags": ["page-component", "token-management", "state-management", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx:buildCCSwitchURL",
+      "type": "function",
+      "name": "buildCCSwitchURL",
+      "filePath": "web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx",
+      "lineRange": [66, 81],
+      "summary": "根据应用配置、名称、模型列表和 API Key 构建 CC 切换的跳转 URL。",
+      "tags": ["utility", "url-builder", "integration", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx:CCSwitchModal",
+      "type": "function",
+      "name": "CCSwitchModal",
+      "filePath": "web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx",
+      "lineRange": [83, 194],
+      "summary": "CC 切换弹窗主组件，提供应用选择和模型字段配置界面，支持构建跳转 URL 并新窗口打开。",
+      "tags": ["modal", "integration", "token-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/modals/CopyTokensModal.jsx:CopyTokensModal",
+      "type": "function",
+      "name": "CopyTokensModal",
+      "filePath": "web/classic/src/components/table/tokens/modals/CopyTokensModal.jsx",
+      "lineRange": [23, 59],
+      "summary": "复制令牌弹窗主组件，提供复制密钥和复制名称加密钥两种模式。",
+      "tags": ["modal", "clipboard", "token-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/modals/DeleteTokensModal.jsx:DeleteTokensModal",
+      "type": "function",
+      "name": "DeleteTokensModal",
+      "filePath": "web/classic/src/components/table/tokens/modals/DeleteTokensModal.jsx",
+      "lineRange": [23, 45],
+      "summary": "删除令牌确认弹窗，展示将要删除的令牌列表并提示操作不可撤销。",
+      "tags": ["modal", "delete-confirmation", "token-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx:EditTokenModal",
+      "type": "function",
+      "name": "EditTokenModal",
+      "filePath": "web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "lineRange": [62, 651],
+      "summary": "编辑/创建令牌弹窗主组件，包含完整的表单逻辑：名称管理、分组选择、模型限制配置、过期时间设置、无限额度和配额显示切换。支持编辑和新增两种模式，集成 API 调用、表单验证和错误处理。",
+      "tags": ["modal", "form", "token-management", "complex-component", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsActions.jsx:LogsActions",
+      "type": "function",
+      "name": "LogsActions",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsActions.jsx",
+      "lineRange": [26, 93],
+      "summary": "日志操作栏主组件，集成紧凑模式切换、列选择器打开、参数覆盖入口和配额消耗统计显示。",
+      "tags": ["component", "toolbar", "usage-logs", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:buildChannelAffinityTooltip",
+      "type": "function",
+      "name": "buildChannelAffinityTooltip",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [69, 95],
+      "summary": "构建渠道亲和力提示框内容，显示规则名、分组、Key 指纹等亲和力信息。",
+      "tags": ["utility", "tooltip", "channel-affinity", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderType",
+      "type": "function",
+      "name": "renderType",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [98, 143],
+      "summary": "渲染日志类型标签，根据类型（消费/充值/订阅/赠送等）返回对应的 Tag 组件和颜色。",
+      "tags": ["renderer", "tag", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:buildStreamStatusTooltip",
+      "type": "function",
+      "name": "buildStreamStatusTooltip",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [145, 164],
+      "summary": "构建流状态提示框，展示是否流式传输、是否缓存命中、是否启用流式选项等状态详情。",
+      "tags": ["utility", "tooltip", "stream-status", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderIsStream",
+      "type": "function",
+      "name": "renderIsStream",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [166, 205],
+      "summary": "渲染流式传输状态列，显示布尔值和流状态提示，支持精简模式和未知状态处理。",
+      "tags": ["renderer", "stream-status", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderUseTime",
+      "type": "function",
+      "name": "renderUseTime",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [207, 231],
+      "summary": "渲染使用时间列，格式化毫秒或秒为可读的时间字符串（ms/s/min/h/d 自适应）。",
+      "tags": ["renderer", "time-format", "usage-logs", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderFirstUseTime",
+      "type": "function",
+      "name": "renderFirstUseTime",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [233, 258],
+      "summary": "渲染首次使用时间列，格式化秒或浮点秒为可读时间，支持小数点精度。",
+      "tags": ["renderer", "time-format", "usage-logs", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderBillingTag",
+      "type": "function",
+      "name": "renderBillingTag",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [260, 270],
+      "summary": "渲染计费标签列，根据记录的计费元数据显示相应的计费类型 Tag。",
+      "tags": ["renderer", "billing", "tag", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderModelName",
+      "type": "function",
+      "name": "renderModelName",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [272, 333],
+      "summary": "渲染模型名称列，支持上游模型名、实际模型名和回退模型的层级显示，点击可复制模型名称。",
+      "tags": ["renderer", "model-name", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:getPromptCacheSummary",
+      "type": "function",
+      "name": "getPromptCacheSummary",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [347, 371],
+      "summary": "获取 Prompt Cache 摘要，从日志 other 字段中提取缓存写入/命中 Token 数和计费 Token 数。",
+      "tags": ["utility", "prompt-cache", "token-count", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderCompactDetailSummary",
+      "type": "function",
+      "name": "renderCompactDetailSummary",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [390, 425],
+      "summary": "渲染紧凑详情摘要，将多个摘要段落合并显示为简洁的一行信息。",
+      "tags": ["renderer", "compact-view", "usage-logs", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:getUsageLogDetailSummary",
+      "type": "function",
+      "name": "getUsageLogDetailSummary",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [427, 475],
+      "summary": "获取使用日志详情摘要，根据计费显示模式生成分组倍率、违规扣费、层级定价等信息的结构化摘要段。",
+      "tags": ["utility", "usage-logs", "billing-summary", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:getLogsColumns",
+      "type": "function",
+      "name": "getLogsColumns",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "lineRange": [477, 936],
+      "summary": "日志表格列定义生成函数，返回完整的列配置数组，涵盖 ID、用户名、模型、类型、渠道、Token、价格、时间等所有列的渲染逻辑。",
+      "tags": ["column-definition", "usage-logs", "table", "key-export", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsFilters.jsx:LogsFilters",
+      "type": "function",
+      "name": "LogsFilters",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsFilters.jsx",
+      "lineRange": [26, 191],
+      "summary": "日志筛选器主组件，提供日志类型、渠道 ID、模型名、用户名和日期范围等多维筛选，支持快捷预设和重置。",
+      "tags": ["filter", "form", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/UsageLogsTable.jsx:LogsTable",
+      "type": "function",
+      "name": "LogsTable",
+      "filePath": "web/classic/src/components/table/usage-logs/UsageLogsTable.jsx",
+      "lineRange": [29, 130],
+      "summary": "日志表格主组件，基于 CardTable 封装，支持列可见性控制、可展开行渲染和分页大小管理。",
+      "tags": ["component", "table", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/components/ParamOverrideEntry.jsx:ParamOverrideEntry",
+      "type": "function",
+      "name": "ParamOverrideEntry",
+      "filePath": "web/classic/src/components/table/usage-logs/components/ParamOverrideEntry.jsx",
+      "lineRange": [25, 52],
+      "summary": "参数覆盖入口组件，显示参数覆盖状态并提供打开参数覆盖弹窗的触发按钮。",
+      "tags": ["component", "parameter-override", "entry-point-widget", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/index.jsx:LogsPage",
+      "type": "function",
+      "name": "LogsPage",
+      "filePath": "web/classic/src/components/table/usage-logs/index.jsx",
+      "lineRange": [33, 65],
+      "summary": "日志页面主组件，组合 LogsActions、LogsFilters、LogsTable 和多个 Modal，通过 useLogsData hook 驱动数据流。",
+      "tags": ["page-component", "usage-logs", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/modals/ChannelAffinityUsageCacheModal.jsx:ChannelAffinityUsageCacheModal",
+      "type": "function",
+      "name": "ChannelAffinityUsageCacheModal",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/ChannelAffinityUsageCacheModal.jsx",
+      "lineRange": [57, 239],
+      "summary": "渠道亲和力缓存弹窗主组件，加载并展示渠道路由缓存的统计数据，包括命中计数、Token 缓存命中率、模型分组缓存率和限速信息。",
+      "tags": ["modal", "channel-affinity", "cache-stats", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "function",
+      "name": "ColumnSelectorModal",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/ColumnSelectorModal.jsx",
+      "lineRange": [24, 132],
+      "summary": "列选择器弹窗主组件，允许用户勾选表格可见列，支持全选/取消全选、恢复默认列和计费显示模式切换。",
+      "tags": ["modal", "column-selector", "customization", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx:parseAuditLine",
+      "type": "function",
+      "name": "parseAuditLine",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "lineRange": [33, 45],
+      "summary": "解析审计日志行，将原始行文本解析为时间和操作类型的结构化对象。",
+      "tags": ["utility", "parser", "audit-log", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx:getActionLabel",
+      "type": "function",
+      "name": "getActionLabel",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "lineRange": [47, 96],
+      "summary": "根据操作类型字符串返回对应的中文标签，支持 20+ 种审计操作类型的映射。",
+      "tags": ["utility", "i18n", "audit-log", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx:ParamOverrideModal",
+      "type": "function",
+      "name": "ParamOverrideModal",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "lineRange": [98, 270],
+      "summary": "参数覆盖弹窗主组件，解析并展示完整的参数覆盖审计日志，支持按操作类型筛选、复制全部日志和行操作详情展示。",
+      "tags": ["modal", "audit-log", "parameter-override", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/usage-logs/modals/UserInfoModal.jsx:UserInfoModal",
+      "type": "function",
+      "name": "UserInfoModal",
+      "filePath": "web/classic/src/components/table/usage-logs/modals/UserInfoModal.jsx",
+      "lineRange": [24, 175],
+      "summary": "用户信息弹窗主组件，展示用户的余额、已用额度、请求次数、状态、邮箱、分组和 OAuth 绑定等信息。",
+      "tags": ["modal", "user-info", "usage-logs", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersActions.jsx:UsersActions",
+      "type": "function",
+      "name": "UsersActions",
+      "filePath": "web/classic/src/components/table/users/UsersActions.jsx",
+      "lineRange": [23, 36],
+      "summary": "用户操作栏组件，提供添加用户的触发按钮。",
+      "tags": ["component", "toolbar", "user-management", "react"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensTable.jsx",
+      "target": "file:web/classic/src/components/table/tokens/TokensColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/TokensTable.jsx",
+      "target": "function:web/classic/src/components/table/tokens/TokensTable.jsx:TokensTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/components/table/tokens/TokensActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/components/table/tokens/TokensDescription.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/components/table/tokens/TokensFilters.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/components/table/tokens/TokensTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "file:web/classic/src/hooks/tokens/useTokensData.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "function:web/classic/src/components/table/tokens/index.jsx:TokensPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "function:web/classic/src/hooks/tokens/useTokensData.jsx:useTokensData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/index.jsx",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx",
+      "target": "function:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx:buildCCSwitchURL",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx",
+      "target": "function:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx:CCSwitchModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx",
+      "target": "function:web/classic/src/components/table/tokens/modals/CCSwitchModal.jsx:CCSwitchModal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/CopyTokensModal.jsx",
+      "target": "function:web/classic/src/components/table/tokens/modals/CopyTokensModal.jsx:CopyTokensModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/DeleteTokensModal.jsx",
+      "target": "function:web/classic/src/components/table/tokens/modals/DeleteTokensModal.jsx:DeleteTokensModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "target": "file:web/classic/src/helpers/quota.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "target": "function:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx:EditTokenModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "target": "function:web/classic/src/helpers/quota.js:getQuotaPerUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "target": "function:web/classic/src/helpers/quota.js:quotaToDisplayAmount",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "target": "function:web/classic/src/helpers/quota.js:displayAmountToQuota",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/tokens/modals/EditTokenModal.jsx",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsActions.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsActions.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsActions.jsx",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsActions.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsActions.jsx:LogsActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsActions.jsx",
+      "target": "function:web/classic/src/hooks/common/useMinimumLoadingTime.js:useMinimumLoadingTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:buildChannelAffinityTooltip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:buildStreamStatusTooltip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderIsStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderUseTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderFirstUseTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderBillingTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderModelName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:getPromptCacheSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:renderCompactDetailSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:getUsageLogDetailSummary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:getLogsColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:getLogsColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsFilters.jsx",
+      "target": "file:web/classic/src/constants/console.constants.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsFilters.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsFilters.jsx:LogsFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsTable.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsTable.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsTable.jsx:LogsTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/UsageLogsTable.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:getLogsColumns",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/components/ParamOverrideEntry.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/components/ParamOverrideEntry.jsx:ParamOverrideEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/modals/ChannelAffinityUsageCacheModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/modals/ColumnSelectorModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/modals/UserInfoModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/UsageLogsActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/UsageLogsFilters.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/UsageLogsTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "file:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/index.jsx:LogsPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "function:web/classic/src/hooks/usage-logs/useUsageLogsData.jsx:useLogsData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/index.jsx",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/ChannelAffinityUsageCacheModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/ChannelAffinityUsageCacheModal.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/modals/ChannelAffinityUsageCacheModal.jsx:ChannelAffinityUsageCacheModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/ColumnSelectorModal.jsx",
+      "target": "file:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/ColumnSelectorModal.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/modals/ColumnSelectorModal.jsx:ColumnSelectorModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/ColumnSelectorModal.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/UsageLogsColumnDefs.jsx:getLogsColumns",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx:parseAuditLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx:getActionLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/modals/ParamOverrideModal.jsx:ParamOverrideModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/UserInfoModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/usage-logs/modals/UserInfoModal.jsx",
+      "target": "function:web/classic/src/components/table/usage-logs/modals/UserInfoModal.jsx:UserInfoModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersActions.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersActions.jsx:UsersActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderRole",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderUsername",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderStatistics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderQuotaUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderInviteInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderOperations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:getUsersColumns",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:getUsersColumns",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersDescription.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

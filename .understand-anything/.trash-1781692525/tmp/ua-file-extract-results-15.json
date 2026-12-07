@@ -1,0 +1,3426 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 35,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "web/default/src/components/layout/components/logo.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 55,
+      "functions": [
+        {
+          "name": "Logo",
+          "startLine": 33,
+          "endLine": 61,
+          "params": [
+            "{\n  className,\n  image: SvgImage,\n  name,\n  version,\n  width = 24,\n  height = 24,\n  showName = true,\n  badge,\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Logo",
+          "line": 33,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Logo",
+          "callee": "cn",
+          "lineNumber": 47
+        },
+        {
+          "caller": "Logo",
+          "callee": "cn",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/main.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 31,
+      "functions": [
+        {
+          "name": "Main",
+          "startLine": 25,
+          "endLine": 37,
+          "params": [
+            "{ className, fluid = true, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Main",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Main",
+          "callee": "cn",
+          "lineNumber": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/mobile-drawer.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 294,
+      "nonEmptyLines": 273,
+      "functions": [
+        {
+          "name": "BrandLogo",
+          "startLine": 45,
+          "endLine": 68,
+          "params": [
+            "{\n  homeUrl,\n  displayLogo,\n  displaySiteName,\n  loading,\n  logoLoaded,\n  onClick,\n}"
+          ]
+        },
+        {
+          "name": "MobileUserProfile",
+          "startLine": 78,
+          "endLine": 146,
+          "params": [
+            "{ user, onNavigate }"
+          ]
+        },
+        {
+          "name": "MobileSignInButton",
+          "startLine": 155,
+          "endLine": 167,
+          "params": [
+            "{ onNavigate }"
+          ]
+        },
+        {
+          "name": "MobileDrawer",
+          "startLine": 189,
+          "endLine": 294,
+          "params": [
+            "{\n  isOpen,\n  onClose,\n  homeUrl,\n  displayLogo,\n  displaySiteName,\n  loading,\n  logoLoaded,\n  mobileLinksList,\n  showAuthButtons,\n  user,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MobileDrawer",
+          "line": 189,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MobileUserProfile",
+          "callee": "useTranslation",
+          "lineNumber": 79
+        },
+        {
+          "caller": "MobileUserProfile",
+          "callee": "useDialogState",
+          "lineNumber": 80
+        },
+        {
+          "caller": "MobileUserProfile",
+          "callee": "useUserDisplay",
+          "lineNumber": 81
+        },
+        {
+          "caller": "MobileUserProfile",
+          "callee": "String",
+          "lineNumber": 105
+        },
+        {
+          "caller": "MobileUserProfile",
+          "callee": "t",
+          "lineNumber": 120
+        },
+        {
+          "caller": "MobileUserProfile",
+          "callee": "t",
+          "lineNumber": 129
+        },
+        {
+          "caller": "MobileUserProfile",
+          "callee": "setSignOutOpen",
+          "lineNumber": 135
+        },
+        {
+          "caller": "MobileUserProfile",
+          "callee": "t",
+          "lineNumber": 139
+        },
+        {
+          "caller": "MobileSignInButton",
+          "callee": "useTranslation",
+          "lineNumber": 156
+        },
+        {
+          "caller": "MobileSignInButton",
+          "callee": "t",
+          "lineNumber": 164
+        },
+        {
+          "caller": "MobileDrawer",
+          "callee": "useTranslation",
+          "lineNumber": 201
+        },
+        {
+          "caller": "MobileDrawer",
+          "callee": "t",
+          "lineNumber": 243
+        },
+        {
+          "caller": "MobileDrawer",
+          "callee": "Array.from",
+          "lineNumber": 256
+        },
+        {
+          "caller": "MobileDrawer",
+          "callee": "mobileLinksList.map",
+          "lineNumber": 262
+        }
+      ],
+      "metrics": {
+        "importCount": 9,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/mockup.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 71,
+      "functions": [
+        {
+          "name": "Mockup",
+          "startLine": 43,
+          "endLine": 51,
+          "params": [
+            "{ className, type, ...props }"
+          ]
+        },
+        {
+          "name": "MockupFrame",
+          "startLine": 73,
+          "endLine": 81,
+          "params": [
+            "{ className, size, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Mockup",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "MockupFrame",
+          "line": 73,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Mockup",
+          "callee": "cn",
+          "lineNumber": 47
+        },
+        {
+          "caller": "Mockup",
+          "callee": "mockupVariants",
+          "lineNumber": 47
+        },
+        {
+          "caller": "MockupFrame",
+          "callee": "cn",
+          "lineNumber": 77
+        },
+        {
+          "caller": "MockupFrame",
+          "callee": "frameVariants",
+          "lineNumber": 77
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/nav-group.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 255,
+      "nonEmptyLines": 239,
+      "functions": [
+        {
+          "name": "NavGroup",
+          "startLine": 61,
+          "endLine": 109,
+          "params": [
+            "{ title, items }"
+          ]
+        },
+        {
+          "name": "NavBadge",
+          "startLine": 114,
+          "endLine": 116,
+          "params": [
+            "{ children }"
+          ]
+        },
+        {
+          "name": "SidebarMenuLink",
+          "startLine": 121,
+          "endLine": 136,
+          "params": [
+            "{ item, href }"
+          ]
+        },
+        {
+          "name": "SidebarMenuCollapsible",
+          "startLine": 141,
+          "endLine": 198,
+          "params": [
+            "{\n  item,\n  href,\n}"
+          ]
+        },
+        {
+          "name": "SidebarMenuCollapsedDropdown",
+          "startLine": 203,
+          "endLine": 255,
+          "params": [
+            "{\n  item,\n  href,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NavGroup",
+          "line": 61,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "NavGroup",
+          "callee": "useSidebar",
+          "lineNumber": 62
+        },
+        {
+          "caller": "NavGroup",
+          "callee": "useLocation",
+          "lineNumber": 63
+        },
+        {
+          "caller": "NavGroup",
+          "callee": "items.map",
+          "lineNumber": 71
+        },
+        {
+          "caller": "SidebarMenuLink",
+          "callee": "useSidebar",
+          "lineNumber": 122
+        },
+        {
+          "caller": "SidebarMenuLink",
+          "callee": "checkIsActive",
+          "lineNumber": 126
+        },
+        {
+          "caller": "SidebarMenuLink",
+          "callee": "setOpenMobile",
+          "lineNumber": 128
+        },
+        {
+          "caller": "SidebarMenuCollapsible",
+          "callee": "useSidebar",
+          "lineNumber": 148
+        },
+        {
+          "caller": "SidebarMenuCollapsible",
+          "callee": "checkIsActive",
+          "lineNumber": 150
+        },
+        {
+          "caller": "SidebarMenuCollapsible",
+          "callee": "useState",
+          "lineNumber": 152
+        },
+        {
+          "caller": "SidebarMenuCollapsible",
+          "callee": "useEffect",
+          "lineNumber": 155
+        },
+        {
+          "caller": "SidebarMenuCollapsible",
+          "callee": "setIsOpen",
+          "lineNumber": 158
+        },
+        {
+          "caller": "SidebarMenuCollapsible",
+          "callee": "item.items.map",
+          "lineNumber": 180
+        },
+        {
+          "caller": "SidebarMenuCollapsible",
+          "callee": "checkIsActive",
+          "lineNumber": 183
+        },
+        {
+          "caller": "SidebarMenuCollapsible",
+          "callee": "setOpenMobile",
+          "lineNumber": 185
+        },
+        {
+          "caller": "SidebarMenuCollapsedDropdown",
+          "callee": "checkIsActive",
+          "lineNumber": 218
+        },
+        {
+          "caller": "SidebarMenuCollapsedDropdown",
+          "callee": "item.items.map",
+          "lineNumber": 233
+        },
+        {
+          "caller": "SidebarMenuCollapsedDropdown",
+          "callee": "checkIsActive",
+          "lineNumber": 239
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 1,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/nav-link-item.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 86,
+      "nonEmptyLines": 76,
+      "functions": [
+        {
+          "name": "NavLinkItem",
+          "startLine": 32,
+          "endLine": 58,
+          "params": [
+            "{ link, className }"
+          ]
+        },
+        {
+          "name": "NavLinkList",
+          "startLine": 70,
+          "endLine": 86,
+          "params": [
+            "{\n  links,\n  className,\n  itemClassName,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NavLinkItem",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "NavLinkList",
+          "line": 70,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "NavLinkItem",
+          "callee": "cn",
+          "lineNumber": 33
+        },
+        {
+          "caller": "NavLinkList",
+          "callee": "links.map",
+          "lineNumber": 77
+        },
+        {
+          "caller": "NavLinkList",
+          "callee": "cn",
+          "lineNumber": 81
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/navbar.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 61,
+      "functions": [
+        {
+          "name": "Navbar",
+          "startLine": 22,
+          "endLine": 30,
+          "params": [
+            "{ className, ...props }"
+          ]
+        },
+        {
+          "name": "NavbarLeft",
+          "startLine": 32,
+          "endLine": 43,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "NavbarRight",
+          "startLine": 45,
+          "endLine": 56,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        },
+        {
+          "name": "NavbarCenter",
+          "startLine": 58,
+          "endLine": 69,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Navbar",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "NavbarLeft",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "NavbarRight",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "NavbarCenter",
+          "line": 58,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Navbar",
+          "callee": "cn",
+          "lineNumber": 26
+        },
+        {
+          "caller": "NavbarLeft",
+          "callee": "cn",
+          "lineNumber": 39
+        },
+        {
+          "caller": "NavbarRight",
+          "callee": "cn",
+          "lineNumber": 52
+        },
+        {
+          "caller": "NavbarCenter",
+          "callee": "cn",
+          "lineNumber": 65
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/page-footer.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 33,
+      "functions": [
+        {
+          "name": "PageFooterProvider",
+          "startLine": 29,
+          "endLine": 35,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "PageFooterPortal",
+          "startLine": 37,
+          "endLine": 41,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PageFooterProvider",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "PageFooterPortal",
+          "line": 37,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PageFooterPortal",
+          "callee": "useContext",
+          "lineNumber": 38
+        },
+        {
+          "caller": "PageFooterPortal",
+          "callee": "createPortal",
+          "lineNumber": 40
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/public-header.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 446,
+      "nonEmptyLines": 416,
+      "functions": [
+        {
+          "name": "PublicHeader",
+          "startLine": 62,
+          "endLine": 446,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PublicHeader",
+          "line": 62,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PublicHeader",
+          "callee": "useTranslation",
+          "lineNumber": 74
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useNavigate",
+          "lineNumber": 75
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useState",
+          "lineNumber": 76
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useState",
+          "lineNumber": 77
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useState",
+          "lineNumber": 79
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useState",
+          "lineNumber": 81
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useAuthStore",
+          "lineNumber": 82
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useSystemConfig",
+          "lineNumber": 88
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useTopNavLinks",
+          "lineNumber": 89
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useNotifications",
+          "lineNumber": 90
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useRouterState",
+          "lineNumber": 91
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useEffect",
+          "lineNumber": 99
+        },
+        {
+          "caller": "onScroll",
+          "callee": "setScrolled",
+          "lineNumber": 100
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "onScroll",
+          "lineNumber": 101
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "window.addEventListener",
+          "lineNumber": 102
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "window.removeEventListener",
+          "lineNumber": 103
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useEffect",
+          "lineNumber": 106
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useEffect",
+          "lineNumber": 113
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "window.setInterval",
+          "lineNumber": 116
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setAuthPromptSecondsLeft",
+          "lineNumber": 117
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "Math.max",
+          "lineNumber": 117
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "window.setTimeout",
+          "lineNumber": 120
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setAuthPromptTarget",
+          "lineNumber": 122
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "navigate",
+          "lineNumber": 123
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "window.clearInterval",
+          "lineNumber": 127
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "window.clearTimeout",
+          "lineNumber": 128
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useCallback",
+          "lineNumber": 132
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setAuthPromptTarget",
+          "lineNumber": 133
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setAuthPromptSecondsLeft",
+          "lineNumber": 134
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useCallback",
+          "lineNumber": 137
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setAuthPromptTarget",
+          "lineNumber": 139
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "navigate",
+          "lineNumber": 140
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "useCallback",
+          "lineNumber": 143
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "event.preventDefault",
+          "lineNumber": 150
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "event.preventDefault",
+          "lineNumber": 155
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setMobileOpen",
+          "lineNumber": 157
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setAuthPromptSecondsLeft",
+          "lineNumber": 159
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setAuthPromptTarget",
+          "lineNumber": 160
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 161
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setMobileOpen",
+          "lineNumber": 168
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 178
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 184
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "links.map",
+          "lineNumber": 217
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "handleNavLinkClick",
+          "lineNumber": 228
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 229
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 234
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "handleNavLinkClick",
+          "lineNumber": 243
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 244
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 252
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 291
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setMobileOpen",
+          "lineNumber": 309
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 310
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 314
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 320
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 326
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 340
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "links.map",
+          "lineNumber": 349
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 351
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "handleNavLinkClick",
+          "lineNumber": 371
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 375
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "handleNavLinkClick",
+          "lineNumber": 384
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 388
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "cn",
+          "lineNumber": 395
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "setMobileOpen",
+          "lineNumber": 406
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 409
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 409
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "closeAuthPrompt",
+          "lineNumber": 420
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 423
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 424
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 432
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 434
+        },
+        {
+          "caller": "PublicHeader",
+          "callee": "t",
+          "lineNumber": 439
+        }
+      ],
+      "metrics": {
+        "importCount": 15,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/public-layout.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "PublicLayout",
+          "startLine": 35,
+          "endLine": 58,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PublicLayout",
+          "line": 35,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/public-navigation.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 86,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "PublicNavigation",
+          "startLine": 41,
+          "endLine": 86,
+          "params": [
+            "{\n  links: providedLinks,\n  className,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PublicNavigation",
+          "line": 41,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PublicNavigation",
+          "callee": "useTopNavLinks",
+          "lineNumber": 46
+        },
+        {
+          "caller": "PublicNavigation",
+          "callee": "cn",
+          "lineNumber": 51
+        },
+        {
+          "caller": "PublicNavigation",
+          "callee": "links.map",
+          "lineNumber": 52
+        },
+        {
+          "caller": "PublicNavigation",
+          "callee": "cn",
+          "lineNumber": 61
+        },
+        {
+          "caller": "PublicNavigation",
+          "callee": "cn",
+          "lineNumber": 75
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/section-page-layout.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 121,
+      "nonEmptyLines": 104,
+      "functions": [
+        {
+          "name": "SectionPageLayoutTitle",
+          "startLine": 31,
+          "endLine": 33,
+          "params": [
+            "_props"
+          ]
+        },
+        {
+          "name": "SectionPageLayoutActions",
+          "startLine": 36,
+          "endLine": 38,
+          "params": [
+            "_props"
+          ]
+        },
+        {
+          "name": "SectionPageLayoutContent",
+          "startLine": 41,
+          "endLine": 43,
+          "params": [
+            "_props"
+          ]
+        },
+        {
+          "name": "SectionPageLayoutBreadcrumb",
+          "startLine": 46,
+          "endLine": 48,
+          "params": [
+            "_props"
+          ]
+        },
+        {
+          "name": "SectionPageLayout",
+          "startLine": 56,
+          "endLine": 116,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SectionPageLayout",
+          "line": 56,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SectionPageLayout",
+          "callee": "useState",
+          "lineNumber": 57
+        },
+        {
+          "caller": "SectionPageLayout",
+          "callee": "Children.forEach",
+          "lineNumber": 66
+        },
+        {
+          "caller": "SectionPageLayout",
+          "callee": "isValidElement",
+          "lineNumber": 67
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/section.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 31,
+      "functions": [
+        {
+          "name": "Section",
+          "startLine": 22,
+          "endLine": 36,
+          "params": [
+            "{\n  className,\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Section",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "Section",
+          "callee": "cn",
+          "lineNumber": 29
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/sidebar-view-header.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 70,
+      "nonEmptyLines": 63,
+      "functions": [
+        {
+          "name": "SidebarViewHeader",
+          "startLine": 42,
+          "endLine": 70,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SidebarViewHeader",
+          "line": 42,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SidebarViewHeader",
+          "callee": "useTranslation",
+          "lineNumber": 43
+        },
+        {
+          "caller": "SidebarViewHeader",
+          "callee": "useSidebar",
+          "lineNumber": 44
+        },
+        {
+          "caller": "SidebarViewHeader",
+          "callee": "t",
+          "lineNumber": 51
+        },
+        {
+          "caller": "SidebarViewHeader",
+          "callee": "cn",
+          "lineNumber": 52
+        },
+        {
+          "caller": "SidebarViewHeader",
+          "callee": "setOpenMobile",
+          "lineNumber": 59
+        },
+        {
+          "caller": "SidebarViewHeader",
+          "callee": "t",
+          "lineNumber": 64
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/system-brand.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 102,
+      "nonEmptyLines": 93,
+      "functions": [
+        {
+          "name": "SystemBrand",
+          "startLine": 47,
+          "endLine": 102,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SystemBrand",
+          "line": 47,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "SystemBrand",
+          "callee": "useTranslation",
+          "lineNumber": 48
+        },
+        {
+          "caller": "SystemBrand",
+          "callee": "useStatus",
+          "lineNumber": 49
+        },
+        {
+          "caller": "SystemBrand",
+          "callee": "useSystemConfig",
+          "lineNumber": 50
+        },
+        {
+          "caller": "SystemBrand",
+          "callee": "t",
+          "lineNumber": 55
+        },
+        {
+          "caller": "SystemBrand",
+          "callee": "t",
+          "lineNumber": 61
+        },
+        {
+          "caller": "SystemBrand",
+          "callee": "cn",
+          "lineNumber": 62
+        },
+        {
+          "caller": "SystemBrand",
+          "callee": "t",
+          "lineNumber": 70
+        },
+        {
+          "caller": "SystemBrand",
+          "callee": "t",
+          "lineNumber": 90
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/components/top-nav.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 128,
+      "nonEmptyLines": 120,
+      "functions": [
+        {
+          "name": "TopNav",
+          "startLine": 40,
+          "endLine": 128,
+          "params": [
+            "{ className, links, ...props }"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "TopNav",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "TopNav",
+          "callee": "useMemo",
+          "lineNumber": 42
+        },
+        {
+          "caller": "TopNav",
+          "callee": "links.map",
+          "lineNumber": 44
+        },
+        {
+          "caller": "TopNav",
+          "callee": "normalizedLinks.map",
+          "lineNumber": 64
+        },
+        {
+          "caller": "TopNav",
+          "callee": "cn",
+          "lineNumber": 97
+        },
+        {
+          "caller": "TopNav",
+          "callee": "normalizedLinks.map",
+          "lineNumber": 103
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/config/system-settings.config.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 106,
+      "nonEmptyLines": 100,
+      "functions": [
+        {
+          "name": "getSystemSettingsNavGroups",
+          "startLine": 45,
+          "endLine": 89,
+          "params": [
+            "t"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SYSTEM_SETTINGS_VIEW",
+          "line": 98,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "t",
+          "lineNumber": 49
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "t",
+          "lineNumber": 52
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "getSiteSectionNavItems",
+          "lineNumber": 54
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "t",
+          "lineNumber": 57
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "getAuthSectionNavItems",
+          "lineNumber": 59
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "t",
+          "lineNumber": 62
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "getBillingSectionNavItems",
+          "lineNumber": 64
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "t",
+          "lineNumber": 67
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "getModelsSectionNavItems",
+          "lineNumber": 69
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "t",
+          "lineNumber": 72
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "getSecuritySectionNavItems",
+          "lineNumber": 74
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "t",
+          "lineNumber": 77
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "getContentSectionNavItems",
+          "lineNumber": 79
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "t",
+          "lineNumber": 82
+        },
+        {
+          "caller": "getSystemSettingsNavGroups",
+          "callee": "getOperationsSectionNavItems",
+          "lineNumber": 84
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/config/top-nav.config.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 25,
+      "exports": [
+        {
+          "name": "defaultTopNavLinks",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/constants.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 65,
+      "nonEmptyLines": 59,
+      "exports": [
+        {
+          "name": "MOBILE_DRAWER_ANIMATION",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "MOBILE_DRAWER_CONFIG",
+          "line": 60,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/index.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 58,
+      "exports": [
+        {
+          "name": "AppHeader",
+          "line": 24,
+          "isDefault": false
+        },
+        {
+          "name": "AppSidebar",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "AuthenticatedLayout",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "PublicLayout",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "PublicHeader",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "PublicNavigation",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "HeaderLogo",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "NavLinkItem",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "NavLinkList",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "Header",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "Main",
+          "line": 33,
+          "isDefault": false
+        },
+        {
+          "name": "PageFooterPortal",
+          "line": 34,
+          "isDefault": false
+        },
+        {
+          "name": "NavGroup",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "SectionPageLayout",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "SidebarViewHeader",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "SystemBrand",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "TopNav",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "MobileDrawer",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "SYSTEM_SETTINGS_VIEW",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "defaultTopNavLinks",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "MOBILE_DRAWER_ANIMATION",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "MOBILE_DRAWER_CONFIG",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "getNavGroupsForPath",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "resolveSidebarView",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "NavCollapsible",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "NavGroupType",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "NavItem",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "NavLink",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "ResolvedSidebarView",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "SidebarData",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "SidebarView",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "SidebarViewParent",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "TopNavLink",
+          "line": 56,
+          "isDefault": false
+        },
+        {
+          "name": "SectionPageLayoutProps",
+          "line": 67,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 34,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/lib/sidebar-view-registry.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "resolveSidebarView",
+          "startLine": 40,
+          "endLine": 42,
+          "params": [
+            "pathname"
+          ]
+        },
+        {
+          "name": "getNavGroupsForPath",
+          "startLine": 52,
+          "endLine": 58,
+          "params": [
+            "pathname",
+            "t"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "resolveSidebarView",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "getNavGroupsForPath",
+          "line": 52,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "resolveSidebarView",
+          "callee": "SIDEBAR_VIEWS.find",
+          "lineNumber": 41
+        },
+        {
+          "caller": "resolveSidebarView",
+          "callee": "view.pathPattern.test",
+          "lineNumber": 41
+        },
+        {
+          "caller": "getNavGroupsForPath",
+          "callee": "resolveSidebarView",
+          "lineNumber": 56
+        },
+        {
+          "caller": "getNavGroupsForPath",
+          "callee": "view.getNavGroups",
+          "lineNumber": 57
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/lib/url-utils.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 121,
+      "nonEmptyLines": 104,
+      "functions": [
+        {
+          "name": "urlToString",
+          "startLine": 26,
+          "endLine": 38,
+          "params": [
+            "url"
+          ]
+        },
+        {
+          "name": "normalizeHref",
+          "startLine": 43,
+          "endLine": 48,
+          "params": [
+            "href"
+          ]
+        },
+        {
+          "name": "checkIsActive",
+          "startLine": 56,
+          "endLine": 121,
+          "params": [
+            "href",
+            "item",
+            "mainNav"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "normalizeHref",
+          "line": 43,
+          "isDefault": false
+        },
+        {
+          "name": "checkIsActive",
+          "line": 56,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "urlToString",
+          "callee": "Array.isArray",
+          "lineNumber": 30
+        },
+        {
+          "caller": "normalizeHref",
+          "callee": "href.split",
+          "lineNumber": 44
+        },
+        {
+          "caller": "normalizeHref",
+          "callee": "withoutQuery.replace",
+          "lineNumber": 46
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "href.split",
+          "lineNumber": 61
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "item.activeUrls?.some",
+          "lineNumber": 63
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "urlToString",
+          "lineNumber": 63
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "items.some",
+          "lineNumber": 74
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "urlToString",
+          "lineNumber": 76
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "subItemUrl.split",
+          "lineNumber": 79
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "subItemUrl.includes",
+          "lineNumber": 80
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "urlToString",
+          "lineNumber": 96
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "itemUrl.split",
+          "lineNumber": 102
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "itemUrl.includes",
+          "lineNumber": 103
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "href.split",
+          "lineNumber": 114
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "href.split",
+          "lineNumber": 115
+        },
+        {
+          "caller": "checkIsActive",
+          "callee": "itemUrl.split",
+          "lineNumber": 116
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/layout/types.ts",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 136,
+      "nonEmptyLines": 121,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/learn-more.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 62,
+      "nonEmptyLines": 56,
+      "functions": [
+        {
+          "name": "LearnMore",
+          "startLine": 35,
+          "endLine": 62,
+          "params": [
+            "{\n  children,\n  contentProps,\n  triggerProps,\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "LearnMore",
+          "line": 35,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LearnMore",
+          "callee": "useTranslation",
+          "lineNumber": 41
+        },
+        {
+          "caller": "LearnMore",
+          "callee": "cn",
+          "lineNumber": 46
+        },
+        {
+          "caller": "LearnMore",
+          "callee": "t",
+          "lineNumber": 49
+        },
+        {
+          "caller": "LearnMore",
+          "callee": "cn",
+          "lineNumber": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/loading-state.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 66,
+      "nonEmptyLines": 57,
+      "functions": [
+        {
+          "name": "LoadingState",
+          "startLine": 36,
+          "endLine": 66,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "LoadingState",
+          "line": 36,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LoadingState",
+          "callee": "useTranslation",
+          "lineNumber": 37
+        },
+        {
+          "caller": "LoadingState",
+          "callee": "cn",
+          "lineNumber": 42
+        },
+        {
+          "caller": "LoadingState",
+          "callee": "cn",
+          "lineNumber": 43
+        },
+        {
+          "caller": "LoadingState",
+          "callee": "cn",
+          "lineNumber": 53
+        },
+        {
+          "caller": "LoadingState",
+          "callee": "t",
+          "lineNumber": 62
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/long-text.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 103,
+      "nonEmptyLines": 92,
+      "functions": [
+        {
+          "name": "LongText",
+          "startLine": 39,
+          "endLine": 93,
+          "params": [
+            "{\n  children,\n  className = '',\n  contentClassName = '',\n}"
+          ]
+        },
+        {
+          "name": "checkOverflow",
+          "startLine": 95,
+          "endLine": 103,
+          "params": [
+            "textContainer"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "LongText",
+          "line": 39,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "LongText",
+          "callee": "useRef",
+          "lineNumber": 44
+        },
+        {
+          "caller": "LongText",
+          "callee": "useState",
+          "lineNumber": 45
+        },
+        {
+          "caller": "LongText",
+          "callee": "useEffect",
+          "lineNumber": 47
+        },
+        {
+          "caller": "LongText",
+          "callee": "checkOverflow",
+          "lineNumber": 48
+        },
+        {
+          "caller": "LongText",
+          "callee": "setIsOverflown",
+          "lineNumber": 49
+        },
+        {
+          "caller": "LongText",
+          "callee": "setIsOverflown",
+          "lineNumber": 53
+        },
+        {
+          "caller": "LongText",
+          "callee": "cn",
+          "lineNumber": 58
+        },
+        {
+          "caller": "LongText",
+          "callee": "cn",
+          "lineNumber": 69
+        },
+        {
+          "caller": "LongText",
+          "callee": "cn",
+          "lineNumber": 82
+        },
+        {
+          "caller": "LongText",
+          "callee": "cn",
+          "lineNumber": 86
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/masked-value-display.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 82,
+      "nonEmptyLines": 76,
+      "functions": [
+        {
+          "name": "MaskedValueDisplay",
+          "startLine": 43,
+          "endLine": 82,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MaskedValueDisplay",
+          "line": 43,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/model-group-selector.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 587,
+      "nonEmptyLines": 554,
+      "functions": [
+        {
+          "name": "ModelGroupSelector",
+          "startLine": 561,
+          "endLine": 587,
+          "params": [
+            "{\n  selectedModel,\n  models,\n  onModelChange,\n  selectedGroup,\n  groups,\n  onGroupChange,\n  className,\n  disabled = false,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ModelSelector",
+          "line": 153,
+          "isDefault": false
+        },
+        {
+          "name": "GroupSelector",
+          "line": 352,
+          "isDefault": false
+        },
+        {
+          "name": "ModelGroupSelector",
+          "line": 561,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "cn",
+          "lineNumber": 216
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "t",
+          "lineNumber": 226
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "t",
+          "lineNumber": 232
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "Object.keys",
+          "lineNumber": 236
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "t",
+          "lineNumber": 238
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "Object.entries(filteredModels).map",
+          "lineNumber": 241
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "Object.entries",
+          "lineNumber": 241
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "cn",
+          "lineNumber": 248
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "t",
+          "lineNumber": 253
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "categoryModels.map",
+          "lineNumber": 255
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "cn",
+          "lineNumber": 260
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "cn",
+          "lineNumber": 269
+        },
+        {
+          "caller": "renderModelCommandContent",
+          "callee": "cn",
+          "lineNumber": 277
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "cn",
+          "lineNumber": 374
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "groups.find",
+          "lineNumber": 380
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "search.toLowerCase",
+          "lineNumber": 383
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "[\n            group.label,\n            group.description || '',\n            group.value,\n          ]\n            .join(' ')\n            .toLowerCase",
+          "lineNumber": 384
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "[\n            group.label,\n            group.description || '',\n            group.value,\n          ]\n            .join",
+          "lineNumber": 384
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "searchableFields.includes",
+          "lineNumber": 392
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "t",
+          "lineNumber": 395
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "t",
+          "lineNumber": 396
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "t",
+          "lineNumber": 402
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "groups.map",
+          "lineNumber": 404
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "cn",
+          "lineNumber": 409
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "t",
+          "lineNumber": 427
+        },
+        {
+          "caller": "renderGroupCommandContent",
+          "callee": "cn",
+          "lineNumber": 435
+        },
+        {
+          "caller": "ModelGroupSelector",
+          "callee": "cn",
+          "lineNumber": 572
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 3,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/multi-select.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 306,
+      "nonEmptyLines": 283,
+      "functions": [
+        {
+          "name": "splitDraft",
+          "startLine": 71,
+          "endLine": 83,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "MultiSelect",
+          "startLine": 102,
+          "endLine": 306,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "MultiSelect",
+          "line": 102,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "splitDraft",
+          "callee": "COMMA_REGEX.test",
+          "lineNumber": 72
+        },
+        {
+          "caller": "splitDraft",
+          "callee": "value.replaceAll('，', ',').replaceAll",
+          "lineNumber": 75
+        },
+        {
+          "caller": "splitDraft",
+          "callee": "value.replaceAll",
+          "lineNumber": 75
+        },
+        {
+          "caller": "splitDraft",
+          "callee": "normalized.split",
+          "lineNumber": 76
+        },
+        {
+          "caller": "splitDraft",
+          "callee": "parts.at",
+          "lineNumber": 77
+        },
+        {
+          "caller": "splitDraft",
+          "callee": "parts\n    .slice(0, -1)\n    .map((part) => part.trim())\n    .filter",
+          "lineNumber": 78
+        },
+        {
+          "caller": "splitDraft",
+          "callee": "parts\n    .slice(0, -1)\n    .map",
+          "lineNumber": 78
+        },
+        {
+          "caller": "splitDraft",
+          "callee": "parts\n    .slice",
+          "lineNumber": 78
+        },
+        {
+          "caller": "splitDraft",
+          "callee": "part.trim",
+          "lineNumber": 80
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "useTranslation",
+          "lineNumber": 103
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "t",
+          "lineNumber": 104
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "useComboboxAnchor",
+          "lineNumber": 108
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "React.useState",
+          "lineNumber": 110
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "React.useState",
+          "lineNumber": 111
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "React.useMemo",
+          "lineNumber": 113
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "React.useMemo",
+          "lineNumber": 120
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "map.set",
+          "lineNumber": 123
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "inputValue.trim",
+          "lineNumber": 128
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "selectedSet.has",
+          "lineNumber": 131
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "props.options.some",
+          "lineNumber": 132
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "option.value.toLowerCase",
+          "lineNumber": 134
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "trimmedInput.toLowerCase",
+          "lineNumber": 134
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "option.label.toLowerCase",
+          "lineNumber": 135
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "trimmedInput.toLowerCase",
+          "lineNumber": 135
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "React.useMemo",
+          "lineNumber": 146
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "props.options.map",
+          "lineNumber": 147
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "set.add",
+          "lineNumber": 149
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "set.add",
+          "lineNumber": 152
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "Array.from",
+          "lineNumber": 154
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "React.useCallback",
+          "lineNumber": 157
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "raw.trim",
+          "lineNumber": 162
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "seen.has",
+          "lineNumber": 164
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "seen.add",
+          "lineNumber": 165
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "next.push",
+          "lineNumber": 166
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "props.onChange",
+          "lineNumber": 169
+        },
+        {
+          "caller": "handleInputValueChange",
+          "callee": "setInputValue",
+          "lineNumber": 176
+        },
+        {
+          "caller": "handleInputValueChange",
+          "callee": "splitDraft",
+          "lineNumber": 179
+        },
+        {
+          "caller": "handleInputValueChange",
+          "callee": "addValues",
+          "lineNumber": 181
+        },
+        {
+          "caller": "handleInputValueChange",
+          "callee": "setInputValue",
+          "lineNumber": 182
+        },
+        {
+          "caller": "handleInputValueChange",
+          "callee": "setInputValue",
+          "lineNumber": 185
+        },
+        {
+          "caller": "handleValueChange",
+          "callee": "props.onChange",
+          "lineNumber": 189
+        },
+        {
+          "caller": "handleValueChange",
+          "callee": "setInputValue",
+          "lineNumber": 194
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "document.querySelector",
+          "lineNumber": 204
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "popup?.querySelector",
+          "lineNumber": 207
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "event.preventDefault",
+          "lineNumber": 209
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "addValues",
+          "lineNumber": 210
+        },
+        {
+          "caller": "handleKeyDown",
+          "callee": "setInputValue",
+          "lineNumber": 211
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "cn",
+          "lineNumber": 230
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "values.slice",
+          "lineNumber": 236
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "visibleValues.map",
+          "lineNumber": 242
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "labelMap.get",
+          "lineNumber": 245
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "t",
+          "lineNumber": 251
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "labelMap.get",
+          "lineNumber": 271
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "t",
+          "lineNumber": 288
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "t",
+          "lineNumber": 289
+        },
+        {
+          "caller": "MultiSelect",
+          "callee": "t",
+          "lineNumber": 301
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/navigation-progress.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 36,
+      "functions": [
+        {
+          "name": "NavigationProgress",
+          "startLine": 23,
+          "endLine": 43,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "NavigationProgress",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "NavigationProgress",
+          "callee": "useRef",
+          "lineNumber": 24
+        },
+        {
+          "caller": "NavigationProgress",
+          "callee": "useRouterState",
+          "lineNumber": 25
+        },
+        {
+          "caller": "NavigationProgress",
+          "callee": "useEffect",
+          "lineNumber": 27
+        },
+        {
+          "caller": "NavigationProgress",
+          "callee": "ref.current?.continuousStart",
+          "lineNumber": 29
+        },
+        {
+          "caller": "NavigationProgress",
+          "callee": "ref.current?.complete",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/notification-popover.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 354,
+      "nonEmptyLines": 324,
+      "functions": [
+        {
+          "name": "getRelativeTime",
+          "startLine": 68,
+          "endLine": 116,
+          "params": [
+            "publishDate",
+            "t"
+          ]
+        },
+        {
+          "name": "AnnouncementDot",
+          "startLine": 121,
+          "endLine": 130,
+          "params": [
+            "{ type }"
+          ]
+        },
+        {
+          "name": "EmptyState",
+          "startLine": 135,
+          "endLine": 155,
+          "params": [
+            "{\n  icon,\n  title,\n  description,\n}"
+          ]
+        },
+        {
+          "name": "NoticeContent",
+          "startLine": 160,
+          "endLine": 190,
+          "params": [
+            "{\n  notice,\n  loading,\n  t,\n}"
+          ]
+        },
+        {
+          "name": "AnnouncementsContent",
+          "startLine": 195,
+          "endLine": 266,
+          "params": [
+            "{\n  announcements,\n  loading,\n  t,\n}"
+          ]
+        },
+        {
+          "name": "NotificationPopover",
+          "startLine": 271,
+          "endLine": 354,
+          "params": [
+            "{\n  open,\n  onOpenChange,\n  unreadCount,\n  activeTab,\n  onTabChange,\n  notice,\n  announcements,\n  loading,\n  className,\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NotificationPopover",
+          "line": 271,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getRelativeTime",
+          "callee": "isNaN",
+          "lineNumber": 75
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "pubDate.getTime",
+          "lineNumber": 75
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "now.getTime",
+          "lineNumber": 78
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "pubDate.getTime",
+          "lineNumber": 78
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "Math.floor",
+          "lineNumber": 79
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "Math.floor",
+          "lineNumber": 80
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "Math.floor",
+          "lineNumber": 81
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "Math.floor",
+          "lineNumber": 82
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "Math.floor",
+          "lineNumber": 83
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "Math.floor",
+          "lineNumber": 84
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "Math.floor",
+          "lineNumber": 85
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "formatDateTimeObject",
+          "lineNumber": 88
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 91
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 94
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 95
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 98
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 99
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 102
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 103
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 106
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 107
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 110
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 111
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "t",
+          "lineNumber": 112
+        },
+        {
+          "caller": "getRelativeTime",
+          "callee": "formatDateTimeObject",
+          "lineNumber": 115
+        },
+        {
+          "caller": "AnnouncementDot",
+          "callee": "cn",
+          "lineNumber": 124
+        },
+        {
+          "caller": "AnnouncementDot",
+          "callee": "getAnnouncementColorClass",
+          "lineNumber": 126
+        },
+        {
+          "caller": "NoticeContent",
+          "callee": "t",
+          "lineNumber": 173
+        },
+        {
+          "caller": "NoticeContent",
+          "callee": "t",
+          "lineNumber": 174
+        },
+        {
+          "caller": "NoticeContent",
+          "callee": "t",
+          "lineNumber": 181
+        },
+        {
+          "caller": "AnnouncementsContent",
+          "callee": "t",
+          "lineNumber": 208
+        },
+        {
+          "caller": "AnnouncementsContent",
+          "callee": "t",
+          "lineNumber": 209
+        },
+        {
+          "caller": "AnnouncementsContent",
+          "callee": "t",
+          "lineNumber": 216
+        },
+        {
+          "caller": "AnnouncementsContent",
+          "callee": "announcements.map",
+          "lineNumber": 223
+        },
+        {
+          "caller": "AnnouncementsContent",
+          "callee": "getRelativeTime",
+          "lineNumber": 228
+        },
+        {
+          "caller": "AnnouncementsContent",
+          "callee": "formatDateTimeObject",
+          "lineNumber": 231
+        },
+        {
+          "caller": "NotificationPopover",
+          "callee": "useTranslation",
+          "lineNumber": 282
+        },
+        {
+          "caller": "NotificationPopover",
+          "callee": "cn",
+          "lineNumber": 290
+        },
+        {
+          "caller": "NotificationPopover",
+          "callee": "t",
+          "lineNumber": 291
+        },
+        {
+          "caller": "NotificationPopover",
+          "callee": "t",
+          "lineNumber": 312
+        },
+        {
+          "caller": "NotificationPopover",
+          "callee": "t",
+          "lineNumber": 314
+        },
+        {
+          "caller": "NotificationPopover",
+          "callee": "t",
+          "lineNumber": 325
+        },
+        {
+          "caller": "NotificationPopover",
+          "callee": "t",
+          "lineNumber": 329
+        },
+        {
+          "caller": "NotificationPopover",
+          "callee": "onOpenChange",
+          "lineNumber": 347
+        },
+        {
+          "caller": "NotificationPopover",
+          "callee": "t",
+          "lineNumber": 348
+        }
+      ],
+      "metrics": {
+        "importCount": 11,
+        "exportCount": 1,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/page-transition.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 206,
+      "nonEmptyLines": 177,
+      "functions": [
+        {
+          "name": "PageTransition",
+          "startLine": 38,
+          "endLine": 55,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "AnimatedOutlet",
+          "startLine": 57,
+          "endLine": 82,
+          "params": []
+        },
+        {
+          "name": "StaggerContainer",
+          "startLine": 90,
+          "endLine": 107,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "StaggerItem",
+          "startLine": 115,
+          "endLine": 124,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "TableStaggerContainer",
+          "startLine": 126,
+          "endLine": 143,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "TableStaggerRow",
+          "startLine": 145,
+          "endLine": 151,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "CardStaggerContainer",
+          "startLine": 153,
+          "endLine": 170,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "CardStaggerItem",
+          "startLine": 172,
+          "endLine": 178,
+          "params": [
+            "props"
+          ]
+        },
+        {
+          "name": "FadeIn",
+          "startLine": 186,
+          "endLine": 206,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PageTransition",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "AnimatedOutlet",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "StaggerContainer",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "StaggerItem",
+          "line": 115,
+          "isDefault": false
+        },
+        {
+          "name": "TableStaggerContainer",
+          "line": 126,
+          "isDefault": false
+        },
+        {
+          "name": "TableStaggerRow",
+          "line": 145,
+          "isDefault": false
+        },
+        {
+          "name": "CardStaggerContainer",
+          "line": 153,
+          "isDefault": false
+        },
+        {
+          "name": "CardStaggerItem",
+          "line": 172,
+          "isDefault": false
+        },
+        {
+          "name": "FadeIn",
+          "line": 186,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PageTransition",
+          "callee": "useReducedMotion",
+          "lineNumber": 39
+        },
+        {
+          "caller": "AnimatedOutlet",
+          "callee": "useReducedMotion",
+          "lineNumber": 58
+        },
+        {
+          "caller": "AnimatedOutlet",
+          "callee": "useRouterState",
+          "lineNumber": 59
+        },
+        {
+          "caller": "StaggerContainer",
+          "callee": "useReducedMotion",
+          "lineNumber": 91
+        },
+        {
+          "caller": "TableStaggerContainer",
+          "callee": "useReducedMotion",
+          "lineNumber": 127
+        },
+        {
+          "caller": "CardStaggerContainer",
+          "callee": "useReducedMotion",
+          "lineNumber": 154
+        },
+        {
+          "caller": "FadeIn",
+          "callee": "useReducedMotion",
+          "lineNumber": 187
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 9,
+        "functionCount": 9,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/password-input.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 65,
+      "nonEmptyLines": 58,
+      "functions": [
+        {
+          "name": "PasswordInput",
+          "startLine": 32,
+          "endLine": 65,
+          "params": [
+            "{\n  className,\n  disabled,\n  ref,\n  ...props\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PasswordInput",
+          "line": 32,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "PasswordInput",
+          "callee": "React.useState",
+          "lineNumber": 38
+        },
+        {
+          "caller": "PasswordInput",
+          "callee": "cn",
+          "lineNumber": 41
+        },
+        {
+          "caller": "PasswordInput",
+          "callee": "setShowPassword",
+          "lineNumber": 54
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/profile-dropdown.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 138,
+      "nonEmptyLines": 124,
+      "functions": [
+        {
+          "name": "ProfileDropdown",
+          "startLine": 41,
+          "endLine": 138,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ProfileDropdown",
+          "line": 41,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ProfileDropdown",
+          "callee": "useTranslation",
+          "lineNumber": 42
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "useNavigate",
+          "lineNumber": 43
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "useDialogState",
+          "lineNumber": 44
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "useAuthStore",
+          "lineNumber": 45
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "useUserDisplay",
+          "lineNumber": 46
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "getUserAvatarFallback",
+          "lineNumber": 49
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "useMemo",
+          "lineNumber": 50
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "getUserAvatarStyle",
+          "lineNumber": 51
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "String",
+          "lineNumber": 92
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "navigate",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "t",
+          "lineNumber": 104
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "navigate",
+          "lineNumber": 107
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "t",
+          "lineNumber": 109
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "navigate",
+          "lineNumber": 115
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "t",
+          "lineNumber": 122
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "setOpen",
+          "lineNumber": 128
+        },
+        {
+          "caller": "ProfileDropdown",
+          "callee": "t",
+          "lineNumber": 130
+        }
+      ],
+      "metrics": {
+        "importCount": 9,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/default/src/components/provider-badge.tsx",
+      "language": "typescript",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 52,
+      "functions": [
+        {
+          "name": "ProviderBadge",
+          "startLine": 29,
+          "endLine": 59,
+          "params": [
+            "{\n  className,\n  iconKey,\n  iconSize = 14,\n  label,\n  ...badgeProps\n}"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ProviderBadge",
+          "line": 29,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ProviderBadge",
+          "callee": "getLobeIcon",
+          "lineNumber": 36
+        },
+        {
+          "caller": "ProviderBadge",
+          "callee": "cn",
+          "lineNumber": 41
+        },
+        {
+          "caller": "ProviderBadge",
+          "callee": "cn",
+          "lineNumber": 51
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

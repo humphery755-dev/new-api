@@ -1,0 +1,797 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/features/playground/components/playground-input.tsx",
+      "type": "file",
+      "name": "playground-input.tsx",
+      "filePath": "web/default/src/features/playground/components/playground-input.tsx",
+      "summary": "Playground 输入区组件，集成模型选择器、分组选择器、提示输入框和快捷建议，支持文本提交和文件上传提示。",
+      "tags": ["component", "input", "playground", "model-selector"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/playground/components/playground-input.tsx:PlaygroundInput",
+      "type": "function",
+      "name": "PlaygroundInput",
+      "filePath": "web/default/src/features/playground/components/playground-input.tsx",
+      "lineRange": [78, 239],
+      "summary": "Playground 输入组件，管理文本输入、模型/分组选择、文件操作提示和快捷建议点击。",
+      "tags": ["component", "input", "playground"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/playground/hooks/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/playground/hooks/index.ts",
+      "summary": "Playground hooks 模块的桶文件，集中 re-export usePlaygroundState、useStreamRequest、useChatHandler 和 useMessageActionGuard。",
+      "tags": ["barrel", "hooks", "playground", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "type": "file",
+      "name": "use-chat-handler.ts",
+      "filePath": "web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "summary": "聊天处理核心 Hook，协调流式/非流式聊天请求、流内容处理、消息更新和错误处理。",
+      "tags": ["hook", "chat", "streaming", "playground"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/playground/hooks/use-chat-handler.ts:useChatHandler",
+      "type": "function",
+      "name": "useChatHandler",
+      "filePath": "web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "lineRange": [42, 207],
+      "summary": "聊天处理 Hook，封装流式/非流式发送、流内容处理、完成回调和错误处理逻辑。",
+      "tags": ["hook", "chat", "streaming", "playground"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/playground/hooks/use-message-action-guard.ts",
+      "type": "file",
+      "name": "use-message-action-guard.ts",
+      "filePath": "web/default/src/features/playground/hooks/use-message-action-guard.ts",
+      "summary": "消息操作拦截 Hook，在 AI 生成过程中阻止用户执行复制、编辑、删除等操作并给出提示。",
+      "tags": ["hook", "guard", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/hooks/use-message-action-guard.ts:useMessageActionGuard",
+      "type": "function",
+      "name": "useMessageActionGuard",
+      "filePath": "web/default/src/features/playground/hooks/use-message-action-guard.ts",
+      "lineRange": [27, 42],
+      "summary": "返回 guardAction 包装函数，当 isGenerating 为 true 时显示警告并阻止操作执行。",
+      "tags": ["hook", "guard", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/playground/hooks/use-playground-state.ts",
+      "type": "file",
+      "name": "use-playground-state.ts",
+      "filePath": "web/default/src/features/playground/hooks/use-playground-state.ts",
+      "summary": "Playground 状态管理 Hook，管理配置、参数开关、消息列表的读写与 localStorage 持久化。",
+      "tags": ["hook", "state-management", "storage", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/playground/hooks/use-playground-state.ts:usePlaygroundState",
+      "type": "function",
+      "name": "usePlaygroundState",
+      "filePath": "web/default/src/features/playground/hooks/use-playground-state.ts",
+      "lineRange": [40, 130],
+      "summary": "管理 Playground 全局状态，包括配置持久化、参数开关和消息列表的读写操作。",
+      "tags": ["hook", "state-management", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/playground/hooks/use-stream-request.ts",
+      "type": "file",
+      "name": "use-stream-request.ts",
+      "filePath": "web/default/src/features/playground/hooks/use-stream-request.ts",
+      "summary": "SSE 流式请求 Hook，通过 EventSource 管理流式连接的生命周期、数据解析和错误处理。",
+      "tags": ["hook", "sse", "streaming", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/playground/hooks/use-stream-request.ts:useStreamRequest",
+      "type": "function",
+      "name": "useStreamRequest",
+      "filePath": "web/default/src/features/playground/hooks/use-stream-request.ts",
+      "lineRange": [28, 154],
+      "summary": "管理 SSE 流式请求，提供 sendStreamRequest 和 stopStream 方法，处理数据块解析和连接关闭。",
+      "tags": ["hook", "sse", "streaming", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/playground/index.tsx",
+      "type": "file",
+      "name": "index.tsx",
+      "filePath": "web/default/src/features/playground/index.tsx",
+      "summary": "Playground 页面入口组件，整合状态管理、模型/分组数据加载、消息处理流程和聊天的完整功能页面。",
+      "tags": ["entry-point", "page", "playground", "component"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/playground/index.tsx:Playground",
+      "type": "function",
+      "name": "Playground",
+      "filePath": "web/default/src/features/playground/index.tsx",
+      "lineRange": [30, 227],
+      "summary": "Playground 页面根组件，加载用户模型/分组数据，编排消息发送、重新生成、编辑、删除和复制操作。",
+      "tags": ["page", "playground", "component", "orchestrator"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/default/src/features/playground/lib/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "web/default/src/features/playground/lib/index.ts",
+      "summary": "Playground lib 模块桶文件，集中 re-export message-utils、payload-builder、storage 和 message-styles。",
+      "tags": ["barrel", "utility", "playground", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/playground/lib/message-styles.ts",
+      "type": "file",
+      "name": "message-styles.ts",
+      "filePath": "web/default/src/features/playground/lib/message-styles.ts",
+      "summary": "提供消息气泡的 Tailwind CSS 样式工具函数，区分用户消息和助手消息的不同视觉风格。",
+      "tags": ["utility", "styling", "tailwind", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-styles.ts:getMessageContentStyles",
+      "type": "function",
+      "name": "getMessageContentStyles",
+      "filePath": "web/default/src/features/playground/lib/message-styles.ts",
+      "lineRange": [23, 50],
+      "summary": "根据消息发送者角色返回对应的 Tailwind 样式类名组合：助手消息全宽透明，用户消息圆角气泡。",
+      "tags": ["utility", "styling", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "type": "file",
+      "name": "message-utils.ts",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "summary": "Playground 消息处理核心工具库，包含消息创建、版本管理、流式内容解析、状态终结和数据清洗等全套函数。",
+      "tags": ["utility", "message-processing", "streaming", "playground"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:createMessageVersion",
+      "type": "function",
+      "name": "createMessageVersion",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [31, 36],
+      "summary": "创建消息的新版本对象，包含唯一 ID、内容、时间戳和 token 计数占位。",
+      "tags": ["message", "utility", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:getCurrentVersion",
+      "type": "function",
+      "name": "getCurrentVersion",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [41, 43],
+      "summary": "获取消息当前活跃版本（versions 数组最后一项）。",
+      "tags": ["message", "utility", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:updateCurrentVersionContent",
+      "type": "function",
+      "name": "updateCurrentVersionContent",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [48, 57],
+      "summary": "更新消息当前版本的内容字段，返回修改后的新消息对象。",
+      "tags": ["message", "mutation", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:createUserMessage",
+      "type": "function",
+      "name": "createUserMessage",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [62, 68],
+      "summary": "创建一条用户消息对象，包含消息内容、时间戳和 user 角色标识。",
+      "tags": ["message", "factory", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:createLoadingAssistantMessage",
+      "type": "function",
+      "name": "createLoadingAssistantMessage",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [73, 84],
+      "summary": "创建一条 loading 状态的助手消息占位对象，用于流式生成开始前的 UI 占位。",
+      "tags": ["message", "factory", "loading", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:buildMessageContent",
+      "type": "function",
+      "name": "buildMessageContent",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [89, 111],
+      "summary": "构建支持多模态的消息内容数组（文本 + 图片 URL），为 API 调用准备 content 字段。",
+      "tags": ["message", "multimodal", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:getTextContent",
+      "type": "function",
+      "name": "getTextContent",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [116, 127],
+      "summary": "从消息多模态内容中提取纯文本部分，用于编辑器和展示场景。",
+      "tags": ["message", "extraction", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:formatMessageForAPI",
+      "type": "function",
+      "name": "formatMessageForAPI",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [132, 138],
+      "summary": "将消息对象格式化为 API 所需的 role + content 结构。",
+      "tags": ["message", "serialization", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:isValidMessage",
+      "type": "function",
+      "name": "isValidMessage",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [144, 154],
+      "summary": "校验消息是否有效（非空、格式正确），过滤无效消息以确保 API 调用质量。",
+      "tags": ["validation", "message", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:parseThinkTags",
+      "type": "function",
+      "name": "parseThinkTags",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [160, 211],
+      "summary": "解析消息内容中的 ＜think＞ 标签，分离推理过程（reasoning）和可见回复内容（visibleContent）。",
+      "tags": ["parsing", "reasoning", "think-tags", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:updateAssistantMessageWithError",
+      "type": "function",
+      "name": "updateAssistantMessageWithError",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [219, 236],
+      "summary": "将最后一条助手消息更新为错误状态，记录错误码和错误信息。",
+      "tags": ["message", "error-handling", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:updateLastAssistantMessage",
+      "type": "function",
+      "name": "updateLastAssistantMessage",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [244, 255],
+      "summary": "通过 updater 函数更新消息列表中最后一条助手消息后返回新列表。",
+      "tags": ["message", "mutation", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:processStreamingContent",
+      "type": "function",
+      "name": "processStreamingContent",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [262, 283],
+      "summary": "处理流式内容块，实时解析 think 标签分离推理和正文，更新消息当前版本。",
+      "tags": ["streaming", "content-processing", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:finalizeMessage",
+      "type": "function",
+      "name": "finalizeMessage",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [289, 310],
+      "summary": "终结消息处理：合并推理内容、解析 think 标签、移除流式标记并将状态置为 done。",
+      "tags": ["message", "finalize", "streaming", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/message-utils.ts:sanitizeMessagesOnLoad",
+      "type": "function",
+      "name": "sanitizeMessagesOnLoad",
+      "filePath": "web/default/src/features/playground/lib/message-utils.ts",
+      "lineRange": [316, 355],
+      "summary": "从 localStorage 加载消息后进行清洗：终结未完成消息、修复缺失版本、清理无效状态。",
+      "tags": ["message", "sanitization", "storage", "playground"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/features/playground/lib/payload-builder.ts",
+      "type": "file",
+      "name": "payload-builder.ts",
+      "filePath": "web/default/src/features/playground/lib/payload-builder.ts",
+      "summary": "构建聊天补全 API 请求体的工具函数，组装消息、模型配置和启用参数为完整的 payload 对象。",
+      "tags": ["utility", "payload", "api", "playground"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/features/playground/lib/payload-builder.ts:buildChatCompletionPayload",
+      "type": "function",
+      "name": "buildChatCompletionPayload",
+      "filePath": "web/default/src/features/playground/lib/payload-builder.ts",
+      "lineRange": [30, 67],
+      "summary": "构建聊天补全请求 payload，过滤无效消息并注入配置参数（temperature、max_tokens 等）。",
+      "tags": ["payload", "api", "playground"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/features/playground/components/playground-input.tsx",
+      "target": "file:web/default/src/components/ai-elements/prompt-input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/components/playground-input.tsx",
+      "target": "file:web/default/src/components/ai-elements/suggestion.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/components/playground-input.tsx",
+      "target": "file:web/default/src/components/model-group-selector.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/components/playground-input.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/components/playground-input.tsx",
+      "target": "file:web/default/src/features/playground/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "target": "file:web/default/src/features/playground/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "target": "file:web/default/src/features/playground/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "target": "file:web/default/src/features/playground/hooks/use-stream-request.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "target": "file:web/default/src/features/playground/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "target": "file:web/default/src/features/playground/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-message-action-guard.ts",
+      "target": "file:web/default/src/features/playground/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-playground-state.ts",
+      "target": "file:web/default/src/features/playground/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-playground-state.ts",
+      "target": "file:web/default/src/features/playground/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-playground-state.ts",
+      "target": "file:web/default/src/features/playground/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-stream-request.ts",
+      "target": "file:web/default/src/features/playground/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-stream-request.ts",
+      "target": "file:web/default/src/features/playground/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-stream-request.ts",
+      "target": "file:web/default/src/lib/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/index.tsx",
+      "target": "file:web/default/src/features/playground/api.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/index.tsx",
+      "target": "file:web/default/src/features/playground/components/playground-chat.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/index.tsx",
+      "target": "file:web/default/src/features/playground/components/playground-input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/index.tsx",
+      "target": "file:web/default/src/features/playground/hooks/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/index.tsx",
+      "target": "file:web/default/src/features/playground/lib/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/index.tsx",
+      "target": "file:web/default/src/features/playground/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "file:web/default/src/features/playground/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "file:web/default/src/features/playground/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/payload-builder.ts",
+      "target": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/payload-builder.ts",
+      "target": "file:web/default/src/features/playground/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/features/playground/components/playground-input.tsx",
+      "target": "function:web/default/src/features/playground/components/playground-input.tsx:PlaygroundInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/components/playground-input.tsx",
+      "target": "function:web/default/src/features/playground/components/playground-input.tsx:PlaygroundInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "target": "function:web/default/src/features/playground/hooks/use-chat-handler.ts:useChatHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-chat-handler.ts",
+      "target": "function:web/default/src/features/playground/hooks/use-chat-handler.ts:useChatHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-message-action-guard.ts",
+      "target": "function:web/default/src/features/playground/hooks/use-message-action-guard.ts:useMessageActionGuard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-message-action-guard.ts",
+      "target": "function:web/default/src/features/playground/hooks/use-message-action-guard.ts:useMessageActionGuard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-playground-state.ts",
+      "target": "function:web/default/src/features/playground/hooks/use-playground-state.ts:usePlaygroundState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-playground-state.ts",
+      "target": "function:web/default/src/features/playground/hooks/use-playground-state.ts:usePlaygroundState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-stream-request.ts",
+      "target": "function:web/default/src/features/playground/hooks/use-stream-request.ts:useStreamRequest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/hooks/use-stream-request.ts",
+      "target": "function:web/default/src/features/playground/hooks/use-stream-request.ts:useStreamRequest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/playground/index.tsx",
+      "target": "function:web/default/src/features/playground/index.tsx:Playground",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/index.tsx",
+      "target": "function:web/default/src/features/playground/index.tsx:Playground",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-styles.ts",
+      "target": "function:web/default/src/features/playground/lib/message-styles.ts:getMessageContentStyles",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-styles.ts",
+      "target": "function:web/default/src/features/playground/lib/message-styles.ts:getMessageContentStyles",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:createMessageVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:getCurrentVersion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:updateCurrentVersionContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:createUserMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:createLoadingAssistantMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:buildMessageContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:getTextContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:formatMessageForAPI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:isValidMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:parseThinkTags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:updateAssistantMessageWithError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:updateLastAssistantMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:processStreamingContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:finalizeMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/message-utils.ts",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:sanitizeMessagesOnLoad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/payload-builder.ts",
+      "target": "function:web/default/src/features/playground/lib/payload-builder.ts:buildChatCompletionPayload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/features/playground/lib/payload-builder.ts",
+      "target": "function:web/default/src/features/playground/lib/payload-builder.ts:buildChatCompletionPayload",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/playground/index.tsx:Playground",
+      "target": "function:web/default/src/features/playground/hooks/use-playground-state.ts:usePlaygroundState",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/playground/index.tsx:Playground",
+      "target": "function:web/default/src/features/playground/hooks/use-chat-handler.ts:useChatHandler",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/playground/hooks/use-chat-handler.ts:useChatHandler",
+      "target": "function:web/default/src/features/playground/hooks/use-stream-request.ts:useStreamRequest",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/playground/hooks/use-chat-handler.ts:useChatHandler",
+      "target": "function:web/default/src/features/playground/lib/payload-builder.ts:buildChatCompletionPayload",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/playground/hooks/use-chat-handler.ts:useChatHandler",
+      "target": "function:web/default/src/features/playground/api.ts:sendChatCompletion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/playground/lib/message-utils.ts:processStreamingContent",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:parseThinkTags",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/playground/lib/message-utils.ts:finalizeMessage",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:parseThinkTags",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/features/playground/lib/message-utils.ts:sanitizeMessagesOnLoad",
+      "target": "function:web/default/src/features/playground/lib/message-utils.ts:finalizeMessage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

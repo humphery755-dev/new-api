@@ -1,0 +1,1588 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/ui/label.tsx",
+      "type": "file",
+      "name": "label.tsx",
+      "filePath": "web/default/src/components/ui/label.tsx",
+      "summary": "表单标签组件 Label，在原生 label 元素上添加统一的样式类，支持 peer 禁用状态的变体样式。",
+      "tags": [
+        "ui-component",
+        "label",
+        "form-control",
+        "atomic-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/label.tsx:Label",
+      "type": "function",
+      "name": "Label",
+      "filePath": "web/default/src/components/ui/label.tsx",
+      "lineRange": [
+        24,
+        35
+      ],
+      "summary": "Label UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/markdown.tsx",
+      "type": "file",
+      "name": "markdown.tsx",
+      "filePath": "web/default/src/components/ui/markdown.tsx",
+      "summary": "Markdown 渲染组件，将 Markdown 格式的 children 内容渲染为 HTML 并应用 prose 排版样式。",
+      "tags": [
+        "ui-component",
+        "markdown",
+        "content-rendering",
+        "prose"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/markdown.tsx:Markdown",
+      "type": "function",
+      "name": "Markdown",
+      "filePath": "web/default/src/components/ui/markdown.tsx",
+      "lineRange": [
+        29,
+        64
+      ],
+      "summary": "Markdown 渲染组件，使用 dangerouslySetInnerHTML 将 Markdown 文本解析为 HTML 并应用 prose 排版样式类。",
+      "tags": [
+        "markdown",
+        "content-rendering",
+        "html"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/menubar.tsx",
+      "type": "file",
+      "name": "menubar.tsx",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "summary": "菜单栏组件，提供 Menubar、MenubarMenu、MenubarTrigger、MenubarContent、MenubarItem、MenubarCheckboxItem、MenubarRadioItem、MenubarSub 等 16 个子组件，基于 DropdownMenu 的 Menu 基元构建完整的应用菜单系统。",
+      "tags": [
+        "ui-component",
+        "menubar",
+        "menu",
+        "dropdown",
+        "compound-component",
+        "navigation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:Menubar",
+      "type": "function",
+      "name": "Menubar",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        43,
+        54
+      ],
+      "summary": "Menubar UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarGroup",
+      "type": "function",
+      "name": "MenubarGroup",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        60,
+        64
+      ],
+      "summary": "MenubarGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarPortal",
+      "type": "function",
+      "name": "MenubarPortal",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        66,
+        70
+      ],
+      "summary": "MenubarPortal UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarTrigger",
+      "type": "function",
+      "name": "MenubarTrigger",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        72,
+        86
+      ],
+      "summary": "MenubarTrigger UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarContent",
+      "type": "function",
+      "name": "MenubarContent",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        88,
+        108
+      ],
+      "summary": "菜单栏下拉内容面板，基于 DropdownMenuContent 封装，配置了 menubar 特定的对齐和偏移参数。",
+      "tags": [
+        "menubar-content",
+        "dropdown",
+        "positioning"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarItem",
+      "type": "function",
+      "name": "MenubarItem",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        110,
+        128
+      ],
+      "summary": "MenubarItem UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarCheckboxItem",
+      "type": "function",
+      "name": "MenubarCheckboxItem",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        130,
+        158
+      ],
+      "summary": "MenubarCheckboxItem UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarRadioGroup",
+      "type": "function",
+      "name": "MenubarRadioGroup",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        160,
+        164
+      ],
+      "summary": "MenubarRadioGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarRadioItem",
+      "type": "function",
+      "name": "MenubarRadioItem",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        166,
+        192
+      ],
+      "summary": "MenubarRadioItem UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarLabel",
+      "type": "function",
+      "name": "MenubarLabel",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        194,
+        212
+      ],
+      "summary": "MenubarLabel UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarSeparator",
+      "type": "function",
+      "name": "MenubarSeparator",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        214,
+        225
+      ],
+      "summary": "MenubarSeparator UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "separator",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarShortcut",
+      "type": "function",
+      "name": "MenubarShortcut",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        227,
+        241
+      ],
+      "summary": "MenubarShortcut UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarSub",
+      "type": "function",
+      "name": "MenubarSub",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        243,
+        247
+      ],
+      "summary": "MenubarSub UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarSubTrigger",
+      "type": "function",
+      "name": "MenubarSubTrigger",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        249,
+        267
+      ],
+      "summary": "MenubarSubTrigger UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/menubar.tsx:MenubarSubContent",
+      "type": "function",
+      "name": "MenubarSubContent",
+      "filePath": "web/default/src/components/ui/menubar.tsx",
+      "lineRange": [
+        269,
+        283
+      ],
+      "summary": "MenubarSubContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/native-select.tsx",
+      "type": "file",
+      "name": "native-select.tsx",
+      "filePath": "web/default/src/components/ui/native-select.tsx",
+      "summary": "原生选择框组件，提供 NativeSelect、NativeSelectOption、NativeSelectOptGroup 子组件，在原生 select 元素上应用统一样式。",
+      "tags": [
+        "ui-component",
+        "select",
+        "native-select",
+        "form-control"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/native-select.tsx:NativeSelect",
+      "type": "function",
+      "name": "NativeSelect",
+      "filePath": "web/default/src/components/ui/native-select.tsx",
+      "lineRange": [
+        28,
+        57
+      ],
+      "summary": "NativeSelect UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/native-select.tsx:NativeSelectOption",
+      "type": "function",
+      "name": "NativeSelectOption",
+      "filePath": "web/default/src/components/ui/native-select.tsx",
+      "lineRange": [
+        59,
+        70
+      ],
+      "summary": "NativeSelectOption UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/native-select.tsx:NativeSelectOptGroup",
+      "type": "function",
+      "name": "NativeSelectOptGroup",
+      "filePath": "web/default/src/components/ui/native-select.tsx",
+      "lineRange": [
+        72,
+        83
+      ],
+      "summary": "NativeSelectOptGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "type": "file",
+      "name": "navigation-menu.tsx",
+      "filePath": "web/default/src/components/ui/navigation-menu.tsx",
+      "summary": "导航菜单组件，提供 NavigationMenu、NavigationMenuList、NavigationMenuItem、NavigationMenuTrigger、NavigationMenuContent、NavigationMenuLink 等子组件，基于 Base UI NavigationMenu 封装。",
+      "tags": [
+        "ui-component",
+        "navigation",
+        "menu",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenu",
+      "type": "function",
+      "name": "NavigationMenu",
+      "filePath": "web/default/src/components/ui/navigation-menu.tsx",
+      "lineRange": [
+        25,
+        45
+      ],
+      "summary": "NavigationMenu UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuList",
+      "type": "function",
+      "name": "NavigationMenuList",
+      "filePath": "web/default/src/components/ui/navigation-menu.tsx",
+      "lineRange": [
+        47,
+        61
+      ],
+      "summary": "NavigationMenuList UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuItem",
+      "type": "function",
+      "name": "NavigationMenuItem",
+      "filePath": "web/default/src/components/ui/navigation-menu.tsx",
+      "lineRange": [
+        63,
+        74
+      ],
+      "summary": "NavigationMenuItem UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuTrigger",
+      "type": "function",
+      "name": "NavigationMenuTrigger",
+      "filePath": "web/default/src/components/ui/navigation-menu.tsx",
+      "lineRange": [
+        80,
+        100
+      ],
+      "summary": "NavigationMenuTrigger UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuContent",
+      "type": "function",
+      "name": "NavigationMenuContent",
+      "filePath": "web/default/src/components/ui/navigation-menu.tsx",
+      "lineRange": [
+        102,
+        116
+      ],
+      "summary": "NavigationMenuContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuPositioner",
+      "type": "function",
+      "name": "NavigationMenuPositioner",
+      "filePath": "web/default/src/components/ui/navigation-menu.tsx",
+      "lineRange": [
+        118,
+        145
+      ],
+      "summary": "导航菜单定位器，管理下拉菜单的弹出位置（side/align），提供离开延迟关闭逻辑避免鼠标误触。",
+      "tags": [
+        "navigation-menu",
+        "positioning",
+        "popup"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuLink",
+      "type": "function",
+      "name": "NavigationMenuLink",
+      "filePath": "web/default/src/components/ui/navigation-menu.tsx",
+      "lineRange": [
+        147,
+        161
+      ],
+      "summary": "NavigationMenuLink UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "trigger",
+        "interactive"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuIndicator",
+      "type": "function",
+      "name": "NavigationMenuIndicator",
+      "filePath": "web/default/src/components/ui/navigation-menu.tsx",
+      "lineRange": [
+        163,
+        179
+      ],
+      "summary": "NavigationMenuIndicator UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/pagination.tsx",
+      "type": "file",
+      "name": "pagination.tsx",
+      "filePath": "web/default/src/components/ui/pagination.tsx",
+      "summary": "分页组件，提供 Pagination、PaginationContent、PaginationLink、PaginationPrevious、PaginationNext、PaginationEllipsis 等子组件，用于数据表格的分页导航。",
+      "tags": [
+        "ui-component",
+        "pagination",
+        "navigation",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/pagination.tsx:Pagination",
+      "type": "function",
+      "name": "Pagination",
+      "filePath": "web/default/src/components/ui/pagination.tsx",
+      "lineRange": [
+        29,
+        39
+      ],
+      "summary": "Pagination UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/pagination.tsx:PaginationContent",
+      "type": "function",
+      "name": "PaginationContent",
+      "filePath": "web/default/src/components/ui/pagination.tsx",
+      "lineRange": [
+        41,
+        52
+      ],
+      "summary": "PaginationContent UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "content",
+        "container"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/pagination.tsx:PaginationLink",
+      "type": "function",
+      "name": "PaginationLink",
+      "filePath": "web/default/src/components/ui/pagination.tsx",
+      "lineRange": [
+        63,
+        85
+      ],
+      "summary": "分页链接按钮，支持活跃状态样式和图标尺寸变体，用于分页栏中的页码按钮。",
+      "tags": [
+        "pagination",
+        "page-link",
+        "button"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/pagination.tsx:PaginationPrevious",
+      "type": "function",
+      "name": "PaginationPrevious",
+      "filePath": "web/default/src/components/ui/pagination.tsx",
+      "lineRange": [
+        87,
+        107
+      ],
+      "summary": "PaginationPrevious UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/pagination.tsx:PaginationNext",
+      "type": "function",
+      "name": "PaginationNext",
+      "filePath": "web/default/src/components/ui/pagination.tsx",
+      "lineRange": [
+        109,
+        129
+      ],
+      "summary": "PaginationNext UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/pagination.tsx:PaginationEllipsis",
+      "type": "function",
+      "name": "PaginationEllipsis",
+      "filePath": "web/default/src/components/ui/pagination.tsx",
+      "lineRange": [
+        131,
+        149
+      ],
+      "summary": "PaginationEllipsis UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/popover.tsx",
+      "type": "file",
+      "name": "popover.tsx",
+      "filePath": "web/default/src/components/ui/popover.tsx",
+      "summary": "弹出面板组件，提供 Popover、PopoverTrigger、PopoverContent、PopoverHeader、PopoverTitle、PopoverDescription 子组件，基于 Base UI Popover 封装，用于点击触发的内容浮层。",
+      "tags": [
+        "ui-component",
+        "popover",
+        "popup",
+        "floating",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/popover.tsx:PopoverContent",
+      "type": "function",
+      "name": "PopoverContent",
+      "filePath": "web/default/src/components/ui/popover.tsx",
+      "lineRange": [
+        31,
+        75
+      ],
+      "summary": "弹出层内容面板，支持全面的碰撞检测参数（collisionPadding、collisionBoundary、collisionAvoidance）以智能定位。",
+      "tags": [
+        "popover-content",
+        "floating",
+        "collision-detection"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/popover.tsx:PopoverHeader",
+      "type": "function",
+      "name": "PopoverHeader",
+      "filePath": "web/default/src/components/ui/popover.tsx",
+      "lineRange": [
+        77,
+        85
+      ],
+      "summary": "PopoverHeader UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/popover.tsx:PopoverTitle",
+      "type": "function",
+      "name": "PopoverTitle",
+      "filePath": "web/default/src/components/ui/popover.tsx",
+      "lineRange": [
+        87,
+        95
+      ],
+      "summary": "PopoverTitle UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/popover.tsx:PopoverDescription",
+      "type": "function",
+      "name": "PopoverDescription",
+      "filePath": "web/default/src/components/ui/popover.tsx",
+      "lineRange": [
+        97,
+        108
+      ],
+      "summary": "PopoverDescription UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/progress.tsx",
+      "type": "file",
+      "name": "progress.tsx",
+      "filePath": "web/default/src/components/ui/progress.tsx",
+      "summary": "进度条组件，提供 Progress、ProgressTrack、ProgressIndicator、ProgressLabel、ProgressValue 子组件，基于 Base UI Progress 封装，用于展示任务或操作完成进度。",
+      "tags": [
+        "ui-component",
+        "progress",
+        "indicator",
+        "compound-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/progress.tsx:Progress",
+      "type": "function",
+      "name": "Progress",
+      "filePath": "web/default/src/components/ui/progress.tsx",
+      "lineRange": [
+        24,
+        43
+      ],
+      "summary": "进度条容器，将 value 通过 React Context 向下传递，供 ProgressIndicator 等子组件消费。",
+      "tags": [
+        "progress",
+        "context-provider",
+        "indicator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/progress.tsx:ProgressTrack",
+      "type": "function",
+      "name": "ProgressTrack",
+      "filePath": "web/default/src/components/ui/progress.tsx",
+      "lineRange": [
+        45,
+        56
+      ],
+      "summary": "ProgressTrack UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/progress.tsx:ProgressIndicator",
+      "type": "function",
+      "name": "ProgressIndicator",
+      "filePath": "web/default/src/components/ui/progress.tsx",
+      "lineRange": [
+        58,
+        69
+      ],
+      "summary": "ProgressIndicator UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/progress.tsx:ProgressLabel",
+      "type": "function",
+      "name": "ProgressLabel",
+      "filePath": "web/default/src/components/ui/progress.tsx",
+      "lineRange": [
+        71,
+        79
+      ],
+      "summary": "ProgressLabel UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "typography",
+        "layout"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/progress.tsx:ProgressValue",
+      "type": "function",
+      "name": "ProgressValue",
+      "filePath": "web/default/src/components/ui/progress.tsx",
+      "lineRange": [
+        81,
+        92
+      ],
+      "summary": "ProgressValue UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/radio-group.tsx",
+      "type": "file",
+      "name": "radio-group.tsx",
+      "filePath": "web/default/src/components/ui/radio-group.tsx",
+      "summary": "单选按钮组组件，提供 RadioGroup 和 RadioGroupItem 子组件，基于 Base UI RadioGroup 封装。",
+      "tags": [
+        "ui-component",
+        "radio-group",
+        "form-control",
+        "selection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/radio-group.tsx:RadioGroup",
+      "type": "function",
+      "name": "RadioGroup",
+      "filePath": "web/default/src/components/ui/radio-group.tsx",
+      "lineRange": [
+        23,
+        31
+      ],
+      "summary": "RadioGroup UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/radio-group.tsx:RadioGroupItem",
+      "type": "function",
+      "name": "RadioGroupItem",
+      "filePath": "web/default/src/components/ui/radio-group.tsx",
+      "lineRange": [
+        33,
+        51
+      ],
+      "summary": "RadioGroupItem UI 子组件，基于 Base UI 对应原语封装，添加统一样式类和变体支持。",
+      "tags": [
+        "ui-component",
+        "item",
+        "selection"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/ui/label.tsx",
+      "target": "function:web/default/src/components/ui/label.tsx:Label",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/label.tsx",
+      "target": "function:web/default/src/components/ui/label.tsx:Label",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/label.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/markdown.tsx",
+      "target": "function:web/default/src/components/ui/markdown.tsx:Markdown",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/markdown.tsx",
+      "target": "function:web/default/src/components/ui/markdown.tsx:Markdown",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/markdown.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:Menubar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarPortal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarCheckboxItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarRadioGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarRadioItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarShortcut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarSubTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarSubContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:Menubar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarPortal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarShortcut",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarCheckboxItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarRadioGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarRadioItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarSub",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarSubTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "function:web/default/src/components/ui/menubar.tsx:MenubarSubContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "file:web/default/src/components/ui/dropdown-menu.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/menubar.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/native-select.tsx",
+      "target": "function:web/default/src/components/ui/native-select.tsx:NativeSelect",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/native-select.tsx",
+      "target": "function:web/default/src/components/ui/native-select.tsx:NativeSelectOption",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/native-select.tsx",
+      "target": "function:web/default/src/components/ui/native-select.tsx:NativeSelectOptGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/native-select.tsx",
+      "target": "function:web/default/src/components/ui/native-select.tsx:NativeSelect",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/native-select.tsx",
+      "target": "function:web/default/src/components/ui/native-select.tsx:NativeSelectOptGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/native-select.tsx",
+      "target": "function:web/default/src/components/ui/native-select.tsx:NativeSelectOption",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/native-select.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenu",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuPositioner",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuLink",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuIndicator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenu",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuIndicator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuLink",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "function:web/default/src/components/ui/navigation-menu.tsx:NavigationMenuPositioner",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/navigation-menu.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:Pagination",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationLink",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationPrevious",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationNext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationEllipsis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:Pagination",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationEllipsis",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationLink",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationNext",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "function:web/default/src/components/ui/pagination.tsx:PaginationPrevious",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/pagination.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/popover.tsx",
+      "target": "function:web/default/src/components/ui/popover.tsx:PopoverContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/popover.tsx",
+      "target": "function:web/default/src/components/ui/popover.tsx:PopoverHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/popover.tsx",
+      "target": "function:web/default/src/components/ui/popover.tsx:PopoverTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/popover.tsx",
+      "target": "function:web/default/src/components/ui/popover.tsx:PopoverDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/popover.tsx",
+      "target": "function:web/default/src/components/ui/popover.tsx:PopoverContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/popover.tsx",
+      "target": "function:web/default/src/components/ui/popover.tsx:PopoverDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/popover.tsx",
+      "target": "function:web/default/src/components/ui/popover.tsx:PopoverHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/popover.tsx",
+      "target": "function:web/default/src/components/ui/popover.tsx:PopoverTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/popover.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:Progress",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:ProgressTrack",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:ProgressIndicator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:ProgressLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:ProgressValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:Progress",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:ProgressTrack",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:ProgressIndicator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:ProgressLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "function:web/default/src/components/ui/progress.tsx:ProgressValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/progress.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/radio-group.tsx",
+      "target": "function:web/default/src/components/ui/radio-group.tsx:RadioGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/radio-group.tsx",
+      "target": "function:web/default/src/components/ui/radio-group.tsx:RadioGroupItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/default/src/components/ui/radio-group.tsx",
+      "target": "function:web/default/src/components/ui/radio-group.tsx:RadioGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/radio-group.tsx",
+      "target": "function:web/default/src/components/ui/radio-group.tsx:RadioGroupItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/radio-group.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

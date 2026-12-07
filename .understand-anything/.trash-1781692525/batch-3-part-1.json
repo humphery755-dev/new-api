@@ -1,0 +1,1241 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/settings/DashboardSetting.jsx",
+      "type": "file",
+      "name": "DashboardSetting.jsx",
+      "filePath": "web/classic/src/components/settings/DashboardSetting.jsx",
+      "summary": "仪表盘设置面板组件，管理公告、API信息、数据看板、FAQ和UptimeKuma监控等仪表盘子模块的展示与刷新。",
+      "tags": [
+        "settings",
+        "dashboard",
+        "admin-panel",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/DrawingSetting.jsx",
+      "type": "file",
+      "name": "DrawingSetting.jsx",
+      "filePath": "web/classic/src/components/settings/DrawingSetting.jsx",
+      "summary": "绘图（Drawing）设置组件，控制AI绘图相关选项的配置，从后端获取选项并支持刷新。",
+      "tags": [
+        "settings",
+        "drawing",
+        "admin-panel",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/HttpStatusCodeRulesInput.jsx",
+      "type": "file",
+      "name": "HttpStatusCodeRulesInput.jsx",
+      "filePath": "web/classic/src/components/settings/HttpStatusCodeRulesInput.jsx",
+      "summary": "HTTP状态码规则输入组件，解析和验证用户输入的状态码匹配规则（支持通配符如2xx/3xx），提供格式校验和无效token提示。",
+      "tags": [
+        "settings",
+        "input-validation",
+        "http-status-code",
+        "react-component",
+        "monitoring"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/ModelDeploymentSetting.jsx",
+      "type": "file",
+      "name": "ModelDeploymentSetting.jsx",
+      "filePath": "web/classic/src/components/settings/ModelDeploymentSetting.jsx",
+      "summary": "模型部署设置组件，管理模型部署相关选项的获取、展示和刷新。",
+      "tags": [
+        "settings",
+        "model-deployment",
+        "admin-panel",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/ModelSetting.jsx",
+      "type": "file",
+      "name": "ModelSetting.jsx",
+      "filePath": "web/classic/src/components/settings/ModelSetting.jsx",
+      "summary": "模型设置面板组件，管理Claude、Gemini、Global、Grok等多种AI模型的配置入口，以及渠道亲和性设置。",
+      "tags": [
+        "settings",
+        "model-config",
+        "ai-providers",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "type": "file",
+      "name": "OperationSetting.jsx",
+      "filePath": "web/classic/src/components/settings/OperationSetting.jsx",
+      "summary": "运营设置面板组件，集成签到、积分限制、通用设置、导航模块、日志、监控、敏感词和侧边栏模块等运营管理子页面。",
+      "tags": [
+        "settings",
+        "operations",
+        "admin-panel",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/OtherSetting.jsx",
+      "type": "file",
+      "name": "OtherSetting.jsx",
+      "filePath": "web/classic/src/components/settings/OtherSetting.jsx",
+      "summary": "其他设置面板组件，管理站点公告、用户协议、隐私政策、系统名称、Logo、页脚、关于页面、默认前端切换和版本更新检查等全局配置。",
+      "tags": [
+        "settings",
+        "global-config",
+        "branding",
+        "version-check",
+        "react-component"
+      ],
+      "complexity": "complex",
+      "languageNotes": "包含GitHub API版本检查、Markdown渲染(marked)和富文本编辑器集成，功能覆盖广泛。"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "type": "file",
+      "name": "PaymentSetting.jsx",
+      "filePath": "web/classic/src/components/settings/PaymentSetting.jsx",
+      "summary": "支付设置面板组件，管理通用支付配置及多个支付网关（Stripe/Creem/Waffo）的设置入口。",
+      "tags": [
+        "settings",
+        "payment",
+        "billing",
+        "payment-gateway",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/PerformanceSetting.jsx",
+      "type": "file",
+      "name": "PerformanceSetting.jsx",
+      "filePath": "web/classic/src/components/settings/PerformanceSetting.jsx",
+      "summary": "性能设置组件，管理系统性能相关选项的配置和刷新。",
+      "tags": [
+        "settings",
+        "performance",
+        "optimization",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "type": "file",
+      "name": "PersonalSetting.jsx",
+      "filePath": "web/classic/src/components/settings/PersonalSetting.jsx",
+      "summary": "个人设置主面板组件，集成用户信息头、账户管理、签到日历、通知设置和偏好设置等多个子卡片，为个人中心提供统一入口。",
+      "tags": [
+        "settings",
+        "personal",
+        "user-center",
+        "react-component",
+        "dashboard"
+      ],
+      "complexity": "complex",
+      "languageNotes": "作为个人设置页面的顶层容器，组合了6个子组件卡片并管理账户删除、密码修改、邮箱/微信绑定等弹窗的显示状态。"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/RateLimitSetting.jsx",
+      "type": "file",
+      "name": "RateLimitSetting.jsx",
+      "filePath": "web/classic/src/components/settings/RateLimitSetting.jsx",
+      "summary": "速率限制设置组件，管理请求频率限制相关选项的配置。",
+      "tags": [
+        "settings",
+        "rate-limit",
+        "request-throttling",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/RatioSetting.jsx",
+      "type": "file",
+      "name": "RatioSetting.jsx",
+      "filePath": "web/classic/src/components/settings/RatioSetting.jsx",
+      "summary": "比率/定价设置面板组件，集成分组比率、模型定价组合、未设置模型比率编辑、工具定价和上游比率同步等子页面。",
+      "tags": [
+        "settings",
+        "ratio",
+        "pricing",
+        "billing",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/SystemSetting.jsx",
+      "type": "file",
+      "name": "SystemSetting.jsx",
+      "filePath": "web/classic/src/components/settings/SystemSetting.jsx",
+      "summary": "系统设置面板组件，是最大的设置页面，管理全局系统参数、邮箱服务器、验证码、OAuth登录、安全配置等核心系统级选项。",
+      "tags": [
+        "settings",
+        "system-config",
+        "email",
+        "oauth",
+        "security",
+        "react-component"
+      ],
+      "complexity": "complex",
+      "languageNotes": "1674行的大型组件，覆盖邮件SMTP、验证码(Turnstile/ReCaptcha)、OAuth提供商、IP黑白名单等数十项系统级配置。"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/cards/AccountManagement.jsx",
+      "type": "file",
+      "name": "AccountManagement.jsx",
+      "filePath": "web/classic/src/components/settings/personal/cards/AccountManagement.jsx",
+      "summary": "账户管理卡片组件，展示用户账户信息、余额、访问令牌管理，集成二因素认证设置。",
+      "tags": [
+        "settings",
+        "account",
+        "token-management",
+        "2fa",
+        "user-center"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/cards/CheckinCalendar.jsx",
+      "type": "file",
+      "name": "CheckinCalendar.jsx",
+      "filePath": "web/classic/src/components/settings/personal/cards/CheckinCalendar.jsx",
+      "summary": "签到日历组件，以日历热力图形式展示用户每日签到记录和奖励信息。",
+      "tags": [
+        "settings",
+        "checkin",
+        "calendar",
+        "heatmap",
+        "user-center"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/cards/ModelsList.jsx",
+      "type": "file",
+      "name": "ModelsList.jsx",
+      "filePath": "web/classic/src/components/settings/personal/cards/ModelsList.jsx",
+      "summary": "用户模型列表卡片，展示用户可访问的AI模型列表及其配额和价格信息。",
+      "tags": [
+        "settings",
+        "models",
+        "quota",
+        "user-center",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "type": "file",
+      "name": "NotificationSettings.jsx",
+      "filePath": "web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "summary": "通知设置卡片，管理用户的站内通知、邮件通知和Webhook通知配置，支持多种通知渠道和事件类型。",
+      "tags": [
+        "settings",
+        "notifications",
+        "webhook",
+        "email",
+        "user-center"
+      ],
+      "complexity": "complex",
+      "languageNotes": "950行的大型组件，覆盖多种通知方式（站内/邮件/Webhook）的CRUD操作和测试发送功能。"
+    },
+    {
+      "id": "file:web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx",
+      "type": "file",
+      "name": "PreferencesSettings.jsx",
+      "filePath": "web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx",
+      "summary": "用户偏好设置卡片，管理语言切换、主题选择和其他个性化配置。",
+      "tags": [
+        "settings",
+        "preferences",
+        "i18n",
+        "theme",
+        "user-center"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/DashboardSetting.jsx:DashboardSetting",
+      "type": "function",
+      "name": "DashboardSetting",
+      "filePath": "web/classic/src/components/settings/DashboardSetting.jsx",
+      "lineRange": [
+        29,
+        171
+      ],
+      "summary": "Dashboard设置页面主组件，从API获取仪表盘选项、管理数据迁移弹窗和子面板渲染。",
+      "tags": [
+        "settings",
+        "dashboard",
+        "react-component",
+        "api-consumer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/DrawingSetting.jsx:DrawingSetting",
+      "type": "function",
+      "name": "DrawingSetting",
+      "filePath": "web/classic/src/components/settings/DrawingSetting.jsx",
+      "lineRange": [
+        25,
+        82
+      ],
+      "summary": "Drawing设置页面组件，获取和渲染绘图相关配置选项。",
+      "tags": [
+        "settings",
+        "drawing",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/HttpStatusCodeRulesInput.jsx:HttpStatusCodeRulesInput",
+      "type": "function",
+      "name": "HttpStatusCodeRulesInput",
+      "filePath": "web/classic/src/components/settings/HttpStatusCodeRulesInput.jsx",
+      "lineRange": [
+        23,
+        70
+      ],
+      "summary": "HTTP状态码规则输入组件，解析用户输入的状态码模式（支持x通配符），提供实时验证和错误提示。",
+      "tags": [
+        "input-validation",
+        "http-status-code",
+        "react-component",
+        "form-control"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/ModelDeploymentSetting.jsx:ModelDeploymentSetting",
+      "type": "function",
+      "name": "ModelDeploymentSetting",
+      "filePath": "web/classic/src/components/settings/ModelDeploymentSetting.jsx",
+      "lineRange": [
+        26,
+        83
+      ],
+      "summary": "模型部署设置页面组件，管理模型部署选项的加载和展示。",
+      "tags": [
+        "settings",
+        "model-deployment",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/ModelSetting.jsx:ModelSetting",
+      "type": "function",
+      "name": "ModelSetting",
+      "filePath": "web/classic/src/components/settings/ModelSetting.jsx",
+      "lineRange": [
+        31,
+        135
+      ],
+      "summary": "模型设置页面组件，为Claude/Gemini/Global/Grok等模型配置和渠道亲和性提供导航入口。",
+      "tags": [
+        "settings",
+        "model-config",
+        "react-component",
+        "navigation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/OperationSetting.jsx:OperationSetting",
+      "type": "function",
+      "name": "OperationSetting",
+      "filePath": "web/classic/src/components/settings/OperationSetting.jsx",
+      "lineRange": [
+        32,
+        160
+      ],
+      "summary": "运营设置页面组件，集成签到、积分、日志、监控等9个子模块的设置导航。",
+      "tags": [
+        "settings",
+        "operations",
+        "react-component",
+        "navigation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/OtherSetting.jsx:OtherSetting",
+      "type": "function",
+      "name": "OtherSetting",
+      "filePath": "web/classic/src/components/settings/OtherSetting.jsx",
+      "lineRange": [
+        40,
+        568
+      ],
+      "summary": "其他设置主组件，管理公告、协议、Logo、页脚、版本检查、默认前端切换等全局站点配置的提交和更新。",
+      "tags": [
+        "settings",
+        "global-config",
+        "branding",
+        "version-management",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/PaymentSetting.jsx:PaymentSetting",
+      "type": "function",
+      "name": "PaymentSetting",
+      "filePath": "web/classic/src/components/settings/PaymentSetting.jsx",
+      "lineRange": [
+        33,
+        329
+      ],
+      "summary": "支付设置页面组件，管理通用支付参数和Stripe/Creem/Waffo等支付网关的配置入口。",
+      "tags": [
+        "settings",
+        "payment",
+        "billing",
+        "react-component",
+        "navigation"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/PerformanceSetting.jsx:PerformanceSetting",
+      "type": "function",
+      "name": "PerformanceSetting",
+      "filePath": "web/classic/src/components/settings/PerformanceSetting.jsx",
+      "lineRange": [
+        25,
+        78
+      ],
+      "summary": "性能设置页面组件，加载和渲染系统性能相关配置。",
+      "tags": [
+        "settings",
+        "performance",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/PersonalSetting.jsx:PersonalSetting",
+      "type": "function",
+      "name": "PersonalSetting",
+      "filePath": "web/classic/src/components/settings/PersonalSetting.jsx",
+      "lineRange": [
+        51,
+        666
+      ],
+      "summary": "个人设置主组件，作为顶层容器组合UserInfoHeader、AccountManagement、CheckinCalendar、NotificationSettings和PreferencesSettings子卡片，管理弹窗状态。",
+      "tags": [
+        "settings",
+        "personal",
+        "user-center",
+        "react-component",
+        "container"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/RateLimitSetting.jsx:RateLimitSetting",
+      "type": "function",
+      "name": "RateLimitSetting",
+      "filePath": "web/classic/src/components/settings/RateLimitSetting.jsx",
+      "lineRange": [
+        27,
+        87
+      ],
+      "summary": "速率限制设置页面组件，管理请求频率限制选项。",
+      "tags": [
+        "settings",
+        "rate-limit",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/RatioSetting.jsx:RatioSetting",
+      "type": "function",
+      "name": "RatioSetting",
+      "filePath": "web/classic/src/components/settings/RatioSetting.jsx",
+      "lineRange": [
+        32,
+        119
+      ],
+      "summary": "比率/定价设置页面组件，集成分组比率、模型定价、工具定价和上游同步等子页面的导航入口。",
+      "tags": [
+        "settings",
+        "ratio",
+        "pricing",
+        "react-component",
+        "navigation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/SystemSetting.jsx:SystemSetting",
+      "type": "function",
+      "name": "SystemSetting",
+      "filePath": "web/classic/src/components/settings/SystemSetting.jsx",
+      "lineRange": [
+        47,
+        1672
+      ],
+      "summary": "系统设置主组件，管理全局系统参数——邮件服务器(SMTP)、验证码(Turnstile/ReCaptcha)、OAuth登录、IP黑白名单等数十项系统级配置。",
+      "tags": [
+        "settings",
+        "system-config",
+        "email",
+        "oauth",
+        "security",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/cards/AccountManagement.jsx:AccountManagement",
+      "type": "function",
+      "name": "AccountManagement",
+      "filePath": "web/classic/src/components/settings/personal/cards/AccountManagement.jsx",
+      "lineRange": [
+        57,
+        772
+      ],
+      "summary": "账户管理组件，展示用户余额、访问令牌管理，集成二因素认证(2FA)设置。",
+      "tags": [
+        "settings",
+        "account",
+        "token-management",
+        "2fa",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/cards/CheckinCalendar.jsx:CheckinCalendar",
+      "type": "function",
+      "name": "CheckinCalendar",
+      "filePath": "web/classic/src/components/settings/personal/cards/CheckinCalendar.jsx",
+      "lineRange": [
+        42,
+        382
+      ],
+      "summary": "签到日历组件，渲染日历热力图展示用户签到历史，支持按月查看签到记录和奖励。",
+      "tags": [
+        "settings",
+        "checkin",
+        "calendar",
+        "heatmap",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/cards/ModelsList.jsx:ModelsList",
+      "type": "function",
+      "name": "ModelsList",
+      "filePath": "web/classic/src/components/settings/personal/cards/ModelsList.jsx",
+      "lineRange": [
+        40,
+        278
+      ],
+      "summary": "模型列表组件，展示用户可访问的AI模型、配额余额和定价信息。",
+      "tags": [
+        "settings",
+        "models",
+        "quota",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx:NotificationSettings",
+      "type": "function",
+      "name": "NotificationSettings",
+      "filePath": "web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "lineRange": [
+        52,
+        948
+      ],
+      "summary": "通知设置组件，管理站内通知、邮件通知和Webhook通知的增删改查以及测试发送。",
+      "tags": [
+        "settings",
+        "notifications",
+        "webhook",
+        "email",
+        "react-component"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx:PreferencesSettings",
+      "type": "function",
+      "name": "PreferencesSettings",
+      "filePath": "web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx",
+      "lineRange": [
+        39,
+        180
+      ],
+      "summary": "偏好设置组件，管理用户语言切换、主题选择等个性化配置。",
+      "tags": [
+        "settings",
+        "preferences",
+        "i18n",
+        "theme",
+        "react-component"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/settings/DashboardSetting.jsx",
+      "target": "function:web/classic/src/components/settings/DashboardSetting.jsx:DashboardSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/DrawingSetting.jsx",
+      "target": "function:web/classic/src/components/settings/DrawingSetting.jsx:DrawingSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/HttpStatusCodeRulesInput.jsx",
+      "target": "function:web/classic/src/components/settings/HttpStatusCodeRulesInput.jsx:HttpStatusCodeRulesInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelDeploymentSetting.jsx",
+      "target": "function:web/classic/src/components/settings/ModelDeploymentSetting.jsx:ModelDeploymentSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelSetting.jsx",
+      "target": "function:web/classic/src/components/settings/ModelSetting.jsx:ModelSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "function:web/classic/src/components/settings/OperationSetting.jsx:OperationSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OtherSetting.jsx",
+      "target": "function:web/classic/src/components/settings/OtherSetting.jsx:OtherSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "target": "function:web/classic/src/components/settings/PaymentSetting.jsx:PaymentSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PerformanceSetting.jsx",
+      "target": "function:web/classic/src/components/settings/PerformanceSetting.jsx:PerformanceSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "function:web/classic/src/components/settings/PersonalSetting.jsx:PersonalSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RateLimitSetting.jsx",
+      "target": "function:web/classic/src/components/settings/RateLimitSetting.jsx:RateLimitSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RatioSetting.jsx",
+      "target": "function:web/classic/src/components/settings/RatioSetting.jsx:RatioSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/SystemSetting.jsx",
+      "target": "function:web/classic/src/components/settings/SystemSetting.jsx:SystemSetting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/AccountManagement.jsx",
+      "target": "function:web/classic/src/components/settings/personal/cards/AccountManagement.jsx:AccountManagement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/CheckinCalendar.jsx",
+      "target": "function:web/classic/src/components/settings/personal/cards/CheckinCalendar.jsx:CheckinCalendar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/ModelsList.jsx",
+      "target": "function:web/classic/src/components/settings/personal/cards/ModelsList.jsx:ModelsList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "target": "function:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx:NotificationSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx",
+      "target": "function:web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx:PreferencesSettings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/settings/DashboardSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/DashboardSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Dashboard/SettingsAnnouncements.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/DashboardSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Dashboard/SettingsAPIInfo.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/DashboardSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Dashboard/SettingsDataDashboard.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/DashboardSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Dashboard/SettingsFAQ.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/DashboardSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Dashboard/SettingsUptimeKuma.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/DrawingSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/DrawingSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Drawing/SettingsDrawing.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelDeploymentSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelDeploymentSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Model/SettingModelDeployment.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Model/SettingClaudeModel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Model/SettingGeminiModel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Model/SettingGlobalModel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Model/SettingGrokModel.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/ModelSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Operation/SettingsChannelAffinity.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Operation/SettingsCheckin.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Operation/SettingsCreditLimit.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Operation/SettingsGeneral.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Operation/SettingsHeaderNavModules.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Operation/SettingsLog.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Operation/SettingsMonitoring.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Operation/SettingsSensitiveWords.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Operation/SettingsSidebarModulesAdmin.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OtherSetting.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/OtherSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "target": "file:web/classic/src/components/common/modals/RiskAcknowledgementModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Payment/SettingsGeneralPayment.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGateway.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayCreem.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayStripe.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Payment/SettingsPaymentGatewayWaffo.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PerformanceSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PerformanceSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Performance/SettingsPerformance.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/common/modals/SecureVerificationModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/settings/personal/cards/AccountManagement.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/settings/personal/cards/CheckinCalendar.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/settings/personal/components/UserInfoHeader.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/settings/personal/modals/AccountDeleteModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/settings/personal/modals/ChangePasswordModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/settings/personal/modals/EmailBindModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/components/settings/personal/modals/WeChatBindModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/PersonalSetting.jsx",
+      "target": "file:web/classic/src/hooks/common/useSecureVerification.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RateLimitSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RateLimitSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/RateLimit/SettingsRequestRateLimit.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RatioSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RatioSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/GroupRatioSettings.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RatioSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/ModelPricingCombined.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RatioSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/ModelRationNotSetEditor.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RatioSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/ToolPriceSettings.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/RatioSetting.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/UpstreamRatioSync.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/SystemSetting.jsx",
+      "target": "file:web/classic/src/components/settings/CustomOAuthSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/SystemSetting.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/AccountManagement.jsx",
+      "target": "file:web/classic/src/components/settings/personal/components/TwoFASetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/AccountManagement.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/CheckinCalendar.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/ModelsList.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "target": "file:web/classic/src/components/playground/CodeViewer.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "target": "file:web/classic/src/context/Status/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "target": "file:web/classic/src/hooks/common/useSidebar.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/NotificationSettings.jsx",
+      "target": "file:web/classic/src/hooks/common/useUserPermissions.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx",
+      "target": "file:web/classic/src/context/User/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/personal/cards/PreferencesSettings.jsx",
+      "target": "file:web/classic/src/i18n/language.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/settings/HttpStatusCodeRulesInput.jsx",
+      "target": "function:web/classic/src/components/settings/HttpStatusCodeRulesInput.jsx:HttpStatusCodeRulesInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

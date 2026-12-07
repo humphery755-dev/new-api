@@ -1,0 +1,923 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/components/table/users/UsersDescription.jsx",
+      "type": "file",
+      "name": "UsersDescription.jsx",
+      "filePath": "web/classic/src/components/table/users/UsersDescription.jsx",
+      "summary": "用户页面描述/统计组件，展示用户总数和紧凑模式切换。",
+      "tags": ["component", "statistics", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/UsersFilters.jsx",
+      "type": "file",
+      "name": "UsersFilters.jsx",
+      "filePath": "web/classic/src/components/table/users/UsersFilters.jsx",
+      "summary": "用户筛选组件，提供用户名和邮箱的搜索/筛选功能，支持表单重置。",
+      "tags": ["filter", "form", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "type": "file",
+      "name": "UsersTable.jsx",
+      "filePath": "web/classic/src/components/table/users/UsersTable.jsx",
+      "summary": "用户表格组件，集成用户列的排序/筛选/操作功能，管理多个操作弹窗（删除、升级/降级、启用/禁用、重置密钥等）的状态和回调。",
+      "tags": ["component", "table", "user-management", "modal-coordinator", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/components/table/users/index.jsx",
+      "summary": "用户管理页面入口组件，组合 UsersActions、UsersFilters、UsersTable 以及添加/编辑用户弹窗，通过 useUsersData hook 驱动数据流。",
+      "tags": ["entry-point", "page-component", "user-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/AddUserModal.jsx",
+      "type": "file",
+      "name": "AddUserModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/AddUserModal.jsx",
+      "summary": "添加用户弹窗，提供完整的用户创建表单，支持用户名、密码、邮箱、分组和配额等配置。",
+      "tags": ["modal", "form", "user-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/DeleteUserModal.jsx",
+      "type": "file",
+      "name": "DeleteUserModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/DeleteUserModal.jsx",
+      "summary": "删除用户确认弹窗，调用管理 API 执行删除并刷新数据。",
+      "tags": ["modal", "delete-confirmation", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/DemoteUserModal.jsx",
+      "type": "file",
+      "name": "DemoteUserModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/DemoteUserModal.jsx",
+      "summary": "降级用户确认弹窗，确认后调用管理 API 降低用户角色权限。",
+      "tags": ["modal", "role-management", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "type": "file",
+      "name": "EditUserModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "summary": "编辑用户弹窗，功能最复杂的用户管理组件，支持用户信息编辑、分组选择、配额调整（增加/减少/设置）、绑定管理、无限额度等，集成内嵌配额调整弹窗。",
+      "tags": ["modal", "form", "user-management", "complex-component", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/EnableDisableUserModal.jsx",
+      "type": "file",
+      "name": "EnableDisableUserModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/EnableDisableUserModal.jsx",
+      "summary": "启用/禁用用户确认弹窗，根据操作类型显示相应提示信息。",
+      "tags": ["modal", "user-management", "status-toggle", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/PromoteUserModal.jsx",
+      "type": "file",
+      "name": "PromoteUserModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/PromoteUserModal.jsx",
+      "summary": "提升用户角色确认弹窗，确认后调用管理 API 提升用户为管理员。",
+      "tags": ["modal", "role-management", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/ResetPasskeyModal.jsx",
+      "type": "file",
+      "name": "ResetPasskeyModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/ResetPasskeyModal.jsx",
+      "summary": "重置 Passkey 确认弹窗，确认后调用 API 清除用户的 WebAuthn 通行密钥。",
+      "tags": ["modal", "webauthn", "security", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/ResetTwoFAModal.jsx",
+      "type": "file",
+      "name": "ResetTwoFAModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/ResetTwoFAModal.jsx",
+      "summary": "重置两步验证确认弹窗，确认后调用 API 清除用户的 2FA 配置。",
+      "tags": ["modal", "2fa", "security", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/UserBindingManagementModal.jsx",
+      "type": "file",
+      "name": "UserBindingManagementModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/UserBindingManagementModal.jsx",
+      "summary": "用户绑定管理弹窗，管理用户的 OAuth 账号绑定（GitHub、Discord 等内置提供商）和自定义 OAuth 提供商绑定，支持解绑操作和仅显示已绑定筛选。",
+      "tags": ["modal", "oauth", "binding-management", "user-management", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "type": "file",
+      "name": "UserSubscriptionsModal.jsx",
+      "filePath": "web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "summary": "用户订阅管理弹窗，展示用户的订阅列表，支持创建新订阅、作废和删除操作，显示订阅状态、计划和到期时间。",
+      "tags": ["modal", "subscription", "user-management", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/topup/InvitationCard.jsx",
+      "type": "file",
+      "name": "InvitationCard.jsx",
+      "filePath": "web/classic/src/components/topup/InvitationCard.jsx",
+      "summary": "邀请奖励卡片组件，展示用户的邀请码、邀请链接、已邀请人数和获得的返利余额，支持复制邀请链接和查看邀请用户列表。",
+      "tags": ["component", "invitation", "referral", "topup", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/components/topup/RechargeCard.jsx",
+      "type": "file",
+      "name": "RechargeCard.jsx",
+      "filePath": "web/classic/src/components/topup/RechargeCard.jsx",
+      "summary": "充值卡片组件，功能最丰富的充值界面，支持在线支付（多支付方式标签页）、额度预设选择、自定义金额输入、优惠码兑换、余额显示和支付集成。",
+      "tags": ["component", "payment", "recharge", "topup", "complex-component", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "type": "file",
+      "name": "SubscriptionPlansCard.jsx",
+      "filePath": "web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "summary": "订阅计划卡片组件，展示可用订阅方案列表和用户当前订阅状态，支持 Stripe/Creem/Epay 多种支付方式购买订阅，显示剩余天数、使用百分比和购买限额。",
+      "tags": ["component", "subscription", "payment", "topup", "complex-component", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderRole",
+      "type": "function",
+      "name": "renderRole",
+      "filePath": "web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "lineRange": [44, 71],
+      "summary": "渲染用户角色列，根据角色值返回对应的本地化标签和颜色（管理员/普通用户/超级管理员）。",
+      "tags": ["renderer", "role", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderUsername",
+      "type": "function",
+      "name": "renderUsername",
+      "filePath": "web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "lineRange": [76, 100],
+      "summary": "渲染用户名列，显示用户名和备注信息，支持备注过长时截断。",
+      "tags": ["renderer", "username", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderStatistics",
+      "type": "function",
+      "name": "renderStatistics",
+      "filePath": "web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "lineRange": [105, 141],
+      "summary": "渲染用户统计信息列，显示请求数、Token 使用量、最后访问 IP 和时间，支持启用/禁用状态切换。",
+      "tags": ["renderer", "statistics", "user-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderQuotaUsage",
+      "type": "function",
+      "name": "renderQuotaUsage",
+      "filePath": "web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "lineRange": [144, 178],
+      "summary": "渲染用户配额使用情况列，显示已用额度/总额度及使用百分比，支持无限额度和常规额度两种模式。",
+      "tags": ["renderer", "quota", "user-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderInviteInfo",
+      "type": "function",
+      "name": "renderInviteInfo",
+      "filePath": "web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "lineRange": [183, 201],
+      "summary": "渲染用户邀请信息列，显示邀请人数和返利余额。",
+      "tags": ["renderer", "invitation", "referral", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:renderOperations",
+      "type": "function",
+      "name": "renderOperations",
+      "filePath": "web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "lineRange": [206, 303],
+      "summary": "渲染用户操作列，根据用户角色和状态提供编辑、删除、启用/禁用、升级/降级、重置密钥、查看订阅等操作按钮。",
+      "tags": ["renderer", "operations", "user-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:getUsersColumns",
+      "type": "function",
+      "name": "getUsersColumns",
+      "filePath": "web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "lineRange": [308, 390],
+      "summary": "用户表格列定义生成函数，返回完整的列配置数组，涵盖 ID、用户名、邮箱、统计、配额、分组、角色、邀请和操作列。",
+      "tags": ["column-definition", "user-management", "table", "key-export", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersDescription.jsx:UsersDescription",
+      "type": "function",
+      "name": "UsersDescription",
+      "filePath": "web/classic/src/components/table/users/UsersDescription.jsx",
+      "lineRange": [27, 41],
+      "summary": "用户页面描述组件，显示用户统计信息和紧凑模式切换。",
+      "tags": ["component", "statistics", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersFilters.jsx:UsersFilters",
+      "type": "function",
+      "name": "UsersFilters",
+      "filePath": "web/classic/src/components/table/users/UsersFilters.jsx",
+      "lineRange": [24, 113],
+      "summary": "用户筛选器主组件，提供用户名和邮箱搜索框，支持实时搜索和表单重置。",
+      "tags": ["filter", "form", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/UsersTable.jsx:UsersTable",
+      "type": "function",
+      "name": "UsersTable",
+      "filePath": "web/classic/src/components/table/users/UsersTable.jsx",
+      "lineRange": [36, 265],
+      "summary": "用户表格主组件，管理多个操作弹窗状态（删除/升级降级/启用禁用/重置密钥/订阅），集成列定义和响应式操作。",
+      "tags": ["component", "table", "modal-coordinator", "user-management", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/index.jsx:UsersPage",
+      "type": "function",
+      "name": "UsersPage",
+      "filePath": "web/classic/src/components/table/users/index.jsx",
+      "lineRange": [32, 122],
+      "summary": "用户页面主组件，组合搜索过滤、表格和操作弹窗，通过 useUsersData hook 驱动数据流和分页。",
+      "tags": ["page-component", "user-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/AddUserModal.jsx:AddUserModal",
+      "type": "function",
+      "name": "AddUserModal",
+      "filePath": "web/classic/src/components/table/users/modals/AddUserModal.jsx",
+      "lineRange": [41, 184],
+      "summary": "添加用户弹窗主组件，提供完整的用户创建表单（用户名、密码、显示名、邮箱、分组、配额），集成 API 调用和表单验证。",
+      "tags": ["modal", "form", "user-management", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/DeleteUserModal.jsx:DeleteUserModal",
+      "type": "function",
+      "name": "DeleteUserModal",
+      "filePath": "web/classic/src/components/table/users/modals/DeleteUserModal.jsx",
+      "lineRange": [23, 56],
+      "summary": "删除用户确认弹窗，确认后调用管理 API 删除用户并刷新列表。",
+      "tags": ["modal", "delete-confirmation", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/DemoteUserModal.jsx:DemoteUserModal",
+      "type": "function",
+      "name": "DemoteUserModal",
+      "filePath": "web/classic/src/components/table/users/modals/DemoteUserModal.jsx",
+      "lineRange": [23, 35],
+      "summary": "降级用户确认弹窗，确认后将用户角色降级为普通用户。",
+      "tags": ["modal", "role-management", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/EditUserModal.jsx:EditUserModal",
+      "type": "function",
+      "name": "EditUserModal",
+      "filePath": "web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "lineRange": [63, 569],
+      "summary": "编辑用户弹窗主组件，支持用户信息编辑、分组选择、配额调整（增加/减少/设置具体值）、绑定管理入口、无限额度切换，集成内嵌配额调整弹窗和实时预览。",
+      "tags": ["modal", "form", "user-management", "complex-component", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/EnableDisableUserModal.jsx:EnableDisableUserModal",
+      "type": "function",
+      "name": "EnableDisableUserModal",
+      "filePath": "web/classic/src/components/table/users/modals/EnableDisableUserModal.jsx",
+      "lineRange": [23, 44],
+      "summary": "启用/禁用用户确认弹窗，根据当前状态显示对应的启用或禁用操作提示。",
+      "tags": ["modal", "status-toggle", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/PromoteUserModal.jsx:PromoteUserModal",
+      "type": "function",
+      "name": "PromoteUserModal",
+      "filePath": "web/classic/src/components/table/users/modals/PromoteUserModal.jsx",
+      "lineRange": [23, 35],
+      "summary": "提升用户角色确认弹窗，确认后将用户角色提升为管理员。",
+      "tags": ["modal", "role-management", "user-management", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/ResetPasskeyModal.jsx:ResetPasskeyModal",
+      "type": "function",
+      "name": "ResetPasskeyModal",
+      "filePath": "web/classic/src/components/table/users/modals/ResetPasskeyModal.jsx",
+      "lineRange": [23, 38],
+      "summary": "重置 Passkey 确认弹窗，确认后清除用户的 WebAuthn 通行密钥。",
+      "tags": ["modal", "webauthn", "security", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/ResetTwoFAModal.jsx:ResetTwoFAModal",
+      "type": "function",
+      "name": "ResetTwoFAModal",
+      "filePath": "web/classic/src/components/table/users/modals/ResetTwoFAModal.jsx",
+      "lineRange": [23, 40],
+      "summary": "重置两步验证确认弹窗，确认后清除用户的 2FA 配置并提示用户重新设置。",
+      "tags": ["modal", "2fa", "security", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/UserBindingManagementModal.jsx:UserBindingManagementModal",
+      "type": "function",
+      "name": "UserBindingManagementModal",
+      "filePath": "web/classic/src/components/table/users/modals/UserBindingManagementModal.jsx",
+      "lineRange": [47, 431],
+      "summary": "用户绑定管理弹窗主组件，加载用户的内置 OAuth 绑定和自定义 OAuth 绑定数据，支持解绑操作（含确认对话）、绑定状态筛选和提供商图标渲染。",
+      "tags": ["modal", "oauth", "binding-management", "user-management", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx:renderStatusTag",
+      "type": "function",
+      "name": "renderStatusTag",
+      "filePath": "web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "lineRange": [48, 74],
+      "summary": "渲染订阅状态标签，根据订阅的生效/过期时间判断并返回对应的 Tag（生效中/已过期/未生效）。",
+      "tags": ["renderer", "tag", "subscription", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx:UserSubscriptionsModal",
+      "type": "function",
+      "name": "UserSubscriptionsModal",
+      "filePath": "web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "lineRange": [76, 431],
+      "summary": "用户订阅管理弹窗主组件，加载订阅计划和用户订阅列表，支持创建新订阅、作废/删除订阅，分页展示订阅记录及状态。",
+      "tags": ["modal", "subscription", "user-management", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/topup/InvitationCard.jsx:InvitationCard",
+      "type": "function",
+      "name": "InvitationCard",
+      "filePath": "web/classic/src/components/topup/InvitationCard.jsx",
+      "lineRange": [34, 239],
+      "summary": "邀请奖励卡片主组件，展示邀请码和链接、已邀请用户列表、返利余额，支持复制链接、额度转移和分页显示邀请记录。",
+      "tags": ["component", "invitation", "referral", "topup", "react"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/components/topup/RechargeCard.jsx:RechargeCard",
+      "type": "function",
+      "name": "RechargeCard",
+      "filePath": "web/classic/src/components/topup/RechargeCard.jsx",
+      "lineRange": [56, 714],
+      "summary": "充值卡片主组件，支持多个支付标签页切换、预设金额/自定义金额选择、优惠码兑换、在线支付集成，包含余额显示、折扣计算和支付方式处理。",
+      "tags": ["component", "payment", "recharge", "complex-component", "react"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/components/topup/SubscriptionPlansCard.jsx:submitEpayForm",
+      "type": "function",
+      "name": "submitEpayForm",
+      "filePath": "web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "lineRange": [52, 70],
+      "summary": "通过动态创建 form 元素提交 Epay 支付表单，支持移动端和桌面端不同的目标 URL 路径。",
+      "tags": ["utility", "payment", "epay", "form-submit", "react"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/components/topup/SubscriptionPlansCard.jsx:SubscriptionPlansCard",
+      "type": "function",
+      "name": "SubscriptionPlansCard",
+      "filePath": "web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "lineRange": [72, 690],
+      "summary": "订阅计划卡片主组件，展示可用订阅方案（含价格、额度、有效期、升级规则）和用户当前订阅状态，集成 Stripe/Creem/Epay 多种支付方式，支持购买限额和刷新。",
+      "tags": ["component", "subscription", "payment", "complex-component", "react"],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/components/table/users/UsersDescription.jsx",
+      "target": "file:web/classic/src/components/common/ui/CompactModeToggle.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/DeleteUserModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/DemoteUserModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/EnableDisableUserModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/PromoteUserModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/ResetPasskeyModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/ResetTwoFAModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "file:web/classic/src/components/table/users/UsersColumnDefs.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersColumnDefs.jsx:getUsersColumns",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersTable.jsx:UsersTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardPro.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/AddUserModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/components/table/users/UsersActions.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/components/table/users/UsersDescription.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/components/table/users/UsersFilters.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/components/table/users/UsersTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/helpers/utils.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "file:web/classic/src/hooks/users/useUsersData.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "function:web/classic/src/components/table/users/index.jsx:UsersPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "function:web/classic/src/hooks/users/useUsersData.jsx:useUsersData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/index.jsx",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/AddUserModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/AddUserModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/AddUserModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/AddUserModal.jsx:AddUserModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/AddUserModal.jsx",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "target": "file:web/classic/src/components/table/users/modals/UserBindingManagementModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "target": "file:web/classic/src/helpers/quota.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/EditUserModal.jsx:EditUserModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "target": "function:web/classic/src/helpers/quota.js:getQuotaPerUnit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "target": "function:web/classic/src/helpers/quota.js:quotaToDisplayAmount",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "target": "function:web/classic/src/helpers/quota.js:displayAmountToQuota",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EditUserModal.jsx",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserBindingManagementModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserBindingManagementModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/UserBindingManagementModal.jsx:UserBindingManagementModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx:renderStatusTag",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx:UserSubscriptionsModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "target": "function:web/classic/src/helpers/render.jsx:convertUSDToCurrency",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/UserSubscriptionsModal.jsx",
+      "target": "function:web/classic/src/hooks/common/useIsMobile.js:useIsMobile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/topup/RechargeCard.jsx",
+      "target": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/RechargeCard.jsx",
+      "target": "file:web/classic/src/context/Theme/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/RechargeCard.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/RechargeCard.jsx",
+      "target": "file:web/classic/src/hooks/common/useMinimumLoadingTime.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/RechargeCard.jsx",
+      "target": "function:web/classic/src/components/topup/RechargeCard.jsx:RechargeCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/topup/RechargeCard.jsx",
+      "target": "function:web/classic/src/hooks/common/useMinimumLoadingTime.js:useMinimumLoadingTime",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/topup/RechargeCard.jsx",
+      "target": "function:web/classic/src/context/Theme/index.jsx:useActualTheme",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "target": "file:web/classic/src/components/topup/modals/SubscriptionPurchaseModal.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "target": "file:web/classic/src/helpers/subscriptionFormat.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "target": "function:web/classic/src/components/topup/SubscriptionPlansCard.jsx:submitEpayForm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "target": "function:web/classic/src/components/topup/SubscriptionPlansCard.jsx:SubscriptionPlansCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "target": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionDuration",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/topup/SubscriptionPlansCard.jsx",
+      "target": "function:web/classic/src/helpers/subscriptionFormat.js:formatSubscriptionResetPeriod",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersDescription.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersDescription.jsx:UsersDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/UsersFilters.jsx",
+      "target": "function:web/classic/src/components/table/users/UsersFilters.jsx:UsersFilters",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/DeleteUserModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/DeleteUserModal.jsx:DeleteUserModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/DemoteUserModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/DemoteUserModal.jsx:DemoteUserModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/EnableDisableUserModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/EnableDisableUserModal.jsx:EnableDisableUserModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/PromoteUserModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/PromoteUserModal.jsx:PromoteUserModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/ResetPasskeyModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/ResetPasskeyModal.jsx:ResetPasskeyModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/table/users/modals/ResetTwoFAModal.jsx",
+      "target": "function:web/classic/src/components/table/users/modals/ResetTwoFAModal.jsx:ResetTwoFAModal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/components/topup/InvitationCard.jsx",
+      "target": "function:web/classic/src/components/topup/InvitationCard.jsx:InvitationCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

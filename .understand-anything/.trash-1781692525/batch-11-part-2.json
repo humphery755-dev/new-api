@@ -1,0 +1,1255 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/components/AutoGroupList.jsx",
+      "type": "file",
+      "name": "AutoGroupList.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/AutoGroupList.jsx",
+      "summary": "自动分组列表组件，提供表达式驱动的用户自动分组规则管理，支持规则的增删、序列化与反序列化。",
+      "tags": ["component", "ratio", "auto-group", "rule-engine"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/AutoGroupList.jsx:AutoGroupList",
+      "type": "function",
+      "name": "AutoGroupList",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/AutoGroupList.jsx",
+      "lineRange": [1, 169],
+      "summary": "自动分组列表组件，管理基于表达式的用户自动分组规则的增删改和序列化，由GroupRatioSettings调用。",
+      "tags": ["component", "react", "auto-group", "rule-engine"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx",
+      "type": "file",
+      "name": "GroupGroupRatioRules.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx",
+      "summary": "分组倍率规则组件，管理用户分组间的模型倍率乘数规则，支持嵌套规则结构的可视化编辑和序列化。",
+      "tags": ["component", "ratio", "group-ratio", "rule-editor"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx:serializeGroupGroupRatio",
+      "type": "function",
+      "name": "serializeGroupGroupRatio",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx",
+      "lineRange": [1, 287],
+      "summary": "将嵌套的分组倍率规则结构序列化为后端存储格式的导出工具函数。",
+      "tags": ["utility", "serialization", "ratio", "rule-engine"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx:GroupGroupRatioRules",
+      "type": "function",
+      "name": "GroupGroupRatioRules",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx",
+      "lineRange": [1, 287],
+      "summary": "分组倍率规则编辑组件，管理多层级分组倍率乘数规则的可视化增删改，由GroupRatioSettings调用。",
+      "tags": ["component", "react", "ratio", "rule-editor", "group"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx",
+      "type": "file",
+      "name": "GroupSpecialUsableRules.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx",
+      "summary": "分组特殊可用规则组件，管理用户组的模型可用性白名单/黑名单规则，支持按模型前缀的精细化访问控制配置。",
+      "tags": ["component", "ratio", "usable-rules", "access-control"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx:serializeGroupSpecialUsable",
+      "type": "function",
+      "name": "serializeGroupSpecialUsable",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx",
+      "lineRange": [1, 351],
+      "summary": "将分组特殊可用规则序列化为后端存储格式的导出工具函数，处理模型前缀和嵌套规则转换。",
+      "tags": ["utility", "serialization", "ratio", "access-control"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx:GroupSpecialUsableRules",
+      "type": "function",
+      "name": "GroupSpecialUsableRules",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx",
+      "lineRange": [1, 351],
+      "summary": "分组特殊可用规则编辑组件，按模型前缀和分组管理可用性白名单/黑名单的增删改，由GroupRatioSettings调用。",
+      "tags": ["component", "react", "ratio", "access-control", "group"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "type": "file",
+      "name": "GroupTable.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "summary": "分组倍率表格组件，以CardTable形式展示各用户分组及其倍率属性，支持表格数据的编辑和序列化。",
+      "tags": ["component", "ratio", "group-table", "data-grid"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx:serializeGroupTable",
+      "type": "function",
+      "name": "serializeGroupTable",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "lineRange": [1, 251],
+      "summary": "将分组表格数据序列化为后端存储格式的导出工具函数，处理行数据的转换和清理。",
+      "tags": ["utility", "serialization", "ratio", "group-table"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx:GroupTable",
+      "type": "function",
+      "name": "GroupTable",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "lineRange": [1, 251],
+      "summary": "分组倍率表格组件，以可编辑表格展示用户分组及其倍率属性，由GroupRatioSettings调用。",
+      "tags": ["component", "react", "ratio", "group", "data-grid"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "type": "file",
+      "name": "ModelPricingEditor.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "summary": "模型定价编辑器组件，统一管理单个模型的完整定价配置，包括基础价格、TieredPricingEditor分级定价和预览。",
+      "tags": ["component", "ratio", "pricing", "editor", "model"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx:ModelPricingEditor",
+      "type": "function",
+      "name": "ModelPricingEditor",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "lineRange": [1, 781],
+      "summary": "模型定价编辑器主组件，管理单个模型的基础价格和分级定价，集成TieredPricingEditor与useModelPricingEditorState hook。",
+      "tags": ["component", "react", "pricing", "editor", "model"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "type": "file",
+      "name": "TieredPricingEditor.jsx",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "summary": "分级定价编辑器组件（1697行），核心定价引擎——提供可视化阶梯定价配置、表达式生成/解析、请求规则条件编辑、LLM辅助定价和缓存Token估算等完整功能。",
+      "tags": ["component", "ratio", "pricing", "tiered", "expression-engine"],
+      "complexity": "complex",
+      "languageNotes": "大规模React组件，内置表达式引擎（AST解析、表达式生成）、可视化编辑器、原始表达式编辑器、预设模板和LLM辅助功能。"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx:TieredPricingEditor",
+      "type": "function",
+      "name": "TieredPricingEditor",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "lineRange": [1, 1697],
+      "summary": "分级定价编辑器主组件，协调可视化定价配置、表达式生成/解析、请求规则和缓存估算的完整定价工作流。",
+      "tags": ["component", "react", "pricing", "tiered", "expression-engine"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "type": "file",
+      "name": "requestRuleExpr.js",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "summary": "请求规则表达式工具模块（纯函数集合），定义请求匹配常量（源类型、操作符、时区），提供条件/规则的创建、规范化、表达式生成/解析和计费表达式组合/拆分功能。",
+      "tags": ["utility", "ratio", "request-rule", "expression", "serialization"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyCondition",
+      "type": "function",
+      "name": "createEmptyCondition",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "创建空的请求条件对象的工厂函数，初始化源类型、操作符和值字段。",
+      "tags": ["factory", "utility", "request-rule", "condition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyTimeCondition",
+      "type": "function",
+      "name": "createEmptyTimeCondition",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "创建空的时间条件对象的工厂函数，用于时间维度的请求规则匹配。",
+      "tags": ["factory", "utility", "request-rule", "time"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyRuleGroup",
+      "type": "function",
+      "name": "createEmptyRuleGroup",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "创建空的规则组对象的工厂函数，初始化条件列表和权重因子。",
+      "tags": ["factory", "utility", "request-rule", "rule-group"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyRequestRule",
+      "type": "function",
+      "name": "createEmptyRequestRule",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "创建空的请求规则对象的工厂函数，初始化规则名称和规则组列表。",
+      "tags": ["factory", "utility", "request-rule"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:getRequestRuleMatchOptions",
+      "type": "function",
+      "name": "getRequestRuleMatchOptions",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "获取指定源类型对应的匹配操作符选项列表，用于UI动态显示可用操作符。",
+      "tags": ["utility", "request-rule", "match", "ui-helper"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:normalizeCondition",
+      "type": "function",
+      "name": "normalizeCondition",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "规范化请求条件对象，清理无效字段并确保数据格式一致性。",
+      "tags": ["utility", "normalization", "request-rule", "condition"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:normalizeRequestRule",
+      "type": "function",
+      "name": "normalizeRequestRule",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "规范化完整的请求规则对象，递归清理条件和规则组中的冗余数据。",
+      "tags": ["utility", "normalization", "request-rule"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:splitTopLevelMultiply",
+      "type": "function",
+      "name": "splitTopLevelMultiply",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "按顶层乘法运算符拆分表达式，用于将复合计费表达式分解为独立的定价因子。",
+      "tags": ["utility", "expression", "parsing", "split"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:buildRequestRuleExpr",
+      "type": "function",
+      "name": "buildRequestRuleExpr",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "从请求规则对象构建计费表达式字符串，将结构化规则转换为可执行的表达式语法。",
+      "tags": ["utility", "expression", "builder", "serialization"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:tryParseRequestRuleExpr",
+      "type": "function",
+      "name": "tryParseRequestRuleExpr",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "尝试将计费表达式字符串解析为请求规则对象，用于编辑器中反向加载已保存的表达式。",
+      "tags": ["utility", "expression", "parser", "deserialization"],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:unwrapOuterParens",
+      "type": "function",
+      "name": "unwrapOuterParens",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "移除表达式最外层的冗余括号，用于表达式规范化处理。",
+      "tags": ["utility", "expression", "normalization"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:combineBillingExpr",
+      "type": "function",
+      "name": "combineBillingExpr",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "将基础计费表达式和请求规则表达式合并为完整的计费表达式字符串。",
+      "tags": ["utility", "expression", "combine", "billing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:splitBillingExprAndRequestRules",
+      "type": "function",
+      "name": "splitBillingExprAndRequestRules",
+      "filePath": "web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "lineRange": [1, 443],
+      "summary": "将完整计费表达式分解为基础计费部分和请求规则部分，用于编辑器独立编辑。",
+      "tags": ["utility", "expression", "split", "billing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "type": "file",
+      "name": "useModelPricingEditorState.js",
+      "filePath": "web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "summary": "模型定价编辑器状态管理Hook，封装模型定价的完整状态逻辑——包括价格字段管理、验证、序列化、预览行构建和警告检测。",
+      "tags": ["hook", "state-management", "pricing", "ratio", "editor"],
+      "complexity": "complex",
+      "languageNotes": "大型React自定义Hook（1133行），管理模型定价编辑器的全部状态与业务逻辑，包括数值规范化、价格转换、预览构建和序列化。"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:hasValue",
+      "type": "function",
+      "name": "hasValue",
+      "filePath": "web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "lineRange": [1, 1133],
+      "summary": "检查字段值是否存在且有效（非空字符串、null或undefined）的工具函数。",
+      "tags": ["utility", "validation", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:isBasePricingUnset",
+      "type": "function",
+      "name": "isBasePricingUnset",
+      "filePath": "web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "lineRange": [1, 1133],
+      "summary": "判断模型的基础定价是否未设置，用于检测需要引导用户配置的场景。",
+      "tags": ["utility", "validation", "pricing"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:getModelWarnings",
+      "type": "function",
+      "name": "getModelWarnings",
+      "filePath": "web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "lineRange": [1, 1133],
+      "summary": "检测模型定价配置中的潜在问题并生成警告信息列表，如价格为零或配置不完整。",
+      "tags": ["utility", "validation", "warning", "pricing"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:buildSummaryText",
+      "type": "function",
+      "name": "buildSummaryText",
+      "filePath": "web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "lineRange": [1, 1133],
+      "summary": "根据模型定价状态构建用户可读的定价摘要文本，用于模型列表中的快速预览。",
+      "tags": ["utility", "summary", "pricing", "display"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:buildOptionalFieldToggles",
+      "type": "function",
+      "name": "buildOptionalFieldToggles",
+      "filePath": "web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "lineRange": [1, 1133],
+      "summary": "根据当前定价配置构建可选字段的显示/隐藏开关状态，控制编辑器UI的展开/折叠。",
+      "tags": ["utility", "pricing", "ui-helper"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:buildPreviewRows",
+      "type": "function",
+      "name": "buildPreviewRows",
+      "filePath": "web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "lineRange": [1, 1133],
+      "summary": "构建定价预览的表格行数据，展示不同Token数量下的预估费用，用于前端实时预览。",
+      "tags": ["utility", "preview", "pricing", "display"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:useModelPricingEditorState",
+      "type": "function",
+      "name": "useModelPricingEditorState",
+      "filePath": "web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "lineRange": [1, 1133],
+      "summary": "核心状态管理Hook，封装模型定价编辑器的全部状态——字段值、验证、序列化、预览、警告，由ModelPricingEditor调用。",
+      "tags": ["hook", "react", "state-management", "pricing", "editor"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setting/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Setting/index.jsx",
+      "summary": "设置页面的路由入口组件，聚合所有设置子模块（聊天、仪表盘、绘图、模型部署、模型、运营、其他、支付、性能、频率限制、倍率、系统）为标签页布局。",
+      "tags": ["entry-point", "component", "settings", "tabs", "router"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setting/index.jsx:Setting",
+      "type": "function",
+      "name": "Setting",
+      "filePath": "web/classic/src/pages/Setting/index.jsx",
+      "lineRange": [18, 217],
+      "summary": "设置页面路由组件，根据URL参数切换不同的设置标签页，无导出——由React Router直接渲染。",
+      "tags": ["component", "react", "router", "tabs", "entry-point"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/classic/src/pages/Setup/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Setup/index.jsx",
+      "summary": "安装向导页面入口，渲染SetupWizard引导用户完成数据库配置、管理员创建和使用模式选择的初始化流程。",
+      "tags": ["component", "setup", "wizard", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Setup/index.jsx:Setup",
+      "type": "function",
+      "name": "Setup",
+      "filePath": "web/classic/src/pages/Setup/index.jsx",
+      "lineRange": [1, 31],
+      "summary": "安装向导页面组件，渲染SetupWizard完成系统初次安装配置，无导出——由路由直接渲染。",
+      "tags": ["component", "react", "setup", "wizard"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Subscription/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Subscription/index.jsx",
+      "summary": "订阅管理页面入口，渲染订阅列表表格组件，无导出——由路由直接渲染。",
+      "tags": ["component", "subscription", "table", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Subscription/index.jsx:Subscription",
+      "type": "function",
+      "name": "Subscription",
+      "filePath": "web/classic/src/pages/Subscription/index.jsx",
+      "lineRange": [1, 31],
+      "summary": "订阅管理页面组件，渲染订阅列表表格，无导出——由路由直接渲染。",
+      "tags": ["component", "react", "subscription", "table"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Task/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Task/index.jsx",
+      "summary": "任务日志页面入口，渲染任务日志表格组件，无导出——由路由直接渲染。",
+      "tags": ["component", "task", "log", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Task/index.jsx:Task",
+      "type": "function",
+      "name": "Task",
+      "filePath": "web/classic/src/pages/Task/index.jsx",
+      "lineRange": [1, 29],
+      "summary": "任务日志页面组件，渲染任务日志表格，无导出——由路由直接渲染。",
+      "tags": ["component", "react", "task", "log"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/Token/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/Token/index.jsx",
+      "summary": "API令牌管理页面入口，渲染令牌列表表格组件，无导出——由路由直接渲染。",
+      "tags": ["component", "token", "table", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/Token/index.jsx:Token",
+      "type": "function",
+      "name": "Token",
+      "filePath": "web/classic/src/pages/Token/index.jsx",
+      "lineRange": [1, 31],
+      "summary": "API令牌管理页面组件，渲染令牌列表表格，无导出——由路由直接渲染。",
+      "tags": ["component", "react", "token", "table"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/TopUp/index.js",
+      "type": "file",
+      "name": "index.js",
+      "filePath": "web/classic/src/pages/TopUp/index.js",
+      "summary": "充值页面入口，从components/topup重新导出TopUp组件作为默认导出，充当路由加载的桥接模块。",
+      "tags": ["barrel", "entry-point", "topup", "re-export"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/User/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/User/index.jsx",
+      "summary": "用户管理页面入口，渲染用户列表表格组件，无导出——由路由直接渲染。",
+      "tags": ["component", "user", "table", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/User/index.jsx:User",
+      "type": "function",
+      "name": "User",
+      "filePath": "web/classic/src/pages/User/index.jsx",
+      "lineRange": [1, 31],
+      "summary": "用户管理页面组件，渲染用户列表表格，无导出——由路由直接渲染。",
+      "tags": ["component", "react", "user", "table"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/pages/UserAgreement/index.jsx",
+      "type": "file",
+      "name": "index.jsx",
+      "filePath": "web/classic/src/pages/UserAgreement/index.jsx",
+      "summary": "用户协议页面入口，使用DocumentRenderer组件渲染Markdown格式的用户协议文档，无导出——由路由直接渲染。",
+      "tags": ["component", "user-agreement", "document", "entry-point"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/classic/src/pages/UserAgreement/index.jsx:UserAgreement",
+      "type": "function",
+      "name": "UserAgreement",
+      "filePath": "web/classic/src/pages/UserAgreement/index.jsx",
+      "lineRange": [1, 37],
+      "summary": "用户协议页面组件，使用DocumentRenderer渲染协议文档，无导出——由路由直接渲染。",
+      "tags": ["component", "react", "user-agreement", "document"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/classic/src/services/secureVerification.js",
+      "type": "file",
+      "name": "secureVerification.js",
+      "filePath": "web/classic/src/services/secureVerification.js",
+      "summary": "安全验证服务模块，提供SecureVerificationService类（管理2FA和Passkey验证流程）和createApiCalls工厂对象（创建需要安全验证的API调用）。",
+      "tags": ["service", "security", "verification", "2fa", "passkey"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:web/classic/src/services/secureVerification.js:SecureVerificationService",
+      "type": "class",
+      "name": "SecureVerificationService",
+      "filePath": "web/classic/src/services/secureVerification.js",
+      "lineRange": [31, 185],
+      "summary": "安全验证服务类，封装2FA和Passkey验证的检查、触发和验证完整流程，验证状态由后端Session控制。",
+      "tags": ["service", "security", "2fa", "passkey", "verification"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/classic/src/services/secureVerification.js:createApiCalls",
+      "type": "function",
+      "name": "createApiCalls",
+      "filePath": "web/classic/src/services/secureVerification.js",
+      "lineRange": [190, 232],
+      "summary": "安全验证API调用工厂对象，提供viewChannelKey和custom方法，生成需通过安全验证中间件后才能执行的API调用闭包。",
+      "tags": ["service", "api-call", "factory", "security"],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/AutoGroupList.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/AutoGroupList.jsx:AutoGroupList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/AutoGroupList.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/AutoGroupList.jsx:AutoGroupList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx:serializeGroupGroupRatio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx:serializeGroupGroupRatio",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx:GroupGroupRatioRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupGroupRatioRules.jsx:GroupGroupRatioRules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx:serializeGroupSpecialUsable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx:serializeGroupSpecialUsable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx:GroupSpecialUsableRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupSpecialUsableRules.jsx:GroupSpecialUsableRules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx:serializeGroupTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx:serializeGroupTable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx:GroupTable",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx:GroupTable",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/GroupTable.jsx",
+      "target": "file:web/classic/src/components/common/ui/CardTable.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx:ModelPricingEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx:ModelPricingEditor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "target": "file:web/classic/src/hooks/common/useIsMobile.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/ModelPricingEditor.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx:TieredPricingEditor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx:TieredPricingEditor",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "target": "file:web/classic/src/constants/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "target": "file:web/classic/src/helpers/render.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/TieredPricingEditor.jsx",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyCondition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyCondition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyTimeCondition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyTimeCondition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyRuleGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyRuleGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyRequestRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:createEmptyRequestRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:getRequestRuleMatchOptions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:getRequestRuleMatchOptions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:normalizeCondition",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:normalizeCondition",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:normalizeRequestRule",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:normalizeRequestRule",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:splitTopLevelMultiply",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:splitTopLevelMultiply",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:buildRequestRuleExpr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:buildRequestRuleExpr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:tryParseRequestRuleExpr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:tryParseRequestRuleExpr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:unwrapOuterParens",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:unwrapOuterParens",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:combineBillingExpr",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:combineBillingExpr",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:splitBillingExprAndRequestRules",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js:splitBillingExprAndRequestRules",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:hasValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:hasValue",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:isBasePricingUnset",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:isBasePricingUnset",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:getModelWarnings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:getModelWarnings",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:buildSummaryText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:buildSummaryText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:buildOptionalFieldToggles",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:buildOptionalFieldToggles",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:buildPreviewRows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:buildPreviewRows",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:useModelPricingEditorState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "function:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js:useModelPricingEditorState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/Ratio/hooks/useModelPricingEditorState.js",
+      "target": "file:web/classic/src/pages/Setting/Ratio/components/requestRuleExpr.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "function:web/classic/src/pages/Setting/index.jsx:Setting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/ChatsSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/DashboardSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/DrawingSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/ModelDeploymentSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/ModelSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/OperationSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/OtherSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/PaymentSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/PerformanceSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/RateLimitSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/RatioSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/components/settings/SystemSetting.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setting/index.jsx",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Setup/index.jsx",
+      "target": "function:web/classic/src/pages/Setup/index.jsx:Setup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Setup/index.jsx",
+      "target": "file:web/classic/src/components/setup/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Subscription/index.jsx",
+      "target": "function:web/classic/src/pages/Subscription/index.jsx:Subscription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Subscription/index.jsx",
+      "target": "file:web/classic/src/components/table/subscriptions/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Task/index.jsx",
+      "target": "function:web/classic/src/pages/Task/index.jsx:Task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Task/index.jsx",
+      "target": "file:web/classic/src/components/table/task-logs/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/Token/index.jsx",
+      "target": "function:web/classic/src/pages/Token/index.jsx:Token",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/Token/index.jsx",
+      "target": "file:web/classic/src/components/table/tokens/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/TopUp/index.js",
+      "target": "file:web/classic/src/components/topup/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/TopUp/index.js",
+      "target": "file:web/classic/src/components/topup/index.jsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/classic/src/pages/User/index.jsx",
+      "target": "function:web/classic/src/pages/User/index.jsx:User",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/User/index.jsx",
+      "target": "file:web/classic/src/components/table/users/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/pages/UserAgreement/index.jsx",
+      "target": "function:web/classic/src/pages/UserAgreement/index.jsx:UserAgreement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/pages/UserAgreement/index.jsx",
+      "target": "file:web/classic/src/components/common/DocumentRenderer/index.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/services/secureVerification.js",
+      "target": "class:web/classic/src/services/secureVerification.js:SecureVerificationService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/services/secureVerification.js",
+      "target": "class:web/classic/src/services/secureVerification.js:SecureVerificationService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/services/secureVerification.js",
+      "target": "function:web/classic/src/services/secureVerification.js:createApiCalls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/classic/src/services/secureVerification.js",
+      "target": "function:web/classic/src/services/secureVerification.js:createApiCalls",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/classic/src/services/secureVerification.js",
+      "target": "file:web/classic/src/helpers/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/classic/src/services/secureVerification.js",
+      "target": "file:web/classic/src/helpers/passkey.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

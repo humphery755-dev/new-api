@@ -1,0 +1,1679 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/skip-to-main.tsx",
+      "type": "file",
+      "name": "skip-to-main.tsx",
+      "filePath": "web/default/src/components/skip-to-main.tsx",
+      "summary": "无障碍跳转组件，在页面顶部渲染一个隐藏的“跳到主内容”链接，帮助键盘用户快速导航。",
+      "tags": [
+        "component",
+        "accessibility",
+        "navigation",
+        "skip-link"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/skip-to-main.tsx:SkipToMain",
+      "type": "function",
+      "name": "SkipToMain",
+      "filePath": "web/default/src/components/skip-to-main.tsx",
+      "lineRange": [
+        21,
+        31
+      ],
+      "summary": "无障碍跳转链接，渲染一个视觉隐藏但键盘可聚焦的链接，引导用户跳过导航直接到达主内容区域。",
+      "tags": [
+        "component",
+        "accessibility",
+        "skip-link"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/theme-quick-switcher.tsx",
+      "type": "file",
+      "name": "theme-quick-switcher.tsx",
+      "filePath": "web/default/src/components/theme-quick-switcher.tsx",
+      "summary": "主题快速切换组件，在移动端或紧凑布局中提供主题（亮色/暗色/系统）的快速切换按钮组。",
+      "tags": [
+        "component",
+        "theme",
+        "switcher",
+        "mobile"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/theme-quick-switcher.tsx:ThemeQuickSwitcher",
+      "type": "function",
+      "name": "ThemeQuickSwitcher",
+      "filePath": "web/default/src/components/theme-quick-switcher.tsx",
+      "lineRange": [
+        26,
+        129
+      ],
+      "summary": "主题快速切换组件，渲染亮色/暗色/系统三个按钮的 ButtonGroup，点击调用 useTheme().setTheme() 即时切换主题。",
+      "tags": [
+        "component",
+        "theme",
+        "switcher",
+        "button-group"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/accordion.tsx",
+      "type": "file",
+      "name": "accordion.tsx",
+      "filePath": "web/default/src/components/ui/accordion.tsx",
+      "summary": "手风琴折叠面板 UI 组件，基于 Radix UI Accordion 封装，提供可展开/折叠的内容区域。",
+      "tags": [
+        "component",
+        "ui",
+        "accordion",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/accordion.tsx:Accordion",
+      "type": "function",
+      "name": "Accordion",
+      "filePath": "web/default/src/components/ui/accordion.tsx",
+      "lineRange": [
+        24,
+        32
+      ],
+      "summary": "手风琴根组件，封装 Radix UI Accordion.Root，管理展开/折叠状态。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/accordion.tsx:AccordionItem",
+      "type": "function",
+      "name": "AccordionItem",
+      "filePath": "web/default/src/components/ui/accordion.tsx",
+      "lineRange": [
+        34,
+        42
+      ],
+      "summary": "手风琴项组件，封装 Radix UI Accordion.Item，表示单个可折叠面板。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/accordion.tsx:AccordionTrigger",
+      "type": "function",
+      "name": "AccordionTrigger",
+      "filePath": "web/default/src/components/ui/accordion.tsx",
+      "lineRange": [
+        44,
+        75
+      ],
+      "summary": "手风琴触发器组件，渲染可点击的标题区域，控制对应面板的展开/折叠，包含 ChevronDown 动画图标。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/accordion.tsx:AccordionContent",
+      "type": "function",
+      "name": "AccordionContent",
+      "filePath": "web/default/src/components/ui/accordion.tsx",
+      "lineRange": [
+        77,
+        98
+      ],
+      "summary": "手风琴内容组件，渲染可折叠的内容区域，支持展开/折叠动画。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/avatar.tsx",
+      "type": "file",
+      "name": "avatar.tsx",
+      "filePath": "web/default/src/components/ui/avatar.tsx",
+      "summary": "头像 UI 组件，基于 Radix UI Avatar 封装，支持图片头像、文字回退、徽章和头像组等子组件。",
+      "tags": [
+        "component",
+        "ui",
+        "avatar",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/avatar.tsx:Avatar",
+      "type": "function",
+      "name": "Avatar",
+      "filePath": "web/default/src/components/ui/avatar.tsx",
+      "lineRange": [
+        23,
+        41
+      ],
+      "summary": "头像根组件，封装 Radix UI Avatar.Root。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/avatar.tsx:AvatarImage",
+      "type": "function",
+      "name": "AvatarImage",
+      "filePath": "web/default/src/components/ui/avatar.tsx",
+      "lineRange": [
+        43,
+        54
+      ],
+      "summary": "头像图片组件，渲染用户头像图片，加载失败时显示回退内容。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/avatar.tsx:AvatarFallback",
+      "type": "function",
+      "name": "AvatarFallback",
+      "filePath": "web/default/src/components/ui/avatar.tsx",
+      "lineRange": [
+        56,
+        70
+      ],
+      "summary": "头像回退组件，图片加载失败时显示用户首字母或默认图标。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/avatar.tsx:AvatarBadge",
+      "type": "function",
+      "name": "AvatarBadge",
+      "filePath": "web/default/src/components/ui/avatar.tsx",
+      "lineRange": [
+        72,
+        86
+      ],
+      "summary": "头像徽章组件，在头像角落显示状态指示器或通知徽章。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/avatar.tsx:AvatarGroup",
+      "type": "function",
+      "name": "AvatarGroup",
+      "filePath": "web/default/src/components/ui/avatar.tsx",
+      "lineRange": [
+        88,
+        99
+      ],
+      "summary": "头像组容器，将多个头像重叠排列展示。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/avatar.tsx:AvatarGroupCount",
+      "type": "function",
+      "name": "AvatarGroupCount",
+      "filePath": "web/default/src/components/ui/avatar.tsx",
+      "lineRange": [
+        101,
+        115
+      ],
+      "summary": "头像组计数，显示超出可见范围的头像数量。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/button.tsx",
+      "type": "file",
+      "name": "button.tsx",
+      "filePath": "web/default/src/components/ui/button.tsx",
+      "summary": "按钮 UI 组件，使用 class-variance-authority 定义多种变体（default/destructive/outline/ghost/link）和尺寸，支持 asChild 模式。",
+      "tags": [
+        "component",
+        "ui",
+        "button",
+        "cva",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/button.tsx:Button",
+      "type": "function",
+      "name": "Button",
+      "filePath": "web/default/src/components/ui/button.tsx",
+      "lineRange": [
+        68,
+        85
+      ],
+      "summary": "按钮组件，使用 cva 定义多种变体和尺寸，支持 asChild 模式将子元素作为触发节点。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/chart.tsx",
+      "type": "file",
+      "name": "chart.tsx",
+      "filePath": "web/default/src/components/ui/chart.tsx",
+      "summary": "图表 UI 组件，基于 Recharts 封装，提供 ChartContainer、ChartTooltip、ChartLegend 和 ChartStyle 子组件，支持主题化配置。",
+      "tags": [
+        "component",
+        "ui",
+        "chart",
+        "recharts",
+        "data-visualization"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/chart.tsx:useChart",
+      "type": "function",
+      "name": "useChart",
+      "filePath": "web/default/src/components/ui/chart.tsx",
+      "lineRange": [
+        47,
+        55
+      ],
+      "summary": "图表自定义 Hook，提供主题化配置对象。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/chart.tsx:ChartContainer",
+      "type": "function",
+      "name": "ChartContainer",
+      "filePath": "web/default/src/components/ui/chart.tsx",
+      "lineRange": [
+        57,
+        97
+      ],
+      "summary": "图表容器，基于 Recharts ResponsiveContainer 封装，注入主题化配置。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/chart.tsx:ChartStyle",
+      "type": "function",
+      "name": "ChartStyle",
+      "filePath": "web/default/src/components/ui/chart.tsx",
+      "lineRange": [
+        99,
+        130
+      ],
+      "summary": "图表样式组件，动态生成 CSS 变量以支持主题化图表颜色。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/chart.tsx:ChartTooltipContent",
+      "type": "function",
+      "name": "ChartTooltipContent",
+      "filePath": "web/default/src/components/ui/chart.tsx",
+      "lineRange": [
+        134,
+        286
+      ],
+      "summary": "图表提示框内容，自定义 Recharts Tooltip 的内容渲染，支持标签、值和指示器的主题化展示。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/chart.tsx:ChartLegendContent",
+      "type": "function",
+      "name": "ChartLegendContent",
+      "filePath": "web/default/src/components/ui/chart.tsx",
+      "lineRange": [
+        290,
+        343
+      ],
+      "summary": "图例内容组件，自定义 Recharts Legend 的内容渲染，支持图标和颜色的主题化映射。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/chart.tsx:getPayloadConfigFromPayload",
+      "type": "function",
+      "name": "getPayloadConfigFromPayload",
+      "filePath": "web/default/src/components/ui/chart.tsx",
+      "lineRange": [
+        345,
+        379
+      ],
+      "summary": "工具函数，从 Recharts payload 中提取配置对象，用于提示框和图例的数据映射。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ui/combobox.tsx",
+      "type": "file",
+      "name": "combobox.tsx",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "summary": "组合框 UI 组件，提供完整的组合框模式：输入、列表、选项、分组、多选 Chip 等子组件，支持键盘导航和自定义过滤。",
+      "tags": [
+        "component",
+        "ui",
+        "combobox",
+        "dropdown",
+        "multi-select"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:Combobox",
+      "type": "function",
+      "name": "Combobox",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        56,
+        77
+      ],
+      "summary": "组合框根组件，管理选项列表的打开/关闭和选择状态。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxTrigger",
+      "type": "function",
+      "name": "ComboboxTrigger",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        83,
+        102
+      ],
+      "summary": "组合框触发器，点击展开下拉选项列表的按钮。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxClear",
+      "type": "function",
+      "name": "ComboboxClear",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        104,
+        119
+      ],
+      "summary": "组合框清除按钮，一键清除所有选中值的操作按钮。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxInput",
+      "type": "function",
+      "name": "ComboboxInput",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        121,
+        154
+      ],
+      "summary": "组合框输入主组件，支持搜索过滤、键盘导航、多选标签和下拉列表的完整交互。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxContent",
+      "type": "function",
+      "name": "ComboboxContent",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        156,
+        191
+      ],
+      "summary": "组合框下拉内容，弹出式选项列表的容器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxList",
+      "type": "function",
+      "name": "ComboboxList",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        193,
+        204
+      ],
+      "summary": "组合框列表，渲染可滚动的选项列表。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxItem",
+      "type": "function",
+      "name": "ComboboxItem",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        206,
+        234
+      ],
+      "summary": "组合框选项，单个可选择的列表项，支持高亮和选中状态。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxGroup",
+      "type": "function",
+      "name": "ComboboxGroup",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        236,
+        244
+      ],
+      "summary": "组合框选项组，将相关选项分组并显示组标签。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxLabel",
+      "type": "function",
+      "name": "ComboboxLabel",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        246,
+        257
+      ],
+      "summary": "组合框标签，选项组的标题文本。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxCollection",
+      "type": "function",
+      "name": "ComboboxCollection",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        259,
+        263
+      ],
+      "summary": "组合框集合容器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxEmpty",
+      "type": "function",
+      "name": "ComboboxEmpty",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        265,
+        276
+      ],
+      "summary": "组合框空状态，无匹配选项时显示的提示信息。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxSeparator",
+      "type": "function",
+      "name": "ComboboxSeparator",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        278,
+        289
+      ],
+      "summary": "组合框分隔符，选项组之间的视觉分隔线。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxChips",
+      "type": "function",
+      "name": "ComboboxChips",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        291,
+        306
+      ],
+      "summary": "组合框标签容器，以 Chip 形式展示多选值。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxChip",
+      "type": "function",
+      "name": "ComboboxChip",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        308,
+        341
+      ],
+      "summary": "组合框标签，单个多选值的 Chip 展示，包含删除按钮。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/combobox.tsx:ComboboxChipsInput",
+      "type": "function",
+      "name": "ComboboxChipsInput",
+      "filePath": "web/default/src/components/ui/combobox.tsx",
+      "lineRange": [
+        343,
+        354
+      ],
+      "summary": "组合框标签输入，在已有 Chip 后继续输入文本的输入框。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ui/drawer.tsx",
+      "type": "file",
+      "name": "drawer.tsx",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "summary": "抽屉 UI 组件，基于 Vaul 封装，提供从屏幕边缘滑出的面板，包含标题、描述、页眉、页脚等子组件。",
+      "tags": [
+        "component",
+        "ui",
+        "drawer",
+        "sheet",
+        "vaul"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:Drawer",
+      "type": "function",
+      "name": "Drawer",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        25,
+        29
+      ],
+      "summary": "抽屉根组件。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:DrawerTrigger",
+      "type": "function",
+      "name": "DrawerTrigger",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        31,
+        35
+      ],
+      "summary": "抽屉触发器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:DrawerPortal",
+      "type": "function",
+      "name": "DrawerPortal",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        37,
+        41
+      ],
+      "summary": "抽屉传送门。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:DrawerClose",
+      "type": "function",
+      "name": "DrawerClose",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        43,
+        47
+      ],
+      "summary": "抽屉关闭按钮。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:DrawerOverlay",
+      "type": "function",
+      "name": "DrawerOverlay",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        49,
+        63
+      ],
+      "summary": "抽屉遮罩层，半透明背景覆盖层。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:DrawerContent",
+      "type": "function",
+      "name": "DrawerContent",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        65,
+        86
+      ],
+      "summary": "抽屉内容面板，从屏幕边缘滑入的内容区域，带拖拽手柄。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:DrawerHeader",
+      "type": "function",
+      "name": "DrawerHeader",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        88,
+        99
+      ],
+      "summary": "抽屉页眉，标题和描述的容器。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:DrawerFooter",
+      "type": "function",
+      "name": "DrawerFooter",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        101,
+        109
+      ],
+      "summary": "抽屉页脚，操作按钮区域。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui",
+        "wrapper"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:DrawerTitle",
+      "type": "function",
+      "name": "DrawerTitle",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        111,
+        122
+      ],
+      "summary": "抽屉标题，渲染语义化标题。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ui/drawer.tsx:DrawerDescription",
+      "type": "function",
+      "name": "DrawerDescription",
+      "filePath": "web/default/src/components/ui/drawer.tsx",
+      "lineRange": [
+        124,
+        135
+      ],
+      "summary": "抽屉描述，渲染辅助说明文本。",
+      "tags": [
+        "component",
+        "ui",
+        "radix-ui"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/skip-to-main.tsx",
+      "target": "function:web/default/src/components/skip-to-main.tsx:SkipToMain",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/skip-to-main.tsx",
+      "target": "function:web/default/src/components/skip-to-main.tsx:SkipToMain",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/theme-quick-switcher.tsx",
+      "target": "function:web/default/src/components/theme-quick-switcher.tsx:ThemeQuickSwitcher",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/theme-quick-switcher.tsx",
+      "target": "function:web/default/src/components/theme-quick-switcher.tsx:ThemeQuickSwitcher",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/theme-quick-switcher.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/theme-quick-switcher.tsx",
+      "target": "file:web/default/src/context/theme-provider.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/theme-quick-switcher.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/theme-quick-switcher.tsx:ThemeQuickSwitcher",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/accordion.tsx",
+      "target": "function:web/default/src/components/ui/accordion.tsx:Accordion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/accordion.tsx",
+      "target": "function:web/default/src/components/ui/accordion.tsx:Accordion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/accordion.tsx",
+      "target": "function:web/default/src/components/ui/accordion.tsx:AccordionItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/accordion.tsx",
+      "target": "function:web/default/src/components/ui/accordion.tsx:AccordionItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/accordion.tsx",
+      "target": "function:web/default/src/components/ui/accordion.tsx:AccordionTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/accordion.tsx",
+      "target": "function:web/default/src/components/ui/accordion.tsx:AccordionTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/accordion.tsx",
+      "target": "function:web/default/src/components/ui/accordion.tsx:AccordionContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/accordion.tsx",
+      "target": "function:web/default/src/components/ui/accordion.tsx:AccordionContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/accordion.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:Avatar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:Avatar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarImage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarImage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarFallback",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarFallback",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarBadge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarBadge",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarGroupCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "function:web/default/src/components/ui/avatar.tsx:AvatarGroupCount",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/avatar.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/button.tsx",
+      "target": "function:web/default/src/components/ui/button.tsx:Button",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/button.tsx",
+      "target": "function:web/default/src/components/ui/button.tsx:Button",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/button.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:useChart",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:ChartContainer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:ChartContainer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:ChartStyle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:ChartStyle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:ChartTooltipContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:ChartTooltipContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:ChartLegendContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:ChartLegendContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "function:web/default/src/components/ui/chart.tsx:getPayloadConfigFromPayload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/chart.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:Combobox",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:Combobox",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxClear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxList",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxList",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxGroup",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxLabel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxLabel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxCollection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxCollection",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxEmpty",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxEmpty",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxSeparator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxSeparator",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxChips",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxChips",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxChip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxChip",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxChipsInput",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "function:web/default/src/components/ui/combobox.tsx:ComboboxChipsInput",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "file:web/default/src/components/ui/combobox-input.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "file:web/default/src/components/ui/input-group.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:Combobox",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxTrigger",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxClear",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxInput",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxContent",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxList",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxItem",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxGroup",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxLabel",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxCollection",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxEmpty",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxSeparator",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxChips",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxChip",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/default/src/components/ui/combobox.tsx:ComboboxChipsInput",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:Drawer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:Drawer",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerPortal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerPortal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerClose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerClose",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerOverlay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerOverlay",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerDescription",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "function:web/default/src/components/ui/drawer.tsx:DrawerDescription",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ui/drawer.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ui/combobox.tsx",
+      "target": "file:web/default/src/components/ui/combobox-input.tsx",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

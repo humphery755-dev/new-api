@@ -1,0 +1,1520 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/default/src/components/ai-elements/chain-of-thought.tsx",
+      "type": "file",
+      "name": "chain-of-thought.tsx",
+      "filePath": "web/default/src/components/ai-elements/chain-of-thought.tsx",
+      "summary": "思维链展示组件，支持分步骤展示 AI 推理过程、搜索结果和关联图片，带折叠展开交互。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "reasoning",
+        "collapsible",
+        "thinking"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "type": "file",
+      "name": "code-block.tsx",
+      "filePath": "web/default/src/components/ai-elements/code-block.tsx",
+      "summary": "代码块组件，集成 Shiki 语法高亮和复制功能，支持行号显示，是 ai-elements 代码展示的基础组件。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "code-highlight",
+        "syntax"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/code-block.tsx:highlightCode",
+      "type": "function",
+      "name": "highlightCode",
+      "filePath": "web/default/src/components/ai-elements/code-block.tsx",
+      "lineRange": [
+        74,
+        91
+      ],
+      "summary": "组件/函数：highlightCode",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/code-block.tsx:CodeBlock",
+      "type": "function",
+      "name": "CodeBlock",
+      "filePath": "web/default/src/components/ai-elements/code-block.tsx",
+      "lineRange": [
+        93,
+        139
+      ],
+      "summary": "组件/函数：CodeBlock",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/code-block.tsx:CodeBlockCopyButton",
+      "type": "function",
+      "name": "CodeBlockCopyButton",
+      "filePath": "web/default/src/components/ai-elements/code-block.tsx",
+      "lineRange": [
+        147,
+        187
+      ],
+      "summary": "按钮组件：CodeBlockCopyButton",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "button"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "type": "file",
+      "name": "confirmation.tsx",
+      "filePath": "web/default/src/components/ai-elements/confirmation.tsx",
+      "summary": "确认交互组件，支持请求/接受/拒绝三种状态的确认流程，适用于 AI 工具调用前的用户授权场景。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "confirmation",
+        "approval",
+        "interaction"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/confirmation.tsx:Confirmation",
+      "type": "function",
+      "name": "Confirmation",
+      "filePath": "web/default/src/components/ai-elements/confirmation.tsx",
+      "lineRange": [
+        62,
+        77
+      ],
+      "summary": "组件/函数：Confirmation",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationTitle",
+      "type": "function",
+      "name": "ConfirmationTitle",
+      "filePath": "web/default/src/components/ai-elements/confirmation.tsx",
+      "lineRange": [
+        81,
+        86
+      ],
+      "summary": "标题组件：ConfirmationTitle",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "title"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationRequest",
+      "type": "function",
+      "name": "ConfirmationRequest",
+      "filePath": "web/default/src/components/ai-elements/confirmation.tsx",
+      "lineRange": [
+        92,
+        101
+      ],
+      "summary": "组件/函数：ConfirmationRequest",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationAccepted",
+      "type": "function",
+      "name": "ConfirmationAccepted",
+      "filePath": "web/default/src/components/ai-elements/confirmation.tsx",
+      "lineRange": [
+        107,
+        123
+      ],
+      "summary": "组件/函数：ConfirmationAccepted",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationRejected",
+      "type": "function",
+      "name": "ConfirmationRejected",
+      "filePath": "web/default/src/components/ai-elements/confirmation.tsx",
+      "lineRange": [
+        129,
+        145
+      ],
+      "summary": "组件/函数：ConfirmationRejected",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationActions",
+      "type": "function",
+      "name": "ConfirmationActions",
+      "filePath": "web/default/src/components/ai-elements/confirmation.tsx",
+      "lineRange": [
+        149,
+        166
+      ],
+      "summary": "组件/函数：ConfirmationActions",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/context.tsx",
+      "type": "file",
+      "name": "context.tsx",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "summary": "AI 上下文窗口用量展示组件，可视化显示输入/输出/推理/缓存 token 消耗及对应费用。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "token-usage",
+        "context-window"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:Context",
+      "type": "function",
+      "name": "Context",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        63,
+        80
+      ],
+      "summary": "组件/函数：Context",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextIcon",
+      "type": "function",
+      "name": "ContextIcon",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        82,
+        122
+      ],
+      "summary": "组件/函数：ContextIcon",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextTrigger",
+      "type": "function",
+      "name": "ContextTrigger",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        126,
+        152
+      ],
+      "summary": "触发器组件：ContextTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextContent",
+      "type": "function",
+      "name": "ContextContent",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        156,
+        164
+      ],
+      "summary": "内容区组件：ContextContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextContentHeader",
+      "type": "function",
+      "name": "ContextContentHeader",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        168,
+        203
+      ],
+      "summary": "内容区组件：ContextContentHeader",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextContentBody",
+      "type": "function",
+      "name": "ContextContentBody",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        207,
+        215
+      ],
+      "summary": "内容区组件：ContextContentBody",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextContentFooter",
+      "type": "function",
+      "name": "ContextContentFooter",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        219,
+        256
+      ],
+      "summary": "内容区组件：ContextContentFooter",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextInputUsage",
+      "type": "function",
+      "name": "ContextInputUsage",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        260,
+        297
+      ],
+      "summary": "组件/函数：ContextInputUsage",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextOutputUsage",
+      "type": "function",
+      "name": "ContextOutputUsage",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        301,
+        338
+      ],
+      "summary": "组件/函数：ContextOutputUsage",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextReasoningUsage",
+      "type": "function",
+      "name": "ContextReasoningUsage",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        342,
+        379
+      ],
+      "summary": "组件/函数：ContextReasoningUsage",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:ContextCacheUsage",
+      "type": "function",
+      "name": "ContextCacheUsage",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        383,
+        420
+      ],
+      "summary": "组件/函数：ContextCacheUsage",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/context.tsx:TokensWithCost",
+      "type": "function",
+      "name": "TokensWithCost",
+      "filePath": "web/default/src/components/ai-elements/context.tsx",
+      "lineRange": [
+        422,
+        439
+      ],
+      "summary": "组件/函数：TokensWithCost",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/controls.tsx",
+      "type": "file",
+      "name": "controls.tsx",
+      "filePath": "web/default/src/components/ai-elements/controls.tsx",
+      "summary": "控件容器组件，为 AI 元素提供工具栏风格的操作控件布局容器。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "controls",
+        "toolbar"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/controls.tsx:Controls",
+      "type": "function",
+      "name": "Controls",
+      "filePath": "web/default/src/components/ai-elements/controls.tsx",
+      "lineRange": [
+        27,
+        36
+      ],
+      "summary": "组件/函数：Controls",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "type": "file",
+      "name": "conversation.tsx",
+      "filePath": "web/default/src/components/ai-elements/conversation.tsx",
+      "summary": "对话容器组件，提供对话内容区域、空状态展示和滚动到底部按钮，是对话界面的外层容器。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "conversation",
+        "chat",
+        "scroll"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/conversation.tsx:Conversation",
+      "type": "function",
+      "name": "Conversation",
+      "filePath": "web/default/src/components/ai-elements/conversation.tsx",
+      "lineRange": [
+        30,
+        38
+      ],
+      "summary": "组件/函数：Conversation",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/conversation.tsx:ConversationContent",
+      "type": "function",
+      "name": "ConversationContent",
+      "filePath": "web/default/src/components/ai-elements/conversation.tsx",
+      "lineRange": [
+        44,
+        49
+      ],
+      "summary": "内容区组件：ConversationContent",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "content"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/conversation.tsx:ConversationEmptyState",
+      "type": "function",
+      "name": "ConversationEmptyState",
+      "filePath": "web/default/src/components/ai-elements/conversation.tsx",
+      "lineRange": [
+        57,
+        93
+      ],
+      "summary": "组件/函数：ConversationEmptyState",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/conversation.tsx:ConversationScrollButton",
+      "type": "function",
+      "name": "ConversationScrollButton",
+      "filePath": "web/default/src/components/ai-elements/conversation.tsx",
+      "lineRange": [
+        97,
+        125
+      ],
+      "summary": "按钮组件：ConversationScrollButton",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "button"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/image.tsx",
+      "type": "file",
+      "name": "image.tsx",
+      "filePath": "web/default/src/components/ai-elements/image.tsx",
+      "summary": "AI 图片展示组件，支持 Base64 和 Uint8Array 格式的图片渲染，带加载状态和响应式样式。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "image",
+        "media",
+        "base64"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/image.tsx:Image",
+      "type": "function",
+      "name": "Image",
+      "filePath": "web/default/src/components/ai-elements/image.tsx",
+      "lineRange": [
+        27,
+        42
+      ],
+      "summary": "组件/函数：Image",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "type": "file",
+      "name": "inline-citation.tsx",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "summary": "行内引用组件，提供引用标记、悬浮卡片预览和轮播浏览功能，支持多来源文献展示和导航。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "citation",
+        "carousel",
+        "source-reference"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitation",
+      "type": "function",
+      "name": "InlineCitation",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        48,
+        56
+      ],
+      "summary": "组件/函数：InlineCitation",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationText",
+      "type": "function",
+      "name": "InlineCitationText",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        60,
+        68
+      ],
+      "summary": "组件/函数：InlineCitationText",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCardTrigger",
+      "type": "function",
+      "name": "InlineCitationCardTrigger",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        80,
+        101
+      ],
+      "summary": "触发器组件：InlineCitationCardTrigger",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "trigger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCardBody",
+      "type": "function",
+      "name": "InlineCitationCardBody",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        105,
+        110
+      ],
+      "summary": "组件/函数：InlineCitationCardBody",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarousel",
+      "type": "function",
+      "name": "InlineCitationCarousel",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        121,
+        135
+      ],
+      "summary": "组件/函数：InlineCitationCarousel",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselItem",
+      "type": "function",
+      "name": "InlineCitationCarouselItem",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        145,
+        153
+      ],
+      "summary": "列表项组件：InlineCitationCarouselItem",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "item"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselHeader",
+      "type": "function",
+      "name": "InlineCitationCarouselHeader",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        157,
+        168
+      ],
+      "summary": "头部组件：InlineCitationCarouselHeader",
+      "tags": [
+        "react-component",
+        "ui-component",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselIndex",
+      "type": "function",
+      "name": "InlineCitationCarouselIndex",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        172,
+        207
+      ],
+      "summary": "组件/函数：InlineCitationCarouselIndex",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselPrev",
+      "type": "function",
+      "name": "InlineCitationCarouselPrev",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        211,
+        237
+      ],
+      "summary": "组件/函数：InlineCitationCarouselPrev",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselNext",
+      "type": "function",
+      "name": "InlineCitationCarouselNext",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        241,
+        267
+      ],
+      "summary": "组件/函数：InlineCitationCarouselNext",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationSource",
+      "type": "function",
+      "name": "InlineCitationSource",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        275,
+        297
+      ],
+      "summary": "组件/函数：InlineCitationSource",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationQuote",
+      "type": "function",
+      "name": "InlineCitationQuote",
+      "filePath": "web/default/src/components/ai-elements/inline-citation.tsx",
+      "lineRange": [
+        301,
+        315
+      ],
+      "summary": "组件/函数：InlineCitationQuote",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/default/src/components/ai-elements/loader.tsx",
+      "type": "file",
+      "name": "loader.tsx",
+      "filePath": "web/default/src/components/ai-elements/loader.tsx",
+      "summary": "加载动画组件，提供 AI 思考/响应中的动画加载指示器，包含点状动画效果。",
+      "tags": [
+        "ai-elements",
+        "react-component",
+        "loading",
+        "animation",
+        "spinner"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/loader.tsx:LoaderIcon",
+      "type": "function",
+      "name": "LoaderIcon",
+      "filePath": "web/default/src/components/ai-elements/loader.tsx",
+      "lineRange": [
+        27,
+        102
+      ],
+      "summary": "组件/函数：LoaderIcon",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/default/src/components/ai-elements/loader.tsx:Loader",
+      "type": "function",
+      "name": "Loader",
+      "filePath": "web/default/src/components/ai-elements/loader.tsx",
+      "lineRange": [
+        108,
+        118
+      ],
+      "summary": "组件/函数：Loader",
+      "tags": [
+        "react-component",
+        "ui-component"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/default/src/components/ai-elements/chain-of-thought.tsx",
+      "target": "file:web/default/src/components/ui/badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/chain-of-thought.tsx",
+      "target": "file:web/default/src/components/ui/collapsible.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/chain-of-thought.tsx",
+      "target": "file:web/default/src/lib/use-controllable-state.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/chain-of-thought.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "target": "function:web/default/src/components/ai-elements/code-block.tsx:highlightCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "target": "function:web/default/src/components/ai-elements/code-block.tsx:highlightCode",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "target": "function:web/default/src/components/ai-elements/code-block.tsx:CodeBlock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "target": "function:web/default/src/components/ai-elements/code-block.tsx:CodeBlock",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "target": "function:web/default/src/components/ai-elements/code-block.tsx:CodeBlockCopyButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "target": "function:web/default/src/components/ai-elements/code-block.tsx:CodeBlockCopyButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/code-block.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:Confirmation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:Confirmation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationTitle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationTitle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationRequest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationRequest",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationAccepted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationAccepted",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationRejected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationRejected",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "function:web/default/src/components/ai-elements/confirmation.tsx:ConfirmationActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "file:web/default/src/components/ui/alert.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/confirmation.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:Context",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:Context",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextContentHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextContentHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextContentBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextContentBody",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextContentFooter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextContentFooter",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextInputUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextInputUsage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextOutputUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextOutputUsage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextReasoningUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextReasoningUsage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextCacheUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:ContextCacheUsage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "function:web/default/src/components/ai-elements/context.tsx:TokensWithCost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "file:web/default/src/components/ui/hover-card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "file:web/default/src/components/ui/progress.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/context.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/controls.tsx",
+      "target": "function:web/default/src/components/ai-elements/controls.tsx:Controls",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/controls.tsx",
+      "target": "function:web/default/src/components/ai-elements/controls.tsx:Controls",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/controls.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "function:web/default/src/components/ai-elements/conversation.tsx:Conversation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "function:web/default/src/components/ai-elements/conversation.tsx:Conversation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "function:web/default/src/components/ai-elements/conversation.tsx:ConversationContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "function:web/default/src/components/ai-elements/conversation.tsx:ConversationContent",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "function:web/default/src/components/ai-elements/conversation.tsx:ConversationEmptyState",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "function:web/default/src/components/ai-elements/conversation.tsx:ConversationEmptyState",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "function:web/default/src/components/ai-elements/conversation.tsx:ConversationScrollButton",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "function:web/default/src/components/ai-elements/conversation.tsx:ConversationScrollButton",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/conversation.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/image.tsx",
+      "target": "function:web/default/src/components/ai-elements/image.tsx:Image",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/image.tsx",
+      "target": "function:web/default/src/components/ai-elements/image.tsx:Image",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/image.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitation",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationText",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationText",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCardTrigger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCardTrigger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCardBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCardBody",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarousel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarousel",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselItem",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselHeader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselIndex",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselPrev",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselPrev",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselNext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationCarouselNext",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationSource",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationSource",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationQuote",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "function:web/default/src/components/ai-elements/inline-citation.tsx:InlineCitationQuote",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "file:web/default/src/components/ui/badge.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "file:web/default/src/components/ui/button.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "file:web/default/src/components/ui/carousel.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "file:web/default/src/components/ui/hover-card.tsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/inline-citation.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/loader.tsx",
+      "target": "function:web/default/src/components/ai-elements/loader.tsx:LoaderIcon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/loader.tsx",
+      "target": "function:web/default/src/components/ai-elements/loader.tsx:Loader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/loader.tsx",
+      "target": "function:web/default/src/components/ai-elements/loader.tsx:Loader",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/default/src/components/ai-elements/loader.tsx",
+      "target": "file:web/default/src/lib/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}
