@@ -16,7 +16,8 @@ along with this program. If not, see <https://www.gnu.org/licenses/>.
 
 For commercial licensing, please contact support@quantumnous.com
 */
-import { render, screen } from '@testing-library/react'
+import { act, render, screen } from '@testing-library/react'
+import i18next from 'i18next'
 import { expect, test } from 'vitest'
 
 import { formatNumber } from '@/lib/format'
@@ -24,23 +25,19 @@ import { formatNumber } from '@/lib/format'
 import { formatTokens } from '../../lib/format'
 import { UsersSection } from '../users-section'
 
+const userRow = {
+  rank: 1,
+  user_id: 1,
+  username: 'alice',
+  total_tokens: 1500000,
+  prompt_tokens: 900000,
+  completion_tokens: 600000,
+  request_count: 1234,
+  share: 0.5,
+}
+
 test('a user row shows total tokens with the input, output, and call count breakdown', () => {
-  render(
-    <UsersSection
-      rows={[
-        {
-          rank: 1,
-          user_id: 1,
-          username: 'alice',
-          total_tokens: 1500000,
-          prompt_tokens: 900000,
-          completion_tokens: 600000,
-          request_count: 1234,
-          share: 0.5,
-        },
-      ]}
-    />
-  )
+  render(<UsersSection rows={[userRow]} />)
 
   expect(screen.getByText(formatTokens(1500000))).toBeVisible()
   expect(
@@ -48,6 +45,25 @@ test('a user row shows total tokens with the input, output, and call count break
       `Input ${formatTokens(900000)} · Output ${formatTokens(600000)} · Calls ${formatNumber(1234, 'en')}`
     )
   ).toBeVisible()
+})
+
+test('the call count re-formats for the zhCN interface language without an invalid-locale error', async () => {
+  render(<UsersSection rows={[userRow]} />)
+
+  // i18next resolves to the active language only when a resource bundle exists.
+  if (!i18next.hasResourceBundle('zhCN', 'translation')) {
+    i18next.addResourceBundle('zhCN', 'translation', {})
+  }
+  try {
+    await act(() => i18next.changeLanguage('zhCN'))
+    expect(
+      screen.getByText(
+        `Input ${formatTokens(900000)} · Output ${formatTokens(600000)} · Calls ${formatNumber(1234, 'zh-CN')}`
+      )
+    ).toBeVisible()
+  } finally {
+    await act(() => i18next.changeLanguage('en'))
+  }
 })
 
 test('the user leaderboard shows the empty state when no users have activity', () => {

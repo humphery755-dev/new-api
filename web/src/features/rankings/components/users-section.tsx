@@ -88,7 +88,7 @@ export function UsersSection(props: UsersSectionProps) {
                   <div className='text-foreground font-semibold'>
                     {formatTokens(row.total_tokens)}
                   </div>
-                  <div className='text-muted-foreground/80 mt-0.5 text-xs'>
+                  <div className='text-muted-foreground mt-0.5 text-xs'>
                     {t('Input')} {formatTokens(row.prompt_tokens)} ·{' '}
                     {t('Output')} {formatTokens(row.completion_tokens)} ·{' '}
                     {t('Calls')}{' '}
