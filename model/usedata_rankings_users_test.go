@@ -11,10 +11,15 @@ import (
 
 func TestGetRankingUserTotalsFromConsumeLogs(t *testing.T) {
 	originalDB := DB
+	originalLogDB := LOG_DB
 	db, err := gorm.Open(sqlite.Open(":memory:"), &gorm.Config{})
 	require.NoError(t, err)
 	DB = db
-	t.Cleanup(func() { DB = originalDB })
+	LOG_DB = db
+	t.Cleanup(func() {
+		DB = originalDB
+		LOG_DB = originalLogDB
+	})
 
 	sqlDB, err := db.DB()
 	require.NoError(t, err)
@@ -43,10 +48,11 @@ func TestGetRankingUserTotalsFromConsumeLogs(t *testing.T) {
 		require.NoError(t, DB.Create(&logs[i]).Error)
 	}
 	// GORM fills prompt_tokens with 0 for a struct zero value; the NULL case
-	// must be inserted through raw SQL.
+	// must be inserted through raw SQL. The log carries a stale username so the
+	// test proves the current users.username wins when it is non-empty.
 	require.NoError(t, DB.Exec(
 		"INSERT INTO logs (user_id, username, created_at, type, prompt_tokens, completion_tokens) VALUES (?, ?, ?, ?, NULL, ?)",
-		2, "bob", int64(1500), LogTypeConsume, 30,
+		2, "bob-legacy", int64(1500), LogTypeConsume, 30,
 	).Error)
 	require.NoError(t, DB.Create(&Log{UserId: 2, Username: "bob", CreatedAt: 1600, Type: LogTypeError}).Error)
 
