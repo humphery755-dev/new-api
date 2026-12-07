@@ -19,6 +19,8 @@ For commercial licensing, please contact support@quantumnous.com
 import { Users } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
+import { toIntlLocale } from '@/i18n/languages'
+import { formatNumber } from '@/lib/format'
 import { cn } from '@/lib/utils'
 
 import { formatShare, formatTokens } from '../lib/format'
@@ -38,7 +40,7 @@ const TOP_RANK_STYLES: Record<number, string> = {
  * User leaderboard: top users by token usage in the selected period.
  */
 export function UsersSection(props: UsersSectionProps) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
 
   return (
     <section className='bg-card overflow-hidden rounded-lg border'>
@@ -82,8 +84,19 @@ export function UsersSection(props: UsersSectionProps) {
                 <td className='text-foreground max-w-0 truncate px-3 py-2.5 font-mono font-medium'>
                   {row.username}
                 </td>
-                <td className='text-foreground px-3 py-2.5 text-right font-mono font-semibold tabular-nums'>
-                  {formatTokens(row.total_tokens)}
+                <td className='px-3 py-2.5 text-right font-mono tabular-nums'>
+                  <div className='text-foreground font-semibold'>
+                    {formatTokens(row.total_tokens)}
+                  </div>
+                  <div className='text-muted-foreground/80 mt-0.5 text-xs'>
+                    {t('Input')} {formatTokens(row.prompt_tokens)} ·{' '}
+                    {t('Output')} {formatTokens(row.completion_tokens)} ·{' '}
+                    {t('Calls')}{' '}
+                    {formatNumber(
+                      row.request_count,
+                      toIntlLocale(i18n.resolvedLanguage ?? i18n.language)
+                    )}
+                  </div>
                 </td>
                 <td className='text-muted-foreground px-5 py-2.5 text-right font-mono tabular-nums'>
                   {formatShare(row.share)}

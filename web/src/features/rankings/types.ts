@@ -83,6 +83,12 @@ export type UserRanking = {
   user_id: number
   username: string
   total_tokens: number
+  /** Prompt (input) tokens used in the period. */
+  prompt_tokens: number
+  /** Completion (output) tokens used in the period. */
+  completion_tokens: number
+  /** Number of relay requests made in the period. */
+  request_count: number
   share: number
 }
 
