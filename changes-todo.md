@@ -123,6 +123,20 @@ git stash pop
 - **配置**：`custom-config.yaml` → `claude_server_tool_use_patch.channel_ids`（默认空 = 不 patch；本机现为 `[5, 10, 14]`）
 - **合并注意**：与 missing-thinking patch 同处 `relay/channel/claude/adaptor.go`，冲突时保留两个接线点。
 
+### 8. 渠道请求格式白名单（relay_formats）
+
+- **状态**：✅ 完成（2026-12-07）
+- **行为**：渠道 `settings` JSON（`dto.ChannelOtherSettings`，列 `channels.settings`，**不是 `other` 列**）新增 `relay_formats` 字段（字符串数组，如 `["claude"]`）。非空时渠道只在匹配的客户端请求格式下参与选渠，其余请求被过滤；为空保持原行为（全格式可用）。选渠阶段（`middleware.Distribute`）按请求路径推导 `RelayFormat` 并添加 `FilterRelayFormat` 过滤器，两条选渠路径（内存缓存 `filterCandidateIDs` / DB 直查 `filterAbilitiesByConstraints`）均生效。**背景**：DeepSeek 渠道同一映射值 `deepseek-v4-pro[1m]` 在 Anthropic 端点（`{base}/anthropic/v1/messages`）合法、在 OpenAI 端点（`{base}/v1/chat/completions`）400；同组轮询时 OpenAI 协议请求命中该渠道必 400。本机渠道 #10 已配 `relay_formats:["claude"]`。
+- **文件**：
+  - `relaykit/dto/channel_settings.go`：`ChannelOtherSettings.RelayFormats` 字段
+  - `dto/channel_constraints.go`：`FilterRelayFormat` kind + `ChannelFilter.RelayFormat`
+  - `model/channel_constraint.go`：`filterEvalOrder` + `channelMatchesFilter` case
+  - `relay/constant/relay_mode.go`：`Path2RelayFormat`（路径→RelayFormat，复用 `Path2RelayMode`；`/v1/messages`→claude 单独分支）
+  - `middleware/distributor.go`：选渠前 `GetChannelConstraints().AddFilter`（+8）
+- **测试**：`model/channel_constraint_test.go` `TestRelayFormatFilter`、`relay/constant/relay_mode_test.go` `TestPath2RelayFormat`
+- **前端**：未加 UI 编辑项；`web/src/features/channels/lib/channel-form.ts` 的 `buildSettingsJSON` 只增删其认识的字段，`relay_formats` 会原样保留。直接改 DB 配置。
+- **合并注意**：`filterEvalOrder` 新增 `dto.FilterRelayFormat`（排在 `FilterRequestPath` 之后），冲突时保留；`Path2RelayFormat` 的路径分支需与 `router/relay-router.go` 注册对齐。
+
 ---
 
 ## 三、统一配置文件

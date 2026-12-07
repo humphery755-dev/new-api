@@ -151,6 +151,10 @@ type ChannelOtherSettings struct {
 	// off, keyed by route (see pluginkit.RelayRouteKey). Only entries that
 	// differ from the route's default are kept.
 	PluginRoutes map[string]bool `json:"plugin_routes,omitempty"`
+	// RelayFormats, when non-empty, restricts the channel to the listed client
+	// request formats during channel selection. Empty keeps the channel
+	// eligible for every format.
+	RelayFormats []types.RelayFormat `json:"relay_formats,omitempty"`
 }
 
 func (s *ChannelOtherSettings) IsOpenRouterEnterprise() bool {

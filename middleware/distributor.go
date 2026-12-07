@@ -99,6 +99,14 @@ func Distribute() func(c *gin.Context) {
 			}
 		}
 		if pinned || shouldSelectChannel {
+			// A channel may restrict itself to specific client request formats;
+			// exclude it from selection when the request format does not match.
+			if format := relayconstant.Path2RelayFormat(c.Request.URL.Path); format != "" {
+				service.GetChannelConstraints(c).AddFilter(taskdto.ChannelFilter{
+					Kind:        taskdto.FilterRelayFormat,
+					RelayFormat: format,
+				})
+			}
 			usingGroup := common.GetContextKeyString(c, constant.ContextKeyUsingGroup)
 			var selectErr *service.ChannelSelectError
 			if value, exists := c.Get(contextKeyTaskPluginEndpointSelection); exists && !pinned {

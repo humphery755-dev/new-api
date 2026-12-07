@@ -8,6 +8,7 @@ import (
 	"github.com/QuantumNous/new-api/dto"
 	"github.com/QuantumNous/new-api/pkg/jsplugin"
 	kitdto "github.com/QuantumNous/new-api/relaykit/dto"
+	"github.com/QuantumNous/new-api/relaykit/types"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )
@@ -252,4 +253,70 @@ func TestTaskPluginChannelResponsesWebSocket(t *testing.T) {
 	assert.False(t, ok, "a converted route cannot forward native events")
 	ok, _ = ChannelSatisfiesFilters(channel("ws-missing", true), "m1", filters)
 	assert.False(t, ok)
+}
+
+// A channel may restrict itself to specific client request formats through
+// settings.relay_formats; an empty list keeps the channel eligible everywhere.
+func TestRelayFormatFilter(t *testing.T) {
+	claudeOnly := &Channel{Id: 910001, Type: constant.ChannelTypeDeepSeek, Status: common.ChannelStatusEnabled}
+	claudeOnly.SetOtherSettings(kitdto.ChannelOtherSettings{
+		RelayFormats: []types.RelayFormat{types.RelayFormatClaude},
+	})
+	unrestricted := &Channel{Id: 910002, Type: constant.ChannelTypeDeepSeek, Status: common.ChannelStatusEnabled}
+
+	claudeFilter := dto.ChannelFilter{Kind: dto.FilterRelayFormat, RelayFormat: types.RelayFormatClaude}
+	openAIFilter := dto.ChannelFilter{Kind: dto.FilterRelayFormat, RelayFormat: types.RelayFormatOpenAI}
+	emptyFilter := dto.ChannelFilter{Kind: dto.FilterRelayFormat}
+
+	t.Run("unrestricted channel passes any format", func(t *testing.T) {
+		ok, _ := ChannelSatisfiesFilters(unrestricted, "L1-ALL", []dto.ChannelFilter{openAIFilter})
+		assert.True(t, ok)
+		ok, _ = ChannelSatisfiesFilters(unrestricted, "L1-ALL", []dto.ChannelFilter{claudeFilter})
+		assert.True(t, ok)
+	})
+
+	t.Run("claude-only channel accepts claude", func(t *testing.T) {
+		ok, kind := ChannelSatisfiesFilters(claudeOnly, "L1-ALL", []dto.ChannelFilter{claudeFilter})
+		require.True(t, ok)
+		assert.Equal(t, dto.ChannelFilterKind(""), kind)
+	})
+
+	t.Run("claude-only channel rejects openai", func(t *testing.T) {
+		ok, kind := ChannelSatisfiesFilters(claudeOnly, "L1-ALL", []dto.ChannelFilter{openAIFilter})
+		assert.False(t, ok)
+		assert.Equal(t, dto.FilterRelayFormat, kind)
+	})
+
+	t.Run("empty format filter is a passthrough", func(t *testing.T) {
+		ok, _ := ChannelSatisfiesFilters(claudeOnly, "L1-ALL", []dto.ChannelFilter{emptyFilter})
+		assert.True(t, ok)
+	})
+
+	channelSyncLock.Lock()
+	previous := channelsIDM
+	channelsIDM = map[int]*Channel{
+		910001: claudeOnly,
+		910002: unrestricted,
+	}
+	t.Cleanup(func() {
+		channelsIDM = previous
+		channelSyncLock.Unlock()
+	})
+
+	t.Run("candidate ids drop the unmatched format channel", func(t *testing.T) {
+		kept, emptiedBy := filterCandidateIDs([]int{910001, 910002}, "L1-ALL", []dto.ChannelFilter{openAIFilter})
+		assert.Equal(t, []int{910002}, kept)
+		assert.Equal(t, dto.ChannelFilterKind(""), emptiedBy)
+	})
+
+	t.Run("candidate ids keep the claude channel for claude", func(t *testing.T) {
+		kept, _ := filterCandidateIDs([]int{910001, 910002}, "L1-ALL", []dto.ChannelFilter{claudeFilter})
+		assert.Equal(t, []int{910001, 910002}, kept)
+	})
+
+	t.Run("candidate ids empty when only mismatched channel remains", func(t *testing.T) {
+		kept, emptiedBy := filterCandidateIDs([]int{910001}, "L1-ALL", []dto.ChannelFilter{openAIFilter})
+		assert.Empty(t, kept)
+		assert.Equal(t, dto.FilterRelayFormat, emptiedBy)
+	})
 }

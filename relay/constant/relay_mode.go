@@ -2,6 +2,8 @@ package constant
 
 import (
 	"strings"
+
+	"github.com/QuantumNous/new-api/relaykit/types"
 )
 
 const (
@@ -98,6 +100,40 @@ func Path2RelayMode(path string) int {
 		relayMode = Path2RelayModeMidjourney(path)
 	}
 	return relayMode
+}
+
+// Path2RelayFormat maps a relay request path to its client request format.
+// An empty result means the path carries no format restriction.
+func Path2RelayFormat(path string) types.RelayFormat {
+	if strings.HasPrefix(path, "/v1/messages") || strings.HasPrefix(path, "/messages") {
+		return types.RelayFormatClaude
+	}
+	switch Path2RelayMode(path) {
+	case RelayModeChatCompletions, RelayModeCompletions, RelayModeModerations:
+		return types.RelayFormatOpenAI
+	case RelayModeResponses:
+		return types.RelayFormatOpenAIResponses
+	case RelayModeResponsesCompact:
+		return types.RelayFormatOpenAIResponsesCompaction
+	case RelayModeAlphaSearch:
+		return types.RelayFormatOpenAIAlphaSearch
+	case RelayModeToolsSearch, RelayModeToolsFetch:
+		return types.RelayFormatDeepSeekTools
+	case RelayModeEmbeddings:
+		return types.RelayFormatEmbedding
+	case RelayModeImagesGenerations, RelayModeImagesEdits, RelayModeEdits:
+		return types.RelayFormatOpenAIImage
+	case RelayModeAudioSpeech, RelayModeAudioTranscription, RelayModeAudioTranslation:
+		return types.RelayFormatOpenAIAudio
+	case RelayModeRerank:
+		return types.RelayFormatRerank
+	case RelayModeRealtime:
+		return types.RelayFormatOpenAIRealtime
+	case RelayModeGemini:
+		return types.RelayFormatGemini
+	default:
+		return ""
+	}
 }
 
 func Path2RelayModeMidjourney(path string) int {
